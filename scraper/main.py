@@ -9,6 +9,11 @@ from pathlib import Path
 from typing import Any, Dict, Iterable, List
 
 from scraper.adapters import cafe24, odoo, shopify
+from scraper.history import (
+    append_history_events,
+    build_shop_events,
+    ensure_history_baseline,
+)
 from scraper.http import HttpClient
 from scraper.indexer import build_public_indexes
 from scraper.models import CollectionResult
@@ -49,6 +54,7 @@ def run_collection(args: argparse.Namespace) -> int:
     manifest = read_json(manifest_path, {"schema_version": 1, "shops": {}})
     manifest.setdefault("shops", {})
     now = utc_now()
+    ensure_history_baseline(data_root, isoformat(now))
     selected = parse_shop_ids(args.shops)
     client = HttpClient(delay_seconds=args.delay)
     run_results: List[Dict[str, Any]] = []
@@ -61,6 +67,10 @@ def run_collection(args: argparse.Namespace) -> int:
         print(f"[{shop_id}] collecting {config.name}...", flush=True)
         try:
             result = collect_shop(config, client, categories, args.max_pages)
+            for product in result.products:
+                product.source_categories = sorted(set(product.source_categories))
+                product.category_ids = list(dict.fromkeys(product.category_ids))
+            result.products.sort(key=lambda product: product.record_id(shop_id))
             validate_result(config, result, previous)
             fetched_at = isoformat(now)
             payload = {
@@ -79,7 +89,25 @@ def run_collection(args: argparse.Namespace) -> int:
                 },
                 "products": [product.to_dict() for product in result.products],
             }
-            write_json(shop_path, payload)
+            snapshot_written = False
+            try:
+                write_json(shop_path, payload)
+                snapshot_written = True
+                history_events = build_shop_events(
+                    shop_id,
+                    previous,
+                    payload,
+                    observed_at=fetched_at,
+                    status="success",
+                )
+                append_history_events(data_root, history_events)
+            except Exception:
+                if snapshot_written:
+                    if previous is None:
+                        shop_path.unlink(missing_ok=True)
+                    else:
+                        write_json(shop_path, previous)
+                raise
             manifest["shops"][shop_id] = {
                 **manifest["shops"].get(shop_id, {}),
                 "name": config.name,
@@ -115,6 +143,23 @@ def run_collection(args: argparse.Namespace) -> int:
                 "last_error": error_text[:1000],
             }
             run_results.append({"shop": shop_id, "ok": False, "error": error_text})
+            try:
+                append_history_events(
+                    data_root,
+                    build_shop_events(
+                        shop_id,
+                        previous,
+                        previous,
+                        observed_at=isoformat(now),
+                        status="failure",
+                    ),
+                )
+            except Exception as history_error:
+                print(
+                    f"[{shop_id}] failed to record history observation: {history_error}",
+                    file=sys.stderr,
+                    flush=True,
+                )
             print(f"[{shop_id}] failed: {error_text}", file=sys.stderr, flush=True)
             if args.verbose:
                 traceback.print_exc()
@@ -173,11 +218,16 @@ def run_reclassify(args: argparse.Namespace) -> int:
     changed = 0
     for path in sorted((data_root / "shops").glob("*.json")):
         payload = read_json(path, {})
+        original_products = payload.get("products", [])
         dirty = False
-        for product in payload.get("products", []):
+        for product in original_products:
+            canonical_sources = sorted(set(product.get("source_categories", [])))
+            if canonical_sources != product.get("source_categories", []):
+                product["source_categories"] = canonical_sources
+                dirty = True
             categories = classify_categories(
                 product.get("name_clean") or product.get("name_raw", ""),
-                product.get("source_categories", []),
+                canonical_sources,
                 definitions,
                 shop=payload.get("meta", {}).get("shop"),
             )
@@ -185,12 +235,31 @@ def run_reclassify(args: argparse.Namespace) -> int:
                 product["category_ids"] = categories
                 changed += 1
                 dirty = True
+        ordered_products = sorted(
+            original_products,
+            key=lambda product: raw_record_id(payload.get("meta", {}).get("shop", ""), product),
+        )
+        if ordered_products != original_products:
+            payload["products"] = ordered_products
+            dirty = True
         if dirty:
             write_json(path, payload)
     stats = build_public_indexes(data_root, public_root)
     print(
         f"reclassified {changed} records; index {stats['item_count']} items, "
         f"{stats['gzip_bytes']} gzip bytes"
+    )
+    return 0
+
+
+def run_history_bootstrap(args: argparse.Namespace) -> int:
+    project_root = Path(__file__).resolve().parents[1]
+    data_root = (project_root / args.output).resolve()
+    result = ensure_history_baseline(data_root, isoformat(utc_now()))
+    action = "created" if result["created"] else "already exists"
+    print(
+        f"history baseline {action}: {result['product_count']} products, "
+        f"{result['shop_count']} shops"
     )
     return 0
 
@@ -218,6 +287,11 @@ def parse_shop_ids(raw: str) -> List[str]:
     if unknown:
         raise SystemExit(f"Unknown shops: {', '.join(unknown)}")
     return selected
+
+
+def raw_record_id(shop: str, product: Dict[str, Any]) -> str:
+    variant = product.get("source_variant_id") or "_"
+    return f"{shop}:{product.get('source_product_id')}:{variant}"
 
 
 def read_json(path: Path, default: Any) -> Any:
@@ -253,6 +327,11 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="rebuild category assignments and public indexes without network",
     )
+    parser.add_argument(
+        "--bootstrap-history",
+        action="store_true",
+        help="create the immutable price-history baseline from saved shop files",
+    )
     parser.add_argument("--verbose", action="store_true")
     return parser
 
@@ -263,6 +342,8 @@ def main() -> int:
         return run_check(args)
     if args.reclassify:
         return run_reclassify(args)
+    if args.bootstrap_history:
+        return run_history_bootstrap(args)
     return run_collection(args)
 
 

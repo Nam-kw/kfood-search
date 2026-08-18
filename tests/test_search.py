@@ -55,3 +55,14 @@ def test_category_boosts_actual_food_above_related_utensil() -> None:
     ]
     results = search_items("간장", items, aliases)
     assert [item["rid"] for item in results] == ["a:2:_", "a:1:_"]
+
+
+def test_equal_search_results_use_rid_as_stable_tiebreaker() -> None:
+    items = [
+        {"rid": "b:2:_", "n": "ramyun", "s": "b", "a": "in_stock", "p": 5},
+        {"rid": "a:1:_", "n": "ramyun", "s": "a", "a": "in_stock", "p": 5},
+    ]
+
+    results = search_items("ramyun", items, ALIASES)
+
+    assert [item["rid"] for item in results] == ["a:1:_", "b:2:_"]

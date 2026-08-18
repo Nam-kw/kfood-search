@@ -1,6 +1,6 @@
 # 생활물가 서비스 명세
 
-상태: 설계 확정, 수집기 미구현  
+상태: 설계 확정, 한인마트 가격 이력 구현, 연료·MOET 수집기 미구현
 기준 범위: UAE 연료 가격, MOET 생필품 가격, 한인마트 물가지수  
 마스터 문서: [living-product-spec.md](living-product-spec.md)
 
@@ -82,14 +82,16 @@ MOET 출처를 명시하고 데이터의 의미를 바꾸지 않습니다. 로�
 
 ### 가격 이력
 
-최신 상품 파일을 덮어쓰는 현재 구조만으로는 지수 계산에 부족합니다. 다음 필드의 일별 이력을 공개 인덱스와 분리해 보존합니다.
+최신 상품 파일과 별도로 다음 필드의 상태 변화를 공개 인덱스와 분리해 보존합니다.
 
 ```text
 date, shop, rid, category_ids, price, compare_at_price,
 availability, promotion_label, expiry_date
 ```
 
-저장 후보는 `data/history/shop-prices/YYYY-MM.jsonl`입니다. 전체 카탈로그 이력의 용량을 먼저 측정한 뒤 전체 상품 또는 고정 바스켓만 저장할지 결정합니다. 기존 Git 커밋에 남은 상품 파일은 초기 날짜 백필에 사용할 수 있습니다.
+저장 구조는 기준 스냅샷 `data/history/shop-prices/baseline.jsonl`과 월별 변경 로그 `data/history/shop-prices/events/YYYY-MM.jsonl`입니다. 변경 로그는 `add`, `update`, `remove`, `shop_observation`을 구분합니다. 이 구조는 바뀌지 않은 상품을 반복 저장하지 않으면서도 기준 상태와 이벤트를 합쳐 각 날짜의 상태를 복원할 수 있습니다.
+
+첫 기준선은 4,865개 상품, 약 1.40MB이며 gzip 기준 약 56KB입니다. 첫 두 수집 결과를 전체 계약으로 비교했을 때 239개 이벤트였지만, 그중 142개가 기존 카테고리 병합 노이즈였습니다. 병합 오류를 제거한 동일 표본의 의미 있는 이벤트는 97개였습니다. 이 수치는 하루 표본이므로 실제 평균 변동률은 계속 측정합니다.
 
 ## 공개 원칙
 
@@ -101,7 +103,7 @@ availability, promotion_label, expiry_date
 
 ## 구현 순서
 
-1. 한인마트 가격 이력 저장 용량 측정과 계약 확정
+1. 한인마트 기준 스냅샷과 변경 이벤트 축적
 2. WAM 연료 가격 12개월 백필과 월별 수집기
 3. MOET 7일 수집 안정성 검증
 4. 한인마트 가격 이력 최소 30일 축적

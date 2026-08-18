@@ -1,6 +1,9 @@
+from dataclasses import replace
+from types import SimpleNamespace
+
 from bs4 import BeautifulSoup
 
-from scraper.adapters.cafe24 import _extract_category_name, parse_card
+from scraper.adapters.cafe24 import _extract_category_name, collect, parse_card
 from scraper.shops import SHOPS
 
 
@@ -78,3 +81,45 @@ def test_cafe24_category_name_is_decoded_from_route_data() -> None:
         "html.parser",
     )
     assert _extract_category_name(soup) == "특가"
+
+
+def test_collect_reclassifies_after_merging_promotion_and_catalogue_categories() -> None:
+    definitions = [
+        {
+            "id": "noodles",
+            "terms": ["라면"],
+            "sources": {"onemart": ["면류"]},
+        }
+    ]
+    pages = {
+        "cate_no=23&page=1": _category_page("★특가★"),
+        "cate_no=23&page=2": "<html></html>",
+        "cate_no=24&page=1": _category_page("면류"),
+        "cate_no=24&page=2": "<html></html>",
+    }
+
+    class FakeClient:
+        def get(self, url: str):
+            body = next(value for key, value in pages.items() if key in url)
+            return SimpleNamespace(text=body)
+
+    config = replace(SHOPS["onemart"], categories=[23, 24])
+    result = collect(config, FakeClient(), definitions, max_pages=2)
+
+    assert len(result.products) == 1
+    assert result.products[0].source_categories == ["★특가★", "면류"]
+    assert result.products[0].category_ids == ["noodles"]
+
+
+def _category_page(name: str) -> str:
+    return f"""
+    <html>
+      <script>var x={{"category_name":"{name}"}};</script>
+      <li id="anchorBoxId_1946">
+        <strong class="name"><a href="/product/x/1946/category/23/display/1/">
+          <span>상품 450gm</span>
+        </a></strong>
+        <div class="price_wp"><div class="price">AED 57.75</div></div>
+      </li>
+    </html>
+    """

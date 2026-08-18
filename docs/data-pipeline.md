@@ -224,7 +224,8 @@ data/
   shops/{shop}.json
   runs/{timestamp}.json
   search-evaluation.json
-  history/shop-prices/{YYYY-MM}.jsonl  # 계획
+  history/shop-prices/baseline.jsonl
+  history/shop-prices/events/{YYYY-MM}.jsonl
 
 public/data/
   search-index.json
@@ -234,15 +235,27 @@ public/data/
 
 `search-index.json`에는 카드 표시 필드, 매장 표시명·신선도, 양방향 별칭이 들어갑니다. `home.json`은 특정 매장이 독점하지 않도록 매장별 상품을 번갈아 선택합니다.
 
-## 가격 이력 계획
+## 가격 이력 구현
 
-한인마트 물가지수를 위해 최신 상품 파일과 별도로 `date`, `shop`, `rid`, `category_ids`, `price`, `compare_at_price`, `availability`, `promotion_label`, `expiry_date`의 일별 이력이 필요합니다.
+한인마트 물가지수를 위해 최신 상품 파일과 별도로 가격 상태 이력을 보존합니다. 전 상품을 매일 반복 저장하지 않고 다음 이벤트 계약을 사용합니다.
 
-전체 카탈로그를 매일 저장할 때의 저장소 증가량을 먼저 측정하고, 전체 상품과 고정 바스켓 중 보존 범위를 결정합니다. 가격 이력은 브라우저용 공개 인덱스에 포함하지 않고 오프라인 지수 빌드에만 사용합니다. 상세 산식과 제외 규칙은 [living-cost.md](living-cost.md)를 따릅니다.
+- `baseline`: 최초 `rid`별 전체 상태
+- `add`: 새 상품의 전체 상태
+- `update`: 변경된 필드만 저장한 patch
+- `remove`: 정상 수집에서 사라진 `rid`
+- `shop_observation`: 매장별 `success|failure`; 변경 없음과 수집 실패를 구분
+
+상태 필드는 `category_ids`, `price`, `compare_at_price`, `availability`, `promotion_label`, `expiry_date`입니다. 이벤트 ID로 같은 날짜의 동일 이벤트를 중복 기록하지 않습니다. `category_ids`는 순서 없는 집합으로 정규화해 배열 순서만 바뀐 경우를 변화로 세지 않습니다.
+
+가격 이력은 브라우저용 공개 인덱스에 포함하지 않고 오프라인 지수 빌드에만 사용합니다. 상세 산식과 제외 규칙은 [living-cost.md](living-cost.md)를 따릅니다.
+
+### 결정적 출력
+
+매장 상품 파일은 `rid` 기준으로 저장하고 검색·카테고리 결과는 마지막 동률 조건에 `rid`를 사용합니다. Cafe24에서 같은 상품이 특가와 정규 카테고리에 중복 노출되면 모든 `source_categories`를 합친 뒤 한 번만 최종 분류합니다. 따라서 임시 fallback인 `other`가 실제 카테고리와 함께 남지 않습니다.
 
 ## 현재 검증 상태
 
-- 자동 테스트 23개 통과
+- 자동 테스트 31개 통과
 - Hanarum Mart 보정 후 전체 4,875개
 - 검색 인덱스 gzip 205,752바이트, 약 201KiB
 - 대표 검색어 30개 모두 2개 이상 매장에서 결과 반환

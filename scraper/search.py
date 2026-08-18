@@ -68,7 +68,14 @@ def search_items(
         if item.get("a") == "out_of_stock":
             score -= 1000
         ranked.append((score, item))
-    ranked.sort(key=lambda pair: (-pair[0], pair[1].get("p") is None, pair[1].get("p") or 0))
+    ranked.sort(
+        key=lambda pair: (
+            -pair[0],
+            pair[1].get("p") is None,
+            pair[1].get("p") or 0,
+            pair[1]["rid"],
+        )
+    )
     return [item for _, item in ranked]
 
 

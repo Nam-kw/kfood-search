@@ -39,3 +39,18 @@ def test_home_preview_rotates_shops() -> None:
     ]
     preview = _balanced_preview(items, 3)
     assert [item["s"] for item in preview] == ["a", "b", "a"]
+
+
+def test_home_preview_is_independent_of_input_order() -> None:
+    items = [
+        {"rid": "b:2:_", "s": "b", "a": "in_stock"},
+        {"rid": "a:2:_", "s": "a", "a": "in_stock"},
+        {"rid": "a:1:_", "s": "a", "a": "in_stock"},
+        {"rid": "b:1:_", "s": "b", "a": "in_stock"},
+    ]
+
+    first = _balanced_preview(items, 4)
+    second = _balanced_preview(reversed(items), 4)
+
+    assert [item["rid"] for item in first] == ["a:1:_", "b:1:_", "a:2:_", "b:2:_"]
+    assert first == second

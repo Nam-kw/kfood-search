@@ -36,6 +36,8 @@ python3 -m venv .venv
 - `data/shops/{shop}.json`: 검증을 통과한 매장별 원본 데이터
 - `data/manifest.json`: 매장별 마지막 시도·성공 시각과 상태
 - `data/runs/{timestamp}.json`: 실행 기록
+- `data/history/shop-prices/baseline.jsonl`: 물가지수용 최초 가격 상태
+- `data/history/shop-prices/events/{YYYY-MM}.jsonl`: 상품 변화와 매장별 수집 관측 기록
 - `public/data/search-index.json`: 브라우저 검색용 데이터
 - `public/data/home.json`: 홈페이지 미리보기 데이터
 - `public/data/categories/{category}.json`: 카테고리별 데이터

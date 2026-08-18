@@ -26,6 +26,7 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
             continue
         for product in payload.get("products", []):
             items.append(_compact_product(shop, product))
+    items.sort(key=lambda item: item["rid"])
 
     shops = {
         shop: _compact_shop_meta(shop, meta)
@@ -43,7 +44,12 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
     for category, category_items in by_category.items():
         ordered = sorted(
             category_items,
-            key=lambda item: (item.get("a") != "in_stock", item.get("p") is None, item.get("p") or 0),
+            key=lambda item: (
+                item.get("a") != "in_stock",
+                item.get("p") is None,
+                item.get("p") or 0,
+                item["rid"],
+            ),
         )
         _write_json(category_root / f"{category}.json", {"shops": shops, "items": ordered}, compact=True)
 
@@ -109,7 +115,7 @@ def _compact_product(shop: str, product: Dict[str, Any]) -> Dict[str, Any]:
 
 def _balanced_preview(items: Iterable[Dict[str, Any]], limit: int) -> List[Dict[str, Any]]:
     queues: Dict[str, Deque[Dict[str, Any]]] = defaultdict(deque)
-    for item in items:
+    for item in sorted(items, key=lambda candidate: candidate["rid"]):
         if item.get("a") == "in_stock":
             queues[item["s"]].append(item)
     result: List[Dict[str, Any]] = []

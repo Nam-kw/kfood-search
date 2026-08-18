@@ -72,7 +72,19 @@ def collect(
         else:
             warnings.append(f"category {category} reached max_pages={max_pages}")
 
+    # A product can appear in both a generic promotion category and its real
+    # catalogue category. Classifying each appearance independently can leave
+    # the fallback `other` next to a real category after the records are merged.
+    # Reclassify once from the complete source-category set instead.
     products = list(by_id.values())
+    for product in products:
+        product.source_categories = sorted(set(product.source_categories))
+        product.category_ids = classify_categories(
+            product.name_clean,
+            product.source_categories,
+            category_definitions,
+            shop=config.id,
+        )
     return CollectionResult(config.id, products, len(discovered_ids), page_count, warnings)
 
 

@@ -9,7 +9,7 @@
 - 수집기 구현 완료
 - 첫 전체 수집 완료
 - Hanarum Mart 전체 카테고리 보정 후 218개 수집 확인
-- 자동 테스트 23개 통과
+- 자동 테스트 31개 통과
 - 비공개 저장소 `Nam-kw/kfood-search`의 `main`에 초기 프로젝트 푸시 완료
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
 - workflow는 필요한 범위에만 `contents: write`를 요청하며 저장소 기본 권한은 `read` 유지
@@ -34,6 +34,9 @@ python3 -m venv .venv
 
 # 카테고리 규칙 변경 후 재분류
 .venv/bin/python -m scraper.main --reclassify --output data
+
+# 가격 이력 기준선이 없을 때 현재 정상 데이터로 한 번만 생성
+.venv/bin/python -m scraper.main --bootstrap-history --output data
 
 # 대표 검색어 보고서 생성
 .venv/bin/python -m scraper.search_eval
@@ -66,6 +69,8 @@ workflow는 다음 순서로 동작합니다.
 ```
 
 부분 실패 데이터를 먼저 커밋하는 이유는 정상 매장 갱신과 실패 매장의 stale 상태를 보존하기 위해서입니다.
+
+수집 시작 시 가격 이력 기준선이 없으면 현재 정상 매장 파일로 자동 생성합니다. 이후에는 `rid`별 상태가 바뀐 상품만 월별 이벤트 로그에 기록합니다. 매장별 `shop_observation`이 함께 저장되므로 변경 없음과 수집 실패를 구분할 수 있습니다.
 
 ## 신선도
 
@@ -140,6 +145,8 @@ python -m scraper.main --shops hmart --verbose
 - 실행 결과: `data/runs/{timestamp}.json`
 - 현재 manifest: `data/manifest.json`
 - 검색 검수 후보: `data/search-evaluation.json`
+- 가격 이력 기준선: `data/history/shop-prices/baseline.jsonl`
+- 가격 변경·관측 이벤트: `data/history/shop-prices/events/{YYYY-MM}.jsonl`
 - 사람이 작성한 기준 보고서: `docs/reports/{date}-{name}.md`
 
 보고서는 당시 측정값을 보존하며 기존 보고서를 다시 쓰지 않고 새 보고서를 추가합니다.
