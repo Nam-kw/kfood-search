@@ -12,10 +12,12 @@
 - [제품 명세](docs/product-spec.md)
 - [데이터 파이프라인](docs/data-pipeline.md)
 - [구매 목록과 매장 연결](docs/purchase-handoff.md)
+- [생활물가와 한인마트 물가지수](docs/living-cost.md)
 - [운영·자동화 가이드](docs/operations.md)
 - [결정 기록](docs/decision-log.md)
 - [첫 전체 수집 보고서](docs/reports/2026-08-17-first-run.md)
 - [Hanarum Mart 카테고리 보정 보고서](docs/reports/2026-08-17-hmart-coverage-fix.md)
+- [생활물가 출처 검증 보고서](docs/reports/2026-08-18-living-cost-source-feasibility.md)
 
 ## 빠른 시작
 

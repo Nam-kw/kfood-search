@@ -224,6 +224,7 @@ data/
   shops/{shop}.json
   runs/{timestamp}.json
   search-evaluation.json
+  history/shop-prices/{YYYY-MM}.jsonl  # 계획
 
 public/data/
   search-index.json
@@ -232,6 +233,12 @@ public/data/
 ```
 
 `search-index.json`에는 카드 표시 필드, 매장 표시명·신선도, 양방향 별칭이 들어갑니다. `home.json`은 특정 매장이 독점하지 않도록 매장별 상품을 번갈아 선택합니다.
+
+## 가격 이력 계획
+
+한인마트 물가지수를 위해 최신 상품 파일과 별도로 `date`, `shop`, `rid`, `category_ids`, `price`, `compare_at_price`, `availability`, `promotion_label`, `expiry_date`의 일별 이력이 필요합니다.
+
+전체 카탈로그를 매일 저장할 때의 저장소 증가량을 먼저 측정하고, 전체 상품과 고정 바스켓 중 보존 범위를 결정합니다. 가격 이력은 브라우저용 공개 인덱스에 포함하지 않고 오프라인 지수 빌드에만 사용합니다. 상세 산식과 제외 규칙은 [living-cost.md](living-cost.md)를 따릅니다.
 
 ## 현재 검증 상태
 
