@@ -12,7 +12,8 @@
 - 자동 테스트 23개 통과
 - 비공개 저장소 `Nam-kw/kfood-search`의 `main`에 초기 프로젝트 푸시 완료
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
-- Actions 쓰기 권한·`KFOOD_BOT_CONTACT` Secret·첫 수동 실행은 아직 확인 전
+- workflow는 필요한 범위에만 `contents: write`를 요청하며 저장소 기본 권한은 `read` 유지
+- `KFOOD_BOT_CONTACT` Secret·첫 수동 실행은 아직 확인 전
 - Cloudflare Pages 미배포
 
 ## 로컬 실행
@@ -46,11 +47,10 @@ python3 -m venv .venv
 
 남은 활성화 순서:
 
-1. 저장소 Actions 설정에서 workflow의 `Read and write permissions` 허용
-2. Secret `KFOOD_BOT_CONTACT`에 운영자 이메일 또는 연락 가능한 URL 설정
-3. `Daily catalogue collection` workflow 수동 실행
-4. 테스트, 수집, 데이터 커밋, 실패 알림 확인
-5. 다음 날 schedule 실행 확인
+1. Secret `KFOOD_BOT_CONTACT`에 운영자 이메일 또는 연락 가능한 URL 설정
+2. `Daily catalogue collection` workflow 수동 실행
+3. 테스트, 수집, 데이터 커밋, 실패 알림 확인
+4. 다음 날 schedule 실행 확인
 
 workflow는 다음 순서로 동작합니다.
 
