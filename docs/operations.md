@@ -1,6 +1,6 @@
 # 운영·자동화 가이드
 
-상태: GitHub 연결·workflow 활성, 첫 수동 실행 전
+상태: GitHub 연결·workflow 활성, 14일 스파이크 1/14 성공
 기준 범위: 실행 명령, 자동화, 신선도, 장애 대응, 14일 판정, 배포
 마스터 문서: [living-product-spec.md](living-product-spec.md)
 
@@ -13,7 +13,8 @@
 - 비공개 저장소 `Nam-kw/kfood-search`의 `main`에 초기 프로젝트 푸시 완료
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
 - workflow는 필요한 범위에만 `contents: write`를 요청하며 저장소 기본 권한은 `read` 유지
-- `KFOOD_BOT_CONTACT` Secret·첫 수동 실행은 아직 확인 전
+- 2026-08-18 첫 수동 실행 성공, 데이터 커밋 `42451f8` 생성 확인
+- `KFOOD_BOT_CONTACT`는 전용 연락처를 만든 뒤 설정 예정
 - Cloudflare Pages 미배포
 
 ## 로컬 실행
@@ -45,12 +46,11 @@ python3 -m venv .venv
 
 `.github/workflows/scrape.yml`은 UAE 시간 오전 4시 17분경 실행하도록 작성되어 있습니다. GitHub 스케줄은 혼잡도에 따라 지연될 수 있습니다.
 
-남은 활성화 순서:
+남은 운영 확인:
 
-1. Secret `KFOOD_BOT_CONTACT`에 운영자 이메일 또는 연락 가능한 URL 설정
-2. `Daily catalogue collection` workflow 수동 실행
-3. 테스트, 수집, 데이터 커밋, 실패 알림 확인
-4. 다음 날 schedule 실행 확인
+1. 다음 schedule 자동 실행 확인
+2. 14일 동안 매장별 성공 횟수 기록
+3. 전용 연락처를 만든 뒤 `KFOOD_BOT_CONTACT` Secret 설정
 
 workflow는 다음 순서로 동작합니다.
 

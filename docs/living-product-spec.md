@@ -2,7 +2,7 @@
 
 마지막 갱신: 2026-08-18
 문서 상태: 계속 갱신
-현재 단계: GitHub 연결 완료, workflow 첫 수동 검증 전
+현재 단계: 14일 자동 수집 스파이크 진행 중, 1/14 성공
 
 이 문서는 프로젝트의 현재 상태와 기준 문서 위치를 보여주는 마스터 목차입니다. 세부 내용은 각 주제의 기준 문서 한 곳에서만 관리합니다.
 
@@ -58,6 +58,7 @@
 - GitHub Actions workflow 파일
 - 비공개 GitHub 저장소 `Nam-kw/kfood-search` 연결과 `main` 초기 푸시
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
+- 2026-08-18 첫 workflow 수동 실행 성공과 데이터 자동 커밋 확인
 - 첫 전체 수집
 - Hanarum Mart 전체 카테고리 수집 보정과 최소 상품 수 회귀 방지
 - 자동 테스트 23개
@@ -76,9 +77,17 @@
 
 최초 측정은 [reports/2026-08-17-first-run.md](reports/2026-08-17-first-run.md), Hanarum Mart 보정 결과는 [reports/2026-08-17-hmart-coverage-fix.md](reports/2026-08-17-hmart-coverage-fix.md)에 보존합니다.
 
+### 최신 자동 수집
+
+- 실행일: 2026-08-18
+- 매장 6곳 모두 성공, 가격 파싱 100%
+- 전체 4,865개, 검색 인덱스 gzip 205,538바이트
+- 14일 판정: 1/14회 성공
+- 상세: [reports/2026-08-18-first-actions-run.md](reports/2026-08-18-first-actions-run.md)
+
 ### 아직 하지 않음
 
-- 운영자 연락처 Secret 설정과 workflow 첫 수동 실행
+- 운영자 연락처 Secret 설정
 - 14일 수집 안정성 판정
 - 대표 검색어 상위 결과 전체 수동 검수
 - 카테고리별 표본 수동 검수
@@ -95,9 +104,8 @@
 ## 다음 작업 순서
 
 ```text
-운영자 연락처 Secret 설정
-→ 자동 workflow 1회 수동 검증
-→ 14일 수집 스파이크
+다음 schedule 자동 실행 확인
+→ 14일 수집 스파이크 계속
 → 검색·카테고리 수동 품질 검수
 → Go/축소 판정
 → 홈페이지·카테고리·검색 UI
