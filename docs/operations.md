@@ -14,7 +14,7 @@
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
 - workflow는 필요한 범위에만 `contents: write`를 요청하며 저장소 기본 권한은 `read` 유지
 - 2026-08-18 첫 수동 실행 성공, 데이터 커밋 `42451f8` 생성 확인
-- `KFOOD_BOT_CONTACT`는 전용 연락처를 만든 뒤 설정 예정
+- 수집기 연락처는 공식 도메인 `https://korea-in-uae.com/`으로 설정
 - Cloudflare Pages 미배포
 
 ## 로컬 실행
@@ -50,7 +50,8 @@ python3 -m venv .venv
 
 1. 다음 schedule 자동 실행 확인
 2. 14일 동안 매장별 성공 횟수 기록
-3. 전용 연락처를 만든 뒤 `KFOOD_BOT_CONTACT` Secret 설정
+
+`KFOOD_BOT_CONTACT`는 공개 도메인 주소이므로 GitHub Secret이 아니라 workflow 환경값으로 관리합니다. 로컬에서 환경변수를 생략해도 같은 공식 도메인을 기본값으로 사용합니다.
 
 workflow는 다음 순서로 동작합니다.
 

@@ -34,7 +34,7 @@ jobs:
         id: collect
         continue-on-error: true
         env:
-          KFOOD_BOT_CONTACT: ${{ secrets.KFOOD_BOT_CONTACT }}
+          KFOOD_BOT_CONTACT: https://korea-in-uae.com/
         run: python -m scraper.main --output data --public-output public/data
 
       - name: Commit successful store updates

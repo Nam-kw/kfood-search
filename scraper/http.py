@@ -22,7 +22,7 @@ class HttpClient:
     timeout_seconds: float = 30.0
 
     def __post_init__(self) -> None:
-        contact = os.environ.get("KFOOD_BOT_CONTACT") or "contact-not-configured"
+        contact = os.environ.get("KFOOD_BOT_CONTACT") or "https://korea-in-uae.com/"
         self.user_agent = f"KoreaInUAEbot/0.1 ({contact})"
         retry = Retry(
             total=3,
