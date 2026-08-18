@@ -4,6 +4,7 @@ from scraper.search import expand_query, search_items
 ALIASES = [
     {"syn": ["고추장", "gochujang", "red pepper paste"]},
     {"syn": ["라면", "ramyun", "ramen"], "weak": ["noodle"]},
+    {"syn": ["컵라면", "cup ramyun", "cup ramen", "cup noodle", "사발면", "큰사발"]},
     {"syn": ["김", "gim", "seaweed"]},
     {"syn": ["한국", "korean"]},
     {"syn": ["과자", "snack", "snacks"], "categories": ["snacks"]},
@@ -17,6 +18,17 @@ def test_alias_expansion_is_bidirectional() -> None:
 
 def test_weak_alias_has_lower_weight() -> None:
     assert ("noodle", 0.3) in expand_query("라면", ALIASES)
+
+
+def test_cup_ramyun_alias_finds_existing_product_terms() -> None:
+    items = [
+        {"rid": "a:1:_", "n": "육개장 사발면", "s": "a", "a": "in_stock", "p": 5},
+        {"rid": "b:1:_", "n": "Spicy Cup Noodle", "s": "b", "a": "in_stock", "p": 7},
+    ]
+
+    results = search_items("컵라면", items, ALIASES)
+
+    assert {item["rid"] for item in results} == {"a:1:_", "b:1:_"}
 
 
 def test_short_korean_query_does_not_match_kimchi_or_gimbap() -> None:

@@ -1,8 +1,9 @@
 from __future__ import annotations
 
+import math
 from typing import Any, Dict, List, Optional
 
-from scraper.models import CollectionResult, Product
+from scraper.models import PRICE_STATUSES, CollectionResult, Product
 from scraper.shops import ShopConfig
 
 
@@ -74,8 +75,15 @@ def validate_saved_shop(payload: Dict[str, Any]) -> None:
             raise ValidationError(f"{shop}: duplicate saved record {record_id}")
         seen.add(record_id)
         price = raw.get("price")
-        if price is not None and (not isinstance(price, (int, float)) or price <= 0):
-            raise ValidationError(f"{shop}: invalid AED price for {record_id}: {price!r}")
+        price_status = raw.get("price_status")
+        price_error = _price_contract_error(price, price_status)
+        if price_error:
+            raise ValidationError(f"{shop}: {record_id}: {price_error}")
+        compare_at_price = raw.get("compare_at_price")
+        if compare_at_price is not None and not _is_positive_number(compare_at_price):
+            raise ValidationError(
+                f"{shop}: invalid compare-at price for {record_id}: {compare_at_price!r}"
+            )
 
 
 def _validate_product(shop: str, product: Product) -> List[str]:
@@ -89,6 +97,32 @@ def _validate_product(shop: str, product: Product) -> List[str]:
         errors.append(f"{record_id}: invalid URL")
     if product.availability not in {"in_stock", "out_of_stock", "unknown"}:
         errors.append(f"{record_id}: invalid availability {product.availability!r}")
-    if product.price is not None and product.price <= 0:
-        errors.append(f"{record_id}: non-positive price")
+    price_error = _price_contract_error(product.price, product.price_status)
+    if price_error:
+        errors.append(f"{record_id}: {price_error}")
+    if product.compare_at_price is not None and not _is_positive_number(
+        product.compare_at_price
+    ):
+        errors.append(f"{record_id}: invalid compare-at price {product.compare_at_price!r}")
     return errors
+
+
+def _is_positive_number(value: Any) -> bool:
+    return (
+        not isinstance(value, bool)
+        and isinstance(value, (int, float))
+        and math.isfinite(value)
+        and value > 0
+    )
+
+
+def _price_contract_error(price: Any, price_status: Any) -> Optional[str]:
+    if price_status not in PRICE_STATUSES:
+        return f"invalid price status {price_status!r}"
+    if price_status == "valid":
+        if not _is_positive_number(price):
+            return f"valid price must be a positive finite number, got {price!r}"
+        return None
+    if price is not None:
+        return f"{price_status} price must be null, got {price!r}"
+    return None

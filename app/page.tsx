@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {
   ArrowRight,
   Cookie,
@@ -66,16 +65,16 @@ export default function HomePage() {
         <section className="content-section categories-section">
           <div className="section-heading">
             <h2>카테고리</h2>
-            <Link href="/category">전체 상품 보기 <ArrowRight size={16} /></Link>
+            <a href="/category">전체 상품 보기 <ArrowRight size={16} /></a>
           </div>
           <div className="category-grid">
             {categories.map((category, index) => {
               const Icon = categoryIcons[index];
               return (
-                <Link href={`/category?c=${category.id}`} key={category.id}>
+                <a href={`/category?c=${category.id}`} key={category.id}>
                   <Icon size={21} aria-hidden="true" />
                   <span>{category.ko}</span>
-                </Link>
+                </a>
               );
             })}
           </div>
@@ -85,7 +84,7 @@ export default function HomePage() {
           <section className="content-section promotions-section">
             <div className="section-heading">
               <div><p className="eyebrow">지금 둘러보기</p><h2>할인·프로모션</h2></div>
-              <Link href="/category?promo=1">더 보기 <ArrowRight size={16} /></Link>
+              <a href="/category?promo=1">더 보기 <ArrowRight size={16} /></a>
             </div>
             <div className="product-grid">
               {promotions.map((product) => <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} key={product.rid} />)}
@@ -100,7 +99,7 @@ export default function HomePage() {
 
         <section className="data-status" aria-label="데이터 상태">
           <div><i className={allFresh ? "status-dot fresh" : "status-dot"} /><strong>{allFresh ? `매장 ${shops.length}곳 정상` : "일부 매장 확인 필요"}</strong>{lastChecked && <span>{formatCheckedAt(lastChecked)} 확인</span>}</div>
-          <Link href="/data-guide">데이터 안내 <ArrowRight size={15} /></Link>
+          <a href="/data-guide">데이터 안내 <ArrowRight size={15} /></a>
         </section>
       </main>
 

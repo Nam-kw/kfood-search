@@ -19,8 +19,16 @@ export function CatalogBrowser({ products, shops, defaultSort = "relevance" }: C
 
   const filtered = useMemo(() => {
     const next = products.filter((product) => (shop === "all" || product.s === shop) && (!inStockOnly || product.a !== "out_of_stock"));
-    if (sort === "low") next.sort((a, b) => a.p - b.p || a.rid.localeCompare(b.rid));
-    if (sort === "high") next.sort((a, b) => b.p - a.p || a.rid.localeCompare(b.rid));
+    const priceGroup = (product: Product) => product.ps === "valid" ? 0 : product.ps === "explicit_free_promotion" ? 1 : 2;
+    if (sort === "low" || sort === "high") next.sort((a, b) => {
+      const groupDifference = priceGroup(a) - priceGroup(b);
+      if (groupDifference !== 0) return groupDifference;
+      if (a.ps === "valid" && b.ps === "valid") {
+        const priceDifference = sort === "low" ? a.p - b.p : b.p - a.p;
+        if (priceDifference !== 0) return priceDifference;
+      }
+      return a.rid.localeCompare(b.rid);
+    });
     return next;
   }, [products, shop, inStockOnly, sort]);
 

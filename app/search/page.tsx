@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowLeft, ArrowRight, Search } from "lucide-react";
 import { CatalogBrowser } from "@/app/components/catalog-browser";
 import { SiteFooter } from "@/app/components/site-footer";
@@ -53,7 +52,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
       <SiteHeader />
       <main className="inner-page">
         <div className="inner-topbar">
-          <Link className="back-link" href="/"><ArrowLeft size={17} /> 홈</Link>
+          <a className="back-link" href="/"><ArrowLeft size={17} /> 홈</a>
           <form className="compact-search inner-search" action="/search" role="search"><Search size={18} /><label className="sr-only" htmlFor="result-search">상품 검색</label><input id="result-search" name="q" type="search" defaultValue={query} placeholder="상품 검색" /><button type="submit" aria-label="검색"><ArrowRight size={17} /></button></form>
         </div>
         <header className="result-header">
@@ -62,7 +61,17 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
           <p>{query ? `6개 매장에서 관련 상품 ${products.length.toLocaleString("ko-KR")}개를 찾았어요.` : "한국어 또는 영어 상품명을 입력하세요."}</p>
         </header>
         {query && <div className="result-note">상품의 용량과 묶음 수가 다를 수 있어요. 가격은 각 상품의 표시가격입니다.</div>}
-        {query ? <CatalogBrowser products={products} shops={catalog.shops} /> : <div className="empty-state search-empty"><h2>예: 신라면, 고추장, mandu</h2><p>한국어와 영어 별칭을 함께 찾아드려요.</p></div>}
+        {query && products.length > 0 && <CatalogBrowser products={products} shops={catalog.shops} />}
+        {query && products.length === 0 && (
+          <div className="empty-state search-empty search-no-results">
+            <h2>‘{query}’ 검색 결과가 없어요</h2>
+            <p>띄어쓰기를 바꾸거나 한국어·영어의 더 짧은 상품명으로 다시 검색해보세요.</p>
+            <div className="empty-actions">
+              <a className="primary-link" href="/">카테고리 둘러보기 <ArrowRight size={17} /></a>
+            </div>
+          </div>
+        )}
+        {!query && <div className="empty-state search-empty"><h2>예: 신라면, 고추장, mandu</h2><p>한국어와 영어 별칭을 함께 찾아드려요.</p></div>}
       </main>
       <SiteFooter />
     </div>

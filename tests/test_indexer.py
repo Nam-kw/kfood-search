@@ -29,6 +29,29 @@ def test_record_id_has_variant_sentinel() -> None:
         },
     )
     assert item["rid"] == "onemart:1876:_"
+    assert item["p"] == 10.0
+    assert item["ps"] == "valid"
+
+
+def test_explicit_zero_promotion_keeps_null_price_and_status() -> None:
+    item = _compact_product(
+        "onemart",
+        {
+            "source_product_id": "1887",
+            "source_variant_id": None,
+            "name_clean": "매장 표기 AED 0 상품",
+            "price": None,
+            "price_status": "explicit_free_promotion",
+            "promotion_label": "Free",
+            "availability": "in_stock",
+            "category_ids": ["noodles"],
+            "url": "https://example.com/product/1887",
+        },
+    )
+
+    assert "p" in item
+    assert item["p"] is None
+    assert item["ps"] == "explicit_free_promotion"
 
 
 def test_home_preview_rotates_shops() -> None:

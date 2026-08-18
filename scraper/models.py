@@ -4,6 +4,9 @@ from dataclasses import asdict, dataclass, field
 from typing import Any, Dict, List, Optional
 
 
+PRICE_STATUSES = {"valid", "explicit_free_promotion", "missing"}
+
+
 @dataclass
 class Product:
     source_product_id: str
@@ -50,4 +53,3 @@ class CollectionResult:
         if self.discovered_count == 0:
             return 0.0
         return self.price_success_count / self.discovered_count
-

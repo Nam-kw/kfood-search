@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { ArrowLeft, ArrowRight, Search } from "lucide-react";
 import { CatalogBrowser } from "@/app/components/catalog-browser";
 import { SiteFooter } from "@/app/components/site-footer";
@@ -45,7 +44,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
       <SiteHeader />
       <main className="inner-page">
         <div className="inner-topbar">
-          <Link className="back-link" href="/"><ArrowLeft size={17} /> 둘러보기</Link>
+          <a className="back-link" href="/"><ArrowLeft size={17} /> 둘러보기</a>
           <form className="compact-search inner-search" action="/search" role="search"><Search size={18} /><label className="sr-only" htmlFor="category-search">상품 검색</label><input id="category-search" name="q" type="search" placeholder="상품 검색" /><button type="submit" aria-label="검색"><ArrowRight size={17} /></button></form>
         </div>
         <header className="result-header">

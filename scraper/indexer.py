@@ -101,6 +101,7 @@ def _compact_product(shop: str, product: Dict[str, Any]) -> Dict[str, Any]:
         "n": product.get("name_clean") or product.get("name_raw"),
         "vn": product.get("variant_name"),
         "p": product.get("price"),
+        "ps": product.get("price_status", "missing" if product.get("price") is None else "valid"),
         "cp": product.get("compare_at_price"),
         "a": product.get("availability", "unknown"),
         "exp": product.get("expiry_date"),
@@ -110,7 +111,11 @@ def _compact_product(shop: str, product: Dict[str, Any]) -> Dict[str, Any]:
     }
     if not product.get("name_clean"):
         compact["nr"] = product.get("name_raw")
-    return {key: value for key, value in compact.items() if value is not None}
+    return {
+        key: value
+        for key, value in compact.items()
+        if value is not None or key in {"p", "ps"}
+    }
 
 
 def _balanced_preview(items: Iterable[Dict[str, Any]], limit: int) -> List[Dict[str, Any]]:
