@@ -10,6 +10,7 @@
 
 - [마스터 명세](docs/living-product-spec.md)
 - [제품 명세](docs/product-spec.md)
+- [홈페이지 와이어프레임](docs/homepage-wireframe.md)
 - [데이터 파이프라인](docs/data-pipeline.md)
 - [구매 목록과 매장 연결](docs/purchase-handoff.md)
 - [생활물가와 한인마트 물가지수](docs/living-cost.md)
