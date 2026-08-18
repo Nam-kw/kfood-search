@@ -23,7 +23,7 @@ class HttpClient:
 
     def __post_init__(self) -> None:
         contact = os.environ.get("KFOOD_BOT_CONTACT") or "contact-not-configured"
-        self.user_agent = f"UAEKFoodSearchBot/0.1 ({contact})"
+        self.user_agent = f"KoreaInUAEbot/0.1 ({contact})"
         retry = Retry(
             total=3,
             connect=3,

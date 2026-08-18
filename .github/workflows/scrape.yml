@@ -39,7 +39,7 @@ jobs:
 
       - name: Commit successful store updates
         run: |
-          git config user.name "kfood-search-bot"
+          git config user.name "korea-in-uae-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data public/data
           git diff --cached --quiet || git commit -m "data: daily catalogue update"
@@ -48,4 +48,3 @@ jobs:
       - name: Report partial collection failure
         if: steps.collect.outcome == 'failure'
         run: exit 1
-
