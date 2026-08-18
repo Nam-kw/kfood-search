@@ -1,0 +1,270 @@
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+import traceback
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, Iterable, List
+
+from scraper.adapters import cafe24, odoo, shopify
+from scraper.http import HttpClient
+from scraper.indexer import build_public_indexes
+from scraper.models import CollectionResult
+from scraper.normalize import classify_categories
+from scraper.shops import SHOPS, ShopConfig
+from scraper.validation import ValidationError, validate_result, validate_saved_shop
+
+
+def utc_now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def isoformat(value: datetime) -> str:
+    return value.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def collect_shop(
+    config: ShopConfig,
+    client: HttpClient,
+    categories: list,
+    max_pages: int,
+) -> CollectionResult:
+    if config.platform == "shopify":
+        return shopify.collect(config, client, categories, max_pages=max_pages)
+    if config.platform == "odoo":
+        return odoo.collect(config, client, categories, max_pages=max_pages)
+    if config.platform == "cafe24":
+        return cafe24.collect(config, client, categories, max_pages=max_pages)
+    raise RuntimeError(f"Unsupported platform: {config.platform}")
+
+
+def run_collection(args: argparse.Namespace) -> int:
+    project_root = Path(__file__).resolve().parents[1]
+    data_root = (project_root / args.output).resolve()
+    public_root = (project_root / args.public_output).resolve()
+    categories = read_json(project_root / "config/categories.json", [])
+    manifest_path = data_root / "manifest.json"
+    manifest = read_json(manifest_path, {"schema_version": 1, "shops": {}})
+    manifest.setdefault("shops", {})
+    now = utc_now()
+    selected = parse_shop_ids(args.shops)
+    client = HttpClient(delay_seconds=args.delay)
+    run_results: List[Dict[str, Any]] = []
+    failures = 0
+
+    for shop_id in selected:
+        config = SHOPS[shop_id]
+        shop_path = data_root / "shops" / f"{shop_id}.json"
+        previous = read_json(shop_path, None)
+        print(f"[{shop_id}] collecting {config.name}...", flush=True)
+        try:
+            result = collect_shop(config, client, categories, args.max_pages)
+            validate_result(config, result, previous)
+            fetched_at = isoformat(now)
+            payload = {
+                "schema_version": 1,
+                "meta": {
+                    "shop": shop_id,
+                    "name": config.name,
+                    "platform": config.platform,
+                    "currency": "AED",
+                    "fetched_at": fetched_at,
+                    "product_count": len(result.products),
+                    "discovered_count": result.discovered_count,
+                    "page_count": result.page_count,
+                    "price_success_rate": round(result.price_success_rate, 6),
+                    "warnings": result.warnings,
+                },
+                "products": [product.to_dict() for product in result.products],
+            }
+            write_json(shop_path, payload)
+            manifest["shops"][shop_id] = {
+                **manifest["shops"].get(shop_id, {}),
+                "name": config.name,
+                "last_attempt_at": fetched_at,
+                "last_success_at": fetched_at,
+                "status": "fresh",
+                "product_count": len(result.products),
+                "price_success_rate": round(result.price_success_rate, 6),
+                "last_error": None,
+            }
+            run_results.append(
+                {
+                    "shop": shop_id,
+                    "ok": True,
+                    "product_count": len(result.products),
+                    "price_success_rate": round(result.price_success_rate, 6),
+                }
+            )
+            print(
+                f"[{shop_id}] ok: {len(result.products)} products, "
+                f"price {result.price_success_rate:.1%}",
+                flush=True,
+            )
+        except Exception as error:
+            failures += 1
+            error_text = f"{type(error).__name__}: {error}"
+            prior = manifest["shops"].get(shop_id, {})
+            manifest["shops"][shop_id] = {
+                **prior,
+                "name": config.name,
+                "last_attempt_at": isoformat(now),
+                "status": freshness_status(prior.get("last_success_at"), now),
+                "last_error": error_text[:1000],
+            }
+            run_results.append({"shop": shop_id, "ok": False, "error": error_text})
+            print(f"[{shop_id}] failed: {error_text}", file=sys.stderr, flush=True)
+            if args.verbose:
+                traceback.print_exc()
+
+    for shop_id, meta in manifest["shops"].items():
+        meta["status"] = freshness_status(meta.get("last_success_at"), now)
+    manifest["generated_at"] = isoformat(now)
+    write_json(manifest_path, manifest)
+
+    index_stats = build_public_indexes(data_root, public_root)
+    run_payload = {
+        "started_at": isoformat(now),
+        "shops": run_results,
+        "index": index_stats,
+        "success_count": len(selected) - failures,
+        "failure_count": failures,
+    }
+    run_name = now.strftime("%Y-%m-%dT%H%M%SZ.json")
+    write_json(data_root / "runs" / run_name, run_payload)
+    print(
+        f"index: {index_stats['item_count']} items, {index_stats['gzip_bytes']} gzip bytes",
+        flush=True,
+    )
+    return 2 if failures else 0
+
+
+def run_check(args: argparse.Namespace) -> int:
+    project_root = Path(__file__).resolve().parents[1]
+    data_root = (project_root / args.output).resolve()
+    public_root = (project_root / args.public_output).resolve()
+    selected = parse_shop_ids(args.shops)
+    errors = []
+    for shop_id in selected:
+        path = data_root / "shops" / f"{shop_id}.json"
+        if not path.exists():
+            errors.append(f"{shop_id}: missing {path}")
+            continue
+        try:
+            validate_saved_shop(read_json(path, {}))
+        except ValidationError as error:
+            errors.append(str(error))
+    if errors:
+        for error in errors:
+            print(error, file=sys.stderr)
+        return 1
+    stats = build_public_indexes(data_root, public_root)
+    print(f"check ok: {stats['item_count']} items, {stats['gzip_bytes']} gzip bytes")
+    return 0
+
+
+def run_reclassify(args: argparse.Namespace) -> int:
+    project_root = Path(__file__).resolve().parents[1]
+    data_root = (project_root / args.output).resolve()
+    public_root = (project_root / args.public_output).resolve()
+    definitions = read_json(project_root / "config/categories.json", [])
+    changed = 0
+    for path in sorted((data_root / "shops").glob("*.json")):
+        payload = read_json(path, {})
+        dirty = False
+        for product in payload.get("products", []):
+            categories = classify_categories(
+                product.get("name_clean") or product.get("name_raw", ""),
+                product.get("source_categories", []),
+                definitions,
+                shop=payload.get("meta", {}).get("shop"),
+            )
+            if categories != product.get("category_ids"):
+                product["category_ids"] = categories
+                changed += 1
+                dirty = True
+        if dirty:
+            write_json(path, payload)
+    stats = build_public_indexes(data_root, public_root)
+    print(
+        f"reclassified {changed} records; index {stats['item_count']} items, "
+        f"{stats['gzip_bytes']} gzip bytes"
+    )
+    return 0
+
+
+def freshness_status(last_success_at: Any, now: datetime) -> str:
+    if not last_success_at:
+        return "unavailable"
+    try:
+        parsed = datetime.fromisoformat(str(last_success_at).replace("Z", "+00:00"))
+    except ValueError:
+        return "unavailable"
+    age_hours = (now - parsed).total_seconds() / 3600
+    if age_hours <= 36:
+        return "fresh"
+    if age_hours < 24 * 7:
+        return "stale"
+    return "unavailable"
+
+
+def parse_shop_ids(raw: str) -> List[str]:
+    if not raw:
+        return list(SHOPS)
+    selected = [item.strip() for item in raw.split(",") if item.strip()]
+    unknown = sorted(set(selected) - set(SHOPS))
+    if unknown:
+        raise SystemExit(f"Unknown shops: {', '.join(unknown)}")
+    return selected
+
+
+def read_json(path: Path, default: Any) -> Any:
+    if not path.exists():
+        return default
+    with path.open(encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def write_json(path: Path, payload: Any) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(path.suffix + ".tmp")
+    with temp.open("w", encoding="utf-8") as handle:
+        json.dump(payload, handle, ensure_ascii=False, indent=2)
+        handle.write("\n")
+    temp.replace(path)
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(description="Collect UAE Korean grocery catalogues")
+    parser.add_argument("--shops", default="", help="comma-separated shop ids; default is all")
+    parser.add_argument("--output", default="data", help="data directory relative to project root")
+    parser.add_argument(
+        "--public-output",
+        default="public/data",
+        help="browser index directory relative to project root",
+    )
+    parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests per host")
+    parser.add_argument("--max-pages", type=int, default=200)
+    parser.add_argument("--check", action="store_true", help="validate saved data without network")
+    parser.add_argument(
+        "--reclassify",
+        action="store_true",
+        help="rebuild category assignments and public indexes without network",
+    )
+    parser.add_argument("--verbose", action="store_true")
+    return parser
+
+
+def main() -> int:
+    args = build_parser().parse_args()
+    if args.check:
+        return run_check(args)
+    if args.reclassify:
+        return run_reclassify(args)
+    return run_collection(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

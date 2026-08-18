@@ -1,0 +1,29 @@
+{
+  "started_at": "2026-08-17T10:43:31Z",
+  "shops": [
+    {
+      "shop": "onemart",
+      "ok": true,
+      "product_count": 468,
+      "price_success_rate": 1.0
+    },
+    {
+      "shop": "dkj",
+      "ok": true,
+      "product_count": 1219,
+      "price_success_rate": 1.0
+    },
+    {
+      "shop": "hmart",
+      "ok": true,
+      "product_count": 11,
+      "price_success_rate": 1.0
+    }
+  ],
+  "index": {
+    "item_count": 4668,
+    "gzip_bytes": 193881
+  },
+  "success_count": 3,
+  "failure_count": 0
+}

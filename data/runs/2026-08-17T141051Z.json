@@ -1,0 +1,16 @@
+{
+  "started_at": "2026-08-17T14:10:51Z",
+  "shops": [
+    {
+      "shop": "hmart",
+      "ok": false,
+      "error": "RuntimeError: Could not verify robots.txt at https://hmart-uae.com/robots.txt"
+    }
+  ],
+  "index": {
+    "item_count": 4668,
+    "gzip_bytes": 194794
+  },
+  "success_count": 0,
+  "failure_count": 1
+}

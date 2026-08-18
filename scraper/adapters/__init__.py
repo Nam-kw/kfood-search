@@ -1,0 +1,2 @@
+"""Store platform adapters."""
+
