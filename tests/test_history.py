@@ -10,7 +10,13 @@ from scraper.history import (
 )
 
 
-def _product(product_id: str, price: float, categories=None, availability="in_stock"):
+def _product(
+    product_id: str,
+    price: float,
+    categories=None,
+    availability="in_stock",
+    source_image_url=None,
+):
     return {
         "source_product_id": product_id,
         "source_variant_id": None,
@@ -20,6 +26,7 @@ def _product(product_id: str, price: float, categories=None, availability="in_st
         "availability": availability,
         "promotion_label": None,
         "expiry_date": None,
+        "source_image_url": source_image_url,
     }
 
 
@@ -97,6 +104,17 @@ def test_failed_observation_does_not_create_product_events() -> None:
     assert len(events) == 1
     assert events[0]["type"] == "shop_observation"
     assert events[0]["status"] == "failure"
+
+
+def test_image_url_changes_do_not_pollute_price_history() -> None:
+    previous = _payload(_product("1", 10, source_image_url="https://img.example/old.jpg"))
+    current = _payload(_product("1", 10, source_image_url="https://img.example/new.jpg"))
+
+    events = build_shop_events(
+        "shop", previous, current, "2026-08-18T00:17:00Z", status="success"
+    )
+
+    assert [event["type"] for event in events] == ["shop_observation"]
 
 
 def test_multiple_same_day_state_transitions_replay_in_order(tmp_path) -> None:

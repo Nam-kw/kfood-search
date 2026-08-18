@@ -18,6 +18,7 @@ class Product:
     compare_at_price: Optional[float]
     availability: str
     url: str
+    source_image_url: Optional[str] = None
     source_categories: List[str] = field(default_factory=list)
     category_ids: List[str] = field(default_factory=list)
     expiry_date: Optional[str] = None
@@ -53,3 +54,13 @@ class CollectionResult:
         if self.discovered_count == 0:
             return 0.0
         return self.price_success_count / self.discovered_count
+
+    @property
+    def image_count(self) -> int:
+        return sum(bool(product.source_image_url) for product in self.products)
+
+    @property
+    def image_coverage_rate(self) -> float:
+        if not self.products:
+            return 0.0
+        return self.image_count / len(self.products)

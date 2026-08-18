@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import math
 from typing import Any, Dict, List, Optional
+from urllib.parse import urlsplit
 
 from scraper.models import PRICE_STATUSES, CollectionResult, Product
 from scraper.shops import ShopConfig
@@ -84,6 +85,9 @@ def validate_saved_shop(payload: Dict[str, Any]) -> None:
             raise ValidationError(
                 f"{shop}: invalid compare-at price for {record_id}: {compare_at_price!r}"
             )
+        image_error = _image_url_contract_error(raw.get("source_image_url"))
+        if image_error:
+            raise ValidationError(f"{shop}: {record_id}: {image_error}")
 
 
 def _validate_product(shop: str, product: Product) -> List[str]:
@@ -95,6 +99,9 @@ def _validate_product(shop: str, product: Product) -> List[str]:
         errors.append(f"{record_id}: missing product name")
     if not product.url.startswith("http"):
         errors.append(f"{record_id}: invalid URL")
+    image_error = _image_url_contract_error(product.source_image_url)
+    if image_error:
+        errors.append(f"{record_id}: {image_error}")
     if product.availability not in {"in_stock", "out_of_stock", "unknown"}:
         errors.append(f"{record_id}: invalid availability {product.availability!r}")
     price_error = _price_contract_error(product.price, product.price_status)
@@ -125,4 +132,15 @@ def _price_contract_error(price: Any, price_status: Any) -> Optional[str]:
         return None
     if price is not None:
         return f"{price_status} price must be null, got {price!r}"
+    return None
+
+
+def _image_url_contract_error(value: Any) -> Optional[str]:
+    if value is None:
+        return None
+    if not isinstance(value, str):
+        return f"source image URL must be a string or null, got {value!r}"
+    parsed = urlsplit(value)
+    if parsed.scheme not in {"http", "https"} or not parsed.hostname:
+        return f"invalid source image URL {value!r}"
     return None

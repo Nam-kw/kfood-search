@@ -21,6 +21,7 @@ def test_onemart_card() -> None:
     card = _card(
         """
         <li id="anchorBoxId_1946">
+          <div class="thumbnail"><a href="/product/x/1946"><img ec-data-src="//ecimg.cafe24img.com/web/product/medium/item.jpg" src="data:image/gif;base64,AAAA" /></a></div>
           <strong class="name"><a href="/product/x/1946/category/23/display/1/">
             <span>Weekend Sale] 상품 450gm_유통기한 2027. 04. 14 [8809901605077]</span>
           </a></strong>
@@ -36,6 +37,7 @@ def test_onemart_card() -> None:
     assert product.expiry_date == "2027-04-14"
     assert product.promotion_label == "Weekend Sale"
     assert product.availability == "in_stock"
+    assert product.source_image_url == "https://ecimg.cafe24img.com/web/product/medium/item.jpg"
 
 
 def test_dkj_uses_data_price_and_soldout_icon() -> None:
@@ -116,6 +118,7 @@ def _category_page(name: str) -> str:
     <html>
       <script>var x={{"category_name":"{name}"}};</script>
       <li id="anchorBoxId_1946">
+        <div class="thumbnail"><a href="/product/x/1946"><img src="/web/product/medium/item.jpg" /></a></div>
         <strong class="name"><a href="/product/x/1946/category/23/display/1/">
           <span>상품 450gm</span>
         </a></strong>

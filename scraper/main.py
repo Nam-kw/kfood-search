@@ -85,6 +85,8 @@ def run_collection(args: argparse.Namespace) -> int:
                     "discovered_count": result.discovered_count,
                     "page_count": result.page_count,
                     "price_success_rate": round(result.price_success_rate, 6),
+                    "image_count": result.image_count,
+                    "image_coverage_rate": round(result.image_coverage_rate, 6),
                     "warnings": result.warnings,
                 },
                 "products": [product.to_dict() for product in result.products],
@@ -116,6 +118,8 @@ def run_collection(args: argparse.Namespace) -> int:
                 "status": "fresh",
                 "product_count": len(result.products),
                 "price_success_rate": round(result.price_success_rate, 6),
+                "image_count": result.image_count,
+                "image_coverage_rate": round(result.image_coverage_rate, 6),
                 "last_error": None,
             }
             run_results.append(
@@ -124,11 +128,15 @@ def run_collection(args: argparse.Namespace) -> int:
                     "ok": True,
                     "product_count": len(result.products),
                     "price_success_rate": round(result.price_success_rate, 6),
+                    "image_count": result.image_count,
+                    "image_coverage_rate": round(result.image_coverage_rate, 6),
                 }
             )
             print(
                 f"[{shop_id}] ok: {len(result.products)} products, "
-                f"price {result.price_success_rate:.1%}",
+                f"price {result.price_success_rate:.1%}, "
+                f"images {result.image_count}/{len(result.products)} "
+                f"({result.image_coverage_rate:.1%})",
                 flush=True,
             )
         except Exception as error:

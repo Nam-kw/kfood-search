@@ -93,8 +93,30 @@ def parse_card(
         compare_at_price=None,
         availability=availability,
         url=urljoin(config.base_url, href),
+        source_image_url=_extract_image_url(config, card),
         source_categories=[],
         category_ids=classify_categories(name, [], category_definitions, shop=config.id),
         gtin_candidate=extract_gtin(href),
         price_status="valid" if price is not None else "missing",
     )
+
+
+def _extract_image_url(config: ShopConfig, card: Tag) -> Optional[str]:
+    selectors = (
+        "img[itemprop='image']",
+        ".oe_product_image img",
+        ".o_wsale_product_image img",
+        "img[src*='/web/image/']",
+    )
+    attributes = ("data-src", "data-lazy-src", "src")
+    for selector in selectors:
+        for image in card.select(selector):
+            for attribute in attributes:
+                candidate = str(image.get(attribute) or "").strip()
+                if not candidate or candidate.startswith("data:"):
+                    continue
+                lowered = candidate.lower()
+                if any(marker in lowered for marker in ("placeholder", "loading", "transparent")):
+                    continue
+                return urljoin(f"{config.base_url}/", candidate)
+    return None

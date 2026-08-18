@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import List, Optional
+from typing import Any, List, Optional
 from urllib.parse import urlencode
 
 from scraper.http import HttpClient
@@ -52,6 +52,7 @@ def collect(
                         compare_at_price=compare_at,
                         availability="in_stock" if variant.get("available") else "out_of_stock",
                         url=url,
+                        source_image_url=_variant_image_url(source, variant),
                         source_categories=source_categories,
                         category_ids=classify_categories(
                             search_name, source_categories, category_definitions, shop=config.id
@@ -62,6 +63,41 @@ def collect(
                 )
 
     return CollectionResult(config.id, products, len(products), page_count)
+
+
+def _variant_image_url(source: dict, variant: dict) -> Optional[str]:
+    """Prefer an option-specific image and fall back to the product lead image."""
+    featured = variant.get("featured_image")
+    if isinstance(featured, dict):
+        url = _image_src(featured)
+        if url:
+            return url
+
+    image_id = variant.get("image_id")
+    images = source.get("images") or []
+    if image_id is not None:
+        for image in images:
+            if isinstance(image, dict) and str(image.get("id")) == str(image_id):
+                url = _image_src(image)
+                if url:
+                    return url
+
+    for image in images:
+        url = _image_src(image)
+        if url:
+            return url
+
+    return _image_src(source.get("image"))
+
+
+def _image_src(image: Any) -> Optional[str]:
+    if isinstance(image, str):
+        value = image.strip()
+    elif isinstance(image, dict):
+        value = str(image.get("src") or image.get("url") or "").strip()
+    else:
+        return None
+    return value if value.startswith(("https://", "http://")) else None
 
 
 def _positive_float(value: object) -> Optional[float]:

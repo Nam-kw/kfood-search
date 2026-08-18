@@ -88,7 +88,8 @@
   "promotion_label": "Weekend Sale",
   "gtin_candidate": "8800000000000",
   "price_status": "valid",
-  "url": "https://store.example/product/..."
+  "url": "https://store.example/product/...",
+  "source_image_url": "https://store.example/image/product.jpg"
 }
 ```
 
@@ -99,7 +100,9 @@ onemart:1876:_
 asaks:12345:67890
 ```
 
-`fetched_at`은 상품마다 반복하지 않고 매장 파일 메타에 한 번만 저장합니다. 통화는 AED로 정규화합니다.
+`fetched_at`은 상품마다 반복하지 않고 매장 파일 메타에 한 번만 저장합니다. 통화는 AED로
+정규화합니다. `source_image_url`은 없으면 `null`이며 원본 데이터에만 저장하고 공개 인덱스와
+가격 이력에는 넣지 않습니다. 상세 기준은 [product-images.md](product-images.md)를 따릅니다.
 
 ## 상품명과 메타데이터 정규화
 
@@ -186,6 +189,7 @@ NFKC 유니코드 정규화
 - 유효한 양수 가격 또는 근거 있는 무료 프로모션
 - 허용된 재고 상태
 - 유효한 원본 URL
+- 이미지 주소가 있으면 유효한 HTTP(S) URL
 
 공통 검증:
 

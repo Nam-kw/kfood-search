@@ -8,6 +8,7 @@ def test_odoo_card_uses_template_id_and_url_gtin() -> None:
     card = BeautifulSoup(
         """
         <form class="oe_product_cart" aria-label="CJ Fish Cake (Square) 1kg">
+          <div class="oe_product_image"><img data-src="/web/image/product.image/99/image_512/fish-cake.webp?unique=abc" /></div>
           <h2 class="o_wsale_products_item_title">
             <a href="/shop/8801242651188-cj-fish-cake-square-1kg-18013"><span>CJ Fish Cake (Square) 1kg</span></a>
           </h2>
@@ -24,6 +25,7 @@ def test_odoo_card_uses_template_id_and_url_gtin() -> None:
     assert product.price == 38.0
     assert product.availability == "in_stock"
     assert product.gtin_candidate == "8801242651188"
+    assert product.source_image_url == "https://shinsunmi.ae/web/image/product.image/99/image_512/fish-cake.webp?unique=abc"
 
 
 def test_odoo_first_page_contract_starts_at_one() -> None:

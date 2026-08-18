@@ -26,11 +26,14 @@ def test_record_id_has_variant_sentinel() -> None:
             "availability": "in_stock",
             "category_ids": ["other"],
             "url": "https://example.com/product/1876",
+            "source_image_url": "https://images.example.com/product/1876.jpg",
         },
     )
     assert item["rid"] == "onemart:1876:_"
     assert item["p"] == 10.0
     assert item["ps"] == "valid"
+    assert "source_image_url" not in item
+    assert "im" not in item
 
 
 def test_explicit_zero_promotion_keeps_null_price_and_status() -> None:

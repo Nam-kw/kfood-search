@@ -59,6 +59,8 @@ def collect(
                     continue
                 existing = by_id.get(parsed.source_product_id)
                 if existing:
+                    if not existing.source_image_url and parsed.source_image_url:
+                        existing.source_image_url = parsed.source_image_url
                     existing.source_categories = sorted(
                         set(existing.source_categories + parsed.source_categories)
                     )
@@ -130,6 +132,7 @@ def parse_card(
         compare_at_price=compare_at,
         availability=availability,
         url=url,
+        source_image_url=_extract_image_url(config, card),
         source_categories=[source_category],
         category_ids=categories,
         expiry_date=expiry_date,
@@ -137,6 +140,27 @@ def parse_card(
         gtin_candidate=gtin,
         price_status=price_status,
     )
+
+
+def _extract_image_url(config: ShopConfig, card: Tag) -> Optional[str]:
+    selectors = (
+        ".thumbnail a img",
+        ".prdImg a img",
+        ".image a img",
+        "a[href*='/product/'] img",
+    )
+    attributes = ("ec-data-src", "data-src", "data-original", "src")
+    for selector in selectors:
+        for image in card.select(selector):
+            for attribute in attributes:
+                candidate = str(image.get(attribute) or "").strip()
+                if not candidate or candidate.startswith("data:"):
+                    continue
+                lowered = candidate.lower()
+                if any(marker in lowered for marker in ("placeholder", "loading", "transparent")):
+                    continue
+                return urljoin(f"{config.base_url}/", candidate)
+    return None
 
 
 def _visible_anchor_text(anchor: Tag) -> str:
