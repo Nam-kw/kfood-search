@@ -1,6 +1,6 @@
 # 운영·자동화 가이드
 
-상태: GitHub 연결·workflow 활성, 14일 스파이크 1/14 성공
+상태: 공개 v1 운영, 코드 CI main 병합, 14일 스파이크 2/14일
 기준 범위: 실행 명령, 자동화, 신선도, 장애 대응, 14일 판정, 배포
 마스터 문서: [living-product-spec.md](living-product-spec.md)
 
@@ -9,13 +9,19 @@
 - 수집기 구현 완료
 - 첫 전체 수집 완료
 - Hanarum Mart 전체 카테고리 보정 후 218개 수집 확인
-- 자동 테스트 31개 통과
-- 비공개 저장소 `Nam-kw/kfood-search`의 `main`에 초기 프로젝트 푸시 완료
+- Python 자동 테스트 45개
+- Playwright 프로덕션 브라우저 테스트 10개
+- 비공개 저장소 `Nam-kw/kfood-search` 사용
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
+- PR과 main push에서 실행되는 CI를 PR #1로 main 병합
+- CI는 저장 데이터·공개 생성물·타입·프로덕션 빌드·실제 클릭 흐름을 검증
 - workflow는 필요한 범위에만 `contents: write`를 요청하며 저장소 기본 권한은 `read` 유지
 - 2026-08-18 첫 수동 실행 성공, 데이터 커밋 `42451f8` 생성 확인
+- 2026-08-19 자동 실행 성공, 매장 6곳 모두 fresh, 전체 4,862개
+- 이미지 주소 4,861/4,862개 확보
 - 수집기 연락처는 공식 도메인 `https://korea-in-uae.com/`으로 설정
-- Cloudflare Pages 미배포
+- OpenAI Sites에 공개하고 `https://korea-in-uae.com/` 연결
+- 자동 배포는 미구현이므로 main과 프로덕션이 자동으로 일치하지 않음
 
 ## 로컬 실행
 
@@ -51,22 +57,27 @@ python3 -m venv .venv
 
 남은 운영 확인:
 
-1. 다음 schedule 자동 실행 확인
-2. 14일 동안 매장별 성공 횟수 기록
+1. 14일 동안 매장별 성공 횟수 기록
+2. 일일 새 데이터를 브라우저로 검증한 뒤 push하는 변경을 main에 병합
+3. 봇 인증·main 보호 규칙·배포 자동화 방식 확정
 
 `KFOOD_BOT_CONTACT`는 공개 도메인 주소이므로 GitHub Secret이 아니라 workflow 환경값으로 관리합니다. 로컬에서 환경변수를 생략해도 같은 공식 도메인을 기본값으로 사용합니다.
 
-workflow는 다음 순서로 동작합니다.
+현재 main의 workflow는 다음 순서로 동작합니다.
 
 ```text
 코드 checkout
 → Python 설치
 → 의존성 설치
-→ fixture 테스트
+→ Python 테스트
 → 6개 매장 수집·검증
 → 정상 데이터와 공개 인덱스 커밋
 → 일부 매장 실패 시 커밋 후 workflow 실패 표시
 ```
+
+작업 브랜치 `chore/verify-daily-data`에서는 커밋 전에 프로덕션 빌드와 Playwright 클릭 검사를
+추가했습니다. 이 변경이 main에 병합되면 화면을 깨뜨리는 데이터는 push되지 않고 이전 정상 데이터가
+유지됩니다.
 
 부분 실패 데이터를 먼저 커밋하는 이유는 정상 매장 갱신과 실패 매장의 stale 상태를 보존하기 위해서입니다.
 
@@ -125,6 +136,8 @@ python -m scraper.main --shops hmart --verbose
 
 ## 14일 스파이크 Go 기준
 
+현재 진행: 서로 다른 날짜 **2/14일** 관측 완료. 한 날짜에 여러 번 성공해도 하루로 계산합니다.
+
 - 매장별 14회 중 최소 13회 수집 성공
 - 매장별 가격 파싱 성공률 95% 이상
 - 종료일 unavailable 매장 0개
@@ -151,23 +164,20 @@ python -m scraper.main --shops hmart --verbose
 
 보고서는 당시 측정값을 보존하며 기존 보고서를 다시 쓰지 않고 새 보고서를 추가합니다.
 
-## 사이트 배포 예정
+## 사이트 배포
 
-- 정적 Next.js
-- `output: "export"`
-- Cloudflare Pages
-- DB 없음
-- 브라우저용 정적 JSON
+- 현재 호스팅: OpenAI Sites
+- 공식 도메인: `https://korea-in-uae.com/`
+- DB 없음, 브라우저용 정적 JSON 사용
+- 현재는 사람이 Sites 버전을 저장·공개하는 수동 배포
+- 따라서 main 최신 커밋과 라이브 배포가 자동으로 같아지지는 않음
 
-공개 전 확인:
+자동화 전 수동 계약:
 
-- 모바일·데스크톱 검색
-- 한↔영 검색
-- 카테고리 페이지
-- 표시가격 정렬과 필터
-- stale·unavailable 표시
-- 원본 상품과 Shopify variant 링크
-- 한 매장 실패 시 나머지 매장 유지
-- 데이터 안내·개인정보·오류 신고
+1. 최신 `main`만 배포
+2. 배포 커밋 SHA 기록
+3. 공식 도메인에서 홈·주요 페이지·검색·0건·구매 목록 스모크
+4. 실패하면 직전 Sites 버전으로 복구
 
-Vercel Hobby는 광고가 포함된 상업적 운영과 맞지 않아 현재 계획에서 제외합니다.
+CI, 기능 브랜치, 데이터 봇, 배포 목표 상태는
+[development-process.md](development-process.md)를 기준으로 합니다.
