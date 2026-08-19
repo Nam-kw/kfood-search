@@ -12,3 +12,7 @@ dist/
 .vinext/
 *.tsbuildinfo
 .env*
+playwright-report/
+test-results/
+blob-report/
+.playwright/

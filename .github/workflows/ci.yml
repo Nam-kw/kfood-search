@@ -1,0 +1,77 @@
+name: CI
+
+# 지난 장애는 빌드와 타입 검사를 통과하고 프로덕션 실행에서만 드러났습니다.
+# 그래서 이 CI는 빌드에서 멈추지 않고, minify된 프로덕션 결과물을 실제 브라우저로 클릭합니다.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install Python dependencies
+        run: pip install -r requirements.txt
+
+      - name: Python tests
+        run: pytest -q
+
+      # 저장된 데이터가 계약을 지키는지 검사합니다. 네트워크 수집은 하지 않습니다.
+      - name: Validate stored data
+        run: python -m scraper.main --check --output data
+
+      # 코드로 공개 인덱스를 다시 만들고, 커밋된 결과물과 다르면 실패시킵니다.
+      # 인덱서를 고쳐놓고 public/data 갱신을 잊는 경우를 잡습니다.
+      - name: Regenerate public index
+        run: python -m scraper.main --reclassify --output data --public-output public/data
+
+      - name: Public index must match committed output
+        run: git diff --exit-code -- public/data
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      # minify를 켠 실제 배포 결과물을 검증 대상으로 삼습니다.
+      - name: Production build
+        run: npm run build
+
+      - name: Install Playwright Chromium
+        run: npx playwright install --with-deps chromium
+
+      # 서버 기동·종료는 playwright.config.ts 의 webServer 가 관리합니다.
+      - name: Browser click tests
+        run: npm run test:e2e
+
+      - name: Upload Playwright report
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
