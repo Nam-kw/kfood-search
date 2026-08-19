@@ -29,20 +29,27 @@ runs:
         version=$(node -p "require('./package.json').devDependencies['@playwright/test']")
         echo "version=$version" >> "$GITHUB_OUTPUT"
 
-    # 브라우저를 캐시해 매번 내려받지 않습니다.
-    # 실측: 정상일 때 25초였지만 한 번은 29분 40초 동안 멈춰 잡 전체가 타임아웃됐습니다.
-    # 다운로드가 간헐적으로 매달리므로, 받는 횟수 자체를 줄이는 것이 근본 대응입니다.
     - name: Cache Playwright browsers
       uses: actions/cache@v4
       with:
         path: ~/.cache/ms-playwright
         key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
 
+    # --with-deps 를 쓰지 않습니다.
+    #
+    # 그 옵션은 apt 로 시스템 패키지를 설치하는데, 로그상 Chromium 실행에 필요한
+    # 라이브러리(libnss3, libatk, libasound 등)는 ubuntu-latest 러너에 모두
+    # "already the newest version" 으로 이미 있습니다. 실제로 새로 받는 것은
+    # 폰트 21.1 MB 뿐이고, apt 미러가 235 kB/s 로 느려 10분 넘게 걸렸습니다.
+    # (첫 실패의 29분 40초도 같은 구간입니다.)
+    #
+    # 빠지는 것은 CJK 폰트뿐입니다. 우리 테스트는 화면 픽셀이 아니라 DOM 텍스트를
+    # 읽으므로 영향이 없습니다. 스크린샷 비교를 도입하면 그때 폰트만 따로 설치합니다.
+    #
     # composite action 의 step 은 timeout-minutes 를 지원하지 않아 timeout 명령을 씁니다.
-    # 매달리면 10분에 끊고 실패시킵니다. 30분을 통째로 태우지 않습니다.
     - name: Install Playwright Chromium
       shell: bash
-      run: timeout 600 npx playwright install --with-deps chromium
+      run: timeout 300 npx playwright install chromium
 
     # 서버 기동·종료는 playwright.config.ts 의 webServer 가 관리합니다.
     - name: Browser click tests
