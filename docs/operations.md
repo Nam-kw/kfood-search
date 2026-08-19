@@ -22,6 +22,7 @@
 - 수집기 연락처는 공식 도메인 `https://korea-in-uae.com/`으로 설정
 - OpenAI Sites에 공개하고 `https://korea-in-uae.com/` 연결
 - 자동 배포는 미구현이므로 main과 프로덕션이 자동으로 일치하지 않음
+- Cloudflare Workers 자동 배포는 시도 후 보류. 주소 연결만 남음 → [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
 
 ## 로컬 실행
 

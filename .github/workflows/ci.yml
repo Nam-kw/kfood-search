@@ -52,14 +52,6 @@ jobs:
       - name: Verify site in a real browser
         uses: ./.github/actions/verify-site
 
-      # 코드 변경은 main 에 들어간 뒤에만 배포합니다. PR 에서는 검증만 합니다.
-      - name: Deploy
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: ./.github/actions/deploy-site
-        with:
-          api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4
         if: failure()

@@ -34,7 +34,7 @@
 | 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개 | 이미지·성능·영어 UI는 후속 |
 | 코드 CI | ✅ | PR·main에서 테스트, 빌드, 실제 브라우저 검증 | 보호 규칙과 운영 방식 확정 |
 | 일일 데이터 안전장치 | 🔄 | 새 데이터로 브라우저 검증 후 push하는 변경 준비 | `chore/verify-daily-data`를 main에 병합 |
-| 배포 | 🔄 | OpenAI Sites에 수동 배포 | main과 배포 버전 자동 일치 경로 확인 |
+| 배포 | ⏸ | OpenAI Sites에 수동 배포. Cloudflare 자동 배포는 **보류** | 주소 연결만 남음. [시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md) |
 | 상품 이미지 | 🔄 | 주소 4,861/4,862개 확보 | 7일 안정성·100장 시험 변환 |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
@@ -88,17 +88,25 @@
 - PR과 main push에서 데이터 계약, 생성물 일치, 타입, 실제 프로덕션 빌드, 클릭 흐름 검사
 - CI 추가 PR #1 main 병합
 
-### 진행 중
+- 일일 수집도 같은 브라우저 검증을 통과한 데이터만 push (PR #2 병합)
+- Playwright 브라우저 캐시와 `--with-deps` 제거 (설치 10분 5초 → 10초, PR #4 병합)
+- 봇 push 전 rebase (수집 중 main이 움직여 push가 rejected 되던 문제, PR #5 병합)
+- 기능 브랜치 → PR → CI → main 병합을 기본 개발 흐름으로 정착
 
-- 일일 수집도 같은 브라우저 검증을 통과한 데이터만 push하도록 변경
-- `main`과 실제 배포 버전이 다를 수 있는 수동 배포 상태 정리
+### ⏸ 보류 — Cloudflare 자동 배포
+
+ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 시도했다.
+**업로드까지 성공했고 주소 연결 하나가 남았다.** 우선순위상 상품 이미지를 먼저 하기로 하고 보류한다.
+
+- 상세와 재개 방법: [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
+- `.github/actions/deploy-site`는 남겨두었다. 워크플로에서 호출 단계만 뺐다.
+- 그동안은 수동 배포 계약을 지킨다. 배포 후 확인은 자동화돼 있다:
+  `E2E_BASE_URL=https://korea-in-uae.com npx playwright test smoke`
 
 ### 다음
 
-- 기능 브랜치 → PR → CI → main 병합을 기본 개발 흐름으로 정착
-- 일일 데이터 봇의 PR 또는 제한된 직접 push 방식 확정
 - main 보호 규칙은 봇 경로가 확인된 뒤 적용
-- 배포 버전에 커밋 SHA 기록, 공식 도메인 스모크, 실패 시 롤백
+- 재개 시 주소 연결(workers.dev 등록 또는 커스텀 도메인 설정 패치)
 
 세부 계약은 [development-process.md](development-process.md)를 봅니다.
 
