@@ -1,0 +1,32 @@
+name: Verify site
+description: >
+  minify된 프로덕션 결과물을 실제 브라우저로 클릭해 검증합니다.
+  CI(코드 변경)와 일일 수집(데이터 변경)이 같은 검증을 쓰도록 한곳에 둡니다.
+  따로 두면 한쪽만 바뀌어 봇 경로가 조용히 약해집니다.
+
+  호출하는 쪽에서 actions/setup-node 를 먼저 실행해야 합니다.
+
+runs:
+  using: composite
+  steps:
+    - name: Install Node dependencies
+      shell: bash
+      run: npm ci
+
+    - name: Typecheck
+      shell: bash
+      run: npm run typecheck
+
+    # 검증 대상은 실제 배포되는 결과물과 같아야 합니다. minify를 끄지 않습니다.
+    - name: Production build
+      shell: bash
+      run: npm run build
+
+    - name: Install Playwright Chromium
+      shell: bash
+      run: npx playwright install --with-deps chromium
+
+    # 서버 기동·종료는 playwright.config.ts 의 webServer 가 관리합니다.
+    - name: Browser click tests
+      shell: bash
+      run: npm run test:e2e

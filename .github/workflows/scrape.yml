@@ -30,12 +30,43 @@ jobs:
       - name: Run fixture tests
         run: pytest -q
 
+      # 매장 단위 실패는 여기서 격리됩니다. 실패한 매장은 이전 정상 데이터를 유지하고
+      # manifest 에 stale/unavailable 과 last_error 를 남기며, 나머지 매장은 계속 갱신됩니다.
+      # 그래서 이 단계는 실패해도 워크플로를 멈추지 않습니다.
       - name: Collect and validate stores
         id: collect
         continue-on-error: true
         env:
           KFOOD_BOT_CONTACT: https://korea-in-uae.com/
         run: python -m scraper.main --output data --public-output public/data
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      # 새로 수집한 데이터로 사이트를 실제로 띄워 클릭해 봅니다.
+      #
+      # 지난 /search?q=라면 500 사고의 원인은 코드가 아니라 데이터였습니다.
+      # 인덱스에 가격이 빠진 상품이 들어가 렌더링이 터졌습니다.
+      # 이 단계가 실패하면 아래 커밋·푸시가 실행되지 않아 잘못된 데이터가 main 에
+      # 들어가지 않고, 사이트에는 이전 정상 데이터가 그대로 남습니다.
+      #
+      # 매장별 부분 반영은 위 수집 단계에서 이미 처리됩니다. 반면 브라우저 검증 실패는
+      # 어느 매장 탓인지 특정할 수 없고 대개 코드 결함이 데이터로 드러난 경우라,
+      # 여기서는 매장을 골라내지 않고 전부 보류합니다.
+      - name: Verify site in a real browser
+        uses: ./.github/actions/verify-site
+
+      - name: Upload Playwright report
+        uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-report-daily
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
 
       - name: Commit successful store updates
         run: |
