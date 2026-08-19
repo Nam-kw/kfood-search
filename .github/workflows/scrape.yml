@@ -85,15 +85,6 @@ jobs:
           git pull --rebase origin main
           git push
 
-      # 배포를 이 워크플로 안에서 직접 합니다.
-      # GITHUB_TOKEN 으로 push 하면 GitHub 이 다른 워크플로를 트리거하지 않기 때문에
-      # "main 에 push 되면 배포" 방식으로는 매일 데이터가 영영 배포되지 않습니다.
-      - name: Deploy
-        uses: ./.github/actions/deploy-site
-        with:
-          api-token: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          account-id: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-
       - name: Report partial collection failure
         if: steps.collect.outcome == 'failure'
         run: exit 1
