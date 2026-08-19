@@ -22,9 +22,27 @@ runs:
       shell: bash
       run: npm run build
 
+    - name: Resolve Playwright version
+      id: playwright
+      shell: bash
+      run: |
+        version=$(node -p "require('./package.json').devDependencies['@playwright/test']")
+        echo "version=$version" >> "$GITHUB_OUTPUT"
+
+    # 브라우저를 캐시해 매번 내려받지 않습니다.
+    # 실측: 정상일 때 25초였지만 한 번은 29분 40초 동안 멈춰 잡 전체가 타임아웃됐습니다.
+    # 다운로드가 간헐적으로 매달리므로, 받는 횟수 자체를 줄이는 것이 근본 대응입니다.
+    - name: Cache Playwright browsers
+      uses: actions/cache@v4
+      with:
+        path: ~/.cache/ms-playwright
+        key: playwright-${{ runner.os }}-${{ steps.playwright.outputs.version }}
+
+    # composite action 의 step 은 timeout-minutes 를 지원하지 않아 timeout 명령을 씁니다.
+    # 매달리면 10분에 끊고 실패시킵니다. 30분을 통째로 태우지 않습니다.
     - name: Install Playwright Chromium
       shell: bash
-      run: npx playwright install --with-deps chromium
+      run: timeout 600 npx playwright install --with-deps chromium
 
     # 서버 기동·종료는 playwright.config.ts 의 webServer 가 관리합니다.
     - name: Browser click tests

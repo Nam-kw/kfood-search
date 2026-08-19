@@ -26,7 +26,10 @@ runs:
         CLOUDFLARE_ACCOUNT_ID: ${{ inputs.account-id }}
       run: |
         set -o pipefail
-        npx wrangler deploy --config dist/server/wrangler.json 2>&1 | tee /tmp/deploy.log
+        # 대화형 프롬프트로 매달리는 것을 막습니다. </dev/null 로 표준입력을 닫고
+        # timeout 으로 상한을 둡니다. composite step 은 timeout-minutes 를 지원하지 않습니다.
+        timeout 600 npx wrangler deploy --config dist/server/wrangler.json \
+          </dev/null 2>&1 | tee /tmp/deploy.log
         url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' /tmp/deploy.log | head -1)
         if [ -z "$url" ]; then
           echo "배포 주소를 찾지 못했습니다. 스모크 테스트를 건너뛰지 않고 실패시킵니다." >&2
