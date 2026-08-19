@@ -32,11 +32,22 @@ export function watchForFailures(page: Page) {
   };
 }
 
-/** 검색 폼으로 실제 검색을 실행합니다. */
+/**
+ * 검색 폼으로 실제 검색을 실행하고 응답 상태까지 확인합니다.
+ *
+ * 상태를 여기서 못 박아 두면, 서버가 500을 내도 "헤더를 못 읽었다" 같은
+ * 엉뚱한 메시지 대신 원인이 바로 드러납니다.
+ */
 export async function search(page: Page, query: string) {
   await page.goto("/");
   await page.getByRole("searchbox").first().fill(query);
-  await page.getByRole("button", { name: "검색" }).first().click();
+
+  const [response] = await Promise.all([
+    page.waitForResponse((res) => res.url().includes("/search") && res.request().isNavigationRequest()),
+    page.getByRole("button", { name: "검색" }).first().click()
+  ]);
+
+  expect(response.status(), `‘${query}’ 검색 응답 상태`).toBeLessThan(400);
   await page.waitForURL(/\/search\?/);
 }
 
