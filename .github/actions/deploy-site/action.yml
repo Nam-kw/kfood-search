@@ -1,0 +1,59 @@
+name: Deploy site
+description: >
+  빌드된 결과물을 Cloudflare Workers 에 배포하고, 배포된 주소에 스모크 테스트를
+  돌려 실패하면 직전 버전으로 되돌립니다.
+
+  호출하기 전에 프로덕션 빌드(dist/)가 있어야 합니다.
+  ChatGPT Sites 는 CI 배포 경로를 제공하지 않아 이 경로로 자동 배포합니다.
+
+inputs:
+  api-token:
+    description: Cloudflare API token
+    required: true
+  account-id:
+    description: Cloudflare account id
+    required: true
+
+runs:
+  using: composite
+  steps:
+    # 빌드가 만든 Worker 설정을 그대로 씁니다. 별도 wrangler.toml 을 두지 않습니다.
+    - name: Deploy to Cloudflare Workers
+      id: deploy
+      shell: bash
+      env:
+        CLOUDFLARE_API_TOKEN: ${{ inputs.api-token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.account-id }}
+      run: |
+        set -o pipefail
+        npx wrangler deploy --config dist/server/wrangler.json 2>&1 | tee /tmp/deploy.log
+        url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' /tmp/deploy.log | head -1)
+        if [ -z "$url" ]; then
+          echo "배포 주소를 찾지 못했습니다. 스모크 테스트를 건너뛰지 않고 실패시킵니다." >&2
+          exit 1
+        fi
+        echo "url=$url" >> "$GITHUB_OUTPUT"
+        echo "배포 주소: $url"
+
+    # 배포된 실제 주소를 브라우저로 눌러봅니다.
+    # 여기서는 우리 도메인의 핵심 흐름만 봅니다. 외부 매장 상태까지 검사하면
+    # 정상 배포를 남의 사정으로 되돌리게 됩니다.
+    - name: Smoke test the deployment
+      id: smoke
+      shell: bash
+      continue-on-error: true
+      env:
+        E2E_BASE_URL: ${{ steps.deploy.outputs.url }}
+      run: npx playwright test smoke
+
+    - name: Roll back on smoke failure
+      if: steps.smoke.outcome == 'failure'
+      shell: bash
+      env:
+        CLOUDFLARE_API_TOKEN: ${{ inputs.api-token }}
+        CLOUDFLARE_ACCOUNT_ID: ${{ inputs.account-id }}
+      run: |
+        echo "배포 후 스모크 실패. 직전 버전으로 되돌립니다." >&2
+        npx wrangler rollback --config dist/server/wrangler.json --yes \
+          --message "smoke test failed for ${{ github.sha }}"
+        exit 1

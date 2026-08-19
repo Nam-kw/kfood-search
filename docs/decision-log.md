@@ -200,3 +200,19 @@
 - 이유: 실제 확보율과 URL 안정성을 먼저 확인하면서 저작권, 삭제 요청, 다운로더 보안과 배포 경로를 공개 전에 준비하기 위함
 - 데이터 경계: 원본 `source_image_url`은 매장 데이터에만 저장하고 공개 검색 인덱스와 가격 이력에는 넣지 않음
 - 후속 기준: [product-images.md](product-images.md)
+
+### 공개 v1의 현재 호스팅은 OpenAI Sites
+
+- 결정: 현재 공개 사이트는 OpenAI Sites에 배포하고 `korea-in-uae.com`을 연결
+- 변경: 2026-08-18의 `Cloudflare Pages 예정` 결정을 현재 상태 기준으로 대체
+- 현재 한계: GitHub main과 Sites 배포 버전이 자동으로 일치하는 경로는 아직 검증되지 않음
+- 운영 계약: 자동화 전에는 최신 main만 수동 배포하고 커밋 SHA와 공식 도메인 스모크를 확인
+
+### 빌드 통과가 아니라 프로덕션 브라우저 검증을 배포 기준으로 사용
+
+- 결정: PR과 main push에서 Python 테스트, 데이터 계약, 공개 생성물 일치, 타입 검사, minify된
+  프로덕션 빌드와 Playwright 클릭 테스트를 실행
+- 이유: 내부 링크와 검색 장애가 단순 빌드 단계에서 드러나지 않고 실제 프로덕션 실행에서 발생함
+- 현재 상태: CI 추가 PR #1 main 병합 완료
+- 후속: 일일 수집 데이터도 같은 브라우저 검증을 통과한 경우에만 push하도록 변경
+- 세부 기준: [development-process.md](development-process.md)
