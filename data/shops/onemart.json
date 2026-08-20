@@ -5,11 +5,11 @@
     "name": "Dubai One Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-08-19T06:28:48Z",
+    "fetched_at": "2026-08-20T01:51:34Z",
     "product_count": 474,
     "discovered_count": 474,
-    "page_count": 48,
-    "price_success_rate": 0.99789,
+    "page_count": 47,
+    "price_success_rate": 1.0,
     "image_count": 474,
     "image_coverage_rate": 1.0,
     "warnings": []
@@ -2936,7 +2936,7 @@
       "name_clean": "Clearance Sale] 종가 우리 가족 새콤달콤 쌈무 340gm",
       "price": 6.3,
       "compare_at_price": 21.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-종가-우리-가족-새콤달콤-쌈무-340gm유통기한-2026-08-23-8801024054046/1664/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251222/efe56e3603820312effa8c09e6768193.jpg",
       "source_categories": [
@@ -3414,7 +3414,7 @@
       "name_clean": "Clearance Sale] 해태 자가비 짭짤한맛 45gm",
       "price": 2.1,
       "compare_at_price": 9.87,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-해태-자가비-짭짤한맛-45gm유통기한-2026-08-25-8801019607912/169/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250327/272688c92369d27c621ba67883242b6c.jpg",
       "source_categories": [
@@ -3909,6 +3909,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1751",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "경북 청도] 본가 약선 배추 김치 5kg x 2pk_포장일 2026. 07. 08 [8801273019988]",
+      "name_clean": "경북 청도] 본가 약선 배추 김치 5kg x 2pk",
+      "price": 252.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/경북-청도-본가-약선-배추-김치-5kg-x-2pk포장일-2026-07-08-8801273019988/1751/category/23/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260818/c725c4ffd4f0d9b8d10c3f45d103c085.jpg",
+      "source_categories": [
+        "★특가★"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801273019988",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1754",
       "source_variant_id": null,
       "variant_name": null,
@@ -4207,29 +4229,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "1799",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "아워홈 즐거운 요리 두부 부침용 340gm_유통기한 2026. 08. 22 [8809665556677]",
-      "name_clean": "아워홈 즐거운 요리 두부 부침용 340gm",
-      "price": null,
-      "compare_at_price": 10.5,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/아워홈-즐거운-요리-두부-부침용-340gm유통기한-2026-08-22-8809665556677/1799/category/49/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260214/f3aa9c10bbc9670b208173f148b0029d.jpg",
-      "source_categories": [
-        "냉장/냉동"
-      ],
-      "category_ids": [
-        "frozen",
-        "chilled"
-      ],
-      "expiry_date": "2026-08-22",
-      "promotion_label": null,
-      "gtin_candidate": "8809665556677",
-      "price_status": "missing"
-    },
-    {
       "source_product_id": "17",
       "source_variant_id": null,
       "variant_name": null,
@@ -4286,7 +4285,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/아워홈-얼큰한-알탕-400gm유통기한-8809331506005/1802/category/44/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260214/21b562ca7285a6401e0deee812d7ff7c.jpg",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260820/bb5565e86cc5fbdce2b4081b9ce7b665.jpg",
       "source_categories": [
         "간편식/통조림"
       ],
@@ -6467,7 +6466,7 @@
       "name_clean": "맛찬들 쫄면의 여왕 880gm + 맛찬들 냉면의 여왕 810gm [8802149552424, 8802149552417",
       "price": 39.9,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dubaionemart.com/product/맛찬들-쫄면의-여왕-880gm-맛찬들-냉면의-여왕-810gm유통기한-2027-05-04-8802149552424-8802149/1957/category/82/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260714/8fe543762360bd195078507e3613332d.jpg",
       "source_categories": [
@@ -8287,7 +8286,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/농심-신라면-600gm유통기한-8801043014830/444/category/82/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/d100b9c87c8f953ad888757f7575278e.jpg",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260820/dc4839323f125691141407b7cbab0277.jpg",
       "source_categories": [
         "면류"
       ],
@@ -8649,7 +8648,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/사조-살코기-참치-안심-따개-150gm유통기한-8801075010923/495/category/44/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20231216/145aabc8e5fed013061ed1d0259ea39c.jpg",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260819/026dd7e92caeed28d302c0a8cf44ae97.jpg",
       "source_categories": [
         "간편식/통조림"
       ],
@@ -10027,7 +10026,7 @@
       "variant_name": null,
       "name_raw": "사조 찌개전용 참치 100gm_유통기한  [8801075011678]",
       "name_clean": "사조 찌개전용 참치 100gm 유통기한",
-      "price": 15.75,
+      "price": 12.6,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/사조-찌개전용-참치-100gm유통기한-8801075011678/789/category/44/display/1/",
