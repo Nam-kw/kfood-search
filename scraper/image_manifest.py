@@ -106,26 +106,30 @@ def record_pending(
     etag: Optional[str] = None,
     last_modified: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """사진을 확보했지만 아직 R2 에 올리지 않은 상태.
+    """**신규 상품과 bootstrap 전용.** 아직 R2 에 없는 사진을 등록한다.
 
     `pending` 이 있어야 매장 단위로 나눠 공개할 수 있다. 별도 환경변수 없이
     "올린 매장이 곧 공개된 매장" 이 된다.
 
-    이미 `disabled` 인 항목은 건드리지 않는다. 사람이 내린 것을 수집기가
-    되살리면 삭제 요청이 무의미해진다.
+    **이미 공개 중인 항목을 강등하지 않는다.** 새 사진으로 바꾸는 일은
+    `record_replacement` 가 한다. 여기서 바로 갈아치우면 두 가지가 깨진다.
+
+    - R2 업로드가 실패하는 동안 카드가 빈다. "갱신 실패해도 기존 이미지는
+      계속 공개" 계약과 정면으로 어긋난다
+    - **옛 object_key 가 manifest 에서 사라진다.** 그러면 GC 가 그 객체를
+      영영 모르고 고아로 남는다. 이쪽이 더 나쁘다
+
+    `disabled` 도 건드리지 않는다. 사람이 내린 것을 수집기가 되살리면
+    삭제 요청이 무의미해진다.
     """
-    existing = manifest["items"].get(rid, {})
-    if existing.get("publication_status") == DISABLED:
+    existing = manifest["items"].get(rid)
+    if existing is not None and existing.get("publication_status") in (ACTIVE, DISABLED):
+        # 공개 중이거나 사람이 내린 것은 이 경로로 바꾸지 않는다.
+        # 사진이 실제로 바뀌었다면 호출자가 업로드한 뒤 record_replacement 를 쓴다.
         return existing
 
-    # 이미 같은 사진으로 공개 중이면 상태를 되돌리지 않는다.
-    already_live = (
-        existing.get("publication_status") == ACTIVE
-        and existing.get("content_hash") == content_hash
-    )
-
     item = {
-        **existing,
+        **(existing or {}),
         "source_key": source_key,
         "content_hash": content_hash,
         "object_key": object_key_for(shop, content_hash),
@@ -133,7 +137,7 @@ def record_pending(
         "height": height,
         "etag": etag,
         "last_modified": last_modified,
-        "publication_status": ACTIVE if already_live else PENDING,
+        "publication_status": PENDING,
         "last_fetch_status": FETCH_SUCCESS,
         "last_error": None,
         "missing_since": None,
@@ -142,18 +146,97 @@ def record_pending(
     return item
 
 
-def object_key_for(shop: str, content_hash: str) -> str:
-    return f"images/{shop}/{content_hash}.webp"
+def record_replacement(
+    manifest: Dict[str, Any],
+    rid: str,
+    *,
+    shop: str,
+    source_key: str,
+    content_hash: str,
+    width: int,
+    height: int,
+    etag: Optional[str] = None,
+    last_modified: Optional[str] = None,
+    now: Optional[datetime] = None,
+) -> None:
+    """사진이 바뀌었다. **새 객체를 R2 에 올리고 HEAD 로 확인한 뒤** 호출한다.
 
+    업로드가 먼저이고 manifest 가 나중이다. 그래야 교체 도중에도 옛 사진이
+    계속 보인다.
 
-def mark_active(manifest: Dict[str, Any], rid: str) -> None:
-    """R2 업로드와 원격 확인이 끝난 뒤에만 부른다.
-
-    순서를 뒤집으면 아직 없는 객체 주소가 카드에 들어가 404 가 난다.
+    옛 키의 은퇴까지 **이 함수가 직접 기록한다.** 옛 키를 돌려주고 호출자가
+    나중에 넣게 하면, 호출 누락이나 중간 예외로 옛 키를 또 잃는다. 지금
+    고치려는 결함을 형태만 바꿔 되살리는 셈이다.
     """
     item = manifest["items"].get(rid)
     if item is None or item.get("publication_status") == DISABLED:
         return
+
+    previous_key = item.get("object_key")
+    new_key = object_key_for(shop, content_hash)
+
+    item.update(
+        {
+            "source_key": source_key,
+            "content_hash": content_hash,
+            "object_key": new_key,
+            "width": width,
+            "height": height,
+            "etag": etag,
+            "last_modified": last_modified,
+            "publication_status": ACTIVE,
+            "last_fetch_status": FETCH_SUCCESS,
+            "last_error": None,
+            "missing_since": None,
+        }
+    )
+
+    # 새 키가 은퇴 대기열에 있었다면 되살아난 것이다. 지우면 안 된다.
+    manifest.setdefault("retired_objects", {}).pop(new_key, None)
+
+    # 옛 키를 아무도 안 쓰게 됐을 때만 대기열에 넣는다. 여러 상품이 같은
+    # 사진을 공유하므로 하나가 바뀌었다고 객체가 놀고 있는 것은 아니다.
+    if previous_key and previous_key != new_key:
+        if previous_key not in _all_object_keys(manifest):
+            manifest["retired_objects"][previous_key] = {
+                "unreferenced_since": isoformat(now or utc_now()),
+                "reason": "image_replaced",
+            }
+
+
+def _all_object_keys(manifest: Dict[str, Any]) -> set:
+    """어떤 상태로든 항목이 가리키고 있는 객체 키. 은퇴 판정에만 쓴다."""
+    return {
+        item["object_key"]
+        for item in manifest["items"].values()
+        if item.get("object_key")
+    }
+
+
+def object_key_for(shop: str, content_hash: str) -> str:
+    return f"images/{shop}/{content_hash}.webp"
+
+
+def mark_active(manifest: Dict[str, Any], rid: str, expected_object_key: str) -> None:
+    """R2 업로드와 원격 HEAD 확인이 끝난 뒤에만 부른다.
+
+    `expected_object_key` 는 **호출자가 방금 확인한 키**다. manifest 의 키와
+    같은지 대조해, 엉뚱한 항목을 켜는 실수를 막는다.
+
+    이 함수가 증명하는 것은 키 일치뿐이다. **HEAD 성공 자체를 증명하지는
+    않는다.** 업로드 → HEAD 성공 → mark_active 순서는 여전히 호출자 책임이다.
+
+    불일치는 조용히 넘기지 않고 예외로 드러낸다. 조용히 무시하면 안 올린
+    주소가 공개된 채 아무도 모른다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None or item.get("publication_status") == DISABLED:
+        return
+    if item.get("object_key") != expected_object_key:
+        raise ValueError(
+            f"{rid}: 확인한 키와 manifest 가 다르다 "
+            f"({expected_object_key} != {item.get('object_key')})"
+        )
     item["publication_status"] = ACTIVE
     item["missing_since"] = None
 
@@ -167,9 +250,17 @@ def mark_missing(manifest: Dict[str, Any], rid: str, now: Optional[datetime] = N
     item = manifest["items"].get(rid)
     if item is None or item.get("publication_status") == DISABLED:
         return
-    item["publication_status"] = STALE
+
+    # 시각은 어느 상태든 찍는다. 이게 없으면 GC 가 "언제부터 없었는지" 를 몰라
+    # 30일을 셀 수 없다. `pending` 행이 영원히 쌓이는 것도 이걸로 정리한다.
     if not item.get("missing_since"):
         item["missing_since"] = isoformat(now or utc_now())
+
+    # 공개 상태를 내리는 것은 `active` 뿐이다.
+    # `pending` 은 아직 R2 에 없으므로 `stale` 로 만들면 안 된다. 그랬다가
+    # 상품이 돌아오면 `mark_seen` 이 `active` 로 올려 없는 주소를 공개한다.
+    if item.get("publication_status") == ACTIVE:
+        item["publication_status"] = STALE
 
 
 def mark_seen(manifest: Dict[str, Any], rid: str) -> None:
@@ -178,12 +269,17 @@ def mark_seen(manifest: Dict[str, Any], rid: str) -> None:
     `disabled` 는 되살리지 않는다. 그것만이 자동 복구의 예외다.
     """
     item = manifest["items"].get(rid)
-    # 되살릴 것은 `stale` 뿐이다. 이 조건 하나가 `disabled` 도 함께 막는다.
-    # 조건을 넓히면 사람이 내린 사진이 수집기 손에 되살아난다.
-    if item is None or item.get("publication_status") != STALE:
+    if item is None:
         return
-    item["publication_status"] = ACTIVE
-    item["missing_since"] = None
+
+    status = item.get("publication_status")
+    if status == STALE:
+        # 되살릴 것은 `stale` 뿐이다. 이 조건이 `disabled` 도 함께 막는다.
+        item["publication_status"] = ACTIVE
+        item["missing_since"] = None
+    elif status == PENDING:
+        # 승격하지 않는다. 아직 R2 에 없다. 시계만 멈춘다.
+        item["missing_since"] = None
 
 
 def record_fetch_error(manifest: Dict[str, Any], rid: str, reason: str) -> None:
@@ -212,12 +308,18 @@ def record_fetch_success(manifest: Dict[str, Any], rid: str) -> None:
 
 
 def disable(manifest: Dict[str, Any], rid: str, reason: str) -> None:
-    """사람이 내린다. 수집기는 이것을 되돌리지 못한다."""
+    """사람이 내린다. 수집기는 이것을 되돌리지 못한다.
+
+    사유를 `last_error` 가 아니라 `disabled_reason` 에 쓴다. `last_error` 는
+    `last_fetch_status` 와 짝인 수집 필드다. 운영자 사유를 거기 섞으면
+    "공개 상태와 수집 상태를 분리한다" 는 원칙이 코드에서 깨지고, 다음
+    수집이 성공할 때 `last_error = None` 으로 사유가 지워진다.
+    """
     item = manifest["items"].get(rid)
     if item is None:
         return
     item["publication_status"] = DISABLED
-    item["last_error"] = reason
+    item["disabled_reason"] = reason
 
 
 # ---- 조회 -------------------------------------------------------------

@@ -18,6 +18,11 @@ NOW = datetime(2026, 8, 20, 12, 0, tzinfo=timezone.utc)
 RID = "asaks:123:456"
 
 
+def activate(manifest: dict, rid: str) -> None:
+    """업로드·HEAD 확인을 마친 호출자를 흉내낸다."""
+    im.mark_active(manifest, rid, manifest["items"][rid]["object_key"])
+
+
 def seeded(status: str = im.ACTIVE, **overrides) -> dict:
     manifest = im.empty()
     im.record_pending(
@@ -56,14 +61,14 @@ def test_new_item_starts_pending_not_active() -> None:
 
 def test_pending_becomes_active_after_upload() -> None:
     manifest = seeded(im.PENDING)
-    im.mark_active(manifest, RID)
+    activate(manifest, RID)
     assert im.is_published(manifest, RID)
 
 
 def test_public_url_only_for_active() -> None:
     manifest = seeded(im.PENDING)
     assert im.public_url(manifest, RID, "https://images.korea-in-uae.com") is None
-    im.mark_active(manifest, RID)
+    activate(manifest, RID)
     assert (
         im.public_url(manifest, RID, "https://images.korea-in-uae.com")
         == "https://images.korea-in-uae.com/images/asaks/abc.webp"
@@ -85,8 +90,26 @@ def test_refetching_the_same_photo_does_not_unpublish_it() -> None:
     assert im.is_published(manifest, RID)
 
 
-def test_changed_photo_goes_back_to_pending() -> None:
-    """새 객체는 아직 R2 에 없다. 올리기 전에는 공개하지 않는다."""
+def replace_with(manifest: dict, rid: str, content_hash: str, now=NOW) -> None:
+    """업로드·HEAD 확인을 마치고 교체를 기록하는 호출자를 흉내낸다."""
+    im.record_replacement(
+        manifest,
+        rid,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash=content_hash,
+        width=560,
+        height=420,
+        now=now,
+    )
+
+
+def test_record_pending_never_unpublishes_a_live_photo() -> None:
+    """교체를 이 경로로 하면 업로드가 실패하는 동안 카드가 빈다.
+
+    그리고 더 나쁜 일이 함께 일어난다 — 옛 object_key 가 manifest 에서
+    사라져 GC 가 그 객체를 영영 모르게 된다.
+    """
     manifest = seeded(im.ACTIVE)
     im.record_pending(
         manifest,
@@ -97,8 +120,64 @@ def test_changed_photo_goes_back_to_pending() -> None:
         width=560,
         height=420,
     )
-    assert manifest["items"][RID]["publication_status"] == im.PENDING
+    assert im.is_published(manifest, RID)
+    assert manifest["items"][RID]["object_key"] == "images/asaks/abc.webp"
+
+
+def test_replacement_swaps_atomically_and_stays_published() -> None:
+    """업로드가 먼저, manifest 가 나중. 교체 도중에도 사진이 보인다."""
+    manifest = seeded(im.ACTIVE)
+    replace_with(manifest, RID, "def")
+    assert im.is_published(manifest, RID)
     assert manifest["items"][RID]["object_key"] == "images/asaks/def.webp"
+
+
+def test_replacement_retires_the_old_object_itself() -> None:
+    """옛 키를 돌려주고 호출자가 나중에 넣게 하면 또 잃는다."""
+    manifest = seeded(im.ACTIVE)
+    replace_with(manifest, RID, "def")
+    retired = manifest["retired_objects"]
+    assert retired["images/asaks/abc.webp"]["unreferenced_since"] == "2026-08-20T12:00:00Z"
+    assert retired["images/asaks/abc.webp"]["reason"] == "image_replaced"
+
+
+def test_replacement_keeps_an_object_that_others_still_use() -> None:
+    """여러 상품이 같은 사진을 공유한다. 하나가 바뀌었다고 객체가 노는 게 아니다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_pending(
+        manifest,
+        "asaks:999:_",
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="abc",
+        width=560,
+        height=420,
+    )
+    activate(manifest, "asaks:999:_")
+
+    replace_with(manifest, RID, "def")
+
+    assert "images/asaks/abc.webp" not in manifest.get("retired_objects", {})
+
+
+def test_reusing_a_retired_hash_takes_it_off_the_queue() -> None:
+    """되살아난 객체를 30일 뒤에 지우면 공개 중인 사진이 사라진다."""
+    manifest = seeded(im.ACTIVE)
+    replace_with(manifest, RID, "def")
+    assert "images/asaks/abc.webp" in manifest["retired_objects"]
+
+    replace_with(manifest, RID, "abc", now=NOW + timedelta(days=1))
+    assert "images/asaks/abc.webp" not in manifest["retired_objects"]
+
+
+def test_activation_requires_the_key_the_caller_verified() -> None:
+    """조용히 무시하면 안 올린 주소가 공개된 채 아무도 모른다."""
+    import pytest
+
+    manifest = seeded(im.PENDING)
+    with pytest.raises(ValueError):
+        im.mark_active(manifest, RID, "images/asaks/somethingelse.webp")
+    assert not im.is_published(manifest, RID)
 
 
 # ---- 수집 실패가 공개를 내리지 않는다 -----------------------------------
@@ -148,6 +227,44 @@ def test_returning_product_is_republished() -> None:
     assert manifest["items"][RID]["missing_since"] is None
 
 
+def test_missing_pending_keeps_its_status() -> None:
+    """`pending` 을 `stale` 로 만들면 돌아왔을 때 `active` 로 올라가 404 가 난다."""
+    manifest = seeded(im.PENDING)
+    im.mark_missing(manifest, RID, NOW)
+    assert manifest["items"][RID]["publication_status"] == im.PENDING
+
+
+def test_missing_pending_still_gets_a_clock() -> None:
+    """상태를 안 바꾼다고 시각까지 안 찍으면 GC 가 30일을 셀 수 없다."""
+    manifest = seeded(im.PENDING)
+    im.mark_missing(manifest, RID, NOW)
+    assert manifest["items"][RID]["missing_since"] == "2026-08-20T12:00:00Z"
+
+
+def test_missing_pending_clock_is_written_once() -> None:
+    manifest = seeded(im.PENDING)
+    im.mark_missing(manifest, RID, NOW)
+    im.mark_missing(manifest, RID, NOW + timedelta(days=5))
+    assert manifest["items"][RID]["missing_since"] == "2026-08-20T12:00:00Z"
+
+
+def test_returning_pending_clears_the_clock_without_publishing() -> None:
+    manifest = seeded(im.PENDING)
+    im.mark_missing(manifest, RID, NOW)
+    im.mark_seen(manifest, RID)
+    assert manifest["items"][RID]["publication_status"] == im.PENDING
+    assert manifest["items"][RID]["missing_since"] is None
+    assert not im.is_published(manifest, RID)
+
+
+def test_pending_never_becomes_active_through_disappearing() -> None:
+    """이 왕복이 R2 에 없는 주소를 공개하던 경로다."""
+    manifest = seeded(im.PENDING)
+    im.reconcile(manifest, "asaks", [], NOW)
+    im.reconcile(manifest, "asaks", [RID], NOW + timedelta(days=1))
+    assert not im.is_published(manifest, RID)
+
+
 # ---- disabled 는 편도 --------------------------------------------------
 
 
@@ -157,7 +274,7 @@ def test_disabled_is_never_revived_by_the_collector() -> None:
     im.disable(manifest, RID, "takedown_request")
 
     im.mark_seen(manifest, RID)
-    im.mark_active(manifest, RID)
+    activate(manifest, RID)
     im.record_pending(
         manifest,
         RID,
@@ -192,6 +309,28 @@ def test_disabled_stays_missing_from_public_output() -> None:
     manifest = seeded(im.ACTIVE)
     im.disable(manifest, RID, "takedown_request")
     assert im.public_url(manifest, RID, "https://images.korea-in-uae.com") is None
+
+
+def test_disable_reason_survives_a_later_successful_fetch() -> None:
+    """운영자 사유를 수집 필드에 쓰면 다음 수집 성공이 그것을 지운다.
+
+    누가 왜 내렸는지 모르는 채로 disabled 만 남는다.
+    """
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+    im.record_fetch_success(manifest, RID)
+
+    item = manifest["items"][RID]
+    assert item["disabled_reason"] == "takedown_request"
+    assert item["last_error"] is None
+
+
+def test_replacement_does_not_revive_a_disabled_item() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+    replace_with(manifest, RID, "def")
+    assert manifest["items"][RID]["publication_status"] == im.DISABLED
+    assert manifest["items"][RID]["object_key"] == "images/asaks/abc.webp"
 
 
 # ---- GC 참조 집합 ------------------------------------------------------
@@ -238,7 +377,7 @@ def test_reconcile_marks_only_the_absent_ones() -> None:
             width=10,
             height=10,
         )
-        im.mark_active(manifest, rid)
+        activate(manifest, rid)
 
     im.reconcile(manifest, "asaks", ["asaks:1:_"], NOW)
 
@@ -258,7 +397,7 @@ def test_reconcile_never_touches_another_shop() -> None:
         width=10,
         height=10,
     )
-    im.mark_active(manifest, "dkj:9:_")
+    activate(manifest, "dkj:9:_")
 
     im.reconcile(manifest, "asaks", [], NOW)
 
