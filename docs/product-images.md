@@ -146,3 +146,135 @@
 
 구매 목록의 localStorage를 `rid` 전용 구조로 바꾸는 일은 이미지 도입과 분리합니다. 기존 저장
 스키마 마이그레이션과 현재 인덱스 결합이 필요한 독립 변경이기 때문입니다.
+
+---
+
+# 인수인계 — 2026-08-21
+
+> **대화 기록 없이 저장소만 읽고 이어받는 사람을 위한 절이다.**
+> 이 절과 `docs/roadmap.md` 만 읽으면 다음 작업을 시작할 수 있어야 한다.
+
+## 지금 어디에 있나
+
+**기반 설계는 동결됐다.** 목표는 범용 이미지 시스템 완성이 아니라
+**한 매장(Hanarum Mart)의 사진을 실제 `korea-in-uae.com` 에 띄우는 것**이다.
+
+```
+Phase 0   Git 이력 정리 · 문서 정정                        ✅ main 병합 (PR #8)
+Phase 1   R2 버킷 · 도메인 · 캐시 · 카드 렌더 검증           ✅ main 병합 (PR #8)
+2a~2c     image_fetch.py (안전 다운로더) + robots.py 추출    ✅ main 병합 (PR #8)
+2d        image_manifest.py (상태·차단·CAS)                🔄 PR #9 Draft
+2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ← 지금 여기
+```
+
+**진행 중인 브랜치**: `feat/image-manifest-states` → **PR #9 (Draft)**
+
+```
+9d1bd32  manifest 갱신 손실·오래된 쓰기 방지 (CAS + flock)
+7f6ef9c  객체 단위 차단 (takedown)
+db117c7  pending 을 GC 보호 대상에 포함
+5ad3b73  세 진입점 상태 계약 + 재현 가능한 뮤테이션 검사
+c4f039c  manifest 상태 전이
+```
+
+## Hanarum Mart canary 의 완료 기준
+
+**코드도 테스트도 아니다.** 이것 하나다.
+
+> `korea-in-uae.com` 에서 Hanarum Mart 상품 이미지가 실제로 보인다.
+
+hmart 를 고른 근거(2026-08-21 실측):
+
+```
+매장         상품    주소있음   로컬있음   누락   고유객체
+hmart        218      218      218      0     215   ← 가장 작고 누락 0
+onemart      474      474      473      1     473
+asaks        590      590      590      0     571
+shinsunmi    941      941      930     11     925
+dkj         1201     1201     1198      3    1190
+1004        1442     1441     1441      0    1420
+```
+
+## 이번에 구현하는 범위
+
+```
+1  image_fetch + image_manifest 를 image_mirror 실행기에 연결
+2  기존 로컬 hmart 이미지를 재사용해 bootstrap (네트워크 0회)
+3  content_hash 와 object_key 생성
+4  업로드 **전에** is_blocked 검사
+5  차단되지 않은 객체만 R2 업로드
+6  원격 HEAD 로 존재 확인
+7  pending → active
+8  ConcurrentUpdate 시 최신 manifest 재로드 후 5단계 계약으로 재평가
+9  disabled 를 객체 삭제 신호로 쓰지 않는다
+10 manifest 저장 후 공개 검색 인덱스에 R2 URL(`im`) 추가
+11 홈페이지 카드와 fallback 확인
+12 테스트·뮤테이션·typecheck·build·Playwright
+13 PR 병합 → korea-in-uae.com 배포
+14 공식 도메인에서 hmart 이미지 확인
+```
+
+**필수 실행기 테스트 6개**
+
+```
+blocked 키면 uploader.put·head 가 0회
+업로드 후 차단 경쟁 → active 로 안 만들고 객체 멱등 삭제
+rid 만 disabled → 공유 객체를 삭제하지 않음
+업로드 후 저장 전 중단 → 재실행 가능
+이미 active 인 동일 작업 → 완료로 처리
+다른 object_key 로 바뀜 → 오래된 결과 폐기
+```
+
+## canary 이후로 미룬 것
+
+**이번에 하지 않는다.** 규모상 공개를 막지 않는다.
+
+```
+prune_expired_pending()      30일 넘게 없던 pending 행 제거
+30일 GC                      retired_objects 소비 + LastModified 대조
+orphan 자동 삭제              R2 목록 ↔ manifest 참조 대조
+주간 전수 점검 자동화           조건부 요청 sweep
+나머지 5개 매장 확대
+이미지 파이프라인 자동화        신규·변경분 감지 워크플로
+```
+
+R2 에 고아 객체가 잠시 남는 것은 현재 규모에서 공개를 막는 문제가 아니다.
+설계 근거는 `.claude/plans/` 가 아니라 이 문서와 `roadmap.md` 에 남아 있다.
+
+## 다음 작업을 시작할 정확한 위치
+
+```
+브랜치   feat/image-manifest-states  (PR #9 Draft)
+파일     scraper/image_mirror.py     ← 아직 구형. 이것을 개편한다
+```
+
+`image_mirror.py` 는 **아직 상품 ID 파일명 + 공용 `HttpClient`** 를 쓰는 옛
+구현이다. 새 구조(`image_fetch` + `image_manifest`)로 갈아엎기 전까지
+**실행하지 않는다.** 실행하면 옛 방식으로 파일을 덮어쓴다.
+
+## 명령어와 검증
+
+```bash
+# 테스트
+.venv/bin/python -m pytest -q
+
+# 가드가 실제로 테스트에 걸리는지 (약 21초)
+.venv/bin/python scripts/mutation_check.py
+
+# 프런트엔드
+npm run typecheck && npm run build
+npx playwright test          # 3000번 포트에 낡은 서버가 없는지 먼저 확인
+
+# R2 (계정 511b0ccd26ea2edb79d1dd62beefbdde, 버킷 korea-in-uae-images)
+npx wrangler r2 object put korea-in-uae-images/images/{shop}/{hash}.webp \
+  --file=... --content-type=image/webp \
+  --cache-control="public,max-age=31536000,immutable" --remote
+
+# --remote 없이 올리면 로컬 Miniflare 에만 들어가고 실패하지 않는다
+
+# 배포 후 공식 도메인 확인
+curl -sI https://images.korea-in-uae.com/images/hmart/{hash}.webp
+E2E_BASE_URL=https://korea-in-uae.com npx playwright test smoke
+```
+
+`r2.dev` 는 시험 후 비활성화했다(401). 공개 경로는 `images.korea-in-uae.com` 뿐이다.

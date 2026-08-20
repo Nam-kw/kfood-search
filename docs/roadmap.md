@@ -1,6 +1,6 @@
 # Korea in UAE — 프로젝트 로드맵
 
-마지막 갱신: 2026-08-20  
+마지막 갱신: 2026-08-21  
 현재 위치: **3단계 운영 안정화 진행 중**  
 범례: ✅ 완료 · 🔄 진행 중 · ⏳ 다음 · ◻️ 나중
 
@@ -17,7 +17,7 @@
    ↓
 3. 운영 안정화·자동 검증                      🔄 현재
    ↓
-4. 상품 이미지 공개                           🔄 R2 연결 완료, 파이프라인 구현 중
+4. 상품 이미지 공개                           🔄 Hanarum Mart canary 공개 중
    ↓
 5. UAE 생활물가                               ⏳
    ↓
@@ -35,7 +35,7 @@
 | 코드 CI | ✅ | PR·main에서 테스트, 빌드, 실제 브라우저 검증 | 보호 규칙과 운영 방식 확정 |
 | 일일 데이터 안전장치 | 🔄 | 새 데이터로 브라우저 검증 후 push하는 변경 준비 | `chore/verify-daily-data`를 main에 병합 |
 | 배포 | ⏸ | OpenAI Sites에 수동 배포. Cloudflare 자동 배포는 **보류** | 주소 연결만 남음. [시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md) |
-| 상품 이미지 | 🔄 | 전량 미러링 4,840장·87.2MB 완료, R2 연결 검증 통과 | 안전 다운로더·manifest·매장별 업로드 |
+| 상품 이미지 | 🔄 | 다운로더·manifest 동결(PR #9). R2 연결 검증 통과 | **hmart 218개를 실제 도메인에 공개** |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
 
@@ -128,17 +128,38 @@ ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이�
   캐시 MISS→HIT 확인, `r2.dev` 비활성화
   ([리포트](reports/2026-08-20-r2-connection-trial.md))
 
-### 다음
+- **이미지 전용 안전 다운로더** `scraper/image_fetch.py` — 호스트 허용 목록,
+  사설 IP 차단, 홉별 재검사, 스트리밍 상한, 픽셀 상한. `robots.py` 로 정책 공유
+- **manifest 기반 설계 동결(2026-08-21)** — 상태 전이·객체 단위 차단·CAS+flock.
+  PR #9 Draft (`9d1bd32`)
 
-1. 이미지 전용 안전 다운로더 `scraper/image_fetch.py`
-   — 공용 `HttpClient` 는 매일 도는 상품 수집이 쓰므로 건드리지 않는다
-2. `data/image-manifest.json` 구현 — 상품 연결·공개 상태·차단 목록·GC 대기열
-3. bootstrap — 로컬 4,840장을 네트워크 없이 manifest 초안으로 (참조 4,794 / 신규 15 / orphan 5)
-4. 매장별 업로드 `pending` → `active`, 두 매장 스모크 후 확대
-5. 수동 배포 후 공식 도메인 확인
-6. 신규·변경분 감지 자동화 (가격 수집과 분리된 워크플로)
+### 지금 — Hanarum Mart canary 공개
 
-세부 기준은 [product-images.md](product-images.md)를 봅니다.
+**목표를 좁혔다.** 범용 이미지 시스템 완성이 아니라 **한 매장의 사진을 실제
+`korea-in-uae.com` 에 띄우는 것**이다. 완료 기준은 코드도 테스트도 아니다.
+
+> `korea-in-uae.com` 에서 Hanarum Mart 상품 이미지가 실제로 보인다.
+
+hmart 를 고른 근거: 218개 중 주소·로컬 이미지 **누락 0**, 매장 중 가장 작다.
+
+```
+실행기 연결(image_fetch + image_manifest → image_mirror)
+→ 로컬 hmart 이미지로 bootstrap (네트워크 0회)
+→ 업로드 전 is_blocked 검사 → R2 업로드 → 원격 HEAD → pending → active
+→ 인덱스에 R2 URL(im) → 카드·fallback 확인
+→ PR 병합 → 수동 배포 → 공식 도메인 확인
+```
+
+### canary 이후로 미룬 것
+
+규모상 공개를 막지 않으므로 뒤로 미룬다. R2 에 고아 객체가 잠시 남아도 된다.
+
+```
+prune_expired_pending()   30일 GC   orphan 자동 삭제
+주간 전수 점검 자동화        나머지 5개 매장 확대       이미지 파이프라인 자동화
+```
+
+세부 기준과 **인수인계**는 [product-images.md](product-images.md)를 봅니다.
 
 ## 하위 로드맵 5 — 생활물가와 물가지수
 
