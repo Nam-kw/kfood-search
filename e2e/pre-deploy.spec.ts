@@ -66,6 +66,24 @@ test.describe("배포 전 전체 검증", () => {
     watch.assertClean("검색 3종");
   });
 
+  test("Hanarum Mart canary 이미지가 R2에서 실제로 표시된다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await page.goto("/search?q=%EC%98%A4%EB%9A%9C%EA%B8%B0");
+    await page.locator(".catalog-toolbar select").first().selectOption("hmart");
+
+    const image = page.locator(".product-card img").first();
+    await expect(image).toHaveAttribute(
+      "src",
+      /^https:\/\/images\.korea-in-uae\.com\/images\/hmart\/[a-f0-9]{64}\.webp$/
+    );
+    await expect.poll(
+      () => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0),
+      { message: "Hanarum Mart 이미지가 R2에서 로드되어야 함" }
+    ).toBe(true);
+
+    watch.assertClean("Hanarum Mart 이미지 canary");
+  });
+
   test("구매 목록 담기·빼기와 매장별 분리가 동작한다", async ({ page }) => {
     const watch = watchForFailures(page);
     // 전체 상품 페이지는 4,800여 개를 한 번에 내려보내므로 카테고리로 검사합니다.

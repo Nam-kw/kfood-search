@@ -1,0 +1,373 @@
+[
+  {
+    "label": "HTTPS 강제",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if parsed.scheme != \"https\":",
+    "replace": "if False:"
+  },
+  {
+    "label": "호스트 허용목록",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if host.lower() not in ALLOWED_HOSTS:",
+    "replace": "if False:"
+  },
+  {
+    "label": "사설 IP 차단",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "    for info in infos:\n        address = ipaddress.ip_address(info[4][0])",
+    "replace": "    for info in []:\n        address = ipaddress.ip_address(info[4][0])"
+  },
+  {
+    "label": "리다이렉트 자동추적 금지",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "allow_redirects=False,",
+    "replace": "allow_redirects=True,"
+  },
+  {
+    "label": "홉별 robots 재검사",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if check_robots:\n                self._assert_robots_allowed(current)",
+    "replace": "if False:\n                self._assert_robots_allowed(current)"
+  },
+  {
+    "label": "Content-Length 상한",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if declared and declared.isdigit() and int(declared) > limit:",
+    "replace": "if False:"
+  },
+  {
+    "label": "스트리밍 누적 상한",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if total > limit:",
+    "replace": "if False:"
+  },
+  {
+    "label": "Content-Type 허용목록",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if content_type not in ALLOWED_CONTENT_TYPES:",
+    "replace": "if False:"
+  },
+  {
+    "label": "픽셀 상한",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if width * height > MAX_PIXELS:",
+    "replace": "if False:"
+  },
+  {
+    "label": "robots 본문 상한",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "_read_capped(response, MAX_ROBOTS_BYTES, \"robots\")",
+    "replace": "_read_capped(response, 10**12, \"robots\")"
+  },
+  {
+    "label": "재시도 어댑터",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "session.mount(\"https://\", HTTPAdapter(max_retries=retry))",
+    "replace": "pass"
+  },
+  {
+    "label": "재시도의 redirect 차단",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "redirect=False,  # 리다이렉트는 우리가 직접 검사하며 따라간다",
+    "replace": ""
+  },
+  {
+    "label": "URL 정규화",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "strip = STRIP_PARAMS.get(parsed.netloc.lower())",
+    "replace": "strip = None"
+  },
+  {
+    "label": "304 처리",
+    "file": "scraper/image_fetch.py",
+    "tests": "tests/test_image_fetch.py",
+    "find": "if response.status_code == 304:",
+    "replace": "if False:"
+  },
+  {
+    "label": "record_pending 상태 계약",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status != PENDING:\n            raise WrongState(rid, \"record_pending\", status, \"없음 · pending\")",
+    "replace": "if False:\n            raise WrongState(rid, \"record_pending\", status, \"없음 · pending\")"
+  },
+  {
+    "label": "mark_active 상태 계약",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status != PENDING:\n        # `stale` 을 여기로 되살리면 mark_seen 을 건너뛴다.",
+    "replace": "if False:\n        # `stale` 을 여기로 되살리면 mark_seen 을 건너뛴다."
+  },
+  {
+    "label": "replacement 상태 계약",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status != ACTIVE:\n        # `pending` 의 객체는 공개가 확정되지 않았다.",
+    "replace": "if False:\n        # `pending` 의 객체는 공개가 확정되지 않았다."
+  },
+  {
+    "label": "mark_active 키 대조",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if item.get(\"object_key\") != expected_object_key:",
+    "replace": "if False:"
+  },
+  {
+    "label": "disabled 조용히 유지 (pending)",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status == DISABLED:\n            return existing",
+    "replace": "if False:\n            return existing"
+  },
+  {
+    "label": "은퇴 기록",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "manifest[\"retired_objects\"][previous_key] = {",
+    "replace": "_skip = {"
+  },
+  {
+    "label": "은퇴 전 참조 검사",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if previous_key not in _all_object_keys(manifest):",
+    "replace": "if True:"
+  },
+  {
+    "label": "재참조시 대기열 제거",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "manifest.setdefault(\"retired_objects\", {}).pop(new_key, None)",
+    "replace": "manifest.setdefault(\"retired_objects\", {})"
+  },
+  {
+    "label": "missing_since 1회만",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if not item.get(\"missing_since\"):",
+    "replace": "if True:"
+  },
+  {
+    "label": "mark_missing 은 active 만 강등",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if item.get(\"publication_status\") == ACTIVE:\n        item[\"publication_status\"] = STALE",
+    "replace": "if True:\n        item[\"publication_status\"] = STALE"
+  },
+  {
+    "label": "mark_seen 이 pending 을 승격 안 함",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "elif status == PENDING:\n        # 승격하지 않는다. 아직 R2 에 없다. 시계만 멈춘다.\n        item[\"missing_since\"] = None",
+    "replace": "elif status == PENDING:\n        item[\"publication_status\"] = ACTIVE\n        item[\"missing_since\"] = None"
+  },
+  {
+    "label": "GC 가 유예중 stale 을 셈",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "elif status == STALE:",
+    "replace": "elif False:"
+  },
+  {
+    "label": "수집 실패가 공개를 안 내림",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "item[\"last_fetch_status\"] = FETCH_ERROR",
+    "replace": "item[\"publication_status\"] = STALE; item[\"last_fetch_status\"] = FETCH_ERROR"
+  },
+  {
+    "label": "disabled_reason 분리",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "\n    item[\"disabled_reason\"] = reason",
+    "replace": "\n    item[\"last_error\"] = reason"
+  },
+  {
+    "label": "reconcile 의 매장 구분",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if not rid.startswith(prefix):\n            continue",
+    "replace": "if False:\n            continue"
+  },
+  {
+    "label": "이미지 fresh 8일 기준",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "IMAGE_FRESH_DAYS = 8",
+    "replace": "IMAGE_FRESH_DAYS = 1"
+  },
+  {
+    "label": "pending GC 보호",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status in (ACTIVE, PENDING):",
+    "replace": "if status == ACTIVE:"
+  },
+  {
+    "label": "disabled 조용히 유지 (mark_active)",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status == DISABLED:\n        return\n    if status != PENDING:",
+    "replace": "if False:\n        return\n    if status != PENDING:"
+  },
+  {
+    "label": "disabled 조용히 유지 (replacement)",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status == DISABLED:\n        return\n    if status != ACTIVE:",
+    "replace": "if False:\n        return\n    if status != ACTIVE:"
+  },
+  {
+    "label": "disabled 를 GC 가 보호해버림",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "elif status == STALE:",
+    "replace": "elif status in (STALE, DISABLED):"
+  },
+  {
+    "label": "차단이 모든 rid 를 내림",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if item.get(\"object_key\") == object_key:\n            item[\"publication_status\"] = DISABLED",
+    "replace": "if False:\n            item[\"publication_status\"] = DISABLED"
+  },
+  {
+    "label": "차단이 record_pending 을 막음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if is_blocked(manifest, object_key_for(shop, content_hash)):\n        return existing or {}",
+    "replace": "if False:\n        return existing or {}"
+  },
+  {
+    "label": "차단이 교체를 막음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if is_blocked(manifest, new_key):\n        return",
+    "replace": "if False:\n        return"
+  },
+  {
+    "label": "차단이 은퇴 대기열을 건너뜀",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "manifest.setdefault(\"retired_objects\", {}).pop(object_key, None)",
+    "replace": "manifest.setdefault(\"retired_objects\", {})"
+  },
+  {
+    "label": "차단이 매장 단위로만 적용",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "def is_blocked(manifest: Dict[str, Any], object_key: Optional[str]) -> bool:\n    return bool(object_key) and object_key in manifest.get(\"blocked_objects\", {})",
+    "replace": "def is_blocked(manifest: Dict[str, Any], object_key: Optional[str]) -> bool:\n    if not object_key:\n        return False\n    tail = object_key.rsplit(\"/\", 1)[-1]\n    return any(k.endswith(tail) for k in manifest.get(\"blocked_objects\", {}))"
+  },
+  {
+    "label": "차단 기록이 저장에 남음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "    payload.setdefault(\"blocked_objects\", {})\n    payload.setdefault(\"retired_objects\", {})\n    return payload",
+    "replace": "    payload[\"blocked_objects\"] = {}\n    payload.setdefault(\"retired_objects\", {})\n    return payload"
+  },
+  {
+    "label": "save 의 원자적 교체",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "                os.replace(temp, path)",
+    "replace": "                pass"
+  },
+  {
+    "label": "CAS 지문 검사",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if expected is not None and fingerprint(path) != expected:",
+    "replace": "if False:"
+  },
+  {
+    "label": "save 가 새 지문을 반환",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "    return fingerprint(path)\n\n\n# ---- 항목 상태",
+    "replace": "    return \"\"\n\n\n# ---- 항목 상태"
+  },
+  {
+    "label": "임시 파일 이름이 고유",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "temp = path.with_name(f\"{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp\")",
+    "replace": "temp = path.with_name(f\"{path.name}.tmp\")"
+  },
+  {
+    "label": "임시 파일 정리",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "    finally:\n        temp.unlink(missing_ok=True)",
+    "replace": "    finally:\n        pass"
+  },
+  {
+    "label": "blocked_at 최초 시각 보존",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "\"blocked_at\": blocked.get(object_key, {}).get(\"blocked_at\")\n        or isoformat(now or utc_now()),",
+    "replace": "\"blocked_at\": isoformat(now or utc_now()),"
+  },
+  {
+    "label": "업로드 전 차단 검사",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if manifest_module.is_blocked(manifest, object_key):\n        outcome.skipped_blocked += 1\n        return token",
+    "replace": "if False:\n        outcome.skipped_blocked += 1\n        return token"
+  },
+  {
+    "label": "HEAD 실패 시 활성화 금지",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if not store.head(object_key):",
+    "replace": "if False and not store.head(object_key):"
+  },
+  {
+    "label": "복구 시 차단이 상태보다 먼저",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if manifest_module.is_blocked(latest, uploaded_key):\n        store.delete(uploaded_key)",
+    "replace": "if False:\n        store.delete(uploaded_key)"
+  },
+  {
+    "label": "disabled 는 객체를 안 지움",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    if status == DISABLED:\n        outcome.skipped_disabled += 1\n        return token\n\n    # 3.",
+    "replace": "    if status == DISABLED:\n        store.delete(uploaded_key)\n        outcome.skipped_disabled += 1\n        return token\n\n    # 3."
+  },
+  {
+    "label": "이미 active 면 다시 안 올림",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    if status == ACTIVE:\n        outcome.already_active += 1\n        return token",
+    "replace": "    if False:\n        outcome.already_active += 1\n        return token"
+  },
+  {
+    "label": "다른 키면 폐기",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    outcome.superseded += 1",
+    "replace": "    manifest_module.mark_active(latest, rid, uploaded_key)\n    outcome.superseded += 1"
+  },
+  {
+    "label": "매장 격리",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if rid.startswith(prefix) and item.get(\"publication_status\") == PENDING",
+    "replace": "if item.get(\"publication_status\") == PENDING"
+  }
+]

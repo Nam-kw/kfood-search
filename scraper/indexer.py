@@ -10,6 +10,9 @@ from typing import Any, Deque, Dict, Iterable, List
 
 DEFAULT_GZIP_BUDGET_BYTES = 1_500_000
 
+# 상품 사진은 R2 에 있고 이 도메인으로 서비스한다. 시험용 r2.dev 는 껐다(401).
+IMAGE_BASE_URL = "https://images.korea-in-uae.com"
+
 
 def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
     project_root = Path(__file__).resolve().parents[1]
@@ -17,12 +20,12 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
     aliases = _read_json(project_root / "config/aliases.json", [])
     manifest = _read_json(data_root / "manifest.json", {"shops": {}})
     shop_meta = manifest.get("shops", {})
-    # 미러링된 이미지가 실제로 있는 상품에만 경로를 넣는다.
-    # 파일이 없는데 경로를 내보내면 카드가 깨진 이미지를 요청한다.
-    #
-    # public_root 는 public/data 이고 이미지는 public/images 에 있다.
-    # 브라우저가 받는 경로 /images/... 와 맞추려면 public_root 의 부모를 봐야 한다.
-    images_root = public_root.parent / "images"
+
+    # 사진 주소는 파일 존재가 아니라 image-manifest 가 정한다.
+    # R2 에 실제로 올라가 확인된 것(`active`)만 `im` 으로 나간다. `pending` 을
+    # 내보내면 아직 없는 주소를 카드가 요청해 404 가 된다.
+    image_manifest = _read_json(data_root / "image-manifest.json", {"items": {}})
+    image_items = image_manifest.get("items", {})
     items: List[Dict[str, Any]] = []
 
     for shop_file in sorted((data_root / "shops").glob("*.json")):
@@ -31,7 +34,7 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
         if not shop or shop_meta.get(shop, {}).get("status") == "unavailable":
             continue
         for product in payload.get("products", []):
-            items.append(_compact_product(shop, product, images_root))
+            items.append(_compact_product(shop, product, image_items))
     items.sort(key=lambda item: item["rid"])
 
     shops = {
@@ -100,7 +103,7 @@ def _compact_shop_meta(shop: str, meta: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def _compact_product(
-    shop: str, product: Dict[str, Any], images_root: Path | None = None
+    shop: str, product: Dict[str, Any], image_items: Dict[str, Any] | None = None
 ) -> Dict[str, Any]:
     variant = product.get("source_variant_id") or "_"
     compact = {
@@ -117,10 +120,11 @@ def _compact_product(
         "c": product.get("category_ids") or ["other"],
         "u": product.get("url"),
     }
-    if images_root is not None:
-        product_id = str(product.get("source_product_id"))
-        if (images_root / shop / f"{product_id}.webp").exists():
-            compact["im"] = f"/images/{shop}/{product_id}.webp"
+    if image_items:
+        entry = image_items.get(compact["rid"])
+        # `active` 만 내보낸다. pending·stale·disabled 는 화면에 나가지 않는다.
+        if entry and entry.get("publication_status") == "active" and entry.get("object_key"):
+            compact["im"] = f"{IMAGE_BASE_URL}/{entry['object_key']}"
     if not product.get("name_clean"):
         compact["nr"] = product.get("name_raw")
     return {
