@@ -89,15 +89,12 @@ def test_home_preview_is_independent_of_input_order() -> None:
     assert first == second
 
 
-def test_image_path_only_when_mirrored_file_exists(tmp_path) -> None:
-    """미러링된 파일이 실제로 있을 때만 im 경로를 넣는다.
+def test_image_url_only_for_active_manifest_entries() -> None:
+    """`im` 은 파일 존재가 아니라 image-manifest 가 정한다.
 
-    파일이 없는데 경로를 내보내면 카드가 깨진 이미지를 요청한다.
+    R2 에 올라가 확인된 것(`active`)만 나간다. `pending` 을 내보내면 아직 없는
+    주소를 카드가 요청해 404 가 된다.
     """
-    images_root = tmp_path / "images"
-    (images_root / "hmart").mkdir(parents=True)
-    (images_root / "hmart" / "107.webp").write_bytes(b"webp")
-
     product = {
         "source_product_id": "107",
         "source_variant_id": None,
@@ -107,18 +104,53 @@ def test_image_path_only_when_mirrored_file_exists(tmp_path) -> None:
         "category_ids": ["other"],
         "url": "https://example.com/product/107",
     }
-    mirrored = _compact_product("hmart", product, images_root)
-    assert mirrored["im"] == "/images/hmart/107.webp"
+    entries = {
+        "hmart:107:_": {
+            "publication_status": "active",
+            "object_key": "images/hmart/abc.webp",
+        },
+        "hmart:108:_": {
+            "publication_status": "pending",
+            "object_key": "images/hmart/def.webp",
+        },
+    }
 
-    missing = _compact_product("hmart", {**product, "source_product_id": "999"}, images_root)
-    assert "im" not in missing
+    live = _compact_product("hmart", product, entries)
+    assert live["im"] == "https://images.korea-in-uae.com/images/hmart/abc.webp"
+
+    not_yet = _compact_product("hmart", {**product, "source_product_id": "108"}, entries)
+    assert "im" not in not_yet
+
+    unknown = _compact_product("hmart", {**product, "source_product_id": "999"}, entries)
+    assert "im" not in unknown
 
 
-def test_public_index_looks_for_images_next_to_data(tmp_path) -> None:
-    """이미지는 public/images 에 있고 인덱스는 public/data 에 쓰인다.
+def test_no_image_url_for_stale_or_disabled_entries() -> None:
+    """상품이 사라졌거나 사람이 내린 사진은 화면에 나가지 않는다."""
+    product = {
+        "source_product_id": "107",
+        "source_variant_id": None,
+        "name_clean": "상품",
+        "price": 10.0,
+        "availability": "in_stock",
+        "category_ids": ["other"],
+        "url": "https://example.com/product/107",
+    }
+    for status in ("stale", "disabled"):
+        entries = {
+            "hmart:107:_": {
+                "publication_status": status,
+                "object_key": "images/hmart/abc.webp",
+            }
+        }
+        assert "im" not in _compact_product("hmart", product, entries)
 
-    인덱서가 public/data/images 를 보면 사진을 하나도 찾지 못한다. 실제로 그렇게 만들었다가
-    인덱스에 im 이 0개가 된 적이 있어 회귀 테스트로 남긴다.
+
+def test_public_index_reads_the_image_manifest(tmp_path) -> None:
+    """인덱서가 data/image-manifest.json 을 읽어 `im` 을 만든다.
+
+    이전에는 public/images 의 파일 존재를 봤다. 그때 인덱서가 엉뚱한 디렉터리를
+    보는 바람에 im 이 0개가 된 적이 있어, 경로가 아니라 manifest 를 보도록 바꿨다.
     """
     data_root = tmp_path / "data"
     (data_root / "shops").mkdir(parents=True)
@@ -147,13 +179,24 @@ def test_public_index_looks_for_images_next_to_data(tmp_path) -> None:
         encoding="utf-8",
     )
 
+    (data_root / "image-manifest.json").write_text(
+        json.dumps(
+            {
+                "items": {
+                    "hmart:107:_": {
+                        "publication_status": "active",
+                        "object_key": "images/hmart/abc.webp",
+                    }
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+
     public_root = tmp_path / "public" / "data"
     public_root.mkdir(parents=True)
-    images_dir = tmp_path / "public" / "images" / "hmart"
-    images_dir.mkdir(parents=True)
-    (images_dir / "107.webp").write_bytes(b"webp")
 
     build_public_indexes(data_root, public_root)
 
     index = json.loads((public_root / "search-index.json").read_text(encoding="utf-8"))
-    assert index["items"][0]["im"] == "/images/hmart/107.webp"
+    assert index["items"][0]["im"] == "https://images.korea-in-uae.com/images/hmart/abc.webp"

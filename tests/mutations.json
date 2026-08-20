@@ -320,5 +320,54 @@
     "tests": "tests/test_image_manifest.py",
     "find": "\"blocked_at\": blocked.get(object_key, {}).get(\"blocked_at\")\n        or isoformat(now or utc_now()),",
     "replace": "\"blocked_at\": isoformat(now or utc_now()),"
+  },
+  {
+    "label": "업로드 전 차단 검사",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if manifest_module.is_blocked(manifest, object_key):\n        outcome.skipped_blocked += 1\n        return token",
+    "replace": "if False:\n        outcome.skipped_blocked += 1\n        return token"
+  },
+  {
+    "label": "HEAD 실패 시 활성화 금지",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if not store.head(object_key):",
+    "replace": "if False and not store.head(object_key):"
+  },
+  {
+    "label": "복구 시 차단이 상태보다 먼저",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if manifest_module.is_blocked(latest, uploaded_key):\n        store.delete(uploaded_key)",
+    "replace": "if False:\n        store.delete(uploaded_key)"
+  },
+  {
+    "label": "disabled 는 객체를 안 지움",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    if status == DISABLED:\n        outcome.skipped_disabled += 1\n        return token\n\n    # 3.",
+    "replace": "    if status == DISABLED:\n        store.delete(uploaded_key)\n        outcome.skipped_disabled += 1\n        return token\n\n    # 3."
+  },
+  {
+    "label": "이미 active 면 다시 안 올림",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    if status == ACTIVE:\n        outcome.already_active += 1\n        return token",
+    "replace": "    if False:\n        outcome.already_active += 1\n        return token"
+  },
+  {
+    "label": "다른 키면 폐기",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "    outcome.superseded += 1",
+    "replace": "    manifest_module.mark_active(latest, rid, uploaded_key)\n    outcome.superseded += 1"
+  },
+  {
+    "label": "매장 격리",
+    "file": "scraper/image_runner.py",
+    "tests": "tests/test_image_runner.py",
+    "find": "if rid.startswith(prefix) and item.get(\"publication_status\") == PENDING",
+    "replace": "if item.get(\"publication_status\") == PENDING"
   }
 ]
