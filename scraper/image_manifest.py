@@ -28,7 +28,7 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
-from typing import Any, Dict, Iterable, Optional
+from typing import Any, Dict, Iterable, List, Optional
 
 SCHEMA_VERSION = 1
 
@@ -78,7 +78,13 @@ def parse_time(value: str) -> datetime:
 
 
 def empty() -> Dict[str, Any]:
-    return {"schema_version": SCHEMA_VERSION, "shops": {}, "items": {}}
+    return {
+        "schema_version": SCHEMA_VERSION,
+        "shops": {},
+        "items": {},
+        "blocked_objects": {},
+        "retired_objects": {},
+    }
 
 
 def load(path: Path) -> Dict[str, Any]:
@@ -89,6 +95,8 @@ def load(path: Path) -> Dict[str, Any]:
     payload.setdefault("schema_version", SCHEMA_VERSION)
     payload.setdefault("shops", {})
     payload.setdefault("items", {})
+    payload.setdefault("blocked_objects", {})
+    payload.setdefault("retired_objects", {})
     return payload
 
 
@@ -149,6 +157,11 @@ def record_pending(
         if status != PENDING:
             raise WrongState(rid, "record_pending", status, "없음 · pending")
 
+    # 차단된 사진이면 새 상품이 그것을 다시 끌어오지 못하게 한다.
+    # 다른 상품이 같은 사진을 쓰고 있었다면 차단이 뚫린다.
+    if is_blocked(manifest, object_key_for(shop, content_hash)):
+        return existing or {}
+
     item = {
         **(existing or {}),
         "source_key": source_key,
@@ -205,6 +218,11 @@ def record_replacement(
     previous_key = item.get("object_key")
     new_key = object_key_for(shop, content_hash)
 
+    # 차단된 사진으로는 교체하지 않는다. 매장이 내려간 사진을 다시 올려도
+    # 우리 쪽에서 되살아나면 안 된다.
+    if is_blocked(manifest, new_key):
+        return
+
     item.update(
         {
             "source_key": source_key,
@@ -247,6 +265,50 @@ def object_key_for(shop: str, content_hash: str) -> str:
     return f"images/{shop}/{content_hash}.webp"
 
 
+# ---- 차단 (takedown) --------------------------------------------------
+
+
+def is_blocked(manifest: Dict[str, Any], object_key: Optional[str]) -> bool:
+    return bool(object_key) and object_key in manifest.get("blocked_objects", {})
+
+
+def block_object(
+    manifest: Dict[str, Any],
+    object_key: str,
+    reason: str,
+    now: Optional[datetime] = None,
+) -> List[str]:
+    """이미지 하나를 내린다. 그것을 쓰는 **모든 rid** 에서 사라진다.
+
+    상품 소멸과 다른 일이다. 같은 사진을 여러 rid 가 공유하므로 rid 하나만
+    `stale` 로 바꿔서는 **다른 rid 를 통해 계속 공개된다.** 저작권 삭제 요청에
+    그걸로는 대응이 안 된다.
+
+    차단은 `object_key` 단위라 **그 매장의 사용만** 내려간다. 같은 사진을 파는
+    다른 매장은 해시가 같아도 키가 달라 영향이 없다(`images/{shop}/{hash}.webp`).
+    제조사·저작권자가 전 매장 차단을 요구하면 그때 해시 단위를 따로 만든다.
+
+    은퇴 대기열을 거치지 않는다. 30일을 기다릴 일이 아니다. 호출자가 이 함수
+    뒤에 R2 객체 삭제와 캐시 purge 를 한다.
+
+    돌려주는 것은 영향받은 rid 목록이다. 무엇이 내려갔는지 기록에 남기라고 준다.
+    """
+    manifest.setdefault("blocked_objects", {})[object_key] = {
+        "blocked_at": isoformat(now or utc_now()),
+        "reason": reason,
+    }
+    # 대기열에 있었다면 뺀다. 즉시 삭제 대상이라 유예를 기다리지 않는다.
+    manifest.setdefault("retired_objects", {}).pop(object_key, None)
+
+    affected = []
+    for rid, item in manifest["items"].items():
+        if item.get("object_key") == object_key:
+            item["publication_status"] = DISABLED
+            item["disabled_reason"] = reason
+            affected.append(rid)
+    return affected
+
+
 def mark_active(manifest: Dict[str, Any], rid: str, expected_object_key: str) -> None:
     """R2 업로드와 원격 HEAD 확인이 끝난 뒤에만 부른다.
 
@@ -274,6 +336,9 @@ def mark_active(manifest: Dict[str, Any], rid: str, expected_object_key: str) ->
             f"{rid}: 확인한 키와 manifest 가 다르다 "
             f"({expected_object_key} != {item.get('object_key')})"
         )
+    # 여기에 차단 검사를 두지 않는다. `block_object` 가 그 키를 쓰는 rid 를 전부
+    # `disabled` 로 만들고, 위에서 이미 걸러진다. 도달하지 않는 방어를 남기면
+    # 지켜지는지 확인할 방법이 없다.
     item["publication_status"] = ACTIVE
     item["missing_since"] = None
 
@@ -400,6 +465,8 @@ def referenced_object_keys(
     만료 정리가 지우고, 행이 없어진 뒤에야 객체가 수거 대상이 된다.
 
     `disabled` 는 보호하지 않는다. takedown 은 객체를 지우려는 것이다.
+    차단된 객체가 여기서 빠지는 것도 그 규칙을 통해서다 — `block_object` 가
+    그 키를 쓰는 rid 를 전부 `disabled` 로 만든다. 차단을 따로 검사하지 않는다.
     """
     moment = now or utc_now()
     cutoff = moment - timedelta(days=GRACE_DAYS)

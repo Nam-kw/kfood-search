@@ -440,6 +440,138 @@ def test_disabled_objects_are_not_protected() -> None:
     assert im.referenced_object_keys(manifest, NOW) == set()
 
 
+# ---- 차단 (takedown) ---------------------------------------------------
+
+
+KEY = "images/asaks/abc.webp"
+
+
+def shared_photo() -> dict:
+    """두 상품이 같은 사진을 쓴다. asaks 는 590행이 575장을 공유한다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_pending(
+        manifest,
+        "asaks:999:_",
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="abc",
+        width=560,
+        height=420,
+    )
+    activate(manifest, "asaks:999:_")
+    return manifest
+
+
+def test_blocking_removes_the_photo_from_every_product_using_it() -> None:
+    """rid 하나만 내리면 같은 사진이 다른 rid 를 통해 계속 공개된다.
+
+    저작권 삭제 요청에 그걸로는 대응이 안 된다.
+    """
+    manifest = shared_photo()
+    affected = im.block_object(manifest, KEY, "takedown_request", NOW)
+
+    assert sorted(affected) == [RID, "asaks:999:_"]
+    assert not im.is_published(manifest, RID)
+    assert not im.is_published(manifest, "asaks:999:_")
+
+
+def test_blocking_one_shop_leaves_other_shops_alone() -> None:
+    """같은 사진을 파는 다른 매장은 키가 달라 영향이 없다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_pending(
+        manifest,
+        "dkj:1:_",
+        shop="dkj",
+        source_key="https://dkjfooduae.ae/a.jpg",
+        content_hash="abc",  # 같은 사진
+        width=560,
+        height=420,
+    )
+    activate(manifest, "dkj:1:_")
+
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+
+    assert not im.is_published(manifest, RID)
+    assert im.is_published(manifest, "dkj:1:_")
+    # 판정 자체도 매장을 구분해야 한다. 해시가 같아도 키가 다르다.
+    assert im.is_blocked(manifest, KEY)
+    assert not im.is_blocked(manifest, "images/dkj/abc.webp")
+
+
+def test_blocked_reason_is_recorded_on_each_product() -> None:
+    manifest = shared_photo()
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    for rid in (RID, "asaks:999:_"):
+        assert manifest["items"][rid]["disabled_reason"] == "takedown_request"
+    assert manifest["blocked_objects"][KEY]["blocked_at"] == "2026-08-20T12:00:00Z"
+
+
+def test_a_new_product_cannot_pull_a_blocked_photo_back_in() -> None:
+    """차단 후 다른 상품이 같은 사진을 들고 나타나면 차단이 뚫린다."""
+    manifest = seeded(im.ACTIVE)
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+
+    pending_call(manifest, rid="asaks:777:_", content_hash="abc")
+
+    assert "asaks:777:_" not in manifest["items"]
+
+
+def test_replacement_cannot_swap_to_a_blocked_photo() -> None:
+    """매장이 내려간 사진을 다시 올려도 우리 쪽에서 되살아나면 안 된다.
+
+    아무 상품도 안 쓰던 키를 미리 차단해 둔 경우다. 그 rid 는 `disabled` 가
+    아니라 `active` 이므로, 여기서 막지 않으면 차단된 사진으로 갈아탄다.
+    """
+    manifest = seeded(im.ACTIVE)
+    im.block_object(manifest, "images/asaks/def.webp", "takedown_request", NOW)
+    assert im.is_published(manifest, RID)  # 이 상품은 아직 정상이다
+
+    replace_with(manifest, RID, "def")
+
+    assert manifest["items"][RID]["object_key"] == KEY
+    assert im.is_published(manifest, RID)
+
+
+def test_blocked_objects_are_not_protected_from_deletion() -> None:
+    """차단은 객체를 지우려는 것이다. GC 참조에 남으면 목적과 반대가 된다.
+
+    따로 검사하지 않는다. `block_object` 가 그 키를 쓰는 rid 를 전부
+    `disabled` 로 만들고, `disabled` 는 보호 대상이 아니다.
+    """
+    manifest = shared_photo()
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    assert KEY not in im.referenced_object_keys(manifest, NOW)
+
+
+def test_blocking_skips_the_retirement_queue() -> None:
+    """30일을 기다릴 일이 아니다. 호출자가 바로 R2 삭제와 캐시 purge 를 한다."""
+    manifest = seeded(im.ACTIVE)
+    replace_with(manifest, RID, "def")
+    assert KEY in manifest["retired_objects"]
+
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    assert KEY not in manifest["retired_objects"]
+
+
+def test_reconcile_does_not_revive_a_blocked_product() -> None:
+    manifest = shared_photo()
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    im.reconcile(manifest, "asaks", [RID, "asaks:999:_"], NOW)
+    assert not im.is_published(manifest, RID)
+
+
+def test_block_survives_a_round_trip(tmp_path) -> None:
+    """차단은 영구 기록이다. 저장·로드에서 사라지면 다음 실행이 되살린다."""
+    path = tmp_path / "image-manifest.json"
+    manifest = shared_photo()
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    im.save(path, manifest)
+
+    reloaded = im.load(path)
+    assert im.is_blocked(reloaded, KEY)
+    assert not im.is_published(reloaded, RID)
+
+
 # ---- 매장 단위 대조 ----------------------------------------------------
 
 

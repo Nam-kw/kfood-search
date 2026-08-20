@@ -192,8 +192,8 @@
     "label": "disabled_reason 분리",
     "file": "scraper/image_manifest.py",
     "tests": "tests/test_image_manifest.py",
-    "find": "item[\"disabled_reason\"] = reason",
-    "replace": "item[\"last_error\"] = reason"
+    "find": "\n    item[\"disabled_reason\"] = reason",
+    "replace": "\n    item[\"last_error\"] = reason"
   },
   {
     "label": "reconcile 의 매장 구분",
@@ -243,5 +243,47 @@
     "tests": "tests/test_image_manifest.py",
     "find": "elif status == STALE:",
     "replace": "elif status in (STALE, DISABLED):"
+  },
+  {
+    "label": "차단이 모든 rid 를 내림",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if item.get(\"object_key\") == object_key:\n            item[\"publication_status\"] = DISABLED",
+    "replace": "if False:\n            item[\"publication_status\"] = DISABLED"
+  },
+  {
+    "label": "차단이 record_pending 을 막음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if is_blocked(manifest, object_key_for(shop, content_hash)):\n        return existing or {}",
+    "replace": "if False:\n        return existing or {}"
+  },
+  {
+    "label": "차단이 교체를 막음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if is_blocked(manifest, new_key):\n        return",
+    "replace": "if False:\n        return"
+  },
+  {
+    "label": "차단이 은퇴 대기열을 건너뜀",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "manifest.setdefault(\"retired_objects\", {}).pop(object_key, None)",
+    "replace": "manifest.setdefault(\"retired_objects\", {})"
+  },
+  {
+    "label": "차단이 매장 단위로만 적용",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "def is_blocked(manifest: Dict[str, Any], object_key: Optional[str]) -> bool:\n    return bool(object_key) and object_key in manifest.get(\"blocked_objects\", {})",
+    "replace": "def is_blocked(manifest: Dict[str, Any], object_key: Optional[str]) -> bool:\n    if not object_key:\n        return False\n    tail = object_key.rsplit(\"/\", 1)[-1]\n    return any(k.endswith(tail) for k in manifest.get(\"blocked_objects\", {}))"
+  },
+  {
+    "label": "차단 기록이 저장에 남음",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "    payload.setdefault(\"blocked_objects\", {})\n    payload.setdefault(\"retired_objects\", {})\n    return payload",
+    "replace": "    payload[\"blocked_objects\"] = {}\n    payload.setdefault(\"retired_objects\", {})\n    return payload"
   }
 ]
