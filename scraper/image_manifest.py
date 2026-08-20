@@ -40,6 +40,22 @@ DISABLED = "disabled"
 FETCH_SUCCESS = "success"
 FETCH_ERROR = "error"
 
+
+class WrongState(ValueError):
+    """상태 기계가 허용하지 않는 전이를 요청했다.
+
+    호출자 **코드**의 실수이지 데이터 상태가 아니다. 조용히 넘기면 잘못된
+    공개나 고아 객체가 아무도 모르게 생긴다.
+
+    `disabled` 만 예외로 조용히 넘긴다. 그것은 수집기가 매 실행마다 마주치는
+    정상 데이터 상태라, 예외로 만들면 정상 실행이 멈춘다.
+    """
+
+    def __init__(self, rid: str, func: str, status: Optional[str], allowed: str) -> None:
+        super().__init__(f"{func}({rid}): {status} 는 허용되지 않는다. 허용: {allowed}")
+        self.rid = rid
+        self.status = status
+
 # 사라진 상품의 사본을 얼마나 붙들고 있을지. 되돌아오는 상품이 흔하다.
 GRACE_DAYS = 30
 
@@ -121,12 +137,17 @@ def record_pending(
 
     `disabled` 도 건드리지 않는다. 사람이 내린 것을 수집기가 되살리면
     삭제 요청이 무의미해진다.
+
+    허용 상태: 없음 · `pending`. `active`·`stale` 은 **이미 업로드된 객체**를
+    가리키므로 여기서 덮어쓰면 그 키가 사라져 GC 가 영영 모른다.
     """
     existing = manifest["items"].get(rid)
-    if existing is not None and existing.get("publication_status") in (ACTIVE, DISABLED):
-        # 공개 중이거나 사람이 내린 것은 이 경로로 바꾸지 않는다.
-        # 사진이 실제로 바뀌었다면 호출자가 업로드한 뒤 record_replacement 를 쓴다.
-        return existing
+    if existing is not None:
+        status = existing.get("publication_status")
+        if status == DISABLED:
+            return existing
+        if status != PENDING:
+            raise WrongState(rid, "record_pending", status, "없음 · pending")
 
     item = {
         **(existing or {}),
@@ -169,8 +190,16 @@ def record_replacement(
     고치려는 결함을 형태만 바꿔 되살리는 셈이다.
     """
     item = manifest["items"].get(rid)
-    if item is None or item.get("publication_status") == DISABLED:
+    if item is None:
+        raise WrongState(rid, "record_replacement", None, "active")
+    status = item.get("publication_status")
+    if status == DISABLED:
         return
+    if status != ACTIVE:
+        # `pending` 의 옛 키는 한 번도 업로드된 적이 없다. 은퇴 대기열에 넣으면
+        # GC 가 존재하지 않는 객체를 지우려 든다.
+        # `stale` 은 mark_seen 으로 되살린 뒤에 교체해야 한다.
+        raise WrongState(rid, "record_replacement", status, "active")
 
     previous_key = item.get("object_key")
     new_key = object_key_for(shop, content_hash)
@@ -230,8 +259,15 @@ def mark_active(manifest: Dict[str, Any], rid: str, expected_object_key: str) ->
     주소가 공개된 채 아무도 모른다.
     """
     item = manifest["items"].get(rid)
-    if item is None or item.get("publication_status") == DISABLED:
+    if item is None:
+        raise WrongState(rid, "mark_active", None, "pending")
+    status = item.get("publication_status")
+    if status == DISABLED:
         return
+    if status != PENDING:
+        # `stale` 을 여기로 되살리면 mark_seen 을 건너뛴다.
+        # 이미 `active` 면 다시 켤 것이 없다 — 호출부가 건너뛰어야 한다.
+        raise WrongState(rid, "mark_active", status, "pending")
     if item.get("object_key") != expected_object_key:
         raise ValueError(
             f"{rid}: 확인한 키와 manifest 가 다르다 "

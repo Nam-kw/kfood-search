@@ -12,6 +12,8 @@ from __future__ import annotations
 import json
 from datetime import datetime, timedelta, timezone
 
+import pytest
+
 from scraper import image_manifest as im
 
 NOW = datetime(2026, 8, 20, 12, 0, tzinfo=timezone.utc)
@@ -75,19 +77,16 @@ def test_public_url_only_for_active() -> None:
     )
 
 
-def test_refetching_the_same_photo_does_not_unpublish_it() -> None:
-    """내용이 같은데 pending 으로 되돌리면 공개 중인 사진이 잠깐 사라진다."""
-    manifest = seeded(im.ACTIVE)
-    im.record_pending(
+def pending_call(manifest: dict, rid: str = RID, content_hash: str = "abc"):
+    return im.record_pending(
         manifest,
-        RID,
+        rid,
         shop="asaks",
-        source_key="https://cdn.shopify.com/a.jpg?v=2",
-        content_hash="abc",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash=content_hash,
         width=560,
         height=420,
     )
-    assert im.is_published(manifest, RID)
 
 
 def replace_with(manifest: dict, rid: str, content_hash: str, now=NOW) -> None:
@@ -104,23 +103,77 @@ def replace_with(manifest: dict, rid: str, content_hash: str, now=NOW) -> None:
     )
 
 
-def test_record_pending_never_unpublishes_a_live_photo() -> None:
-    """교체를 이 경로로 하면 업로드가 실패하는 동안 카드가 빈다.
+@pytest.mark.parametrize("status", [im.ACTIVE, im.STALE])
+def test_record_pending_refuses_states_that_own_an_uploaded_object(status: str) -> None:
+    """`active` 도 `stale` 도 이미 R2 에 올라간 객체를 가리킨다.
 
-    그리고 더 나쁜 일이 함께 일어난다 — 옛 object_key 가 manifest 에서
-    사라져 GC 가 그 객체를 영영 모르게 된다.
+    여기서 덮어쓰면 옛 키가 manifest 에서 사라져 GC 가 영영 모른다. 고아로 남는다.
+    조용히 넘기면 그 사고를 아무도 눈치채지 못한다.
+    """
+    manifest = seeded(status)
+    with pytest.raises(im.WrongState):
+        pending_call(manifest, content_hash="def")
+    assert manifest["items"][RID]["object_key"] == "images/asaks/abc.webp"
+
+
+def test_record_pending_is_idempotent_on_pending() -> None:
+    """재실행이 안전해야 한다. 중단 후 다시 도는 일이 실제로 있었다."""
+    manifest = seeded(im.PENDING)
+    pending_call(manifest, content_hash="abc")
+    assert manifest["items"][RID]["publication_status"] == im.PENDING
+
+
+@pytest.mark.parametrize("status", [im.ACTIVE, im.STALE])
+def test_mark_active_refuses_anything_but_pending(status: str) -> None:
+    """`stale` 을 여기로 되살리면 mark_seen 을 건너뛴다."""
+    manifest = seeded(status)
+    with pytest.raises(im.WrongState):
+        im.mark_active(manifest, RID, "images/asaks/abc.webp")
+
+
+@pytest.mark.parametrize("status", [im.PENDING, im.STALE])
+def test_replacement_refuses_anything_but_active(status: str) -> None:
+    """`pending` 의 옛 키는 한 번도 업로드된 적이 없다.
+
+    은퇴 대기열에 넣으면 GC 가 존재하지 않는 객체를 지우려 든다.
+    """
+    manifest = seeded(status)
+    with pytest.raises(im.WrongState):
+        replace_with(manifest, RID, "def")
+    assert manifest.get("retired_objects", {}) == {}
+
+
+def test_returning_stale_must_go_through_mark_seen_first() -> None:
+    """상태 기계가 순서를 강제한다. 주석에만 적힌 약속은 지켜지지 않는다."""
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+
+    with pytest.raises(im.WrongState):
+        replace_with(manifest, RID, "def")
+
+    im.mark_seen(manifest, RID)
+    replace_with(manifest, RID, "def")
+    assert im.is_published(manifest, RID)
+    assert manifest["items"][RID]["object_key"] == "images/asaks/def.webp"
+
+
+@pytest.mark.parametrize(
+    "call",
+    [
+        lambda m: pending_call(m, content_hash="zzz"),
+        lambda m: im.mark_active(m, RID, "images/asaks/abc.webp"),
+        lambda m: replace_with(m, RID, "zzz"),
+    ],
+)
+def test_disabled_is_silent_not_loud(call) -> None:
+    """`disabled` 는 수집기가 매 실행마다 마주치는 정상 데이터 상태다.
+
+    예외로 만들면 삭제 요청 하나가 매일 도는 수집을 멈춘다.
     """
     manifest = seeded(im.ACTIVE)
-    im.record_pending(
-        manifest,
-        RID,
-        shop="asaks",
-        source_key="https://cdn.shopify.com/a.jpg",
-        content_hash="def",
-        width=560,
-        height=420,
-    )
-    assert im.is_published(manifest, RID)
+    im.disable(manifest, RID, "takedown_request")
+    call(manifest)
+    assert manifest["items"][RID]["publication_status"] == im.DISABLED
     assert manifest["items"][RID]["object_key"] == "images/asaks/abc.webp"
 
 
@@ -172,8 +225,6 @@ def test_reusing_a_retired_hash_takes_it_off_the_queue() -> None:
 
 def test_activation_requires_the_key_the_caller_verified() -> None:
     """조용히 무시하면 안 올린 주소가 공개된 채 아무도 모른다."""
-    import pytest
-
     manifest = seeded(im.PENDING)
     with pytest.raises(ValueError):
         im.mark_active(manifest, RID, "images/asaks/somethingelse.webp")

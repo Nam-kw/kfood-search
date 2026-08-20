@@ -32,6 +32,19 @@ jobs:
       - name: Python tests
         run: pytest -q
 
+      # 테스트가 초록불이라고 방어가 동작한다는 뜻은 아닙니다. 아무것도 검증하지
+      # 않는 테스트도 초록불입니다. 여기서는 가드를 하나씩 부러뜨려 보고 그때마다
+      # 테스트가 빨간불이 되는지 확인합니다.
+      #
+      # 실제로 이 방식으로 두 번 구멍을 찾았습니다. 가짜 세션이 allow_redirects 를
+      # 무시해 True 로 바꿔도 전부 통과했고, Retry(redirect=False) 를 지우면
+      # 기본값 None 이 되는데 `not retry.redirect` 가 None 에도 참이라 통과했습니다.
+      #
+      # 저장소를 임시 디렉터리에 복사해 거기서 변형하므로 작업 파일은 건드리지
+      # 않습니다. 약 21초 걸립니다.
+      - name: Guards must actually be tested
+        run: python scripts/mutation_check.py
+
       # 저장된 데이터가 계약을 지키는지 검사합니다. 네트워크 수집은 하지 않습니다.
       - name: Validate stored data
         run: python -m scraper.main --check --output data
