@@ -9,8 +9,8 @@
 - 수집기 구현 완료
 - 첫 전체 수집 완료
 - Hanarum Mart 전체 카테고리 보정 후 218개 수집 확인
-- Python 자동 테스트 45개
-- Playwright 프로덕션 브라우저 테스트 10개
+- Python 자동 테스트 156개
+- Playwright 프로덕션 브라우저 테스트 11개
 - 비공개 저장소 `Nam-kw/kfood-search` 사용
 - GitHub Actions `Daily catalogue collection` 활성 상태 확인
 - PR과 main push에서 실행되는 CI를 PR #1로 main 병합
@@ -21,8 +21,8 @@
 - 이미지 주소 4,861/4,862개 확보
 - 수집기 연락처는 공식 도메인 `https://korea-in-uae.com/`으로 설정
 - OpenAI Sites에 공개하고 `https://korea-in-uae.com/` 연결
-- 자동 배포는 미구현이므로 main과 프로덕션이 자동으로 일치하지 않음
-- Cloudflare Workers 자동 배포는 시도 후 보류. 주소 연결만 남음 → [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
+- Cloudflare Worker 시험 주소 `https://test.korea-in-uae.com/` 연결·실제 배포 확인
+- 일일 수집 뒤 같은 `main` SHA를 시험 주소에 자동 배포하는 workflow 검증 중
 
 ## 로컬 실행
 
@@ -179,8 +179,8 @@ python -m scraper.main --shops hmart --verbose
 - 현재 호스팅: OpenAI Sites
 - 공식 도메인: `https://korea-in-uae.com/`
 - DB 없음, 브라우저용 정적 JSON 사용
-- 현재는 사람이 Sites 버전을 저장·공개하는 수동 배포
-- 따라서 main 최신 커밋과 라이브 배포가 자동으로 같아지지는 않음
+- 공식 도메인은 아직 사람이 Sites 버전을 저장·공개하는 수동 배포
+- 시험 도메인은 Cloudflare Worker 자동 배포 경로를 사용
 
 자동화 전 수동 계약:
 

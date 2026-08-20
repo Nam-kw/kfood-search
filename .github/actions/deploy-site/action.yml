@@ -13,11 +13,22 @@ inputs:
   account-id:
     description: Cloudflare account id
     required: true
+  hostname:
+    description: 배포할 Cloudflare Worker 커스텀 도메인(호스트명만)
+    required: true
+  revision:
+    description: 배포 결과에 기록할 정확한 git 커밋 SHA
+    required: true
 
 runs:
   using: composite
   steps:
-    # 빌드가 만든 Worker 설정을 그대로 씁니다. 별도 wrangler.toml 을 두지 않습니다.
+    # 빌드가 만든 Worker 설정에서 workers.dev/preview URL을 끄고, 커스텀 도메인은
+    # deploy의 --domain 인자로 한 번만 명시합니다.
+    - name: Configure Worker public routing
+      shell: bash
+      run: node scripts/configure-worker-deploy.mjs dist/server/wrangler.json "${{ inputs.hostname }}"
+
     - name: Deploy to Cloudflare Workers
       id: deploy
       shell: bash
@@ -29,12 +40,10 @@ runs:
         # 대화형 프롬프트로 매달리는 것을 막습니다. </dev/null 로 표준입력을 닫고
         # timeout 으로 상한을 둡니다. composite step 은 timeout-minutes 를 지원하지 않습니다.
         timeout 600 npx wrangler deploy --config dist/server/wrangler.json \
+          --domain "${{ inputs.hostname }}" \
+          --message "deploy ${{ inputs.revision }}" \
           </dev/null 2>&1 | tee /tmp/deploy.log
-        url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' /tmp/deploy.log | head -1)
-        if [ -z "$url" ]; then
-          echo "배포 주소를 찾지 못했습니다. 스모크 테스트를 건너뛰지 않고 실패시킵니다." >&2
-          exit 1
-        fi
+        url="https://${{ inputs.hostname }}"
         echo "url=$url" >> "$GITHUB_OUTPUT"
         echo "배포 주소: $url"
 
@@ -58,5 +67,5 @@ runs:
       run: |
         echo "배포 후 스모크 실패. 직전 버전으로 되돌립니다." >&2
         npx wrangler rollback --config dist/server/wrangler.json --yes \
-          --message "smoke test failed for ${{ github.sha }}"
+          --message "smoke test failed for ${{ inputs.revision }}"
         exit 1
