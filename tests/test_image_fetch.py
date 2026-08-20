@@ -77,7 +77,7 @@ def make_fetcher(routes: Dict[str, object], monkeypatch, resolves_to: str = "93.
         "getaddrinfo",
         lambda host, port, **kw: [(2, 1, 6, "", (resolves_to, port))],
     )
-    routes.setdefault(ROBOTS, FakeResponse(200, {}, b"", "User-agent: *\n"))
+    routes.setdefault(ROBOTS, FakeResponse(200, {}, b"User-agent: *\n"))
     return ImageFetcher(session=FakeSession(routes), delay_seconds=0.0)
 
 
@@ -137,7 +137,7 @@ def test_redirect_to_internal_address_is_refused(monkeypatch) -> None:
 
     monkeypatch.setattr(image_fetch.socket, "getaddrinfo", resolver)
     routes = {
-        ROBOTS: FakeResponse(200, {}, b"", "User-agent: *\n"),
+        ROBOTS: FakeResponse(200, {}, b"User-agent: *\n"),
         f"https://{HOST}/a.jpg": FakeResponse(302, {"Location": f"https://{HOST}/inner.jpg"}),
     }
     fetcher = ImageFetcher(session=FakeSession(routes), delay_seconds=0.0)
@@ -204,7 +204,7 @@ def test_undecodable_body_is_refused(monkeypatch) -> None:
 def test_robots_disallow_becomes_image_rejected(monkeypatch) -> None:
     """RobotsDeniedError 를 그대로 올리지 않고 경계에서 변환한다."""
     fetcher = make_fetcher(
-        {ROBOTS: FakeResponse(200, {}, b"", "User-agent: *\nDisallow: /\n")}, monkeypatch
+        {ROBOTS: FakeResponse(200, {}, b"User-agent: *\nDisallow: /\n")}, monkeypatch
     )
     with pytest.raises(ImageRejected) as caught:
         fetcher.fetch(f"https://{HOST}/a.jpg")
@@ -228,6 +228,67 @@ def test_robots_request_also_checks_redirect_target(monkeypatch) -> None:
         fetcher.fetch(f"https://{HOST}/a.jpg")
     assert caught.value.reason == "private_address"
     assert f"https://{HOST}/internal-robots" not in fetcher.session.requested
+
+
+def test_robots_is_rechecked_at_each_redirect_hop(monkeypatch) -> None:
+    """최초 URL 이 허용이어도 목적지가 허용이라는 뜻은 아니다.
+
+    같은 호스트라도 /allowed 에서 /private 로 보내면 규칙이 달라진다.
+    robots 를 최초 URL 에서 한 번만 보면 이 경로가 그대로 통과한다.
+    """
+    fetcher = make_fetcher(
+        {
+            ROBOTS: FakeResponse(200, {}, b"User-agent: *\nDisallow: /private\n"),
+            f"https://{HOST}/allowed.jpg": FakeResponse(
+                302, {"Location": f"https://{HOST}/private/secret.jpg"}
+            ),
+            f"https://{HOST}/private/secret.jpg": image_response(png_bytes()),
+        },
+        monkeypatch,
+    )
+    with pytest.raises(ImageRejected) as caught:
+        fetcher.fetch(f"https://{HOST}/allowed.jpg")
+    assert caught.value.reason == "robots"
+    assert f"https://{HOST}/private/secret.jpg" not in fetcher.session.requested
+
+
+def test_oversized_robots_declared_length_is_refused(monkeypatch) -> None:
+    monkeypatch.setattr(image_fetch, "MAX_ROBOTS_BYTES", 64)
+    fetcher = make_fetcher(
+        {
+            ROBOTS: FakeResponse(
+                200, {"Content-Length": "999999"}, b"User-agent: *\n"
+            )
+        },
+        monkeypatch,
+    )
+    with pytest.raises(ImageRejected) as caught:
+        fetcher.fetch(f"https://{HOST}/a.jpg")
+    assert caught.value.reason == "robots"
+
+
+def test_oversized_robots_body_is_cut_off(monkeypatch) -> None:
+    """Content-Length 를 속여도 누적 바이트에서 걸려야 한다.
+
+    이미지 본문에만 상한을 두면 robots.txt 로 같은 공격이 그대로 통한다.
+    """
+    monkeypatch.setattr(image_fetch, "MAX_ROBOTS_BYTES", 64)
+    fetcher = make_fetcher({ROBOTS: FakeResponse(200, {}, b"#" * 4096)}, monkeypatch)
+    with pytest.raises(ImageRejected) as caught:
+        fetcher.fetch(f"https://{HOST}/a.jpg")
+    assert caught.value.reason == "robots"
+
+
+def test_default_session_has_limited_retries() -> None:
+    """4,800장을 받는 동안 일시적인 5xx 하나로 그 상품만 사진을 잃지 않게 한다."""
+    fetcher = ImageFetcher()
+    adapter = fetcher.session.get_adapter("https://cdn.shopify.com/a.jpg")
+    retry = adapter.max_retries
+    assert retry.total == 3
+    assert 429 in retry.status_forcelist and 503 in retry.status_forcelist
+    # 리다이렉트는 우리가 홉마다 검사하며 따라간다. urllib3 이 대신 따라가면 안 된다.
+    # 기본값 None 은 "total 에 맡긴다" 라서 명시적으로 꺼둔 것과 다르다.
+    assert retry.redirect is not None and not retry.redirect
 
 
 # ---- 정상 경로 ---------------------------------------------------------

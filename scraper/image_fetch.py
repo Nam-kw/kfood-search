@@ -35,6 +35,8 @@ from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 import requests
 from PIL import Image
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
 
 from scraper.robots import RobotsCache, RobotsDeniedError
 
@@ -50,6 +52,9 @@ MAX_BYTES = 10 * 1024 * 1024
 MAX_PIXELS = 4000 * 4000
 
 MAX_REDIRECTS = 5
+
+# robots.txt 는 텍스트라 작다. 큰 것이 오면 정상이 아니다.
+MAX_ROBOTS_BYTES = 512 * 1024
 
 ALLOWED_CONTENT_TYPES: FrozenSet[str] = frozenset(
     {"image/jpeg", "image/png", "image/webp", "image/gif", "image/avif"}
@@ -73,6 +78,27 @@ STRIP_PARAMS: Dict[str, Set[str]] = {
     "cdn.shopify.com": {"v"},
     "shinsunmi.ae": {"unique"},
 }
+
+
+def _build_session() -> requests.Session:
+    """`HttpClient` 와 같은 수준의 제한된 재시도를 붙인다.
+
+    4,800장을 받는 동안 일시적인 5xx 하나로 그 상품만 사진을 잃는 것은 아깝다.
+    다만 재시도는 요청 자체를 다시 보내는 일이므로, 홉별 안전 검사가 이미 끝난
+    URL 에만 적용된다(리다이렉트는 여기서 따라가지 않는다).
+    """
+    retry = Retry(
+        total=3,
+        connect=3,
+        read=3,
+        backoff_factor=1.0,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=("GET",),
+        redirect=False,  # 리다이렉트는 우리가 직접 검사하며 따라간다
+    )
+    session = requests.Session()
+    session.mount("https://", HTTPAdapter(max_retries=retry))
+    return session
 
 
 class ImageRejected(Exception):
@@ -145,23 +171,23 @@ def _assert_safe_url(url: str) -> None:
     # 6곳의 자체 API 라 위협 모델 밖이다. 필요해지면 해석한 IP 로 직접 연결한다.
 
 
-def _read_capped(response: requests.Response) -> bytes:
+def _read_capped(response: requests.Response, limit: int, reason: str) -> bytes:
     """스트리밍으로 받되 상한을 넘으면 즉시 끊는다.
 
-    `.content` 는 응답 전체를 메모리에 올린다. 거대한 응답이 오면 먼저 다 받고
-    나서야 거부하게 되므로, 거부의 의미가 없다.
+    `.content` 나 `.text` 는 응답 전체를 메모리에 올린다. 거대한 응답이 오면
+    먼저 다 받고 나서야 거부하게 되므로, 거부의 의미가 없다.
     """
     declared = response.headers.get("Content-Length")
-    if declared and declared.isdigit() and int(declared) > MAX_BYTES:
-        raise ImageRejected("too_large", f"Content-Length {declared}")
+    if declared and declared.isdigit() and int(declared) > limit:
+        raise ImageRejected(reason, f"Content-Length {declared}")
 
     chunks = []
     total = 0
     for chunk in response.iter_content(chunk_size=64 * 1024):
         total += len(chunk)
-        if total > MAX_BYTES:
+        if total > limit:
             response.close()
-            raise ImageRejected("too_large", f"{total} bytes 초과")
+            raise ImageRejected(reason, f"{total} bytes 초과")
         chunks.append(chunk)
     return b"".join(chunks)
 
@@ -201,7 +227,7 @@ class ImageFetcher:
         self.user_agent = f"KoreaInUAEbot/0.1 ({contact})"
         self.delay_seconds = delay_seconds
         self.timeout_seconds = timeout_seconds
-        self.session = session or requests.Session()
+        self.session = session or _build_session()
         self._last_request_at: Dict[str, float] = {}
         self._robots = RobotsCache(self._load_robots)
 
@@ -210,12 +236,17 @@ class ImageFetcher:
     def _load_robots(self, robots_url: str) -> Optional[str]:
         """robots.txt 도 같은 안전 검사를 통과해야 한다.
 
-        여기서 평범한 `session.get()` 을 부르면 자동 리다이렉트가 켜져 있어,
-        이미지 URL 은 홉마다 막으면서 `/robots.txt` 가 사설 IP 로 보내는 경로는
-        그대로 따라가게 된다. 검사 구멍이 robots 요청 쪽에 남는다.
+        평범한 `session.get()` 을 부르면 자동 리다이렉트가 켜져 있어, 이미지 URL 은
+        홉마다 막으면서 `/robots.txt` 가 사설 IP 로 보내는 경로는 그대로 따라가게 된다.
+        검사 구멍이 robots 요청 쪽에 남는다.
+
+        `check_robots=False` 로 부른다. robots.txt 를 받으려고 robots.txt 를
+        확인하면 무한 재귀가 된다.
         """
         try:
-            response = self._request(robots_url, headers={}, stream=False)
+            response = self._request(
+                robots_url, headers={}, stream=True, check_robots=False
+            )
         except ImageRejected:
             raise
         except requests.RequestException as error:
@@ -224,8 +255,12 @@ class ImageFetcher:
         if response.status_code == 404:
             return None
         if response.status_code >= 400:
+            response.close()
             raise ImageRejected("robots", f"{robots_url} → {response.status_code}")
-        return response.text
+
+        # 본문에도 상한이 필요하다. `.text` 는 거대한 robots.txt 를 통째로 올린다.
+        body = _read_capped(response, MAX_ROBOTS_BYTES, "robots")
+        return body.decode("utf-8", errors="replace")
 
     def _assert_robots_allowed(self, url: str) -> None:
         try:
@@ -244,12 +279,23 @@ class ImageFetcher:
         self._last_request_at[origin] = time.monotonic()
 
     def _request(
-        self, url: str, headers: Dict[str, str], stream: bool
+        self,
+        url: str,
+        headers: Dict[str, str],
+        stream: bool,
+        check_robots: bool = True,
     ) -> requests.Response:
-        """리다이렉트를 직접 따라가며 홉마다 목적지를 다시 검사한다."""
+        """리다이렉트를 직접 따라가며 홉마다 목적지를 다시 검사한다.
+
+        **robots 도 홉마다 다시 본다.** 같은 호스트라도 `/allowed` 에서 `/private`
+        로 보내면 규칙이 달라질 수 있고, 다른 호스트면 정책 자체가 다르다.
+        `check_robots=False` 는 robots.txt 를 받으러 가는 경우뿐이다(재귀 방지).
+        """
         current = url
         for _ in range(MAX_REDIRECTS + 1):
             _assert_safe_url(current)
+            if check_robots:
+                self._assert_robots_allowed(current)
             self._throttle(current)
             response = self.session.get(
                 current,
@@ -278,8 +324,7 @@ class ImageFetcher:
         etag: Optional[str] = None,
         last_modified: Optional[str] = None,
     ) -> Optional[FetchedImage]:
-        _assert_safe_url(url)
-        self._assert_robots_allowed(url)
+        # 안전 검사와 robots 는 `_request` 가 홉마다 수행한다. 여기서 미리 하지 않는다.
 
         # ETag 가 있으면 그것을, 없으면 Last-Modified 를 쓴다. 실측상 이미지
         # 호스트 5곳 중 3곳(전체 사진의 71%)이 ETag 를 주지 않는다.
@@ -306,7 +351,7 @@ class ImageFetcher:
             response.close()
             raise ImageRejected("bad_content_type", content_type or "(none)")
 
-        raw = _read_capped(response)
+        raw = _read_capped(response, MAX_BYTES, "too_large")
         converted, width, height = _convert(raw)
 
         return FetchedImage(
