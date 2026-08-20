@@ -17,7 +17,7 @@
    ↓
 3. 운영 안정화·자동 검증                      🔄 현재
    ↓
-4. 상품 이미지 공개                           🔄 Hanarum Mart canary 공개 중
+4. 상품 이미지 공개                           🔄 Hanarum Mart canary 완료
    ↓
 5. UAE 생활물가                               ⏳
    ↓
@@ -31,11 +31,11 @@
 | 영역 | 상태 | 현재 결과 | 다음 판단점 |
 |---|---|---|---|
 | 한인마트 데이터 | ✅ | 6곳, 4,866개, 모두 fresh | 14일 관측은 관문이 아닌 지표(2/14일) |
-| 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개 | 이미지·성능·영어 UI는 후속 |
+| 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개, Hanarum Mart 이미지 표시 | 성능·영어 UI는 후속 |
 | 코드 CI | ✅ | PR·main에서 테스트, 빌드, 실제 브라우저 검증 | 보호 규칙과 운영 방식 확정 |
 | 일일 데이터 안전장치 | 🔄 | 새 데이터로 브라우저 검증 후 push하는 변경 준비 | `chore/verify-daily-data`를 main에 병합 |
 | 배포 | ⏸ | OpenAI Sites에 수동 배포. Cloudflare 자동 배포는 **보류** | 주소 연결만 남음. [시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md) |
-| 상품 이미지 | 🔄 | 다운로더·manifest 동결(PR #9). R2 연결 검증 통과 | **hmart 218개를 실제 도메인에 공개** |
+| 상품 이미지 | 🔄 | **Hanarum Mart 218개 공개 완료**. R2 고유 객체 215개 전수 확인 | canary 관찰 후 나머지 5개 매장 확대 판단 |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
 
@@ -83,8 +83,8 @@
 
 ### 완료
 
-- Python 테스트 45개
-- Playwright 브라우저 테스트 10개
+- Python 테스트 156개
+- Playwright 브라우저 테스트 11개
 - PR과 main push에서 데이터 계약, 생성물 일치, 타입, 실제 프로덕션 빌드, 클릭 흐름 검사
 - CI 추가 PR #1 main 병합
 
@@ -132,8 +132,12 @@ ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이�
   사설 IP 차단, 홉별 재검사, 스트리밍 상한, 픽셀 상한. `robots.py` 로 정책 공유
 - **manifest 기반 설계 동결(2026-08-21)** — 상태 전이·객체 단위 차단·CAS+flock.
   PR #9 Draft (`9d1bd32`)
+- **Hanarum Mart canary 공개 완료(2026-08-21)** — 218개 상품을 고유 R2 객체
+  215개에 연결하고 공식 도메인에서 실제 이미지 로드까지 확인
+- 로컬 이미지 4,840장이 배포물에 중복되던 문제를 제거해 Sites 아카이브를
+  90MB에서 2.9MB로 축소
 
-### 지금 — Hanarum Mart canary 공개
+### ✅ Hanarum Mart canary 공개 완료
 
 **목표를 좁혔다.** 범용 이미지 시스템 완성이 아니라 **한 매장의 사진을 실제
 `korea-in-uae.com` 에 띄우는 것**이다. 완료 기준은 코드도 테스트도 아니다.
@@ -147,7 +151,7 @@ hmart 를 고른 근거: 218개 중 주소·로컬 이미지 **누락 0**, 매�
 → 로컬 hmart 이미지로 bootstrap (네트워크 0회)
 → 업로드 전 is_blocked 검사 → R2 업로드 → 원격 HEAD → pending → active
 → 인덱스에 R2 URL(im) → 카드·fallback 확인
-→ PR 병합 → 수동 배포 → 공식 도메인 확인
+→ 기능 브랜치 push → Sites 수동 배포 → 공식 도메인 확인 완료
 ```
 
 ### canary 이후로 미룬 것

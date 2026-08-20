@@ -163,13 +163,15 @@
 Phase 0   Git 이력 정리 · 문서 정정                        ✅ main 병합 (PR #8)
 Phase 1   R2 버킷 · 도메인 · 캐시 · 카드 렌더 검증           ✅ main 병합 (PR #8)
 2a~2c     image_fetch.py (안전 다운로더) + robots.py 추출    ✅ main 병합 (PR #8)
-2d        image_manifest.py (상태·차단·CAS)                🔄 PR #9 Draft
-2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ← 지금 여기
+2d        image_manifest.py (상태·차단·CAS)                ✅ PR #9 Draft에 구현
+2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ✅ 공식 도메인 확인
 ```
 
 **진행 중인 브랜치**: `feat/image-manifest-states` → **PR #9 (Draft)**
 
 ```
+25d841b  R2 canary 공개 + 배포물의 중복 로컬 이미지 제거
+7a7feb6  Hanarum Mart 실행기·bootstrap·인덱스·테스트
 9d1bd32  manifest 갱신 손실·오래된 쓰기 방지 (CAS + flock)
 7f6ef9c  객체 단위 차단 (takedown)
 db117c7  pending 을 GC 보호 대상에 포함
@@ -195,7 +197,7 @@ dkj         1201     1201     1198      3    1190
 1004        1442     1441     1441      0    1420
 ```
 
-## 이번에 구현하는 범위
+## 이번에 구현한 범위
 
 ```
 1  image_fetch + image_manifest 를 image_mirror 실행기에 연결
@@ -210,8 +212,8 @@ dkj         1201     1201     1198      3    1190
 10 manifest 저장 후 공개 검색 인덱스에 R2 URL(`im`) 추가
 11 홈페이지 카드와 fallback 확인
 12 테스트·뮤테이션·typecheck·build·Playwright
-13 PR 병합 → korea-in-uae.com 배포
-14 공식 도메인에서 hmart 이미지 확인
+13 기능 브랜치 push → korea-in-uae.com 배포
+14 공식 도메인에서 hmart 이미지 확인 ✅
 ```
 
 **필수 실행기 테스트 6개**
