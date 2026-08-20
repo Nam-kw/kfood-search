@@ -133,9 +133,10 @@ def test_mark_active_refuses_anything_but_pending(status: str) -> None:
 
 @pytest.mark.parametrize("status", [im.PENDING, im.STALE])
 def test_replacement_refuses_anything_but_active(status: str) -> None:
-    """`pending` 의 옛 키는 한 번도 업로드된 적이 없다.
+    """`pending` 의 객체는 공개가 확정되지 않았다.
 
-    은퇴 대기열에 넣으면 GC 가 존재하지 않는 객체를 지우려 든다.
+    R2 에 없을 수도 있고, 업로드 후 저장 직전에 죽었다면 이미 있을 수도 있다.
+    어느 쪽인지 모르는 채로 은퇴시키면 안 된다.
     """
     manifest = seeded(status)
     with pytest.raises(im.WrongState):
@@ -407,9 +408,35 @@ def test_stale_past_grace_is_no_longer_referenced() -> None:
     assert "images/asaks/abc.webp" not in im.referenced_object_keys(manifest, later)
 
 
-def test_pending_objects_are_not_referenced_yet() -> None:
-    """아직 안 올라간 객체는 지울 것도 없다."""
+def test_pending_objects_are_protected() -> None:
+    """`pending` 의 객체가 R2 에 없다고 단정할 수 없다.
+
+    업로드·HEAD 는 끝났는데 저장 직전에 죽으면 객체는 있고 manifest 만
+    `pending` 이다. 그때 보호하지 않으면 GC 가 활성화하려던 객체를 지우고,
+    다음 실행이 죽은 주소를 공개한다.
+
+    아직 없는 키를 보호해도 지킬 대상이 없어 비용이 0 이다. 반대는 실물이 지워진다.
+    """
     manifest = seeded(im.PENDING)
+    assert "images/asaks/abc.webp" in im.referenced_object_keys(manifest, NOW)
+
+
+def test_missing_pending_is_protected_while_its_row_exists() -> None:
+    """`pending` 의 보호는 행의 존재를 따른다. 30일이 지나도 행이 있으면 보호한다.
+
+    행을 지우는 것은 GC 의 만료 정리이고, 그 뒤에야 객체가 수거 대상이 된다.
+    순서를 뒤집어 객체를 먼저 지우면 같은 사고가 난다.
+    """
+    manifest = seeded(im.PENDING)
+    im.mark_missing(manifest, RID, NOW)
+    later = NOW + timedelta(days=31)
+    assert "images/asaks/abc.webp" in im.referenced_object_keys(manifest, later)
+
+
+def test_disabled_objects_are_not_protected() -> None:
+    """takedown 은 객체를 지우려는 것이다. 보호하면 목적과 반대가 된다."""
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
     assert im.referenced_object_keys(manifest, NOW) == set()
 
 

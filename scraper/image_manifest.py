@@ -196,8 +196,9 @@ def record_replacement(
     if status == DISABLED:
         return
     if status != ACTIVE:
-        # `pending` 의 옛 키는 한 번도 업로드된 적이 없다. 은퇴 대기열에 넣으면
-        # GC 가 존재하지 않는 객체를 지우려 든다.
+        # `pending` 의 객체는 공개가 확정되지 않았다. R2 에 없을 수도 있고,
+        # 업로드 후 저장 직전에 죽었다면 이미 있을 수도 있다. 어느 쪽인지
+        # 모르는 채로 은퇴시키면 안 된다. 올바른 경로는 mark_active 다.
         # `stale` 은 mark_seen 으로 되살린 뒤에 교체해야 한다.
         raise WrongState(rid, "record_replacement", status, "active")
 
@@ -378,8 +379,27 @@ def referenced_object_keys(
 ) -> set:
     """GC 가 지우면 안 되는 객체.
 
+        active                       보호
+        pending                      보호        ← 행이 있는 동안
+        stale + missing_since 30일 내   보호
+        stale + 30일 초과              해제
+        disabled                     보호하지 않음
+
     `active` 만 세면 유예 중인 `stale` 의 사본이 즉시 지워져 30일 유예가
     하루도 동작하지 않는다.
+
+    **`pending` 도 보호한다.** 그 객체가 R2 에 없다고 단정할 수 없다.
+    `업로드 → HEAD → mark_active → save` 에서 `save` 직전에 죽으면 객체는
+    있는데 manifest 는 `pending` 으로 남는다. 그때 보호하지 않으면 GC 가
+    **활성화하려던 객체를 지우고**, 다음 실행이 죽은 주소를 공개한다.
+
+    비대칭이 명확하다. 아직 없는 키를 보호해도 지킬 대상이 없어 비용이 0 이지만,
+    이미 올라간 것을 안 지키면 실물이 지워진다.
+
+    `pending` 의 보호는 **행의 존재를 따른다.** 사라진 `pending` 행은 GC 의
+    만료 정리가 지우고, 행이 없어진 뒤에야 객체가 수거 대상이 된다.
+
+    `disabled` 는 보호하지 않는다. takedown 은 객체를 지우려는 것이다.
     """
     moment = now or utc_now()
     cutoff = moment - timedelta(days=GRACE_DAYS)
@@ -389,7 +409,7 @@ def referenced_object_keys(
         if not key:
             continue
         status = item.get("publication_status")
-        if status == ACTIVE:
+        if status in (ACTIVE, PENDING):
             keys.add(key)
         elif status == STALE:
             since = item.get("missing_since")

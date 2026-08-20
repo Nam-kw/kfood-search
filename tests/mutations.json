@@ -115,8 +115,8 @@
     "label": "replacement 상태 계약",
     "file": "scraper/image_manifest.py",
     "tests": "tests/test_image_manifest.py",
-    "find": "if status != ACTIVE:\n        # `pending` 의 옛 키는",
-    "replace": "if False:\n        # `pending` 의 옛 키는"
+    "find": "if status != ACTIVE:\n        # `pending` 의 객체는 공개가 확정되지 않았다.",
+    "replace": "if False:\n        # `pending` 의 객체는 공개가 확정되지 않았다."
   },
   {
     "label": "mark_active 키 대조",
@@ -215,5 +215,33 @@
     "tests": "tests/test_image_manifest.py",
     "find": "temp.replace(path)",
     "replace": "pass"
+  },
+  {
+    "label": "pending GC 보호",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status in (ACTIVE, PENDING):",
+    "replace": "if status == ACTIVE:"
+  },
+  {
+    "label": "disabled 조용히 유지 (mark_active)",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status == DISABLED:\n        return\n    if status != PENDING:",
+    "replace": "if False:\n        return\n    if status != PENDING:"
+  },
+  {
+    "label": "disabled 조용히 유지 (replacement)",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "if status == DISABLED:\n        return\n    if status != ACTIVE:",
+    "replace": "if False:\n        return\n    if status != ACTIVE:"
+  },
+  {
+    "label": "disabled 를 GC 가 보호해버림",
+    "file": "scraper/image_manifest.py",
+    "tests": "tests/test_image_manifest.py",
+    "find": "elif status == STALE:",
+    "replace": "elif status in (STALE, DISABLED):"
   }
 ]
