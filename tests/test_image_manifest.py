@@ -1,0 +1,325 @@
+"""이미지 manifest 의 상태 전이 계약을 고정한다.
+
+여기서 지키는 것은 세 가지다.
+
+    수집 실패가 공개를 내리지 않는다
+    상품이 사라졌다 돌아오면 사진도 돌아온다 — 단 `disabled` 는 예외
+    유예 중인 사본은 GC 가 지우지 않는다
+"""
+
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta, timezone
+
+from scraper import image_manifest as im
+
+NOW = datetime(2026, 8, 20, 12, 0, tzinfo=timezone.utc)
+RID = "asaks:123:456"
+
+
+def seeded(status: str = im.ACTIVE, **overrides) -> dict:
+    manifest = im.empty()
+    im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="abc",
+        width=560,
+        height=420,
+    )
+    manifest["items"][RID]["publication_status"] = status
+    manifest["items"][RID].update(overrides)
+    return manifest
+
+
+# ---- pending → active --------------------------------------------------
+
+
+def test_new_item_starts_pending_not_active() -> None:
+    """업로드 전에 공개되면 아직 없는 주소가 카드에 들어가 404 가 난다."""
+    manifest = im.empty()
+    item = im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="abc",
+        width=560,
+        height=420,
+    )
+    assert item["publication_status"] == im.PENDING
+    assert not im.is_published(manifest, RID)
+    assert item["object_key"] == "images/asaks/abc.webp"
+
+
+def test_pending_becomes_active_after_upload() -> None:
+    manifest = seeded(im.PENDING)
+    im.mark_active(manifest, RID)
+    assert im.is_published(manifest, RID)
+
+
+def test_public_url_only_for_active() -> None:
+    manifest = seeded(im.PENDING)
+    assert im.public_url(manifest, RID, "https://images.korea-in-uae.com") is None
+    im.mark_active(manifest, RID)
+    assert (
+        im.public_url(manifest, RID, "https://images.korea-in-uae.com")
+        == "https://images.korea-in-uae.com/images/asaks/abc.webp"
+    )
+
+
+def test_refetching_the_same_photo_does_not_unpublish_it() -> None:
+    """내용이 같은데 pending 으로 되돌리면 공개 중인 사진이 잠깐 사라진다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg?v=2",
+        content_hash="abc",
+        width=560,
+        height=420,
+    )
+    assert im.is_published(manifest, RID)
+
+
+def test_changed_photo_goes_back_to_pending() -> None:
+    """새 객체는 아직 R2 에 없다. 올리기 전에는 공개하지 않는다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="def",
+        width=560,
+        height=420,
+    )
+    assert manifest["items"][RID]["publication_status"] == im.PENDING
+    assert manifest["items"][RID]["object_key"] == "images/asaks/def.webp"
+
+
+# ---- 수집 실패가 공개를 내리지 않는다 -----------------------------------
+
+
+def test_fetch_error_keeps_the_photo_visible() -> None:
+    """일시적인 5xx 하나로 이미 잘 보이던 사진을 내리지 않는다."""
+    manifest = seeded(im.ACTIVE)
+    im.record_fetch_error(manifest, RID, "http_error")
+    assert manifest["items"][RID]["last_fetch_status"] == im.FETCH_ERROR
+    assert im.is_published(manifest, RID)
+
+
+def test_fetch_success_clears_the_error() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.record_fetch_error(manifest, RID, "http_error")
+    im.record_fetch_success(manifest, RID)
+    assert manifest["items"][RID]["last_fetch_status"] == im.FETCH_SUCCESS
+    assert manifest["items"][RID]["last_error"] is None
+
+
+# ---- 소멸과 복귀 -------------------------------------------------------
+
+
+def test_missing_product_becomes_stale_not_disabled() -> None:
+    """소멸에 disabled 를 쓰면 하루 품절에 사진이 영영 죽는다."""
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    item = manifest["items"][RID]
+    assert item["publication_status"] == im.STALE
+    assert item["missing_since"] == "2026-08-20T12:00:00Z"
+
+
+def test_missing_since_is_not_refreshed_each_run() -> None:
+    """매일 덮어쓰면 유예가 영원히 갱신되어 30일이 오지 않는다."""
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    im.mark_missing(manifest, RID, NOW + timedelta(days=5))
+    assert manifest["items"][RID]["missing_since"] == "2026-08-20T12:00:00Z"
+
+
+def test_returning_product_is_republished() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    im.mark_seen(manifest, RID)
+    assert im.is_published(manifest, RID)
+    assert manifest["items"][RID]["missing_since"] is None
+
+
+# ---- disabled 는 편도 --------------------------------------------------
+
+
+def test_disabled_is_never_revived_by_the_collector() -> None:
+    """사람이 내린 것을 수집기가 되살리면 삭제 요청이 무의미해진다."""
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+
+    im.mark_seen(manifest, RID)
+    im.mark_active(manifest, RID)
+    im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="zzz",
+        width=560,
+        height=420,
+    )
+
+    assert manifest["items"][RID]["publication_status"] == im.DISABLED
+    assert not im.is_published(manifest, RID)
+
+
+def test_disabled_item_keeps_its_original_object_key() -> None:
+    """되살리기 시도가 객체 키까지 바꿔버리면 어떤 파일을 지워야 할지 잃는다."""
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+    im.record_pending(
+        manifest,
+        RID,
+        shop="asaks",
+        source_key="https://cdn.shopify.com/a.jpg",
+        content_hash="zzz",
+        width=560,
+        height=420,
+    )
+    assert manifest["items"][RID]["object_key"] == "images/asaks/abc.webp"
+
+
+def test_disabled_stays_missing_from_public_output() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+    assert im.public_url(manifest, RID, "https://images.korea-in-uae.com") is None
+
+
+# ---- GC 참조 집합 ------------------------------------------------------
+
+
+def test_active_objects_are_referenced() -> None:
+    manifest = seeded(im.ACTIVE)
+    assert "images/asaks/abc.webp" in im.referenced_object_keys(manifest, NOW)
+
+
+def test_stale_within_grace_is_still_referenced() -> None:
+    """active 만 세면 30일 유예가 하루도 동작하지 않는다."""
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    later = NOW + timedelta(days=29)
+    assert "images/asaks/abc.webp" in im.referenced_object_keys(manifest, later)
+
+
+def test_stale_past_grace_is_no_longer_referenced() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    later = NOW + timedelta(days=31)
+    assert "images/asaks/abc.webp" not in im.referenced_object_keys(manifest, later)
+
+
+def test_pending_objects_are_not_referenced_yet() -> None:
+    """아직 안 올라간 객체는 지울 것도 없다."""
+    manifest = seeded(im.PENDING)
+    assert im.referenced_object_keys(manifest, NOW) == set()
+
+
+# ---- 매장 단위 대조 ----------------------------------------------------
+
+
+def test_reconcile_marks_only_the_absent_ones() -> None:
+    manifest = im.empty()
+    for rid in ("asaks:1:_", "asaks:2:_"):
+        im.record_pending(
+            manifest,
+            rid,
+            shop="asaks",
+            source_key="https://cdn.shopify.com/a.jpg",
+            content_hash=rid,
+            width=10,
+            height=10,
+        )
+        im.mark_active(manifest, rid)
+
+    im.reconcile(manifest, "asaks", ["asaks:1:_"], NOW)
+
+    assert manifest["items"]["asaks:1:_"]["publication_status"] == im.ACTIVE
+    assert manifest["items"]["asaks:2:_"]["publication_status"] == im.STALE
+
+
+def test_reconcile_never_touches_another_shop() -> None:
+    """한 매장 수집이 실패했다고 다른 매장 사진을 내리면 안 된다."""
+    manifest = im.empty()
+    im.record_pending(
+        manifest,
+        "dkj:9:_",
+        shop="dkj",
+        source_key="https://dkjfooduae.ae/a.jpg",
+        content_hash="d9",
+        width=10,
+        height=10,
+    )
+    im.mark_active(manifest, "dkj:9:_")
+
+    im.reconcile(manifest, "asaks", [], NOW)
+
+    assert manifest["items"]["dkj:9:_"]["publication_status"] == im.ACTIVE
+
+
+def test_reconcile_does_not_revive_disabled_items() -> None:
+    manifest = seeded(im.ACTIVE)
+    im.disable(manifest, RID, "takedown_request")
+    im.reconcile(manifest, "asaks", [RID], NOW)
+    assert manifest["items"][RID]["publication_status"] == im.DISABLED
+
+
+# ---- 매장 관측과 fresh 기준 --------------------------------------------
+
+
+def test_image_freshness_uses_a_weekly_yardstick() -> None:
+    """이미지 점검은 주 1회다. 상품 데이터의 일 단위 기준을 쓰면 늘 stale 이 된다."""
+    manifest = im.empty()
+    im.record_shop_success(manifest, "asaks", NOW)
+
+    assert im.shop_status(manifest, "asaks", NOW + timedelta(days=7)) == "fresh"
+    assert im.shop_status(manifest, "asaks", NOW + timedelta(days=9)) == "stale"
+
+
+def test_never_collected_shop_is_unavailable() -> None:
+    assert im.shop_status(im.empty(), "asaks", NOW) == "unavailable"
+
+
+def test_shop_error_keeps_the_last_success_time() -> None:
+    """실패가 성공 시각을 지우면 언제부터 낡았는지 알 수 없다."""
+    manifest = im.empty()
+    im.record_shop_success(manifest, "asaks", NOW)
+    im.record_shop_error(manifest, "asaks", "http_error", NOW + timedelta(days=1))
+    assert manifest["shops"]["asaks"]["last_success_at"] == "2026-08-20T12:00:00Z"
+    assert manifest["shops"]["asaks"]["last_error"] == "http_error"
+
+
+# ---- 저장 -------------------------------------------------------------
+
+
+def test_save_is_atomic_and_leaves_no_temp_file(tmp_path) -> None:
+    path = tmp_path / "image-manifest.json"
+    manifest = seeded(im.ACTIVE)
+    im.save(path, manifest)
+
+    assert json.loads(path.read_text())["items"][RID]["content_hash"] == "abc"
+    assert list(tmp_path.glob("*.tmp")) == []
+
+
+def test_round_trip_preserves_state(tmp_path) -> None:
+    path = tmp_path / "image-manifest.json"
+    manifest = seeded(im.ACTIVE)
+    im.mark_missing(manifest, RID, NOW)
+    im.save(path, manifest)
+
+    reloaded = im.load(path)
+    assert reloaded["items"][RID]["publication_status"] == im.STALE
+    assert reloaded["items"][RID]["missing_since"] == "2026-08-20T12:00:00Z"
+
+
+def test_load_of_missing_file_is_empty_not_an_error() -> None:
+    manifest = im.load(__import__("pathlib").Path("/nonexistent/image-manifest.json"))
+    assert manifest["items"] == {} and manifest["shops"] == {}

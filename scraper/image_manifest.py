@@ -1,0 +1,336 @@
+"""상품 이미지 manifest — 상품과 이미지의 연결, 그리고 공개 상태.
+
+R2 객체 키는 `images/{shop}/{content_hash}.webp` 이고 상품 정보를 담지 않는다.
+어느 상품이 어느 객체를 쓰는지는 **경로가 아니라 이 파일**이 안다.
+
+`data/image-manifest.json` 에 두고 저장소에 커밋한다. 프런트엔드가 읽기
+때문이 아니다(프런트엔드는 `public/data/` 만 본다). 다음 실행이 이전 상태를
+알아야 하고, 삭제·비활성화가 영구히 남아야 하고, 봇과 개발 환경이 같은 상태를
+봐야 하기 때문이다.
+
+## 두 상태를 섞지 않는다
+
+    publication_status   화면에 보일지     pending | active | stale | disabled
+    last_fetch_status    수집이 됐는지     success | error
+
+수집이 실패해도 **이미 올라간 사진은 계속 보인다.** 둘을 한 필드로 합치면
+일시적인 5xx 하나에 사진이 사라진다.
+
+## 상품 소멸에 `disabled` 를 쓰지 않는다
+
+`disabled` 는 사람이 내린 것이고 자동으로 되살아나지 않는다. 상품이 하루
+품절됐다 돌아오는 것까지 `disabled` 로 처리하면 그 사진은 영영 죽는다.
+일반 소멸은 `stale` 이고, 다시 나타나면 `active` 로 돌아온다.
+"""
+
+from __future__ import annotations
+
+import json
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from typing import Any, Dict, Iterable, Optional
+
+SCHEMA_VERSION = 1
+
+PENDING = "pending"
+ACTIVE = "active"
+STALE = "stale"
+DISABLED = "disabled"
+
+FETCH_SUCCESS = "success"
+FETCH_ERROR = "error"
+
+# 사라진 상품의 사본을 얼마나 붙들고 있을지. 되돌아오는 상품이 흔하다.
+GRACE_DAYS = 30
+
+# 이미지 점검은 주 1회다. 상품 데이터의 `fresh`(일 단위)와 기준이 다르다.
+# 하루 여유를 둬서 점검이 조금 늦어도 stale 로 오인하지 않는다.
+IMAGE_FRESH_DAYS = 8
+
+
+def utc_now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def isoformat(value: datetime) -> str:
+    """`data/manifest.json` 과 같은 표기를 쓴다."""
+    return value.replace(microsecond=0).isoformat().replace("+00:00", "Z")
+
+
+def parse_time(value: str) -> datetime:
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def empty() -> Dict[str, Any]:
+    return {"schema_version": SCHEMA_VERSION, "shops": {}, "items": {}}
+
+
+def load(path: Path) -> Dict[str, Any]:
+    if not path.exists():
+        return empty()
+    with path.open(encoding="utf-8") as handle:
+        payload = json.load(handle)
+    payload.setdefault("schema_version", SCHEMA_VERSION)
+    payload.setdefault("shops", {})
+    payload.setdefault("items", {})
+    return payload
+
+
+def save(path: Path, manifest: Dict[str, Any]) -> None:
+    """임시 파일에 완성한 뒤 원자적으로 교체한다.
+
+    중간 상태로 남으면 안 되는 이유가 있다. 이미지가 교체될 때 새 해시 기록과
+    옛 객체의 유예 시각 기록이 한 번에 저장돼야 하는데, 따로 쓰면 그 사이에
+    프로세스가 죽었을 때 옛 객체를 언제부터 안 쓰는지 영영 알 수 없게 된다.
+    """
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temp = path.with_suffix(path.suffix + ".tmp")
+    with temp.open("w", encoding="utf-8") as handle:
+        json.dump(manifest, handle, ensure_ascii=False, indent=2, sort_keys=True)
+        handle.write("\n")
+    temp.replace(path)
+
+
+# ---- 항목 상태 ---------------------------------------------------------
+
+
+def record_pending(
+    manifest: Dict[str, Any],
+    rid: str,
+    *,
+    shop: str,
+    source_key: str,
+    content_hash: str,
+    width: int,
+    height: int,
+    etag: Optional[str] = None,
+    last_modified: Optional[str] = None,
+) -> Dict[str, Any]:
+    """사진을 확보했지만 아직 R2 에 올리지 않은 상태.
+
+    `pending` 이 있어야 매장 단위로 나눠 공개할 수 있다. 별도 환경변수 없이
+    "올린 매장이 곧 공개된 매장" 이 된다.
+
+    이미 `disabled` 인 항목은 건드리지 않는다. 사람이 내린 것을 수집기가
+    되살리면 삭제 요청이 무의미해진다.
+    """
+    existing = manifest["items"].get(rid, {})
+    if existing.get("publication_status") == DISABLED:
+        return existing
+
+    # 이미 같은 사진으로 공개 중이면 상태를 되돌리지 않는다.
+    already_live = (
+        existing.get("publication_status") == ACTIVE
+        and existing.get("content_hash") == content_hash
+    )
+
+    item = {
+        **existing,
+        "source_key": source_key,
+        "content_hash": content_hash,
+        "object_key": object_key_for(shop, content_hash),
+        "width": width,
+        "height": height,
+        "etag": etag,
+        "last_modified": last_modified,
+        "publication_status": ACTIVE if already_live else PENDING,
+        "last_fetch_status": FETCH_SUCCESS,
+        "last_error": None,
+        "missing_since": None,
+    }
+    manifest["items"][rid] = item
+    return item
+
+
+def object_key_for(shop: str, content_hash: str) -> str:
+    return f"images/{shop}/{content_hash}.webp"
+
+
+def mark_active(manifest: Dict[str, Any], rid: str) -> None:
+    """R2 업로드와 원격 확인이 끝난 뒤에만 부른다.
+
+    순서를 뒤집으면 아직 없는 객체 주소가 카드에 들어가 404 가 난다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None or item.get("publication_status") == DISABLED:
+        return
+    item["publication_status"] = ACTIVE
+    item["missing_since"] = None
+
+
+def mark_missing(manifest: Dict[str, Any], rid: str, now: Optional[datetime] = None) -> None:
+    """상품이 수집 결과에서 사라졌다. 사본은 유예 기간 동안 남긴다.
+
+    `missing_since` 는 **처음 사라졌을 때만** 쓴다. 매일 덮어쓰면 유예가
+    영원히 갱신되어 30일이 오지 않는다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None or item.get("publication_status") == DISABLED:
+        return
+    item["publication_status"] = STALE
+    if not item.get("missing_since"):
+        item["missing_since"] = isoformat(now or utc_now())
+
+
+def mark_seen(manifest: Dict[str, Any], rid: str) -> None:
+    """사라졌던 상품이 돌아왔다. 사진도 같이 돌아온다.
+
+    `disabled` 는 되살리지 않는다. 그것만이 자동 복구의 예외다.
+    """
+    item = manifest["items"].get(rid)
+    # 되살릴 것은 `stale` 뿐이다. 이 조건 하나가 `disabled` 도 함께 막는다.
+    # 조건을 넓히면 사람이 내린 사진이 수집기 손에 되살아난다.
+    if item is None or item.get("publication_status") != STALE:
+        return
+    item["publication_status"] = ACTIVE
+    item["missing_since"] = None
+
+
+def record_fetch_error(manifest: Dict[str, Any], rid: str, reason: str) -> None:
+    """갱신에 실패했다. **공개 상태는 건드리지 않는다.**
+
+    일시적인 5xx 하나로 이미 잘 보이던 사진을 내리지 않는다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None:
+        return
+    item["last_fetch_status"] = FETCH_ERROR
+    item["last_error"] = reason
+
+
+def record_fetch_success(manifest: Dict[str, Any], rid: str) -> None:
+    """내용이 그대로였다(304 또는 같은 해시). 항목을 더 건드리지 않는다.
+
+    4,855개의 시각을 매일 갱신하면 manifest 전체가 매일 바뀌어 diff 가
+    무의미해진다. 정상 확인은 매장 단위 한 줄로 끝낸다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None:
+        return
+    item["last_fetch_status"] = FETCH_SUCCESS
+    item["last_error"] = None
+
+
+def disable(manifest: Dict[str, Any], rid: str, reason: str) -> None:
+    """사람이 내린다. 수집기는 이것을 되돌리지 못한다."""
+    item = manifest["items"].get(rid)
+    if item is None:
+        return
+    item["publication_status"] = DISABLED
+    item["last_error"] = reason
+
+
+# ---- 조회 -------------------------------------------------------------
+
+
+def is_published(manifest: Dict[str, Any], rid: str) -> bool:
+    item = manifest["items"].get(rid)
+    return bool(item) and item.get("publication_status") == ACTIVE
+
+
+def public_url(manifest: Dict[str, Any], rid: str, base_url: str) -> Optional[str]:
+    """인덱서가 `im` 을 만들 때 쓴다. `active` 가 아니면 아무것도 내보내지 않는다."""
+    if not is_published(manifest, rid):
+        return None
+    return f"{base_url.rstrip('/')}/{manifest['items'][rid]['object_key']}"
+
+
+def referenced_object_keys(
+    manifest: Dict[str, Any], now: Optional[datetime] = None
+) -> set:
+    """GC 가 지우면 안 되는 객체.
+
+    `active` 만 세면 유예 중인 `stale` 의 사본이 즉시 지워져 30일 유예가
+    하루도 동작하지 않는다.
+    """
+    moment = now or utc_now()
+    cutoff = moment - timedelta(days=GRACE_DAYS)
+    keys = set()
+    for item in manifest["items"].values():
+        key = item.get("object_key")
+        if not key:
+            continue
+        status = item.get("publication_status")
+        if status == ACTIVE:
+            keys.add(key)
+        elif status == STALE:
+            since = item.get("missing_since")
+            if not since or parse_time(since) > cutoff:
+                keys.add(key)
+    return keys
+
+
+# ---- 매장 관측 ---------------------------------------------------------
+
+
+def record_shop_attempt(
+    manifest: Dict[str, Any], shop: str, now: Optional[datetime] = None
+) -> None:
+    moment = isoformat(now or utc_now())
+    manifest["shops"][shop] = {
+        **manifest["shops"].get(shop, {}),
+        "last_attempt_at": moment,
+    }
+
+
+def record_shop_success(
+    manifest: Dict[str, Any], shop: str, now: Optional[datetime] = None
+) -> None:
+    moment = isoformat(now or utc_now())
+    manifest["shops"][shop] = {
+        **manifest["shops"].get(shop, {}),
+        "last_attempt_at": moment,
+        "last_success_at": moment,
+        "status": "fresh",
+        "last_error": None,
+    }
+
+
+def record_shop_error(
+    manifest: Dict[str, Any], shop: str, error: str, now: Optional[datetime] = None
+) -> None:
+    manifest["shops"][shop] = {
+        **manifest["shops"].get(shop, {}),
+        "last_attempt_at": isoformat(now or utc_now()),
+        "status": "stale",
+        "last_error": error,
+    }
+
+
+def shop_status(
+    manifest: Dict[str, Any], shop: str, now: Optional[datetime] = None
+) -> str:
+    """이미지의 `fresh` 는 상품 데이터의 `fresh` 와 기준이 다르다.
+
+    상품 데이터는 매일 수집하지만 이미지 점검은 주 1회다. 같은 잣대를 쓰면
+    정상인 manifest 가 며칠 뒤 stale 로 오인된다.
+    """
+    meta = manifest["shops"].get(shop)
+    if not meta or not meta.get("last_success_at"):
+        return "unavailable"
+    moment = now or utc_now()
+    age = moment - parse_time(meta["last_success_at"])
+    return "fresh" if age <= timedelta(days=IMAGE_FRESH_DAYS) else "stale"
+
+
+def reconcile(
+    manifest: Dict[str, Any],
+    shop: str,
+    present_rids: Iterable[str],
+    now: Optional[datetime] = None,
+) -> None:
+    """이번 수집에 있던 rid 와 manifest 를 맞춘다.
+
+    한 매장만 처리한다. 수집이 실패한 매장의 상품을 '사라졌다' 로 읽으면
+    수집 오류 한 번에 그 매장 사진이 전부 stale 이 된다.
+    """
+    present = set(present_rids)
+    moment = now or utc_now()
+    prefix = f"{shop}:"
+    for rid, item in manifest["items"].items():
+        if not rid.startswith(prefix):
+            continue
+        if rid in present:
+            mark_seen(manifest, rid)
+        elif item.get("publication_status") in (ACTIVE, PENDING):
+            mark_missing(manifest, rid, moment)
