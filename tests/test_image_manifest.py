@@ -567,9 +567,17 @@ def test_block_survives_a_round_trip(tmp_path) -> None:
     im.block_object(manifest, KEY, "takedown_request", NOW)
     im.save(path, manifest)
 
-    reloaded = im.load(path)
+    reloaded, _ = im.load(path)
     assert im.is_blocked(reloaded, KEY)
     assert not im.is_published(reloaded, RID)
+
+
+def test_reblocking_keeps_the_first_blocked_at() -> None:
+    """매번 갱신하면 '언제 내렸는지' 가 사라진다. 차단은 영구 기록이다."""
+    manifest = seeded(im.ACTIVE)
+    im.block_object(manifest, KEY, "takedown_request", NOW)
+    im.block_object(manifest, KEY, "takedown_request", NOW + timedelta(days=5))
+    assert manifest["blocked_objects"][KEY]["blocked_at"] == "2026-08-20T12:00:00Z"
 
 
 # ---- 매장 단위 대조 ----------------------------------------------------
@@ -664,11 +672,94 @@ def test_round_trip_preserves_state(tmp_path) -> None:
     im.mark_missing(manifest, RID, NOW)
     im.save(path, manifest)
 
-    reloaded = im.load(path)
+    reloaded, _ = im.load(path)
     assert reloaded["items"][RID]["publication_status"] == im.STALE
     assert reloaded["items"][RID]["missing_since"] == "2026-08-20T12:00:00Z"
 
 
 def test_load_of_missing_file_is_empty_not_an_error() -> None:
-    manifest = im.load(__import__("pathlib").Path("/nonexistent/image-manifest.json"))
+    from pathlib import Path
+
+    manifest, token = im.load(Path("/nonexistent/image-manifest.json"))
     assert manifest["items"] == {} and manifest["shops"] == {}
+    assert token == ""
+
+
+# ---- 동시 저장 (읽고-고치고-쓰기 경합) ----------------------------------
+
+
+def test_first_writer_wins_and_second_is_refused(tmp_path) -> None:
+    """`replace()` 는 반쯤 저장되는 것만 막는다. 갱신 손실은 못 막는다."""
+    path = tmp_path / "image-manifest.json"
+    im.save(path, seeded(im.ACTIVE))
+
+    a, token_a = im.load(path)
+    b, token_b = im.load(path)
+    assert token_a == token_b
+
+    im.block_object(b, KEY, "takedown_request", NOW)
+    im.save(path, b, expected=token_b)
+
+    with pytest.raises(im.ConcurrentUpdate):
+        im.save(path, a, expected=token_a)
+
+    # 거절된 저장의 임시 파일이 남으면 안 된다. 성공 경로에서는 os.replace 가
+    # 옮겨가므로, 정리 코드가 실제로 일하는 곳은 여기뿐이다.
+    assert list(tmp_path.glob("*.tmp")) == []
+
+
+def test_a_stale_writer_cannot_erase_a_takedown(tmp_path) -> None:
+    """차단 기록은 한 번 사라지면 복구할 근거가 없다."""
+    path = tmp_path / "image-manifest.json"
+    im.save(path, seeded(im.ACTIVE))
+
+    stale_copy, stale_token = im.load(path)  # 차단 전 사본
+
+    fresh, fresh_token = im.load(path)
+    im.block_object(fresh, KEY, "takedown_request", NOW)
+    im.save(path, fresh, expected=fresh_token)
+
+    with pytest.raises(im.ConcurrentUpdate):
+        im.save(path, stale_copy, expected=stale_token)
+
+    reloaded, _ = im.load(path)
+    assert im.is_blocked(reloaded, KEY)
+
+
+def test_save_returns_a_token_usable_for_the_next_save(tmp_path) -> None:
+    """반환을 안 하면 같은 프로세스의 두 번째 저장이 옛 지문 때문에 스스로 막힌다."""
+    path = tmp_path / "image-manifest.json"
+    manifest, token = im.load(path)
+    token = im.save(path, manifest, expected=token)
+
+    im.record_shop_success(manifest, "asaks", NOW)
+    im.save(path, manifest, expected=token)  # 터지지 않아야 한다
+
+
+def test_concurrent_saves_leave_valid_json(tmp_path) -> None:
+    """임시 파일 이름이 고정이면 두 프로세스가 같은 파일에 섞여 쓴다.
+
+    갱신 손실보다 나쁘다 — 깨진 파일이 남는다.
+    """
+    import threading
+
+    path = tmp_path / "image-manifest.json"
+    im.save(path, seeded(im.ACTIVE))
+
+    def writer(tag: str) -> None:
+        for _ in range(20):
+            manifest, _ = im.load(path)
+            im.record_shop_success(manifest, tag, NOW)
+            try:
+                im.save(path, manifest)  # 지문 검사 없이 경쟁시킨다
+            except im.ConcurrentUpdate:
+                pass
+
+    threads = [threading.Thread(target=writer, args=(t,)) for t in ("asaks", "dkj")]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+
+    json.loads(path.read_text())  # 깨졌으면 여기서 터진다
+    assert list(tmp_path.glob("*.tmp")) == []
