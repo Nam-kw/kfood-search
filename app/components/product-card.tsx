@@ -14,6 +14,7 @@ type ProductCardProps = { product: Product; shopName: string };
 
 export function ProductCard({ product, shopName }: ProductCardProps) {
   const [added, setAdded] = useState(false);
+  const [imageFailed, setImageFailed] = useState(false);
 
   useEffect(() => {
     const update = () => setAdded(readStoredList().some((item) => item.rid === product.rid));
@@ -44,7 +45,20 @@ export function ProductCard({ product, shopName }: ProductCardProps) {
     <article className={`product-card${product.a === "out_of_stock" ? " is-sold-out" : ""}`}>
       <div className="product-main">
         <div className="product-image">
-          <Package size={32} aria-hidden="true" />
+          {product.im ? (
+            <img
+              src={product.im}
+              alt={product.n}
+              loading="lazy"
+              decoding="async"
+              onError={(event) => {
+                // 파일이 사라졌거나 못 불러오면 아이콘으로 되돌린다.
+                event.currentTarget.style.display = "none";
+                setImageFailed(true);
+              }}
+            />
+          ) : null}
+          {(!product.im || imageFailed) && <Package size={32} aria-hidden="true" />}
           {badge && <span>{badge}</span>}
         </div>
         <p>{shopName}{product.a === "out_of_stock" ? " · 품절" : ""}</p>

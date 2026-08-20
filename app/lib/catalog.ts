@@ -8,6 +8,8 @@ export type ProductBase = {
   exp?: string;
   c?: string[];
   u: string;
+  /** 미러링된 상품 이미지 경로. 사진이 없는 상품에는 없다. */
+  im?: string;
 };
 
 export type Product = ProductBase & (

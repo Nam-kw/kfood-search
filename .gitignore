@@ -5,6 +5,9 @@ __pycache__/
 *.pyc
 data/shops/*.tmp
 data/history/**/*.tmp
+# 상품 사진은 저장소에 넣지 않는다. R2 에 content-addressed 객체로 올린다.
+# 이유와 계약은 docs/product-images.md 를 본다.
+public/images/
 node_modules/
 .next/
 dist/

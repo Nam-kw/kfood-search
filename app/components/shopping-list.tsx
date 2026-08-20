@@ -59,7 +59,7 @@ export function ShoppingList({ shops }: { shops: Shops }) {
           return (
             <section className="shop-group" key={shopId}>
               <header><div><h2>{shops[shopId]?.name || shopId}</h2><p>상품 {products.length}개 · 표시가격 소계 AED {subtotal.toFixed(2)}{shopExcludedCount > 0 ? ` · ${shopExcludedCount}개 제외` : ""}</p></div><a href={products[0].u} target="_blank" rel="noreferrer">매장 상품 열기 <ExternalLink size={15} /></a></header>
-              {products.map((product) => <article className="list-item" key={product.rid}><div className="list-image"><Package size={22} /></div><div><h3>{product.n}</h3><p>{productPriceLabel(product)}</p></div><button type="button" aria-label={`${product.n} 삭제`} onClick={() => save(items.filter((item) => item.rid !== product.rid))}><Trash2 size={17} /></button></article>)}
+              {products.map((product) => <article className="list-item" key={product.rid}><div className="list-image">{product.im ? <img src={product.im} alt="" loading="lazy" decoding="async" /> : <Package size={22} />}</div><div><h3>{product.n}</h3><p>{productPriceLabel(product)}</p></div><button type="button" aria-label={`${product.n} 삭제`} onClick={() => save(items.filter((item) => item.rid !== product.rid))}><Trash2 size={17} /></button></article>)}
               <div className="shop-action"><p>상품을 하나씩 열어 원래 매장에서 장바구니에 담아주세요.</p><button type="button" onClick={() => openNext(shopId, products)}>{currentStep === 0 ? "첫 상품 열기" : `다음 상품 열기 (${currentStep + 1}/${products.length})`} <ArrowRight size={16} /></button></div>
             </section>
           );
