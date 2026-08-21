@@ -1,0 +1,139 @@
+name: Rollback permission check
+
+# 일일 배포는 스모크가 실패하면 Worker 를 자동으로 되돌립니다. 그런데 그 rollback 이
+# **CI 토큰으로 실제 되는지는 확인된 적이 없습니다.** 배포 권한은 매일 증명되지만
+# rollback 은 사람 OAuth 토큰으로만 해봤습니다.
+#
+# 이제 대상이 공식 도메인이라, 스모크가 실패하는 날 권한이 없으면 깨진 사이트가
+# 그대로 남습니다. 안전장치가 있다고 믿는 상태가 가장 위험합니다.
+#
+# 공식 사이트를 일부러 깨서 시험하지 않습니다. 실제 앱과 무관한 임시 Worker 를
+# 만들어 v1 → v2 → v1 을 돌려보고 지웁니다. 수동 실행 전용입니다.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# 그룹 이름에 실행 ID 를 넣지 않습니다. 넣으면 매 실행이 다른 그룹이 되어
+# 동시 실행 방지가 아무 효과도 내지 못합니다.
+concurrency:
+  group: rollback-permission-check
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      # 이름은 실행마다 고유해야 합니다. 고정 이름이면 이전 실행이 취소돼
+      # Worker 가 남았을 때 다음 실행과 충돌합니다.
+      WORKER_NAME: korea-in-uae-rollback-check-${{ github.run_id }}
+      WORK_DIR: ${{ runner.temp }}/rollback-check
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      # 저장소에 고정된 wrangler 를 씁니다. 배포 액션이 쓰는 것과 같은 버전이어야
+      # 이 검증이 실제 배포 경로를 대변합니다.
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Prepare the throwaway Worker
+        run: |
+          mkdir -p "$WORK_DIR"
+          # 커스텀 도메인도 라우트도 붙이지 않습니다. 공개 트리거가 없어야
+          # 실제 서비스와 완전히 분리됩니다.
+          cat > "$WORK_DIR/wrangler.json" <<JSON
+          {
+            "name": "$WORKER_NAME",
+            "main": "worker.js",
+            "compatibility_date": "2026-01-01",
+            "workers_dev": false,
+            "preview_urls": false
+          }
+          JSON
+          printf 'export default { fetch: () => new Response("v1") };\n' > "$WORK_DIR/worker.js"
+
+      # 여기서 실패하면 rollback 권한을 알 수 없습니다. 아래 게이트가 그 구분을 냅니다.
+      - name: Deploy v1
+        id: deploy_v1
+        continue-on-error: true
+        run: node_modules/.bin/wrangler deploy --config "$WORK_DIR/wrangler.json" --message "rollback check v1" </dev/null
+
+      # 토큰이 이 계정의 새 Worker 를 만들 권한이 없을 수 있습니다. 생성 권한과
+      # rollback 권한은 다릅니다. 그 경우 결론은 "rollback 불가" 가 아니라
+      # **"이 방법으로는 알 수 없음"** 입니다. 섞어 읽으면 잘못된 안심을 하거나
+      # 멀쩡한 안전장치를 의심하게 됩니다.
+      - name: Explain an inconclusive result
+        if: steps.deploy_v1.outcome == 'failure'
+        run: |
+          echo "::error title=검증 불가::임시 Worker 를 만들지 못했습니다. rollback 권한이 없다는 뜻이 아닙니다."
+          echo "Cloudflare 대시보드에서 토큰을 직접 확인하세요. 권한 이름뿐 아니라 **범위**를 봐야 합니다." >&2
+          echo "  Permission  Workers Scripts — Edit" >&2
+          echo "  Resource    계정 전체인가, korea-in-uae 하나로 제한돼 있는가" >&2
+          exit 1
+
+      - name: Deploy v2
+        run: |
+          printf 'export default { fetch: () => new Response("v2") };\n' > "$WORK_DIR/worker.js"
+          node_modules/.bin/wrangler deploy --config "$WORK_DIR/wrangler.json" --message "rollback check v2" </dev/null
+
+      # rollback 명령의 종료 코드만 보면 "성공했다고 말하고 아무것도 바꾸지 않는"
+      # 경우를 놓칩니다. 실제 활성 버전과 비중을 봐야 검증이 성립합니다.
+      #
+      # versions list 대신 deployments list 를 쓰는 이유는 활성 비중(percentage)까지
+      # 함께 나오기 때문입니다. 목록의 마지막 항목이 현재 배포입니다.
+      - name: Roll back to v1 and verify the active version
+        run: |
+          set -o pipefail
+          # 목록은 오래된 순입니다. [0] 이 첫 배포(v1), [-1] 이 현재 활성입니다.
+          deployments() { node_modules/.bin/wrangler deployments list --name "$WORKER_NAME" --json; }
+          first_id() { python3 -c 'import json,sys; print(json.load(sys.stdin)[0]["versions"][0]["version_id"])'; }
+          active() { python3 -c 'import json,sys; d=json.load(sys.stdin)[-1]["versions"][0]; print(d["version_id"], d["percentage"])'; }
+
+          v1=$(deployments | first_id)
+          read -r v2 v2_share < <(deployments | active)
+
+          echo "v1 = $v1"
+          echo "v2 = $v2 ($v2_share%)"
+          [ -n "$v1" ] && [ -n "$v2" ] || { echo "::error::버전 ID 를 읽지 못했습니다."; exit 1; }
+          [ "$v1" != "$v2" ] || { echo "::error::두 배포가 같은 버전입니다. 되돌릴 대상이 없습니다."; exit 1; }
+          [ "$v2_share" = "100" ] || { echo "::error::v2 가 100% 활성이 아닙니다 ($v2_share%)."; exit 1; }
+
+          # 전체 version-id 를 명시합니다. 생략하면 "직전 버전" 선택 규칙에 기대게
+          # 되는데, 여기서 검증할 것은 권한이지 그 규칙이 아닙니다.
+          node_modules/.bin/wrangler rollback "$v1" --name "$WORKER_NAME" --yes \
+            --message "rollback permission check" </dev/null
+
+          read -r now now_share < <(deployments | active)
+          echo "rollback 후 활성 = $now ($now_share%)"
+          [ "$now" = "$v1" ] || { echo "::error::rollback 후에도 활성 버전이 v1 이 아닙니다 ($now)."; exit 1; }
+          [ "$now_share" = "100" ] || { echo "::error::v1 이 100% 활성이 아닙니다 ($now_share%)."; exit 1; }
+          echo "CI 토큰으로 rollback 이 실제로 동작합니다."
+
+      - name: Delete the throwaway Worker
+        if: always()
+        continue-on-error: true
+        run: node_modules/.bin/wrangler delete --name "$WORKER_NAME" --force </dev/null
+
+      # 삭제 실패를 성공처럼 넘기면 계정에 쓰레기 Worker 가 쌓입니다.
+      # wrangler 의 오류 문구는 버전에 따라 바뀌므로 API 의 HTTP 상태로 판정합니다.
+      - name: Confirm the Worker is gone
+        if: always()
+        run: |
+          code=$(curl -sS -o /dev/null -w '%{http_code}' \
+            -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" \
+            "https://api.cloudflare.com/client/v4/accounts/$CLOUDFLARE_ACCOUNT_ID/workers/scripts/$WORKER_NAME" || echo 000)
+          case "$code" in
+            404) echo "삭제 확인됨 (HTTP 404)" ;;
+            200) echo "::error title=정리 실패::임시 Worker $WORKER_NAME 가 아직 남아 있습니다. 수동으로 지워주세요."; exit 1 ;;
+            401|403) echo "::error title=정리 확인 불가::인증·권한 문제로 삭제를 확인하지 못했습니다 (HTTP $code)."; exit 1 ;;
+            *) echo "::error title=정리 확인 불가::삭제 여부를 확인하지 못했습니다 (HTTP $code). 계정을 직접 확인하세요."; exit 1 ;;
+          esac
