@@ -108,6 +108,33 @@ jobs:
           hostname: test.korea-in-uae.com
           revision: ${{ steps.deployment.outputs.revision }}
 
+      # 이미지 상태 점검은 **비차단**입니다. R2 가 흔들려도 가격 데이터 push 나
+      # 배포·롤백을 막지 않습니다. 프로젝트 원칙이 그렇습니다.
+      #
+      # 다만 continue-on-error 만 붙이면 조용히 묻힙니다. 사진이 전부 깨진 채로
+      # 며칠이 가지 않도록 경고와 리포트를 반드시 남깁니다.
+      - name: Check published images (non-blocking)
+        id: image_health
+        continue-on-error: true
+        env:
+          E2E_BASE_URL: https://test.korea-in-uae.com
+        run: npm run test:image-health
+
+      - name: Warn when published images are unhealthy
+        if: steps.image_health.outcome == 'failure'
+        run: |
+          echo "::warning title=이미지 상태 점검 실패::배포된 사이트에서 R2 이미지를 불러오지 못했습니다. 가격 데이터와 배포는 정상 진행했습니다."
+
+      - name: Upload image health report
+        uses: actions/upload-artifact@v4
+        if: steps.image_health.outcome == 'failure'
+        with:
+          name: image-health-report
+          path: |
+            playwright-report/
+            test-results/
+          retention-days: 7
+
       - name: Report partial collection failure
         if: steps.collect.outcome == 'failure'
         run: exit 1

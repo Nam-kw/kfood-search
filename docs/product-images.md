@@ -2,19 +2,19 @@
 
 ## 현재 단계
 
-상품 이미지는 단계적으로 도입합니다. **2026-08-20 현재 전량 다운로드·변환까지 완료했고,
-아직 공개하지 않았습니다.**
+상품 이미지는 매장 단위로 공개합니다. **2026-08-21 현재 Hanarum Mart 218개가
+`korea-in-uae.com` 에 실제로 보입니다.** 나머지 5개 매장은 아직 비공개입니다.
 
 ```
 주소 수집       완료   4,866개 중 4,865개 (99.98%)
 시험 변환       완료   매장별 100장, 실패 0건
 전량 미러링      완료   4,840장 / 87.2MB / 560px WebP / 실패 0건 / 40.3분
-                     로컬에만 있습니다. 저장소에도 R2 에도 올라가 있지 않습니다
-공개            아직   R2 연결 검증 후 매장 단위로 진행합니다
+                     로컬 보관. R2 에는 공개한 매장 것만 올립니다
+공개            hmart 218개 (canary)   나머지 5개 매장은 manifest 에도 없습니다
 ```
 
-원본 주소는 원본 상품 데이터(`data/shops/*.json`)와 일일 실행 보고서에만 저장합니다.
-공개 검색 인덱스와 화면에는 아직 노출하지 않습니다.
+원본 주소는 원본 상품 데이터(`data/shops/*.json`)에만 저장합니다.
+공개 검색 인덱스에는 R2 미러 주소만 나갑니다.
 
 최초 실측 결과는 [2026-08-19 상품 이미지 URL 확보율](reports/2026-08-19-product-image-url-coverage.md)에
 보존합니다. 4,862개 중 4,861개(99.98%)에서 주소가 확인됐습니다.
@@ -167,10 +167,11 @@ Phase 1   R2 버킷 · 도메인 · 캐시 · 카드 렌더 검증           ✅
 2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ✅ 공식 도메인 확인
 ```
 
-**진행 중인 브랜치**: `feat/image-manifest-states` → **PR #9 (Draft)**
+**PR #9 는 병합됐다.** 병합 커밋 `7cf236b`. (현재 `main` 의 SHA 는 적지 않는다 —
+일일 데이터 봇이 매일 커밋해 금방 낡는다.)
 
 ```
-25d841b  R2 canary 공개 + 배포물의 중복 로컬 이미지 제거
+25d841b  배포물에서 중복 로컬 이미지 제거 (96MB)
 7a7feb6  Hanarum Mart 실행기·bootstrap·인덱스·테스트
 9d1bd32  manifest 갱신 손실·오래된 쓰기 방지 (CAS + flock)
 7f6ef9c  객체 단위 차단 (takedown)
@@ -243,16 +244,64 @@ orphan 자동 삭제              R2 목록 ↔ manifest 참조 대조
 R2 에 고아 객체가 잠시 남는 것은 현재 규모에서 공개를 막는 문제가 아니다.
 설계 근거는 `.claude/plans/` 가 아니라 이 문서와 `roadmap.md` 에 남아 있다.
 
-## 다음 작업을 시작할 정확한 위치
+## 실제 완료된 것
 
 ```
-브랜치   feat/image-manifest-states  (PR #9 Draft)
-파일     scraper/image_mirror.py     ← 아직 구형. 이것을 개편한다
+Hanarum Mart canary   korea-in-uae.com 에서 hmart 218개 사진이 실제로 보인다
+                      무작위 12장 해시 대조 · 브라우저 확인
+manifest              218 항목 전부 active, 고유 객체 215, blocked·retired 0
+배포물 중복 제거        Vinext 가 public/ 를 dist/client/ 로 복사해 96MB 가 중복됐다
+                      scripts/prune-build-assets.mjs 가 빌드 후 지운다
+이미지 장애 분리        R2 가 죽어도 가격 push·배포·롤백이 막히지 않는다 (아래)
 ```
 
-`image_mirror.py` 는 **아직 상품 ID 파일명 + 공용 `HttpClient`** 를 쓰는 옛
-구현이다. 새 구조(`image_fetch` + `image_manifest`)로 갈아엎기 전까지
-**실행하지 않는다.** 실행하면 옛 방식으로 파일을 덮어쓴다.
+## 현재 실행 경로
+
+```
+scraper/image_fetch.py       안전 다운로더 (호스트 허용·사설 IP·홉별 재검사·상한)
+scraper/image_manifest.py    상태·차단·CAS+flock
+scraper/image_runner.py      업로드 전 차단 검사 → put → HEAD → active → CAS 저장
+scraper/image_bootstrap.py   로컬 이미지 → manifest 초안 (네트워크 0회)
+scripts/publish_images.py    매장 하나를 R2 에 올리는 수동 도구
+scraper/indexer.py           image-manifest 의 active 만 im 으로 내보낸다
+```
+
+> **`scraper/image_mirror.py` 는 레거시다.** 상품 ID 파일명과 공용 `HttpClient` 를
+> 쓰는 옛 구현이며 **실행 금지**다. 개편 대상도 아니다 — `image_runner.py` 가
+> 그 자리를 대신한다. 지우지 않은 것은 `image_trial.py` 와 함께 측정 이력을
+> 남겨두기 위해서다.
+
+## 미완료 · 발견된 문제
+
+```
+R2 고아 객체 11개      Phase 1 시험 업로드분이 manifest 에 연결되지 않은 채 남아 있다
+                      images/1004/da571b80… · images/asaks/fbbc5678… 등
+                      공개를 막지 않고 비용도 무시할 수준. 30일 GC 구현 시 정리한다
+
+prune_expired_pending  30일 넘게 없던 pending 행 제거. 미구현
+30일 GC               retired_objects 소비 + R2 목록 대조. 미구현
+orphan 자동 삭제       위와 함께. 미구현
+주간 전수 점검          조건부 요청 sweep 자동화. 미구현
+나머지 5개 매장         1004·asaks·dkj·onemart·shinsunmi. 미공개
+이미지 파이프라인 자동화  신규·변경분 감지 워크플로. 미구현
+```
+
+## 다음에 가장 먼저 할 일
+
+```
+1  자동 배포 완성        chore/daily-live-deploy 에서 시험 도메인 검증 → 공식 전환
+2  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
+                       asaks(1558px) → shinsunmi(800px) → 1004·dkj(500px) → onemart(322px)
+3  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
+```
+
+## 관련 브랜치·PR·커밋
+
+```
+PR #8   Phase 0·1 + 안전 다운로더        병합
+PR #9   manifest + canary               병합 (병합 커밋 7cf236b)
+브랜치   chore/daily-live-deploy         진행 중. Cloudflare 자동 배포 재개
+```
 
 ## 명령어와 검증
 
@@ -265,7 +314,12 @@ R2 에 고아 객체가 잠시 남는 것은 현재 규모에서 공개를 막�
 
 # 프런트엔드
 npm run typecheck && npm run build
-npx playwright test          # 3000번 포트에 낡은 서버가 없는지 먼저 확인
+npm run test:e2e             # 차단형. R2 없이도 통과해야 한다
+npm run test:image-health    # 실제 R2 로드. 비차단
+# 3000번 포트에 낡은 서버가 없는지 먼저 확인한다
+
+# 배포된 사이트를 대상으로 이미지 점검
+E2E_BASE_URL=https://test.korea-in-uae.com npm run test:image-health
 
 # R2 (계정 511b0ccd26ea2edb79d1dd62beefbdde, 버킷 korea-in-uae-images)
 npx wrangler r2 object put korea-in-uae-images/images/{shop}/{hash}.webp \
