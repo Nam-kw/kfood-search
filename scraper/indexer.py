@@ -62,11 +62,14 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
         )
         _write_json(category_root / f"{category}.json", {"shops": shops, "items": ordered}, compact=True)
 
-    home_categories = {
-        category: _balanced_preview(category_items, limit=8)
-        for category, category_items in by_category.items()
-        if category != "other"
-    }
+    # 카테고리 미리보기(카테고리당 8개)는 만들지 않는다.
+    #
+    # home.json 38 KB 중 32.3 KB 가 이것이었는데 화면에서 쓰는 곳이 없다.
+    # 홈은 category_definitions 로 이름만 그리고, 상품은 카테고리 페이지가
+    # /data/categories/{c}.json 을 받아 그린다.
+    #
+    # home.json 은 홈·카테고리·구매목록 세 경로가 서버 번들에 정적 import 하는
+    # 유일한 데이터라, 여기 붙는 무게는 요청마다 CPU 로 돌아온다.
     promotions = [item for item in items if item.get("promo") or item.get("cp")]
     _write_json(
         public_root / "home.json",
@@ -76,7 +79,6 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
                 {"id": category["id"], "ko": category["ko"], "en": category["en"]}
                 for category in categories
             ],
-            "categories": home_categories,
             "promotions": _balanced_preview(promotions, 12),
         },
         compact=True,

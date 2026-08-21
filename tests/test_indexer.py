@@ -200,3 +200,70 @@ def test_public_index_reads_the_image_manifest(tmp_path) -> None:
 
     index = json.loads((public_root / "search-index.json").read_text(encoding="utf-8"))
     assert index["items"][0]["im"] == "https://images.korea-in-uae.com/images/hmart/abc.webp"
+
+
+def test_home_has_no_category_previews(tmp_path) -> None:
+    """home.json 에 카테고리 미리보기를 넣지 않는다.
+
+    38 KB 중 32.3 KB 가 이 필드였는데 화면에서 쓰는 곳이 없었다. home.json 은
+    홈·카테고리·구매목록 세 경로가 서버 번들에 정적 import 하는 유일한 데이터라,
+    여기 붙는 무게는 요청마다 CPU 로 돌아온다. 실제로 카탈로그를 번들에 넣었다가
+    사이트 전체가 exceededCpu 로 503 이 난 적이 있다(2026-08-21).
+    """
+    data_root = tmp_path / "data"
+    (data_root / "shops").mkdir(parents=True)
+    (data_root / "manifest.json").write_text(
+        json.dumps({"shops": {"hmart": {"name": "Hanarum Mart", "status": "fresh"}}}),
+        encoding="utf-8",
+    )
+    (data_root / "shops" / "hmart.json").write_text(
+        json.dumps(
+            {
+                "meta": {"shop": "hmart"},
+                "products": [
+                    {
+                        "source_product_id": str(index),
+                        "source_variant_id": None,
+                        "name_clean": f"상품 {index}",
+                        "price": 10.0 + index,
+                        "price_status": "valid",
+                        "availability": "in_stock",
+                        "category_ids": ["noodles"],
+                        "url": f"https://example.com/product/{index}",
+                    }
+                    for index in range(12)
+                ],
+            }
+        ),
+        encoding="utf-8",
+    )
+
+    public_root = tmp_path / "public" / "data"
+    public_root.mkdir(parents=True)
+    build_public_indexes(data_root, public_root)
+
+    home = json.loads((public_root / "home.json").read_text(encoding="utf-8"))
+    assert "categories" not in home, "홈이 쓰지 않는 미리보기를 내보내면 안 된다"
+    assert set(home) == {"shops", "category_definitions", "promotions"}
+
+    # 상품은 카테고리 파일에 그대로 있어야 한다. 미리보기를 없앤 것이지
+    # 카테고리 데이터를 없앤 것이 아니다.
+    noodles = json.loads((public_root / "categories" / "noodles.json").read_text(encoding="utf-8"))
+    assert len(noodles["items"]) == 12
+
+
+def test_no_source_file_reads_home_categories() -> None:
+    """`home.categories` 소비자가 저장소에 없다는 것을 고정한다.
+
+    없어진 필드를 나중에 누가 다시 참조하면 조용히 undefined 가 된다.
+    """
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1]
+    offenders = []
+    for path in list((root / "app").rglob("*.ts")) + list((root / "app").rglob("*.tsx")):
+        text = path.read_text(encoding="utf-8")
+        for marker in ("home.categories", "homeData.categories", "homeJson.categories"):
+            if marker in text:
+                offenders.append(f"{path.relative_to(root)}: {marker}")
+    assert offenders == [], f"home.categories 를 다시 읽는 곳이 생겼다: {offenders}"
