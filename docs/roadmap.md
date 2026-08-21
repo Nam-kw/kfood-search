@@ -32,9 +32,9 @@
 |---|---|---|---|
 | 한인마트 데이터 | ✅ | 6곳, 4,932개, 모두 fresh, 가격 파싱 100% | 14일 관측은 관문이 아닌 지표(4/14일) |
 | 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개, Hanarum Mart 이미지 표시 | 성능·영어 UI는 후속 |
-| 코드 CI | ✅ | Python 156개, 차단형 Playwright 12개, 비차단 이미지 점검 1개, 타입·빌드 검사 | main 보호 규칙 적용 시점 결정 |
+| 코드 CI | ✅ | Python 157개, 차단형 Playwright 13개, 비차단 이미지 점검 1개, 뮤테이션 53개, 타입·빌드 검사 | main 보호 규칙 적용 시점 결정 |
 | 일일 데이터 안전장치 | ✅ | 새 데이터로 프로덕션 빌드·브라우저 검증 후에만 `main`에 push | 14일 관측과 품질 검수 계속 |
-| 배포 | 🔄 | 일일 workflow가 `test.korea-in-uae.com`에 최신 `main`을 자동 배포(run #6 확인) | 며칠 관찰·롤백 점검 후 공식 도메인 전환 |
+| 배포 | ✅ | 일일 workflow가 `korea-in-uae.com`에 최신 `main`을 자동 배포. 배포 후 스모크 실패 시 rollback | CI 토큰의 rollback 권한 검증 |
 | 상품 이미지 | 🔄 | **Hanarum Mart 218개 공개 완료**. R2 고유 객체 215개 확인 | ASAK부터 나머지 5개 매장 확대 |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
@@ -93,33 +93,61 @@
 - 봇 push 전 rebase (수집 중 main이 움직여 push가 rejected 되던 문제, PR #5 병합)
 - 기능 브랜치 → PR → CI → main 병합을 기본 개발 흐름으로 정착
 
-### 🔄 진행 중 — Cloudflare 공식 도메인 전환
+### ✅ 완료 — Cloudflare 공식 도메인 전환 (2026-08-21)
 
-ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 재개했다.
-2026-08-21 `test.korea-in-uae.com` 커스텀 도메인 연결과 실제 Worker 배포를 완료했다.
-run #6에서 수집 → 검증 → 봇 커밋 → 정확한 `main` 재빌드 → 시험 도메인 배포가 끝까지
-통과했고, 홈·검색·구매 흐름과 Hanarum Mart R2 이미지 표시를 확인했다.
+ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 재개했고,
+2026-08-21 `korea-in-uae.com`을 Worker 커스텀 도메인으로 넘겼다. 공식 도메인이
+이제 매일 자동으로 갱신된다. 전환 직전까지 8월 20일 데이터에 멈춰 있었다.
 
 - 상세와 재개 방법: [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
 - `.github/actions/deploy-site`는 커스텀 도메인 배포, 실제 도메인 Playwright 스모크,
   실패 시 rollback을 담당한다.
-- 일일 수집 workflow는 검증·push 뒤 정확한 `main` SHA를 다시 빌드해 시험 도메인에 배포한다.
+- 일일 수집 workflow는 검증·push 뒤 정확한 `main` SHA를 다시 빌드해 공식 도메인에 배포한다.
+  `test.korea-in-uae.com`도 `--domain`에 함께 넘긴다. 같은 Worker라 대피처는 아니고,
+  DNS 전환 문제와 코드 문제를 구분하는 진단 경로다. 안 넘기면 트리거에서 빠진다.
 - R2 이미지 상태 점검은 별도 비차단 단계다. 이미지 서버 장애는 가격 데이터 push·배포·
   rollback을 막지 않고 GitHub warning과 리포트만 남긴다.
-- 공식 `korea-in-uae.com`은 아직 OpenAI Sites의 수동 스냅샷이다. 2026-08-21 확인 당시
-  공식 도메인은 8월 20일 데이터, 시험 도메인은 8월 21일 데이터를 표시했다.
 - ✅ 시험 도메인 rollback 경로 검증 통과 — 정적 자산까지 복원되는 것을 확인했다.
   같은 시험에서 구매 버튼 하이드레이션 버그를 별도로 발견했다
   ([리포트](reports/2026-08-21-worker-rollback-verification.md))
 - ✅ 상품 카드 하이드레이션 클릭 유실 수정 — 구매 버튼을 준비 전 비활성화하고,
   시험 도메인에서 즉시 클릭 3/3 및 smoke `--retries=0` 3회 통과
+- ✅ 공식 도메인 전환 완료 — 배포 SHA가 `origin/main`과 일치하고, 공식·시험 두 도메인이
+  모두 같은 데이터를 서비스하며, 공식 도메인 smoke `--retries=0` 3회 통과
+- ✅ `www` → apex 301 리디렉트 (Redirect Rule, Dynamic). 경로와 쿼리를 보존한다.
+  안 하면 같은 도메인에 Worker와 Sites 두 버전이 동시에 살아 있게 된다
+
+#### 전환 절차에서 배운 것
+
+**Cloudflare는 기존 DNS 레코드를 교체해 주지 않는다.** Custom Domain을 추가하려 하면
+"externally managed DNS records ... Delete them first"로 **거부**한다. apex A 레코드를
+먼저 지운 뒤 추가해야 하고, 그 사이 짧은 다운타임이 생긴다.
+
+**리디렉트 규칙을 DNS보다 먼저 만든다.** `www`가 `DNS only`인 동안에는 규칙이 발동하지
+않으므로 미리 만들어도 안전하다. 순서를 뒤집어 `www`를 먼저 Proxied로 바꾸면 매칭되는
+Worker 라우트가 없어 멀쩡하던 `www`가 에러가 된다.
+
+**되돌리는 순서** — smoke 실패 시의 자동 rollback은 Worker 버전만 되돌린다.
+도메인 전환 자체를 취소하려면 아래 순서를 지켜야 하며, Custom Domain을 남긴 채
+A 레코드만 되살리면 충돌한다.
+
+```
+공식 Custom Domain 제거
+→ apex A 레코드 복원   172.66.3.26 · 162.159.143.30   (둘 다 DNS only, TTL Auto)
+→ www CNAME 복원      custom-domains.chatgpt.site    (DNS only)
+→ OpenAI Sites 응답 확인
+```
+
+`_openai-site-verification`·`_cf-custom-hostname` TXT는 전환이 안정될 때까지 지우지 않는다.
 
 ### 다음
 
-- 다음 1~2회의 일일 실행에서도 수집·검증·시험 배포가 유지되는지 관찰
+- **P1 — CI 토큰의 rollback 권한이 미검증이다.** 배포 권한은 매일 증명되지만 rollback은
+  사람 OAuth 토큰으로만 확인했다. 이제 대상이 공식 도메인이라, 스모크가 실패하는 날
+  권한이 없으면 깨진 사이트가 그대로 남는다
 - P1 후속 점검 — 같은 하이드레이션 공백이 `catalog-browser`의 필터·정렬·더 보기와
   `site-header`의 메뉴 버튼에도 남아 있다. 구매 흐름만 먼저 닫았다
-- `korea-in-uae.com`을 Worker 커스텀 도메인으로 전환하고 공식 도메인 스모크
+- 다음 1~2회의 일일 실행에서도 수집·검증·배포가 유지되는지 관찰
 - 봇 경로를 막지 않는 main 보호 규칙 적용 방식 확정
 
 세부 계약은 [development-process.md](development-process.md)를 봅니다.
