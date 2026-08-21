@@ -46,9 +46,25 @@ test.describe("배포 후 스모크", () => {
     watch.assertClean("0건 검색");
   });
 
+  /**
+   * 하이드레이션 전에는 담기 버튼이 눌리면 안 됩니다.
+   *
+   * 예전에는 서버 HTML 이 버튼을 활성으로 내보내는데 onClick 은 번들이 붙은 뒤에야
+   * 연결돼서, 검색 결과로 이동한 직후 약 1초 동안 클릭이 조용히 사라졌습니다.
+   * 브라우저를 띄우지 않고 원본 HTML 을 그대로 봅니다 — 하이드레이션 타이밍에
+   * 기대지 않아야 결정적으로 검사됩니다.
+   */
+  test("서버 HTML 의 담기 버튼은 비활성으로 나온다", async ({ request }) => {
+    const html = await (await request.get("/search?q=%EB%9D%BC%EB%A9%B4")).text();
+    const buttons = html.match(/<button[^>]*>(?:(?!<\/button>)[\s\S])*?구매 목록에 담기/g) ?? [];
+    expect(buttons.length, "검색 결과에 담기 버튼이 있어야 함").toBeGreaterThan(0);
+    expect(buttons.filter((button) => !button.includes("disabled")), "활성으로 나온 담기 버튼").toEqual([]);
+  });
+
   test("구매 목록에 담긴다", async ({ page }) => {
     const watch = watchForFailures(page);
     await search(page, "라면");
+    // sleep 을 넣지 않습니다. Playwright 의 click 은 enabled 가 될 때까지 기다립니다.
     await page.locator(".product-card .product-actions button").first().click();
     await expect(page.locator(".list-link b")).toHaveText("1");
     await page.goto("/list");

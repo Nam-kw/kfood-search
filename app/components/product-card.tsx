@@ -15,10 +15,14 @@ type ProductCardProps = { product: Product; shopName: string };
 export function ProductCard({ product, shopName }: ProductCardProps) {
   const [added, setAdded] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
+  // 서버 HTML 의 버튼은 아직 onClick 이 붙어 있지 않다. 그대로 두면 하이드레이션
+  // 전에 누른 클릭이 조용히 사라진다. 검색 결과로 이동한 직후 약 1초가 그 구간이다.
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     const update = () => setAdded(readStoredList().some((item) => item.rid === product.rid));
     update();
+    setReady(true);
     window.addEventListener(LIST_EVENT, update);
     window.addEventListener("storage", update);
     return () => {
@@ -70,7 +74,7 @@ export function ProductCard({ product, shopName }: ProductCardProps) {
         {product.ps === "explicit_free_promotion" && <small>특가 · 조건은 매장에서 확인</small>}
       </div>
       <div className="product-actions">
-        <button className={added ? "is-added" : ""} type="button" onClick={toggleProduct} aria-pressed={added}>
+        <button className={added ? "is-added" : ""} type="button" onClick={toggleProduct} aria-pressed={added} disabled={!ready}>
           {added ? <Check size={16} /> : <Plus size={16} />}
           {added ? "담김 · 빼기" : "구매 목록에 담기"}
         </button>
