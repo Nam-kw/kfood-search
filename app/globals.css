@@ -65,6 +65,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .product-actions button, .product-actions a { min-height: 38px; padding: 7px 9px; display: inline-flex; align-items: center; justify-content: center; gap: 5px; border-radius: 8px; font-size: 12px; font-weight: 600; text-align: center; cursor: pointer; }
 .product-actions button { border: 0; background: var(--green); color: #fff; }
 .product-actions button.is-added { background: var(--green-soft); color: var(--green); }
+/* 하이드레이션 전. 흐리게 두어 "아직 준비 중"으로 읽히게 하고, 준비되면 부드럽게 켠다.
+   JS 가 끝내 실패하면 멀쩡해 보이는 버튼이 남지 않는다. */
+.product-actions button { opacity: 1; transition: opacity 0.2s ease; }
+.product-actions button:disabled { opacity: 0.55; cursor: progress; }
 .product-actions a { border: 1px solid var(--line); background: var(--surface); color: var(--green); }
 .product-card.is-sold-out { opacity: .58; }
 .stores-section { margin: 70px clamp(20px, 5vw, 72px) 0; padding: 32px 0; display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 30px; align-items: center; border-top: 1px solid var(--line); }
