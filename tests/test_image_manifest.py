@@ -763,3 +763,29 @@ def test_concurrent_saves_leave_valid_json(tmp_path) -> None:
 
     json.loads(path.read_text())  # 깨졌으면 여기서 터진다
     assert list(tmp_path.glob("*.tmp")) == []
+
+
+def test_temp_file_names_are_unique(tmp_path, monkeypatch) -> None:
+    """고유 임시 파일 이름을 경쟁 없이 확인한다.
+
+    위의 동시 저장 테스트는 깨진 JSON 이 나오기를 기대하는 확률적 검사다.
+    임시 파일 쓰기가 잠금 밖에 있고 manifest 가 작아 창이 좁아서, 러너가
+    그 창을 못 밟으면 고정 이름을 놓친다. 실제로 CI 에서 이 가드가
+    통과해버려 뮤테이션 검증이 빨갛게 떴다(로컬 재현 8회 중 2회).
+
+    그래서 성질을 직접 단언한다. 저장할 때마다 임시 파일 이름이 달라야 한다.
+    """
+    path = tmp_path / "image-manifest.json"
+    seen: list[str] = []
+    real_dump = im.json.dump
+
+    def spy(obj, handle, **kwargs):
+        seen.append(handle.name)
+        return real_dump(obj, handle, **kwargs)
+
+    monkeypatch.setattr(im.json, "dump", spy)
+    token = im.save(path, seeded(im.ACTIVE))
+    im.save(path, seeded(im.ACTIVE), token)
+
+    assert len(seen) == 2, "저장마다 임시 파일에 써야 한다"
+    assert len(set(seen)) == 2, f"임시 파일 이름이 겹쳤다: {seen}"
