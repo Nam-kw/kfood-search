@@ -105,6 +105,9 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .sort-field select { min-width: 170px; padding: 0 31px 0 11px; }
 .filtered-count { margin: 18px clamp(20px, 5vw, 72px) 0; color: var(--muted); font-size: 13px; }
 .results-grid { margin: 17px clamp(20px, 5vw, 72px) 0; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+/* 데이터를 브라우저가 받는 동안의 자리. 비어 있으면 고장으로 보인다. */
+.catalog-skeleton { margin: 18px clamp(20px, 5vw, 72px); height: 220px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.remote-catalog[data-state="loading"] .result-header p { color: var(--muted); }
 .load-more { padding: 30px 20px 0; text-align: center; }
 .load-more button, .primary-link { min-height: 44px; padding: 0 18px; display: inline-flex; align-items: center; justify-content: center; gap: 7px; border: 0; border-radius: 9px; background: var(--green); color: #fff; font-weight: 600; cursor: pointer; }
 .empty-state { margin: 32px clamp(20px, 5vw, 72px) 0; padding: 54px 24px; text-align: center; background: var(--surface); border: 1px solid var(--line); border-radius: 13px; }

@@ -55,7 +55,9 @@ test.describe("배포 후 스모크", () => {
    * 기대지 않아야 결정적으로 검사됩니다.
    */
   test("서버 HTML 의 담기 버튼은 비활성으로 나온다", async ({ request }) => {
-    const html = await (await request.get("/search?q=%EB%9D%BC%EB%A9%B4")).text();
+    // 검색·카테고리 결과는 더 이상 SSR 되지 않는다(Worker CPU 한도).
+    // 서버가 상품 카드를 내는 곳은 홈의 프로모션이다.
+    const html = await (await request.get("/")).text();
     const buttons = html.match(/<button[^>]*>(?:(?!<\/button>)[\s\S])*?구매 목록에 담기/g) ?? [];
     expect(buttons.length, "검색 결과에 담기 버튼이 있어야 함").toBeGreaterThan(0);
     expect(buttons.filter((button) => !button.includes("disabled")), "활성으로 나온 담기 버튼").toEqual([]);
