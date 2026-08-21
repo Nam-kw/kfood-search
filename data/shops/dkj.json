@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-08-20T01:51:34Z",
-    "product_count": 1201,
-    "discovered_count": 1201,
+    "fetched_at": "2026-08-21T01:57:43Z",
+    "product_count": 1200,
+    "discovered_count": 1200,
     "page_count": 65,
     "price_success_rate": 1.0,
-    "image_count": 1201,
+    "image_count": 1200,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -200,7 +200,7 @@
       "name_clean": "[China] 새송이 버섯 200g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/china-새송이-버섯-200g/12304/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/5cd2aa06af268fe3097ef77ee5c9e9b8.jpg",
       "source_categories": [
@@ -357,7 +357,7 @@
       "name_clean": "[DKJ] 도토리묵 420g",
       "price": 19.95,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-도토리묵-420g/12375/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/bea55a2fabdf73849b6113096f7611ea.jpg",
       "source_categories": [
@@ -2349,7 +2349,7 @@
       "name_clean": "[DKJ] 탕평채(청포묵무침) 650g",
       "price": 33.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-탕평채청포묵무침-650g/12502/category/46/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2022/05/탕평채.jpg",
       "source_categories": [
@@ -3695,7 +3695,7 @@
       "name_clean": "[Local] 숙주 나물 (500g)",
       "price": 7.35,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local-숙주-나물-500g/12625/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/07/숙주-Local-500g-mungbean-sprout.jpg",
       "source_categories": [
@@ -3739,7 +3739,7 @@
       "name_clean": "[Local] 다진마늘 200g",
       "price": 6.3,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-다진마늘-200g/12635/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/a769fb8de7a6b9f25322110a1dcef03e.jpg",
       "source_categories": [
@@ -3761,7 +3761,7 @@
       "name_clean": "[Local] 깐마늘 200g&1kg",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-깐마늘-200g1kg/12638/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/깐마늘.jpg",
       "source_categories": [
@@ -3783,7 +3783,7 @@
       "name_clean": "[Local] 쪽파 200g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-쪽파-200g/12641/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/10/쪽파.jpg",
       "source_categories": [
@@ -3805,7 +3805,7 @@
       "name_clean": "[Local] 작은 애호박 400g(4-5ea)",
       "price": 6.83,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-작은-애호박-400g4-5ea/12643/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/2fee2192952b47d9c0a032f6b5b311a5.jpg",
       "source_categories": [
@@ -4004,31 +4004,9 @@
       "name_clean": "[S.Korea] 깻잎 50g",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/skorea-깻잎-50g/12670/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/깻잎.jpg",
-      "source_categories": [
-        "채소/과일/절임류/두부/묵"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12673",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[S.Korea] 애호박 350g±5%(특대)",
-      "name_clean": "[S.Korea] 애호박 350g±5%(특대)",
-      "price": 33.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/skorea-애호박-350g±5특대/12673/category/28/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/03/zucchini_06.jpg",
       "source_categories": [
         "채소/과일/절임류/두부/묵"
       ],
@@ -4300,7 +4278,7 @@
       "name_clean": "[USA/SWIFT/Choice] 차돌박이 200g",
       "price": 44.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/usaswiftchoice-차돌박이-200g/12699/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/7436613e190a0ec68573784a6c941d8d.png",
       "source_categories": [
@@ -5406,29 +5384,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12873",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[롯데]  꼬깔콘/군옥수수맛 72g (내수용)",
-      "name_clean": "[롯데] 꼬깔콘/군옥수수맛 72g (내수용)",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/롯데-꼬깔콘군옥수수맛-72g-내수용/12873/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/꼬깔콘-군옥수수.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12876",
       "source_variant_id": null,
       "variant_name": null,
@@ -5858,7 +5813,7 @@
       "name_clean": "[바다애] 볶음 & 조림멸치 200g(소멸/ 2.5-3.5cm)",
       "price": 37.8,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/바다애-볶음-조림멸치-200g소멸-25-35cm/12947/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/2f1594c7b7a33f0fbd38b11274e59e59.jpg",
       "source_categories": [
@@ -6430,7 +6385,7 @@
       "name_clean": "[보성유통] 건 고추잎 (국산) 60g",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/보성유통-건-고추잎-국산-60g/13033/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/105ade47c5118062b2dec051311d80f0.jpg",
       "source_categories": [
@@ -7641,6 +7596,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13202",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[오뚜기] 옛날국수칼국수면 900g",
+      "name_clean": "[오뚜기] 옛날국수칼국수면 900g",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/오뚜기-옛날국수칼국수면-900g/13202/category/47/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/01/칼국수.jpg",
+      "source_categories": [
+        "라면 / 면류/ 만두"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13209",
       "source_variant_id": null,
       "variant_name": null,
@@ -8264,28 +8241,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13298",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[일가집]  김밥용양념우엉(내수용) 120g",
-      "name_clean": "[일가집] 김밥용양념우엉(내수용) 120g",
-      "price": 19.53,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/일가집-김밥용양념우엉내수용-120g/13298/category/28/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202507/6383c62a04f5b2fefe7d16824933f8f1.jpg",
-      "source_categories": [
-        "채소/과일/절임류/두부/묵"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13299",
       "source_variant_id": null,
       "variant_name": null,
@@ -8606,7 +8561,7 @@
       "name_clean": "[진미가] 오징어채(진미채) 200g",
       "price": 34.65,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/진미가-오징어채진미채-200g/13332/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/오징어채.jpg",
       "source_categories": [
@@ -10458,7 +10413,7 @@
       "name_clean": "[해태] 에이스 364g (내수용)",
       "price": 23.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/해태-에이스-364g-내수용/13517/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/11/에이스-364g.jpg",
       "source_categories": [
@@ -10994,7 +10949,7 @@
       "name_clean": "[DKJ] 꿀떡 400g & 1kg",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-꿀떡-400g-1kg/13588/category/27/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/03/꿀-2-1.jpg",
       "source_categories": [
@@ -11038,7 +10993,7 @@
       "name_clean": "[Local] 홍고추 100g",
       "price": 8.4,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-홍고추-100g/13592/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/11/IMG_5052-1.jpg",
       "source_categories": [
@@ -12913,7 +12868,7 @@
       "name_clean": "[DKJ] 비빔냉면장 520g(3-4인분)/겨자소스포함",
       "price": 22.05,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-비빔냉면장-520g3-4인분겨자소스포함/14208/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/5d33a3473dd9a4ab92b355b45709ab12.jpg",
       "source_categories": [
@@ -14018,7 +13973,7 @@
       "name_clean": "[DKJ] 가래떡 500g & 1kg",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-가래떡-500g-1kg/14350/category/27/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202411/d18db7721db0dcc4e53589f71a930aa0.png",
       "source_categories": [
@@ -14062,7 +14017,7 @@
       "name_clean": "[DKJ] 깨송편 400g & 1kg",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-깨송편-400g-1kg/14352/category/27/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/3a1dfb56d6e181e936c84cf5f25fe507.jpg",
       "source_categories": [
@@ -14150,7 +14105,7 @@
       "name_clean": "[DKJ] 쑥인절미 400g & 1kg",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-쑥인절미-400g-1kg/14356/category/27/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/22d026b91424235d9ddd334cc9f510b2.png",
       "source_categories": [
@@ -14709,7 +14664,7 @@
       "name_clean": "[China] 배추 (무게기준 출고) 1kg",
       "price": 26.25,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/china-배추-무게기준-출고-1kg/14456/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/ed1e8885fc6fa5b969714a23c3494f06.jpg",
       "source_categories": [
@@ -14775,7 +14730,7 @@
       "name_clean": "[China] 대파 300g",
       "price": 31.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/china-대파-300g/14460/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/9cb4c6ae356adc06493588c7c6f20cd5.jpg",
       "source_categories": [
@@ -14819,7 +14774,7 @@
       "name_clean": "[Local] 시금치 200g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local-시금치-200g/14462/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/896071e2fa002b4b07412f12e2a12e15.jpg",
       "source_categories": [
@@ -14863,7 +14818,7 @@
       "name_clean": "[China] 마늘쫑 190g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/china-마늘쫑-190g/14464/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/1416ef5a9daa95d9069852619e192023.jpg",
       "source_categories": [
@@ -14907,7 +14862,7 @@
       "name_clean": "[Local] 깐양파 500g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-깐양파-500g/14468/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/61f04117748edc015516e66c9042c2f2.jpg",
       "source_categories": [
@@ -15061,7 +15016,7 @@
       "name_clean": "[DKJ] 진두부 500g",
       "price": 14.7,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-진두부-500g/14477/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/954f45bb1abe7b5210276b7651d60123.jpg",
       "source_categories": [
@@ -15083,7 +15038,7 @@
       "name_clean": "[DKJ] 진순두부 500g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-진순두부-500g/14478/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/c71d852f30a341567b784e6c46a567cd.jpg",
       "source_categories": [
@@ -15105,7 +15060,7 @@
       "name_clean": "[INDIA] 손질한 오징어(2-3마리) 400g",
       "price": 38.2,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/india-손질한-오징어2-3마리-400g/14492/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/c7ff508dad129c9fc077133517b6304e.jpg",
       "source_categories": [
@@ -15193,7 +15148,7 @@
       "name_clean": "[Brazil] 홍두깨 300g(잡채)",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-홍두깨-300g잡채/14501/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/2ba9d890efd250348a8c1e8a2c8cd13e.png",
       "source_categories": [
@@ -15281,7 +15236,7 @@
       "name_clean": "[브라질] 소목심 불고기 500g",
       "price": 36.22,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/브라질-소목심-불고기-500g/14506/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/0963cb53b5943360d27769d6d7faaa25.jpg",
       "source_categories": [
@@ -15325,7 +15280,7 @@
       "name_clean": "[Ukraine] 벌집삼겹살 500g & 1kg(숙성/구이)",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/ukraine-벌집삼겹살-500g-1kg숙성구이/14508/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/f9b1103eb1b25eaa496ea2bf62644b86.png",
       "source_categories": [
@@ -15369,7 +15324,7 @@
       "name_clean": "[Ukraine] 삼겹살 500g(냉동/구이)",
       "price": 28.35,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/ukraine-삼겹살-500g냉동구이/14510/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/1af7421fa939e474cd1b2522cf3f82b4.jpg",
       "source_categories": [
@@ -15460,7 +15415,7 @@
       "name_clean": "[Ukraine] 대패 삼겹살 500g(구이&샤브샤브)",
       "price": 31.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/ukraine-대패-삼겹살-500g구이샤브샤브/14514/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/46990f380b582e6adf7ac4df287c974a.jpg",
       "source_categories": [
@@ -15526,7 +15481,7 @@
       "name_clean": "[Brazil] 통목살 1kg(냉동/수육)",
       "price": 48.19,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-통목살-1kg냉동수육/14522/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202410/cb37fe935974972c68bead8e73939ee6.png",
       "source_categories": [
@@ -15593,7 +15548,7 @@
       "name_clean": "[Brazil] 돈육등심 500g(탕수육)",
       "price": 22.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-돈육등심-500g탕수육/14526/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/4b7aef93db82e11d32e12ddb52aa2433.jpg",
       "source_categories": [
@@ -15726,7 +15681,7 @@
       "name_clean": "[Brazil] 채끝등심 500g(샤브샤브,구이)",
       "price": 45.15,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-채끝등심-500g샤브샤브구이/14533/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/d72fa8660265af6d2d75bdf7a189f5b8.jpg",
       "source_categories": [
@@ -16364,7 +16319,7 @@
       "name_clean": "[대림사조] 게맛살 큰잔치 1kg",
       "price": 45.15,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/대림사조-게맛살-큰잔치-1kg/14594/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/85f018015e8788605c89d365ec493eb8.jpg",
       "source_categories": [
@@ -16753,6 +16708,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14626",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ]청포묵 420g",
+      "name_clean": "[DKJ]청포묵 420g",
+      "price": 19.95,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj청포묵-420g/14626/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/28a5bb042e192333b5909a39cf96fbde.jpg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14632",
       "source_variant_id": null,
       "variant_name": null,
@@ -16826,7 +16803,7 @@
       "name_clean": "[DKJ] 통오이지 500g(6-7pcs)",
       "price": 27.3,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-통오이지-500g6-7pcs/14635/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/91f4c37d93d5e02a6e6130e240e63ab2.png",
       "source_categories": [
@@ -17951,7 +17928,7 @@
       "name_clean": "[Local]청양고추 200g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local청양고추-200g/14837/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/112c514da31846804ed74fc4c4f7f09b.jpg",
       "source_categories": [
@@ -17995,7 +17972,7 @@
       "name_clean": "[Local]브로콜리 500g",
       "price": 10.4,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local브로콜리-500g/14840/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/8cbc98243b8412d9647783be26312765.jpg",
       "source_categories": [
@@ -18237,7 +18214,7 @@
       "name_clean": "[UAE] 자반토막갈치 500g (구이 & 조림)",
       "price": 36.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/uae-자반토막갈치-500g-구이-조림/14856/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202506/52b759258e8dd131779a5dfec4f6371c.png",
       "source_categories": [
@@ -18590,7 +18567,7 @@
       "name_clean": "{DKJ] 삶은 배추우거지(껍질 벗겨냄) 300g",
       "price": 8.4,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-삶은-배추우거지껍질-벗겨냄-300g/14884/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/66a6703f56328aef274746fcd6ae3739.jpg",
       "source_categories": [
@@ -19262,6 +19239,50 @@
       ],
       "category_ids": [
         "ready-meals"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "14974",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[일가집 ]쌈무(내수용)320g.",
+      "name_clean": "[일가집 ]쌈무(내수용)320g.",
+      "price": 11.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/일가집-쌈무내수용320g/14974/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202507/e8066d491bb0e7b48fef4f8e3feb3b05.jpg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "14975",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[일가집] 와사비쌈무 320g",
+      "name_clean": "[일가집] 와사비쌈무 320g",
+      "price": 12.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/일가집-와사비쌈무-320g/14975/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202507/71c52e4e2af0b90b83a1e5d9738b7774.jpg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -20275,7 +20296,7 @@
       "name_clean": "[DKJ] 노르웨이 자반 고등어 380g(±5%/1마리)/구이용",
       "price": 58.8,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-노르웨이-자반-고등어-380g±51마리구이용/15188/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202410/616513e7cd0a7683e598d861e3ec3e1a.png",
       "source_categories": [
@@ -20583,7 +20604,7 @@
       "name_clean": "[Ukraine] 통삼겹살 1kg(숙성/수육)",
       "price": 59.85,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/ukraine-통삼겹살-1kg숙성수육/15217/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202410/c110a6694ce3032babd366b9e6b85ab7.png",
       "source_categories": [
@@ -20873,7 +20894,7 @@
       "name_clean": "[청정원] 얼큰고기짬뽕탕 450g",
       "price": 29.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/청정원-얼큰고기짬뽕탕-450g/15288/category/26/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202412/ab483334d818047d2b4f8fbcdbfdf084.jpg",
       "source_categories": [
@@ -21097,7 +21118,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/비비고-김밥김22g10매/15338/category/49/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202501/f9b0d7e549e390ad56d971017368046a.png",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202608/fa357ba155539a7578e6cd691741d937.jpg",
       "source_categories": [
         "수산/어묵/맛살/햄/냉동식품"
       ],
@@ -21272,7 +21293,7 @@
       "name_clean": "[백설] 소불고기양념 500g",
       "price": 26.25,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/백설-소불고기양념-500g/15359/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202607/41ac7eb6b85735339498c47e2dcc2c89.jpg",
       "source_categories": [
@@ -21646,7 +21667,7 @@
       "name_clean": "[Canada] 항정살 200g(숙성/구이)",
       "price": 39.9,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/canada-항정살-200g숙성구이/15420/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/09e676224f3f42c461b2ffb97facc7b8.png",
       "source_categories": [
@@ -21888,7 +21909,7 @@
       "name_clean": "[Brazil] 우둔 불고기 500g",
       "price": 41.33,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-우둔-불고기-500g/15447/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/e5b5706ea8dda9334c472f5e09210606.png",
       "source_categories": [
@@ -22244,7 +22265,7 @@
       "name_clean": "[S.korea] 자반 삼치 470g(±10%)/구이, 조림",
       "price": 40.76,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/skorea-자반-삼치-470g±10구이-조림/15470/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/005a5cd6453e39d71bd6e3ef0dc4e1af.jpg",
       "source_categories": [
@@ -22575,7 +22596,7 @@
       "name_clean": "[Norway] 연어 240g(±5%)/햇감용, 해동지 1장",
       "price": 33.7,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/norway-연어-240g±5햇감용-해동지-1장/15490/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/d90efaf447583a89b94104ea410446ae.png",
       "source_categories": [
@@ -23864,28 +23885,6 @@
       ],
       "category_ids": [
         "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15603",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[SARAY FARM] 계란 30pcs(흰색/ M사이즈)",
-      "name_clean": "[SARAY FARM] 계란 30pcs(흰색/ M사이즈)",
-      "price": 24.15,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/saray-farm-계란-30pcs흰색-m사이즈/15603/category/51/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202508/577f9d86858d069e7bde8ef5a5428079.jpg",
-      "source_categories": [
-        "정육/육류가공품"
-      ],
-      "category_ids": [
-        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -25898,28 +25897,6 @@
       ],
       "category_ids": [
         "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15794",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[백설] 제일제면소칼국수면 900g",
-      "name_clean": "[백설] 제일제면소칼국수면 900g",
-      "price": 24.15,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/백설-제일제면소칼국수면-900g/15794/category/47/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202606/16da074154460890da1f695fc7a347d6.jpg",
-      "source_categories": [
-        "라면 / 면류/ 만두"
-      ],
-      "category_ids": [
-        "noodles"
       ],
       "expiry_date": null,
       "promotion_label": null,
