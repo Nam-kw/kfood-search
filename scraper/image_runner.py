@@ -83,6 +83,7 @@ def publish_shop(
     store: ObjectStore,
     read_bytes: Callable[[str], bytes],
     result: Optional[PublishResult] = None,
+    limit: Optional[int] = None,
 ) -> PublishResult:
     """한 매장의 `pending` 항목을 올리고 `active` 로 바꾼다.
 
@@ -91,11 +92,18 @@ def publish_shop(
 
     항목 하나마다 저장한다. 한 번에 몰아 저장하면 중간에 죽었을 때 올린 것과
     manifest 가 어긋난다.
+
+    `limit` 은 속도를 재려고 앞의 몇 개만 돌릴 때 쓴다. 나머지는 `pending` 으로
+    남아 다음 실행이 이어받는다. 상태 전이는 달라지지 않는다.
     """
     outcome = result or PublishResult()
     current, token = manifest_module.load(path)
 
-    for rid in _pending_rids(current, shop):
+    rids = _pending_rids(current, shop)
+    if limit is not None:
+        rids = rids[:limit]
+
+    for rid in rids:
         token = _publish_one(path, current, token, rid, store, read_bytes, outcome)
         # 각 항목마다 최신 상태를 다시 읽는다. 남이 그 사이에 차단했을 수 있다.
         current, token = manifest_module.load(path)
