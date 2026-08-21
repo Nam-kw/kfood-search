@@ -1,7 +1,7 @@
 # Korea in UAE — 프로젝트 로드맵
 
 마지막 갱신: 2026-08-21  
-현재 위치: **3단계 운영 안정화 진행 중**  
+현재 위치: **3단계 운영 안정화의 마지막 구간 — 시험 자동 배포 검증 완료, 공식 도메인 전환 준비**
 범례: ✅ 완료 · 🔄 진행 중 · ⏳ 다음 · ◻️ 나중
 
 이 문서는 전체 프로젝트의 진행 순서를 한눈에 보여줍니다. 제품 계약은
@@ -15,9 +15,9 @@
    ↓
 2. 한인마트 통합검색 v1 공개                  ✅
    ↓
-3. 운영 안정화·자동 검증                      🔄 현재
+3. 운영 안정화·자동 검증                      🔄 시험 자동 배포 완료, 공식 전환 남음
    ↓
-4. 상품 이미지 공개                           🔄 Hanarum Mart canary 완료
+4. 상품 이미지 공개                           🔄 Hanarum Mart 1/6 매장 완료
    ↓
 5. UAE 생활물가                               ⏳
    ↓
@@ -30,12 +30,12 @@
 
 | 영역 | 상태 | 현재 결과 | 다음 판단점 |
 |---|---|---|---|
-| 한인마트 데이터 | ✅ | 6곳, 4,866개, 모두 fresh | 14일 관측은 관문이 아닌 지표(2/14일) |
+| 한인마트 데이터 | ✅ | 6곳, 4,932개, 모두 fresh, 가격 파싱 100% | 14일 관측은 관문이 아닌 지표(4/14일) |
 | 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개, Hanarum Mart 이미지 표시 | 성능·영어 UI는 후속 |
-| 코드 CI | ✅ | PR·main에서 테스트, 빌드, 실제 브라우저 검증 | 보호 규칙과 운영 방식 확정 |
-| 일일 데이터 안전장치 | 🔄 | 새 데이터로 브라우저 검증 후 push하는 변경 준비 | `chore/verify-daily-data`를 main에 병합 |
-| 배포 | 🔄 | Cloudflare Worker 시험 도메인 `test.korea-in-uae.com` 배포·검색 확인 | 일일 workflow 연결 검증 후 공식 도메인 전환 결정 |
-| 상품 이미지 | 🔄 | **Hanarum Mart 218개 공개 완료**. R2 고유 객체 215개 전수 확인 | canary 관찰 후 나머지 5개 매장 확대 판단 |
+| 코드 CI | ✅ | Python 156개, 차단형 Playwright 12개, 비차단 이미지 점검 1개, 타입·빌드 검사 | main 보호 규칙 적용 시점 결정 |
+| 일일 데이터 안전장치 | ✅ | 새 데이터로 프로덕션 빌드·브라우저 검증 후에만 `main`에 push | 14일 관측과 품질 검수 계속 |
+| 배포 | 🔄 | 일일 workflow가 `test.korea-in-uae.com`에 최신 `main`을 자동 배포(run #6 확인) | 며칠 관찰·롤백 점검 후 공식 도메인 전환 |
+| 상품 이미지 | 🔄 | **Hanarum Mart 218개 공개 완료**. R2 고유 객체 215개 확인 | ASAK부터 나머지 5개 매장 확대 |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
 
@@ -52,7 +52,7 @@
 
 ### 진행 중
 
-- 14일 안정성 스파이크: **2/14일**
+- 14일 안정성 스파이크: **4/14일** (서로 다른 날짜 기준)
 - 일일 새 데이터가 화면을 깨뜨리지 않는지 프로덕션 빌드와 브라우저로 확인한 뒤 push
 - 대표 검색어와 카테고리 품질의 지속 검수
 
@@ -84,7 +84,7 @@
 ### 완료
 
 - Python 테스트 156개
-- Playwright 브라우저 테스트 11개
+- Playwright 차단형 브라우저 테스트 12개 + 실제 R2 이미지 상태 비차단 테스트 1개
 - PR과 main push에서 데이터 계약, 생성물 일치, 타입, 실제 프로덕션 빌드, 클릭 흐름 검사
 - CI 추가 PR #1 main 병합
 
@@ -93,23 +93,32 @@
 - 봇 push 전 rebase (수집 중 main이 움직여 push가 rejected 되던 문제, PR #5 병합)
 - 기능 브랜치 → PR → CI → main 병합을 기본 개발 흐름으로 정착
 
-### 🔄 진행 중 — Cloudflare 자동 배포
+### 🔄 진행 중 — Cloudflare 공식 도메인 전환
 
 ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 재개했다.
-2026-08-21 `test.korea-in-uae.com` 커스텀 도메인 연결과 실제 Worker 배포를 완료했고,
-홈 200·라면 검색 286건·Hanarum Mart R2 이미지 표시를 확인했다.
+2026-08-21 `test.korea-in-uae.com` 커스텀 도메인 연결과 실제 Worker 배포를 완료했다.
+run #6에서 수집 → 검증 → 봇 커밋 → 정확한 `main` 재빌드 → 시험 도메인 배포가 끝까지
+통과했고, 홈·검색·구매 흐름과 Hanarum Mart R2 이미지 표시를 확인했다.
 
 - 상세와 재개 방법: [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
 - `.github/actions/deploy-site`는 커스텀 도메인 배포, 실제 도메인 Playwright 스모크,
   실패 시 rollback을 담당한다.
 - 일일 수집 workflow는 검증·push 뒤 정확한 `main` SHA를 다시 빌드해 시험 도메인에 배포한다.
-- 공식 `korea-in-uae.com`은 시험 자동화가 GitHub Actions에서 통과한 뒤 전환한다.
+- R2 이미지 상태 점검은 별도 비차단 단계다. 이미지 서버 장애는 가격 데이터 push·배포·
+  rollback을 막지 않고 GitHub warning과 리포트만 남긴다.
+- 공식 `korea-in-uae.com`은 아직 OpenAI Sites의 수동 스냅샷이다. 2026-08-21 확인 당시
+  공식 도메인은 8월 20일 데이터, 시험 도메인은 8월 21일 데이터를 표시했다.
+- ✅ 시험 도메인 rollback 경로 검증 통과 — 정적 자산까지 복원되는 것을 확인했다.
+  같은 시험에서 구매 버튼 하이드레이션 버그를 별도로 발견했다
+  ([리포트](reports/2026-08-21-worker-rollback-verification.md))
 
 ### 다음
 
-- main 보호 규칙은 봇 경로가 확인된 뒤 적용
-- 시험 자동 배포 workflow를 실제 수동 실행해 GitHub Secret·rollback 경로 확인
-- 검증 후 `korea-in-uae.com`을 Worker 커스텀 도메인으로 전환
+- 다음 1~2회의 일일 실행에서도 수집·검증·시험 배포가 유지되는지 관찰
+- 구매 버튼 하이드레이션 공백을 고쳐 smoke가 재시도 없이 통과하게 만든다.
+  공식 도메인 전환보다 앞선다 — 핵심 구매 흐름에 직접 닿고 배포 안전장치를 흔든다
+- `korea-in-uae.com`을 Worker 커스텀 도메인으로 전환하고 공식 도메인 스모크
+- 봇 경로를 막지 않는 main 보호 규칙 적용 방식 확정
 
 세부 계약은 [development-process.md](development-process.md)를 봅니다.
 
@@ -117,7 +126,7 @@ ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이�
 
 ### 완료
 
-- 대표 이미지 주소 4,866개 중 4,865개 확보
+- 대표 이미지 주소 4,932개 중 4,931개 확보 (2026-08-21 최신 수집 기준)
 - 원본 주소는 비공개 상품 데이터에만 저장
 - 가격 이력과 이미지 변경 이력 분리 결정
 - 매장별 100장 시험 변환 실측 — 전체 69MB 추정, 480px 가 hmart·onemart 에 과함
@@ -133,8 +142,8 @@ ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이�
 
 - **이미지 전용 안전 다운로더** `scraper/image_fetch.py` — 호스트 허용 목록,
   사설 IP 차단, 홉별 재검사, 스트리밍 상한, 픽셀 상한. `robots.py` 로 정책 공유
-- **manifest 기반 설계 동결(2026-08-21)** — 상태 전이·객체 단위 차단·CAS+flock.
-  PR #9 Draft (`9d1bd32`)
+- **manifest 기반 설계 동결·병합(2026-08-21)** — 상태 전이·객체 단위 차단·CAS+flock.
+  PR #9 병합 커밋 `7cf236b`
 - **Hanarum Mart canary 공개 완료(2026-08-21)** — 218개 상품을 고유 R2 객체
   215개에 연결하고 공식 도메인에서 실제 이미지 로드까지 확인
 - 로컬 이미지 4,840장이 배포물에 중복되던 문제를 제거해 Sites 아카이브를
@@ -150,7 +159,7 @@ ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이�
 hmart 를 고른 근거: 218개 중 주소·로컬 이미지 **누락 0**, 매장 중 가장 작다.
 
 ```
-실행기 연결(image_fetch + image_manifest → image_mirror)
+실행기 연결(image_fetch + image_manifest → image_runner)
 → 로컬 hmart 이미지로 bootstrap (네트워크 0회)
 → 업로드 전 is_blocked 검사 → R2 업로드 → 원격 HEAD → pending → active
 → 인덱스에 R2 URL(im) → 카드·fallback 확인
@@ -215,13 +224,11 @@ prune_expired_pending()   30일 GC   orphan 자동 삭제
 
 ## 바로 이어서 할 일
 
-1. ~~상품 이미지 삭제·수정 요청 연락처 확정~~ ✅ `ruddhks1214@gmail.com`, data-guide 에 표시
-2. ~~전량 이미지 다운로드·변환과 저장 위치 결정~~ ✅ 4,840장 87.2MB, 저장은 R2
-3. ~~카드 표시 크기 결정~~ ✅ 560px, D2 스타일
-4. ~~R2 연결 검증~~ ✅ 10장 시험 통과, `images.korea-in-uae.com` Active
-5. 안전한 다운로더·manifest·bootstrap 구현 후 매장별 업로드 → 수동 배포, 본인 확인
-6. 기능 브랜치·봇·main 보호 규칙의 순서 확정
-7. 안정되면 홍보 시작
-8. MOET·연료 수집기
-9. 30일 가격 이력 후 변동 배지·물가지수
-10. (보류) Cloudflare 자동 배포 재개
+1. 시험 자동 배포를 다음 1~2회의 일일 실행까지 관찰하고 rollback 실패 경로를 점검
+2. `korea-in-uae.com`을 Cloudflare Worker로 전환한 뒤 공식 도메인 스모크
+3. 상품 이미지를 ASAK → Shin Sun Mi → 1004·DKJ → Dubai One Mart 순서로 확대
+4. 이미지 신규·변경분 자동화와 주간 점검, 이후 30일 GC·R2 고아 객체 11개 정리
+5. 봇 자동 경로를 유지할 수 있는 main 보호 규칙 적용
+6. 공식 플랫폼 범위의 MOET 생필품·UAE 연료 수집기 구현
+7. 충분한 이력이 쌓이면 최근 7일 가격변동 배지와 실험적 물가지수 구현
+8. 운영 안정성과 실제 이용 신호를 확인한 뒤 홍보·제휴·커뮤니티 라이트 검토
