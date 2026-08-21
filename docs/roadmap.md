@@ -34,7 +34,7 @@
 | 홈페이지 | ✅ | `korea-in-uae.com`에 v1 공개, Hanarum Mart 이미지 표시 | 성능·영어 UI는 후속 |
 | 코드 CI | ✅ | PR·main에서 테스트, 빌드, 실제 브라우저 검증 | 보호 규칙과 운영 방식 확정 |
 | 일일 데이터 안전장치 | 🔄 | 새 데이터로 브라우저 검증 후 push하는 변경 준비 | `chore/verify-daily-data`를 main에 병합 |
-| 배포 | ⏸ | OpenAI Sites에 수동 배포. Cloudflare 자동 배포는 **보류** | 주소 연결만 남음. [시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md) |
+| 배포 | 🔄 | Cloudflare Worker 시험 도메인 `test.korea-in-uae.com` 배포·검색 확인 | 일일 workflow 연결 검증 후 공식 도메인 전환 결정 |
 | 상품 이미지 | 🔄 | **Hanarum Mart 218개 공개 완료**. R2 고유 객체 215개 전수 확인 | canary 관찰 후 나머지 5개 매장 확대 판단 |
 | 생활물가 | ⏳ | 연료·MOET 출처 가능성 검증 | 수집기 구현 |
 | 한인마트 물가지수 | ⏳ | 가격 이력 축적 시작 | 30일 이후 산식 확정 |
@@ -93,20 +93,23 @@
 - 봇 push 전 rebase (수집 중 main이 움직여 push가 rejected 되던 문제, PR #5 병합)
 - 기능 브랜치 → PR → CI → main 병합을 기본 개발 흐름으로 정착
 
-### ⏸ 보류 — Cloudflare 자동 배포
+### 🔄 진행 중 — Cloudflare 자동 배포
 
-ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 시도했다.
-**업로드까지 성공했고 주소 연결 하나가 남았다.** 우선순위상 상품 이미지를 먼저 하기로 하고 보류한다.
+ChatGPT Sites는 CI 배포 경로를 제공하지 않아 Cloudflare Workers 이전을 재개했다.
+2026-08-21 `test.korea-in-uae.com` 커스텀 도메인 연결과 실제 Worker 배포를 완료했고,
+홈 200·라면 검색 286건·Hanarum Mart R2 이미지 표시를 확인했다.
 
 - 상세와 재개 방법: [2026-08-19 시도 기록](reports/2026-08-19-cloudflare-deploy-attempt.md)
-- `.github/actions/deploy-site`는 남겨두었다. 워크플로에서 호출 단계만 뺐다.
-- 그동안은 수동 배포 계약을 지킨다. 배포 후 확인은 자동화돼 있다:
-  `E2E_BASE_URL=https://korea-in-uae.com npx playwright test smoke`
+- `.github/actions/deploy-site`는 커스텀 도메인 배포, 실제 도메인 Playwright 스모크,
+  실패 시 rollback을 담당한다.
+- 일일 수집 workflow는 검증·push 뒤 정확한 `main` SHA를 다시 빌드해 시험 도메인에 배포한다.
+- 공식 `korea-in-uae.com`은 시험 자동화가 GitHub Actions에서 통과한 뒤 전환한다.
 
 ### 다음
 
 - main 보호 규칙은 봇 경로가 확인된 뒤 적용
-- 재개 시 주소 연결(workers.dev 등록 또는 커스텀 도메인 설정 패치)
+- 시험 자동 배포 workflow를 실제 수동 실행해 GitHub Secret·rollback 경로 확인
+- 검증 후 `korea-in-uae.com`을 Worker 커스텀 도메인으로 전환
 
 세부 계약은 [development-process.md](development-process.md)를 봅니다.
 

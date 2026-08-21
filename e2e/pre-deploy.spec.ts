@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { resultCount, search, watchForFailures } from "./support";
+import { IMAGE_HOST, resultCount, search, watchForFailures } from "./support";
 
 /**
  * 배포 전 검증 — 넓게. 로컬 프로덕션 서버(minify 켠 빌드) 대상.
@@ -66,22 +66,54 @@ test.describe("배포 전 전체 검증", () => {
     watch.assertClean("검색 3종");
   });
 
-  test("Hanarum Mart canary 이미지가 R2에서 실제로 표시된다", async ({ page }) => {
+  test("이미지 주소가 R2 규칙을 따른다", async ({ page }) => {
+    // 네트워크에 기대지 않습니다. 실제 로드 확인은 image-health 가 합니다.
     const watch = watchForFailures(page);
     await page.goto("/search?q=%EC%98%A4%EB%9A%9C%EA%B8%B0");
     await page.locator(".catalog-toolbar select").first().selectOption("hmart");
 
-    const image = page.locator(".product-card img").first();
-    await expect(image).toHaveAttribute(
+    await expect(page.locator(".product-card img").first()).toHaveAttribute(
       "src",
       /^https:\/\/images\.korea-in-uae\.com\/images\/hmart\/[a-f0-9]{64}\.webp$/
     );
-    await expect.poll(
-      () => image.evaluate((element: HTMLImageElement) => element.complete && element.naturalWidth > 0),
-      { message: "Hanarum Mart 이미지가 R2에서 로드되어야 함" }
-    ).toBe(true);
 
-    watch.assertClean("Hanarum Mart 이미지 canary");
+    watch.assertClean("이미지 주소 규칙");
+  });
+
+  test("R2가 죽어도 화면과 검증이 계속 동작한다", async ({ page }) => {
+    /**
+     * 이미지 장애가 가격 데이터 갱신을 막지 않는다 — 그 계약의 회귀 테스트입니다.
+     *
+     * 예전에는 `watchForFailures` 가 이미지 로드 실패를 페이지 오류로 세서,
+     * R2 가 흔들리면 `assertClean` 을 부르는 11곳이 전부 무너졌습니다.
+     * 검색·카테고리·구매목록까지 함께 빨개져 일일 수집 push 가 막혔습니다.
+     *
+     * OS 로 도메인을 막는 수동 확인 대신 여기서 끊습니다. 그래야 다음에 누가
+     * 결합을 되살려도 이 테스트가 잡습니다.
+     */
+    await page.route(`https://${IMAGE_HOST}/**`, (route) => route.abort("failed"));
+    const watch = watchForFailures(page);
+
+    await page.goto("/search?q=%EC%98%A4%EB%9A%9C%EA%B8%B0");
+    await page.locator(".catalog-toolbar select").first().selectOption("hmart");
+
+    // lazy loading 탓에 요청이 아예 없으면 "R2 를 끊고도 정상" 이 아니라
+    // 애초에 R2 를 부르지 않은 가짜 초록불입니다. 스크롤해서 깨웁니다.
+    const card = page.locator(".product-card").first();
+    await card.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() => watch.imageFailures.length, {
+        message: "R2 요청이 실제로 일어나고 실패해야 검증이 성립합니다"
+      })
+      .toBeGreaterThan(0);
+
+    // 사진 자리는 중립 아이콘으로 대체되고, 나머지 기능은 그대로여야 합니다.
+    await expect(card.locator(".product-image svg")).toBeVisible();
+    expect(await resultCount(page), "R2 차단 중 검색 결과").toBeGreaterThan(0);
+    await card.locator(".product-actions button").first().click();
+    await expect(page.locator(".list-link b")).toHaveText("1");
+
+    watch.assertClean("R2 차단 중 화면");
   });
 
   test("구매 목록 담기·빼기와 매장별 분리가 동작한다", async ({ page }) => {

@@ -1,9 +1,9 @@
 # Korea in UAE — 개발·배포 프로세스
 
-마지막 갱신: 2026-08-19  
-상태: 코드 CI main 병합 완료, 일일 데이터 사전 브라우저 검증 병합 전  
-저장소: 비공개 `Nam-kw/kfood-search`  
-배포: OpenAI Sites → `https://korea-in-uae.com/`
+마지막 갱신: 2026-08-21
+상태: 코드·일일 데이터 브라우저 검증 운영, Cloudflare 시험 자동 배포 진행 중
+저장소: 비공개 `Nam-kw/kfood-search`
+배포: OpenAI Sites 공식 도메인 + Cloudflare Worker 시험 도메인
 
 ## 목적
 
@@ -75,22 +75,21 @@ CI 통과한 main 커밋
 → 실패 시 직전 버전 유지 또는 롤백
 ```
 
-현재 OpenAI Sites 배포는 수동입니다. 따라서 `main = 프로덕션`을 자동으로 보장하지 않습니다.
-자동화 전까지 다음을 지킵니다.
+현재 공식 도메인의 OpenAI Sites 배포는 수동입니다. 대신 `test.korea-in-uae.com`에
+Cloudflare Worker 자동 배포 경로를 연결해 시험 중입니다.
 
 - 최신 `main`만 배포
 - 배포한 커밋 SHA 기록
 - 배포 후 공식 도메인에서 홈·주요 페이지·검색·0건·구매 목록 확인
 - 실패하면 직전 Sites 버전으로 복구
 
-OpenAI Sites의 비대화식 자동 배포 경로는 아직 검증되지 않았습니다. 구현 가능성이 확인되지 않으면
-GitHub push 기반 배포가 가능한 호스팅과 외부 데이터 저장 구조를 비교합니다.
+일일 workflow는 검증된 데이터를 push한 뒤 원격 `main`을 다시 맞추고 같은 SHA를 빌드합니다.
+그 결과물을 Worker 커스텀 도메인에 배포하고 실제 도메인 Playwright 스모크가 실패하면
+직전 Worker 버전으로 rollback합니다. 시험 workflow가 통과한 뒤 공식 도메인을 전환합니다.
 
 ## 현재 남은 일
 
-1. `chore/verify-daily-data`를 검증하고 main에 병합
-2. 일일 workflow가 브라우저 실패 데이터를 실제로 차단하는지 확인
-3. 기능 브랜치와 PR을 기본 흐름으로 사용
+1. `chore/daily-live-deploy` PR에서 GitHub Actions 시험 자동 배포 확인
+2. 공식 도메인 전환 전 Worker와 Sites 결과 비교
+3. 공식 도메인을 Worker로 전환하고 배포 후 스모크 확인
 4. 봇 인증·PR·보호 규칙 결정
-5. 배포 커밋 SHA 기록과 배포 후 공식 도메인 스모크 정착
-6. 자동 배포 경로 검증

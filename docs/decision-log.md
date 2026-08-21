@@ -252,3 +252,20 @@
 - 현재 상태: CI 추가 PR #1 main 병합 완료
 - 후속: 일일 수집 데이터도 같은 브라우저 검증을 통과한 경우에만 push하도록 변경
 - 세부 기준: [development-process.md](development-process.md)
+
+## 2026-08-21
+
+### 상품 이미지 확대보다 일일 라이브 데이터 갱신을 먼저 완성
+
+- 결정: Hanarum Mart 이미지 canary 뒤에는 나머지 매장 이미지 확대보다 일일 수집 데이터의
+  자동 라이브 반영을 먼저 완성한다
+- 이유: 신규 이미지는 평소 수십 장 수준이라 초기 대량 업로드 속도 최적화가 서비스 운영을
+  막지 않는다. 반면 가격·재고가 매일 공개 화면에 반영되지 않는 것은 핵심 기능의 정확성 문제다
+
+### Cloudflare Worker 자동 배포를 시험 도메인에서 재개
+
+- 결정: `test.korea-in-uae.com`을 Worker 커스텀 도메인으로 연결하고, 일일 workflow가 검증된
+  정확한 `main` SHA를 배포한 뒤 실제 도메인 Playwright 스모크를 실행한다
+- 확인: Worker 배포, 공용 DNS, 홈페이지 HTTP 200, 라면 검색 286건, Hanarum Mart R2 이미지 표시
+- 안전장치: 공식 `korea-in-uae.com`은 시험 workflow가 통과하기 전까지 OpenAI Sites에 유지한다
+- 실패 처리: 배포 후 스모크가 실패하면 Wrangler로 직전 Worker 버전을 복구한다
