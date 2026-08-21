@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import type { Page } from "@playwright/test";
-import { IMAGE_HOST, resultCount, search, watchForFailures } from "./support";
+import { IMAGE_HOST, resultCount, search, waitForCatalog, watchForFailures } from "./support";
 
 /**
  * 카드에 표시된 유효 가격을 순서대로 읽습니다.
@@ -89,6 +89,7 @@ test.describe("배포 전 전체 검증", () => {
     // 네트워크에 기대지 않습니다. 실제 로드 확인은 image-health 가 합니다.
     const watch = watchForFailures(page);
     await page.goto("/search?q=%EC%98%A4%EB%9A%9C%EA%B8%B0");
+    await waitForCatalog(page);
     await page.locator(".catalog-toolbar select").first().selectOption("hmart");
 
     await expect(page.locator(".product-card img").first()).toHaveAttribute(
@@ -114,6 +115,7 @@ test.describe("배포 전 전체 검증", () => {
     const watch = watchForFailures(page);
 
     await page.goto("/search?q=%EC%98%A4%EB%9A%9C%EA%B8%B0");
+    await waitForCatalog(page);
     await page.locator(".catalog-toolbar select").first().selectOption("hmart");
 
     // lazy loading 탓에 요청이 아예 없으면 "R2 를 끊고도 정상" 이 아니라
@@ -142,16 +144,14 @@ test.describe("배포 전 전체 검증", () => {
    * 붙기 전에 누르면 아무 일도 일어나지 않습니다. 브라우저를 띄우지 않고
    * 원본 HTML 을 봅니다 — 하이드레이션 타이밍에 기대면 결정적이지 않습니다.
    */
-  test("서버 HTML 의 툴바와 메뉴 버튼은 비활성으로 나온다", async ({ request }) => {
+  test("서버 HTML 의 메뉴 버튼은 비활성으로 나온다", async ({ request }) => {
+    // 툴바는 이제 서버 HTML 에 없다. 상품 데이터를 브라우저가 받은 뒤에 그려지므로
+    // 나타나는 시점에 이미 하이드레이션이 끝나 있다. 아래 "이동 직후" 테스트가
+    // 실제 조작으로 그것을 확인한다.
+    //
+    // 헤더는 여전히 SSR 되므로 메뉴 버튼의 계약은 여기서 그대로 지킨다.
     const html = await (await request.get("/category?c=noodles")).text();
-
-    const toolbar = html.match(/<div class="catalog-toolbar">[\s\S]*?<\/div>/)?.[0] ?? "";
-    const controls = toolbar.match(/<(?:button|select)\b[^>]*>/g) ?? [];
-    expect(controls.length, "툴바 컨트롤 수(매장·품절·정렬)").toBe(3);
-    expect(controls.filter((control) => !control.includes("disabled")), "활성으로 나온 툴바 컨트롤").toEqual([]);
-
-    const loadMore = html.match(/<button\b[^>]*>(?:(?!<\/button>)[\s\S])*?상품 더 보기/g) ?? [];
-    expect(loadMore.filter((button) => !button.includes("disabled")), "활성으로 나온 더 보기 버튼").toEqual([]);
+    expect(html).not.toContain("catalog-toolbar");
 
     const menu = html.match(/<button[^>]*class="menu-button"[^>]*>/g) ?? [];
     expect(menu.length, "메뉴 버튼이 있어야 함").toBe(1);
@@ -162,6 +162,9 @@ test.describe("배포 전 전체 검증", () => {
     const watch = watchForFailures(page);
     // 36개를 넘겨야 "상품 더 보기" 가 나옵니다. 라면은 실측 280건대입니다.
     await search(page, "라면");
+    // 결과는 브라우저가 받아 그립니다. 개수가 아니라 상태를 기다립니다 —
+    // 개수로 판정하면 정상적인 0건과 아직 안 온 것을 구분하지 못합니다.
+    await waitForCatalog(page);
     // sleep 을 넣지 않습니다. Playwright 는 enabled 가 될 때까지 기다립니다.
 
     const cards = page.locator(".product-card");
@@ -239,6 +242,7 @@ test.describe("배포 전 전체 검증", () => {
   test("매장 이동 버튼이 올바른 외부 주소를 가진다", async ({ page }) => {
     const watch = watchForFailures(page);
     await page.goto("/category?c=noodles");
+    await waitForCatalog(page);
 
     const links = page.locator(".product-card .product-actions a");
     const count = Math.min(await links.count(), 20);

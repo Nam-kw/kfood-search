@@ -95,6 +95,19 @@ export async function search(page: Page, query: string) {
 }
 
 /**
+ * 상품 데이터가 브라우저에 도착할 때까지 기다립니다.
+ *
+ * 검색·카테고리 결과는 더 이상 SSR 되지 않습니다. 무료 Worker 의 요청당 CPU
+ * 10ms 를 넘겨 사이트 전체가 503 이 났고, 전체 인덱스를 서버 번들에서 뺐습니다.
+ *
+ * **결과 개수로 판정하지 않습니다.** 그러면 정상적인 0건과 아직 안 온 것을
+ * 구분하지 못합니다. 컴포넌트가 내보내는 상태를 직접 봅니다.
+ */
+export async function waitForCatalog(page: Page) {
+  await expect(page.locator('.remote-catalog[data-state="ready"]')).toBeVisible();
+}
+
+/**
  * 결과 헤더의 "관련 상품 N개" 에서 N을 읽습니다.
  *
  * 주의: `.result-header p` 의 첫 요소는 eyebrow("통합검색")라 숫자가 없습니다.
@@ -102,8 +115,10 @@ export async function search(page: Page, query: string) {
  * 매장 수 6이 걸립니다. 그래서 헤더 전체 텍스트에서 "관련 상품 N개"만 집습니다.
  */
 export async function resultCount(page: Page): Promise<number> {
+  // 데이터가 오기 전에 읽으면 "불러오는 중" 문구가 잡힙니다.
+  if (await page.locator(".remote-catalog").count()) await waitForCatalog(page);
   const text = await page.locator(".result-header").innerText();
-  const match = text.match(/관련 상품\s*([\d,]+)\s*개/);
+  const match = text.match(/(?:관련 )?상품\s*([\d,]+)\s*개/);
   if (!match) {
     throw new Error(`결과 개수를 읽지 못했습니다. 헤더 내용: ${JSON.stringify(text)}`);
   }
