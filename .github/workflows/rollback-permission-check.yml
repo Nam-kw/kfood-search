@@ -31,7 +31,9 @@ jobs:
       # 이름은 실행마다 고유해야 합니다. 고정 이름이면 이전 실행이 취소돼
       # Worker 가 남았을 때 다음 실행과 충돌합니다.
       WORKER_NAME: korea-in-uae-rollback-check-${{ github.run_id }}
-      WORK_DIR: ${{ runner.temp }}/rollback-check
+      # WORK_DIR 을 여기 두지 않습니다. runner 컨텍스트는 step 안에서만 유효해서
+      # job 레벨 env 에 ${{ runner.temp }} 를 쓰면 GitHub 이 파일 자체를 거부합니다.
+      # 러너가 내보내는 환경변수 $RUNNER_TEMP 를 각 step 에서 그대로 씁니다.
     steps:
       - uses: actions/checkout@v4
 
@@ -47,10 +49,10 @@ jobs:
 
       - name: Prepare the throwaway Worker
         run: |
-          mkdir -p "$WORK_DIR"
+          mkdir -p "$RUNNER_TEMP/rollback-check"
           # 커스텀 도메인도 라우트도 붙이지 않습니다. 공개 트리거가 없어야
           # 실제 서비스와 완전히 분리됩니다.
-          cat > "$WORK_DIR/wrangler.json" <<JSON
+          cat > "$RUNNER_TEMP/rollback-check/wrangler.json" <<JSON
           {
             "name": "$WORKER_NAME",
             "main": "worker.js",
@@ -59,13 +61,13 @@ jobs:
             "preview_urls": false
           }
           JSON
-          printf 'export default { fetch: () => new Response("v1") };\n' > "$WORK_DIR/worker.js"
+          printf 'export default { fetch: () => new Response("v1") };\n' > "$RUNNER_TEMP/rollback-check/worker.js"
 
       # 여기서 실패하면 rollback 권한을 알 수 없습니다. 아래 게이트가 그 구분을 냅니다.
       - name: Deploy v1
         id: deploy_v1
         continue-on-error: true
-        run: node_modules/.bin/wrangler deploy --config "$WORK_DIR/wrangler.json" --message "rollback check v1" </dev/null
+        run: node_modules/.bin/wrangler deploy --config "$RUNNER_TEMP/rollback-check/wrangler.json" --message "rollback check v1" </dev/null
 
       # 토큰이 이 계정의 새 Worker 를 만들 권한이 없을 수 있습니다. 생성 권한과
       # rollback 권한은 다릅니다. 그 경우 결론은 "rollback 불가" 가 아니라
@@ -82,8 +84,8 @@ jobs:
 
       - name: Deploy v2
         run: |
-          printf 'export default { fetch: () => new Response("v2") };\n' > "$WORK_DIR/worker.js"
-          node_modules/.bin/wrangler deploy --config "$WORK_DIR/wrangler.json" --message "rollback check v2" </dev/null
+          printf 'export default { fetch: () => new Response("v2") };\n' > "$RUNNER_TEMP/rollback-check/worker.js"
+          node_modules/.bin/wrangler deploy --config "$RUNNER_TEMP/rollback-check/wrangler.json" --message "rollback check v2" </dev/null
 
       # rollback 명령의 종료 코드만 보면 "성공했다고 말하고 아무것도 바꾸지 않는"
       # 경우를 놓칩니다. 실제 활성 버전과 비중을 봐야 검증이 성립합니다.
