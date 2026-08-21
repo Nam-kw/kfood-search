@@ -1,5 +1,24 @@
 import { expect, test } from "@playwright/test";
+import type { Page } from "@playwright/test";
 import { IMAGE_HOST, resultCount, search, watchForFailures } from "./support";
+
+/**
+ * 카드에 표시된 유효 가격을 순서대로 읽습니다.
+ *
+ * 가격이 없는 상품("가격은 매장에서 확인" 등)은 정렬에서 항상 뒤로 밀리므로
+ * 선두의 연속 구간만 취합니다. 상품명을 고정하지 않아 데이터가 바뀌어도 삽니다.
+ */
+async function validPrices(page: Page): Promise<number[]> {
+  const labels = await page.locator(".product-card .product-bottom strong").allInnerTexts();
+  const prices: number[] = [];
+  for (const label of labels) {
+    const match = label.match(/^AED\s([\d.]+)$/);
+    if (!match) break;
+    prices.push(Number(match[1]));
+  }
+  return prices;
+}
+
 
 /**
  * 배포 전 검증 — 넓게. 로컬 프로덕션 서버(minify 켠 빌드) 대상.
@@ -114,6 +133,84 @@ test.describe("배포 전 전체 검증", () => {
     await expect(page.locator(".list-link b")).toHaveText("1");
 
     watch.assertClean("R2 차단 중 화면");
+  });
+
+  /**
+   * 툴바와 메뉴 버튼도 하이드레이션 전에는 눌리면 안 됩니다.
+   *
+   * 구매 버튼과 같은 공백입니다. 서버가 활성 상태로 그린 컨트롤을 핸들러가
+   * 붙기 전에 누르면 아무 일도 일어나지 않습니다. 브라우저를 띄우지 않고
+   * 원본 HTML 을 봅니다 — 하이드레이션 타이밍에 기대면 결정적이지 않습니다.
+   */
+  test("서버 HTML 의 툴바와 메뉴 버튼은 비활성으로 나온다", async ({ request }) => {
+    const html = await (await request.get("/category?c=noodles")).text();
+
+    const toolbar = html.match(/<div class="catalog-toolbar">[\s\S]*?<\/div>/)?.[0] ?? "";
+    const controls = toolbar.match(/<(?:button|select)\b[^>]*>/g) ?? [];
+    expect(controls.length, "툴바 컨트롤 수(매장·품절·정렬)").toBe(3);
+    expect(controls.filter((control) => !control.includes("disabled")), "활성으로 나온 툴바 컨트롤").toEqual([]);
+
+    const loadMore = html.match(/<button\b[^>]*>(?:(?!<\/button>)[\s\S])*?상품 더 보기/g) ?? [];
+    expect(loadMore.filter((button) => !button.includes("disabled")), "활성으로 나온 더 보기 버튼").toEqual([]);
+
+    const menu = html.match(/<button[^>]*class="menu-button"[^>]*>/g) ?? [];
+    expect(menu.length, "메뉴 버튼이 있어야 함").toBe(1);
+    expect(menu.filter((button) => !button.includes("disabled")), "활성으로 나온 메뉴 버튼").toEqual([]);
+  });
+
+  test("이동 직후 바로 눌러도 필터·정렬·더 보기가 동작한다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    // 36개를 넘겨야 "상품 더 보기" 가 나옵니다. 라면은 실측 280건대입니다.
+    await search(page, "라면");
+    // sleep 을 넣지 않습니다. Playwright 는 enabled 가 될 때까지 기다립니다.
+
+    const cards = page.locator(".product-card");
+    const before = await cards.count();
+    expect(before, "더 보기가 나오려면 첫 화면이 가득 차야 함").toBe(36);
+
+    // 더 보기 — 카드가 실제로 늘어야 합니다.
+    await page.locator(".load-more button").click();
+    await expect.poll(() => cards.count(), { message: "더 보기 후 카드 수" }).toBeGreaterThan(before);
+
+    // 매장 필터 — 개수가 아니라 남은 카드가 전부 그 매장인지 봅니다.
+    await page.locator(".catalog-toolbar select").first().selectOption("hmart");
+    await expect(cards.first()).toContainText("Hanarum Mart");
+    const shops = await page.locator(".product-card .product-main p").allInnerTexts();
+    expect(shops.length, "필터 후 카드").toBeGreaterThan(0);
+    expect(shops.filter((shop) => !shop.startsWith("Hanarum Mart")), "다른 매장 카드").toEqual([]);
+
+    // 가격 정렬 — 특정 상품이 아니라 표시된 유효 가격의 순서를 봅니다.
+    await page.locator(".catalog-toolbar select").last().selectOption("low");
+    await expect.poll(async () => (await validPrices(page))[0]).toBeDefined();
+    const ascending = await validPrices(page);
+    expect(ascending.length, "유효 가격 카드").toBeGreaterThan(1);
+    expect(ascending, "낮은순 정렬").toEqual([...ascending].sort((a, b) => a - b));
+
+    await page.locator(".catalog-toolbar select").last().selectOption("high");
+    await expect.poll(async () => (await validPrices(page))[0]).toBe(Math.max(...ascending));
+    const descending = await validPrices(page);
+    expect(descending, "높은순 정렬").toEqual([...descending].sort((a, b) => b - a));
+
+    // 품절 제외 토글도 같은 구간에서 눌립니다.
+    await page.locator(".catalog-toolbar button").click();
+    await expect(page.locator(".catalog-toolbar button")).toHaveAttribute("aria-pressed", "false");
+
+    watch.assertClean("툴바 즉시 조작");
+  });
+
+  test("모바일에서 이동 직후 바로 눌러도 메뉴가 열린다", async ({ page }) => {
+    // 메뉴 버튼은 820px 이하에서만 보입니다(globals.css). 기본 뷰포트로는
+    // 아무것도 검증하지 못합니다.
+    await page.setViewportSize({ width: 375, height: 812 });
+    const watch = watchForFailures(page);
+    await page.goto("/category?c=noodles");
+
+    await page.locator(".menu-button").click();
+    await expect(page.locator(".mobile-nav")).toBeVisible();
+    await page.locator(".menu-button").click();
+    await expect(page.locator(".mobile-nav")).toHaveCount(0);
+
+    watch.assertClean("모바일 메뉴 즉시 조작");
   });
 
   test("구매 목록 담기·빼기와 매장별 분리가 동작한다", async ({ page }) => {
