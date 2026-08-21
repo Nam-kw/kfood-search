@@ -86,7 +86,8 @@
    — 초기에는 사람이 한 번 전량 받는 방식이라 자동 파이프라인이 없습니다.
    상품 사진은 거의 바뀌지 않으므로 매일 자동 갱신이 필요하지 않습니다
 5. 새 이미지 경로가 라이브 사이트에 전달되는 배포 경로
-   — 수동 배포로 충족됩니다. 자동 배포는 보류 상태입니다
+   — 2026-08-21 자동 배포로 충족됩니다. 일일 workflow 가 `korea-in-uae.com` 에
+   최신 `main` 을 배포하고, 배포 후 스모크가 실패하면 rollback 합니다
 
 ### 다운로더
 
@@ -289,11 +290,9 @@ orphan 자동 삭제       위와 함께. 미구현
 ## 다음에 가장 먼저 할 일
 
 ```
-1  공식 도메인 전환       시험 도메인 자동 배포는 검증됨(run #6, 2026-08-21).
-                       며칠 관찰 후 korea-in-uae.com 을 OpenAI Sites 에서 넘긴다
-2  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
+1  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
                        asaks(1558px) → shinsunmi(800px) → 1004·dkj(500px) → onemart(322px)
-3  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
+2  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
 ```
 
 ## 관련 브랜치·PR·커밋
@@ -302,11 +301,13 @@ orphan 자동 삭제       위와 함께. 미구현
 PR #8   Phase 0·1 + 안전 다운로더        병합
 PR #9   manifest + canary               병합 (병합 커밋 7cf236b)
 PR #10  이미지 장애를 차단 경로에서 분리   병합 (병합 커밋 ea6c582)
+PR #14  일일 배포를 공식 도메인으로       병합 (병합 커밋 7847e93)
 ```
 
-시험 도메인 자동 배포가 실제로 동작한 첫 실행은 run #6(2026-08-21).
-봇 커밋 `d6d0dff` 의 데이터가 `test.korea-in-uae.com` 에 반영됐고,
-공식 도메인은 어제 데이터(2026-08-20) 그대로다 — 아직 전환하지 않았다.
+**2026-08-21 공식 도메인 전환 완료.** `korea-in-uae.com` 이 Worker 커스텀 도메인이
+됐고 일일 workflow 가 매일 배포한다. `test.korea-in-uae.com` 도 같은 Worker 를 가리키며
+`--domain` 에 함께 넘긴다 — 대피처가 아니라 DNS 문제와 코드 문제를 가르는 진단 경로다.
+이미지 점검(`image-health`)도 공식 도메인을 대상으로 돈다.
 
 ## 명령어와 검증
 
@@ -323,8 +324,8 @@ npm run test:e2e             # 차단형. R2 없이도 통과해야 한다
 npm run test:image-health    # 실제 R2 로드. 비차단
 # 3000번 포트에 낡은 서버가 없는지 먼저 확인한다
 
-# 배포된 사이트를 대상으로 이미지 점검
-E2E_BASE_URL=https://test.korea-in-uae.com npm run test:image-health
+# 배포된 사이트를 대상으로 이미지 점검 (workflow 가 도는 것과 같은 주소)
+E2E_BASE_URL=https://korea-in-uae.com npm run test:image-health
 
 # R2 (계정 511b0ccd26ea2edb79d1dd62beefbdde, 버킷 korea-in-uae-images)
 npx wrangler r2 object put korea-in-uae-images/images/{shop}/{hash}.webp \
