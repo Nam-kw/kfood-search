@@ -289,7 +289,8 @@ orphan 자동 삭제       위와 함께. 미구현
 ## 다음에 가장 먼저 할 일
 
 ```
-1  자동 배포 완성        chore/daily-live-deploy 에서 시험 도메인 검증 → 공식 전환
+1  공식 도메인 전환       시험 도메인 자동 배포는 검증됨(run #6, 2026-08-21).
+                       며칠 관찰 후 korea-in-uae.com 을 OpenAI Sites 에서 넘긴다
 2  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
                        asaks(1558px) → shinsunmi(800px) → 1004·dkj(500px) → onemart(322px)
 3  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
@@ -300,8 +301,12 @@ orphan 자동 삭제       위와 함께. 미구현
 ```
 PR #8   Phase 0·1 + 안전 다운로더        병합
 PR #9   manifest + canary               병합 (병합 커밋 7cf236b)
-브랜치   chore/daily-live-deploy         진행 중. Cloudflare 자동 배포 재개
+PR #10  이미지 장애를 차단 경로에서 분리   병합 (병합 커밋 ea6c582)
 ```
+
+시험 도메인 자동 배포가 실제로 동작한 첫 실행은 run #6(2026-08-21).
+봇 커밋 `d6d0dff` 의 데이터가 `test.korea-in-uae.com` 에 반영됐고,
+공식 도메인은 어제 데이터(2026-08-20) 그대로다 — 아직 전환하지 않았다.
 
 ## 명령어와 검증
 
