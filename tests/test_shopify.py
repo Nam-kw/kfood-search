@@ -84,3 +84,214 @@ def test_shopify_accepts_featured_image_before_image_id() -> None:
     result = collect(SHOPS["1004"], FakeClient(source), [], max_pages=2)
 
     assert result.products[0].source_image_url == "https://cdn.shopify.com/featured.jpg"
+
+
+class SignalClient:
+    """`products.json` · `collections.json` · 컬렉션별 상품을 함께 흉내낸다.
+
+    이 저장소 방식대로 목킹 라이브러리 없이 손으로 만든다.
+    """
+
+    def __init__(self, products, collections=None, collection_products=None, fail=()):
+        self.products = products
+        self.collections = collections or []
+        self.collection_products = collection_products or {}
+        self.fail = set(fail)
+        self.urls = []
+
+    def get(self, url: str):
+        self.urls.append(url)
+        for marker in self.fail:
+            if marker in url:
+                raise RuntimeError("404 Client Error: NOT FOUND")
+        if "/collections.json" in url:
+            return SimpleNamespace(json=lambda: {"collections": self.collections})
+        if "/collections/" in url:
+            handle = url.split("/collections/")[1].split("/")[0]
+            page = int(url.split("page=")[1]) if "page=" in url else 1
+            items = self.collection_products.get(handle, []) if page == 1 else []
+            return SimpleNamespace(json=lambda: {"products": [{"id": i} for i in items]})
+        page = int(url.split("page=")[1].split("&")[0]) if "page=" in url else 1
+        items = self.products if page == 1 else []
+        return SimpleNamespace(json=lambda: {"products": items})
+
+
+def _source(product_id=100, product_type="Food", tags=None):
+    return {
+        "id": product_id,
+        "handle": f"item-{product_id}",
+        "title": f"Item {product_id}",
+        "product_type": product_type,
+        "tags": tags if tags is not None else [],
+        "images": [],
+        "variants": [
+            {
+                "id": product_id + 1,
+                "title": "Default Title",
+                "price": "10.00",
+                "compare_at_price": None,
+                "available": True,
+                "barcode": None,
+                "sku": None,
+            }
+        ],
+    }
+
+
+def _run(client, definitions=None):
+    return collect(SHOPS["asaks"], client, definitions or [], max_pages=2)
+
+
+def test_old_json_without_the_new_fields_still_loads() -> None:
+    """기존 상품 JSON 에 세 필드가 없어도 정상 동작해야 한다."""
+    from scraper.models import Product
+
+    product = Product("1", None, None, "n", "n", 1.0, None, "in_stock", "https://x/1")
+    assert product.source_product_type is None
+    assert product.source_tags is None
+    assert product.source_collections is None
+
+
+def test_a_non_shopify_product_omits_the_three_fields() -> None:
+    """필드가 없다 = 이 어댑터는 그 신호를 수집하지 않는다.
+
+    빈 값을 적으면 "확인했는데 없음" 과 구분되지 않는다. 그 구분은 나중에
+    분류 신뢰도를 계산할 때 필요하다.
+    """
+    from scraper.models import Product
+
+    payload = Product("1", None, None, "n", "n", 1.0, None, "in_stock", "https://x/1").to_dict()
+    for name in Product.OPTIONAL_SOURCE_FIELDS:
+        assert name not in payload, f"{name} 이 미수집 매장 JSON 에 들어갔다"
+
+
+def test_shopify_records_an_empty_original_explicitly() -> None:
+    """확인했는데 원본이 비어 있었다는 것도 기록으로 남긴다."""
+    client = SignalClient([_source(product_type="", tags=[])])
+    payload = _run(client).products[0].to_dict()
+
+    assert payload["source_product_type"] == ""
+    assert payload["source_tags"] == []
+    assert payload["source_collections"] == []
+
+    # 원본에 키가 아예 없는 경우도 "확인했는데 없음" 이다. Shopify 를 돌았으니
+    # 미수집이 아니다. None 으로 두면 JSON 에서 빠져 미수집과 뒤섞인다.
+    bare = _source()
+    bare.pop("product_type")
+    bare.pop("tags")
+    payload = _run(SignalClient([bare])).products[0].to_dict()
+    for name in ("source_product_type", "source_tags", "source_collections"):
+        assert name in payload, f"{name} 이 빠졌다 — 미수집과 구분되지 않는다"
+    assert payload["source_product_type"] == ""
+    assert payload["source_tags"] == []
+
+
+def test_shopify_splits_the_three_signals() -> None:
+    client = SignalClient(
+        [_source(product_type="Instant Noodles", tags=["New", "Spicy"])],
+        collections=[{"handle": "ramen", "title": "Ramen"}, {"handle": "best", "title": "Best Seller"}],
+        collection_products={"ramen": [100], "best": [100]},
+    )
+    product = _run(client).products[0]
+
+    assert product.source_product_type == "Instant Noodles"
+    assert product.source_tags == ["New", "Spicy"]
+    assert product.source_collections == ["Best Seller", "Ramen"]
+
+
+def test_source_categories_keep_their_current_meaning() -> None:
+    """`source_categories` 는 분류기가 지금 소비하는 라이브 전선이다.
+
+    product_type + tags 그대로 둔다. tags 의 `New` 오염 제거와 collections
+    반영은 새 분류기를 만들어 dry-run 으로 검증한 뒤에 할 일이다. 여기서
+    바꾸면 다음 일일 수집에서 실제 카테고리가 바뀐다.
+    """
+    client = SignalClient(
+        [_source(product_type="Instant Noodles", tags=["New"])],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100]},
+    )
+    product = _run(client).products[0]
+
+    assert product.source_categories == ["Instant Noodles", "New"]
+    assert "Ramen" not in product.source_categories, "컬렉션은 분류 전선에 넣지 않는다"
+
+
+def test_a_collections_failure_does_not_fail_the_product_collection() -> None:
+    """컬렉션 보강 실패가 상품 수집을 막지 않는다.
+
+    shinsunmi 에서 카테고리 링크 하나가 404 라 989개 수집이 통째로 실패한
+    적이 있다. 같은 실수를 하지 않는다.
+    """
+    client = SignalClient([_source()], fail={"/collections.json"})
+    result = _run(client)
+
+    assert len(result.products) == 1
+    assert result.products[0].source_collections == []
+    assert any("collections.json failed" in w for w in result.warnings), result.warnings
+
+
+def test_a_single_broken_collection_page_is_skipped() -> None:
+    client = SignalClient(
+        [_source()],
+        collections=[{"handle": "broken", "title": "Broken"}, {"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100]},
+        fail={"/collections/broken/"},
+    )
+    result = _run(client)
+
+    assert result.products[0].source_collections == ["Ramen"]
+    assert any("collection pages failed" in w for w in result.warnings), result.warnings
+
+
+def test_a_collection_only_product_is_not_added() -> None:
+    """products.json 이 상품 집합의 정본이다. 컬렉션에만 있는 상품은 세기만 한다."""
+    client = SignalClient(
+        [_source(product_id=100)],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100, 999]},
+    )
+    result = _run(client)
+
+    assert [p.source_product_id for p in result.products] == ["100"]
+    assert any("collection_only_count=1" in w for w in result.warnings), result.warnings
+    assert any("ids=999" in w for w in result.warnings), "어떤 상품인지 남겨야 한다"
+
+
+def test_signal_coverage_is_logged() -> None:
+    client = SignalClient(
+        [_source(product_id=100), _source(product_id=200)],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100]},
+    )
+    result = _run(client)
+
+    assert any("source_collections 1/2" in w for w in result.warnings), result.warnings
+
+
+def test_the_new_signals_do_not_change_the_live_categories() -> None:
+    import json
+    from pathlib import Path
+
+    definitions = json.loads(
+        (Path(__file__).resolve().parents[1] / "config/categories.json").read_text(encoding="utf-8")
+    )
+    source = _source(product_type="Instant Noodles", tags=["New"])
+
+    without = collect(SHOPS["asaks"], SignalClient([source]), definitions, max_pages=2).products[0]
+    with_signal = collect(
+        SHOPS["asaks"],
+        SignalClient(
+            [source],
+            collections=[{"handle": "ramen", "title": "Ramen"}],
+            collection_products={"ramen": [100]},
+        ),
+        definitions,
+        max_pages=2,
+    ).products[0]
+
+    assert with_signal.source_collections == ["Ramen"], "신호는 저장돼야 한다"
+    assert with_signal.category_ids == without.category_ids, (
+        f"원본 신호가 라이브 카테고리를 바꾸면 안 된다: "
+        f"{without.category_ids} → {with_signal.category_ids}"
+    )
