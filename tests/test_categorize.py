@@ -207,3 +207,71 @@ def test_multiple_name_matches_go_to_review_not_first_hit():
     assert result.category_review_reason == "unresolved_name"
     assert result.primary_category is None
     assert set(result.candidates) >= {"noodles", "ready-meals"}
+
+
+# --- 1D.1 이름 규칙 회귀: 정답 표본 + 오탐 표본 ---------------------------
+
+def _broad(label, name, shop="dkj"):
+    return classify(product(source_categories=[label], name_clean=name), shop, RULES)
+
+
+@pytest.mark.parametrize(
+    "label,name,expected",
+    [
+        ("김치/반찬/국/전/튀김/김밥/죽", "[DKJ] 황태미역국 1.4kg", "ready-meals"),
+        ("김치/반찬/국/전/튀김/김밥/죽", "[DKJ] 해물파전 550g", "ready-meals"),
+        ("김치/반찬/국/전/튀김/김밥/죽", "[DKJ] 무 조림 450g", "kimchi-sides"),
+        ("김치/반찬/국/전/튀김/김밥/죽", "[DKJ] 배추우거지지짐 1.2kg", "ready-meals"),
+        ("간편식/통조림", "사조 꽁치 통조림 300gm", "seafood-fishcake-dried"),
+        ("간편식/통조림", "호텔컬렉션 한우 사골 추어탕 450gm", "ready-meals"),
+        ("간편식/통조림", "아워홈 특 전복죽 270gm", "ready-meals"),
+        ("수산/어묵/맛살/햄/냉동식품", "[Russia] 대구필렛 700g", "seafood-fishcake-dried"),
+        ("수산/어묵/맛살/햄/냉동식품", "[목우촌] 주부9단살코기햄 1kg", "meat"),
+        ("채소/과일/절임류/두부/묵", "[Local] 오이 500g", "produce"),
+        ("채소/과일/절임류/두부/묵", "[DKJ] 청포묵 420g", "tofu-dairy-eggs"),
+        ("채소/과일/절임류/두부/묵", "[마수아] 건무청시래기 100g", "kimchi-sides"),
+    ],
+)
+def test_name_terms_narrow_broad_labels(label, name, expected):
+    result = _broad(label, name)
+    assert result.primary_category == expected, result.candidates
+    assert result.confidence == "medium"
+
+
+@pytest.mark.parametrize(
+    "label,name",
+    [
+        # 이름이 두 후보를 동시에 가리키면 하나를 고르지 않는다.
+        ("김치/반찬/국/전/튀김/김밥/죽", "[DKJ] 돈육김치찌개 1.4kg"),
+        # 후보 밖 카테고리를 가리키는 단어는 판정을 바꾸지 못한다.
+        ("간식/음료", "농심 자갈치 90gm"),
+    ],
+)
+def test_name_terms_do_not_force_ambiguous_cases(label, name):
+    result = _broad(label, name)
+    assert result.confidence == "review"
+    assert result.category_review_reason == "unresolved_broad"
+    assert result.primary_category is None
+
+
+@pytest.mark.parametrize(
+    "name,must_not_be",
+    [
+        ("쉐프컬렉션 꿀고추장 제육볶음 200gm", "kimchi-sides"),   # '볶음' 을 넣지 않은 이유
+        ("[해태] 포도봉봉 238ml", "produce"),                    # '포도' 가 음료를 채소로 만들면 안 된다
+        ("크라운 산도 딸기 161 GM", "produce"),
+        ("청정원 싱글 파우치 토마토 소스 170gm", "produce"),
+        ("[오리온] 마이구미 /포도맛 97g", "produce"),
+    ],
+)
+def test_name_terms_avoid_known_false_positives(name, must_not_be):
+    hits = RULES.name_matches(name)
+    assert must_not_be not in hits or len(hits) > 1, f"{name} → {hits}"
+
+
+def test_ready_meals_terms_have_no_stray_non_korean_characters():
+    """'国밥' 같은 오타를 막는다."""
+    import re
+    for cid, terms in RULES.name_terms.items():
+        for term in terms:
+            assert not re.search(r"[一-鿿]", term), f"{cid}: {term}"

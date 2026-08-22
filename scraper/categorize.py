@@ -31,6 +31,7 @@ class Evidence:
     value: str
     specificity: str            # specific | broad | attribute | name
     maps_to: Tuple[str, ...]
+    core: str = ""              # 속성을 뗀 라벨. 상하위 관계는 이것으로 본다
 
 
 @dataclass(frozen=True)
@@ -50,6 +51,7 @@ class Result:
     confidence: str = "review"
     category_review_reason: Optional[str] = None
     conflict_class: Optional[str] = None
+    resolution_reason: Optional[str] = None
     storage: str = "unknown"
     storage_review_reason: Optional[str] = None
     halal_status: str = "unknown"
@@ -76,6 +78,7 @@ class Result:
             "confidence": self.confidence,
             "category_review_reason": self.category_review_reason,
             "conflict_class": self.conflict_class,
+            "resolution_reason": self.resolution_reason,
             "storage": self.storage,
             "storage_review_reason": self.storage_review_reason,
             "halal_status": self.halal_status,
@@ -147,6 +150,13 @@ class Rules:
                 if core.lower().startswith(prefix.lower()) and len(core) > len(prefix):
                     core, storage, changed = core[len(prefix):].strip(), "chilled", True
         return core, storage, halal
+
+    def outranked_parents(self, labels: Set[str]) -> Set[str]:
+        """하위 라벨이 함께 있으면 상위 라벨은 카테고리 판정에서 진다."""
+        return {
+            parent for parent, child in self.parent_child
+            if parent in labels and child in labels
+        }
 
     def classify_conflict(self, labels: Set[str], categories: Set[str]) -> str:
         """충돌을 유형별로 분해만 한다. 여기서 해소하지 않는다."""
@@ -242,7 +252,7 @@ def classify(product: Dict[str, Any], shop: str, rules: Rules) -> Result:
                 )
             continue
         kind = "specific" if len(cats) == 1 else "broad"
-        result.evidence.append(Evidence(field_name, label, kind, cats))
+        result.evidence.append(Evidence(field_name, label, kind, cats, core or label))
         if kind == "specific":
             specific.add(cats[0])
         else:
@@ -270,12 +280,28 @@ def _decide_category(
         result.confidence = "high"
         return
     if len(specific) > 1:
+        specific_evidence = [e for e in result.evidence if e.specificity == "specific"]
+        cores = {e.core for e in specific_evidence}
+        losers = rules.outranked_parents(cores)
+        survivors = {
+            cat for e in specific_evidence if e.core not in losers for cat in e.maps_to
+        }
+        if losers and len(survivors) == 1:
+            # 상위 근거를 지우지 않는다. evidence 에 남기고 무시된 이유만 붙인다.
+            result.primary_category = next(iter(survivors))
+            result.candidates = [result.primary_category]
+            result.confidence = "medium"
+            result.conflict_class = "parent_child"
+            result.resolution_reason = "parent_child_precedence"
+            for label in sorted({e.value for e in specific_evidence if e.core in losers}):
+                result.ignored.append(Ignored(value=label, reason="outranked_by_child"))
+            return
         result.candidates = sorted(specific)
         result.confidence = "review"
         result.category_review_reason = "conflicting_specific"
-        result.conflict_class = rules.classify_conflict(
-            {e.value for e in result.evidence if e.specificity == "specific"}, specific
-        )
+        # 상하위를 걷어내도 안 풀리면 남은 라벨로 유형을 다시 본다.
+        remaining = {e.core for e in specific_evidence if e.core not in losers} or cores
+        result.conflict_class = rules.classify_conflict(remaining, survivors or specific)
         return
 
     name_hits = rules.name_matches(result.name_clean)
@@ -291,7 +317,7 @@ def _decide_category(
             result.confidence = "medium"
             if narrowed:
                 result.evidence.append(
-                    Evidence("name_clean", result.name_clean, "name", tuple(sorted(narrowed)))
+                    Evidence("name_clean", result.name_clean, "name", tuple(sorted(narrowed)), result.name_clean)
                 )
             return
         result.candidates = sorted(pool)
@@ -305,7 +331,7 @@ def _decide_category(
         result.candidates = unique_hits
         result.confidence = "low"
         result.evidence.append(
-            Evidence("name_clean", result.name_clean, "name", (unique_hits[0],))
+            Evidence("name_clean", result.name_clean, "name", (unique_hits[0],), result.name_clean)
         )
         return
     if len(unique_hits) > 1:

@@ -245,14 +245,39 @@ def test_conflicts_are_decomposed_by_type(labels, expected):
     assert RULES.classify_conflict(labels, cats) == expected
 
 
-def test_conflict_types_are_not_resolved_yet():
-    """분해만 한다. 이번 단계에서 카테고리를 확정하지 않는다."""
+def test_parent_child_resolves_to_medium_keeping_parent_evidence():
+    """1D.1: 하위 라벨이 이긴다. high 가 아니라 medium 이고 상위 근거는 보존한다."""
     from scraper.categorize import classify
     result = classify(
         {"source_product_id": "1", "url": "u", "name_clean": "신라면",
          "source_product_type": "Instant Ramyun", "source_tags": ["Instant & Ready Meals"]},
         "1004", RULES,
     )
+    assert result.primary_category == "noodles"
+    assert result.confidence == "medium", "충돌을 거쳐 나온 판정을 high 로 올리지 않는다"
+    assert result.resolution_reason == "parent_child_precedence"
     assert result.conflict_class == "parent_child"
+    values = {e.value for e in result.evidence}
+    assert "Instant & Ready Meals" in values, "상위 근거를 삭제하면 안 된다"
+    assert any(i.value == "Instant & Ready Meals" and i.reason == "outranked_by_child"
+               for i in result.ignored)
+
+
+@pytest.mark.parametrize(
+    "signals",
+    [
+        {"source_product_type": "Kitchen Essentials", "source_tags": ["Seaweed"]},
+        {"source_product_type": "Beverages", "source_tags": ["Milk"]},
+        {"source_product_type": "Drinks & Beverages", "source_tags": ["Snacks & Sweets"]},
+    ],
+)
+def test_other_conflict_types_stay_in_review(signals):
+    """1D.1 은 parent_child 만 푼다. 나머지 102건은 건드리지 않는다."""
+    from scraper.categorize import classify
+    payload = {"source_product_id": "1", "url": "u", "name_clean": "무관한 이름"}
+    payload.update(signals)
+    result = classify(payload, "1004", RULES)
     assert result.confidence == "review"
     assert result.primary_category is None
+    assert result.resolution_reason is None
+    assert result.conflict_class in {"noisy_collection", "taxonomy_overlap", "genuine_conflict"}

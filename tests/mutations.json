@@ -544,5 +544,40 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "        if any(pair <= categories for pair in self.taxonomy_overlap):",
     "replace": "        if False:"
+  },
+  {
+    "label": "상하위는 core 라벨로 본다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        cores = {e.core for e in specific_evidence}",
+    "replace": "        cores = {e.value for e in specific_evidence}"
+  },
+  {
+    "label": "상하위 해소는 medium",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            result.confidence = \"medium\"\n            result.conflict_class = \"parent_child\"",
+    "replace": "            result.confidence = \"high\"\n            result.conflict_class = \"parent_child\""
+  },
+  {
+    "label": "상위 근거를 보존한다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "                result.ignored.append(Ignored(value=label, reason=\"outranked_by_child\"))",
+    "replace": "                pass"
+  },
+  {
+    "label": "안 풀린 충돌은 유형 재판정",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        remaining = {e.core for e in specific_evidence if e.core not in losers} or cores",
+    "replace": "        remaining = cores"
+  },
+  {
+    "label": "상하위가 하나로 안 좁으면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if losers and len(survivors) == 1:",
+    "replace": "        if losers and len(survivors) >= 1:"
   }
 ]
