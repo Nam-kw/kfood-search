@@ -17,6 +17,7 @@ _spec.loader.exec_module(dry_run)
 
 from scraper.categorize import Evidence, Result, Rules  # noqa: E402
 import collections
+import re
 
 RULES = Rules.load(ROOT / "config/category_rules.json")
 
@@ -126,7 +127,7 @@ def test_sample_csv_has_human_grading_columns(tmp_path):
 def test_score_reports_both_ambiguous_denominators(tmp_path, capsys):
     path = tmp_path / "sample.csv"
     with path.open("w", newline="", encoding="utf-8") as handle:
-        writer = csv.DictWriter(handle, fieldnames=dry_run.SAMPLE_COLUMNS)
+        writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
         writer.writeheader()
         for verdict in ["correct"] * 8 + ["incorrect"] * 2 + ["ambiguous"] * 10:
             writer.writerow({"primary_category": "noodles", "verdict": verdict})
@@ -134,10 +135,8 @@ def test_score_reports_both_ambiguous_denominators(tmp_path, capsys):
     out = capsys.readouterr().out
     assert "80.0%" in out, "ambiguous 제외 분모"
     assert "40.0%" in out, "ambiguous 를 오답으로 본 하한"
-    assert "ambiguous              10" in out
+    assert "ambiguous 10" in out
 
-
-# --- 집계 불변식 ----------------------------------------------------------
 
 def test_transition_totals_match_source_counts():
     """전이표 합계가 원본 합계와 어긋나면 안 된다 (행·고유 각각)."""
@@ -342,13 +341,43 @@ def test_diagnose_catches_products_narrowed_into_review(tmp_path):
     assert len(groups["D_narrowed_to_review"]) == 1
 
 
+def _synthetic_world(tmp_path):
+    """합성 baseline + 결과. 일일 상품 데이터에 기대지 않는다."""
+    products = [
+        Result(shop="s", source_product_id="a", url="u", name_clean="n",
+               primary_category="noodles", candidates=["noodles"], confidence="medium",
+               conflict_class="parent_child", resolution_reason="parent_child_precedence"),
+        Result(shop="s", source_product_id="b", url="u", name_clean="n",
+               primary_category="produce", candidates=["produce"], confidence="medium"),
+        Result(shop="s", source_product_id="c", url="u", name_clean="n",
+               confidence="review", category_review_reason="conflicting_specific",
+               candidates=["seaweed", "household-kitchen"], conflict_class="noisy_collection"),
+        Result(shop="s", source_product_id="d", url="u", name_clean="n",
+               confidence="review", category_review_reason="unresolved_broad"),
+        Result(shop="s", source_product_id="e", url="u", name_clean="n",
+               primary_category="meat", candidates=["meat"], confidence="high"),
+    ]
+    base = _baseline(tmp_path, [
+        _base_entry("s", "a", category_review_reason="conflicting_specific",
+                    conflict_class="parent_child"),
+        _base_entry("s", "b"),
+        _base_entry("s", "c", category_review_reason="conflicting_specific",
+                    conflict_class="parent_child"),
+        _base_entry("s", "d", primary_category="produce", confidence="medium",
+                    category_review_reason=None),
+        _base_entry("s", "e", primary_category="meat", confidence="high",
+                    category_review_reason=None),
+    ])
+    return products, base
+
+
 def test_diagnose_csv_carries_the_new_decision_fields(tmp_path):
-    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
-    dry_run.write_diagnosis(products, ROOT / "out/v1-baseline/results.json", tmp_path)
+    products, base = _synthetic_world(tmp_path)
+    dry_run.write_diagnosis(products, base, tmp_path)
     with (tmp_path / "diagnose.csv").open(encoding="utf-8") as handle:
         reader = csv.DictReader(handle)
         assert {"resolution_reason", "conflict_class", "category_review_reason",
-                "candidates", "old_category", "group"} <= set(reader.fieldnames)
+                "candidates", "old_category", "old_confidence", "group"} <= set(reader.fieldnames)
         rows = list(reader)
     assert {r["group"] for r in rows} == {
         "A_parent_child_resolved", "B_name_resolved_broad",
@@ -356,11 +385,101 @@ def test_diagnose_csv_carries_the_new_decision_fields(tmp_path):
     assert all(r["verdict"] == "" for r in rows)
 
 
-def test_parent_child_population_splits_into_resolved_and_review():
-    """v1 후보 126 = 자동 해결 109 + review 유지 17."""
-    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
-    groups = dry_run.diagnose_groups(products, ROOT / "out/v1-baseline/results.json")
+def test_parent_child_population_splits_into_resolved_and_review(tmp_path):
+    """불변식만 본다. 실제 109/17 은 매일 바뀌므로 보고서에 적는다."""
+    products, base = _synthetic_world(tmp_path)
+    groups = dry_run.diagnose_groups(products, base)
+    original = sum(1 for r in dry_run.load_baseline(base).values()
+                   if r.get("conflict_class") == "parent_child")
     resolved = len(groups["A_parent_child_resolved"])
-    still_review = len(groups["C_reclassified_noisy"])
-    assert (resolved, still_review) == (109, 17)
-    assert resolved + still_review == 126
+    reclassified = len(groups["C_reclassified_noisy"])
+    assert resolved + reclassified == original
+    assert resolved and reclassified, "두 갈래가 모두 나와야 의미 있는 검사다"
+
+
+def test_baseline_loader_accepts_both_shapes(tmp_path):
+    entries = [_base_entry("s", "1")]
+    plain = tmp_path / "plain.json"
+    plain.write_text(json.dumps(entries), encoding="utf-8")
+    wrapped = tmp_path / "wrapped.json"
+    wrapped.write_text(json.dumps({"schema": [], "results": entries}), encoding="utf-8")
+    assert dry_run.load_baseline(plain) == dry_run.load_baseline(wrapped)
+
+
+def test_default_baseline_is_tracked_by_git():
+    """out/ 는 gitignore 대상이라 깨끗한 checkout 에서 재현되지 않는다."""
+    default = ROOT / "tests/fixtures/v1-baseline-compact.json"
+    assert default.exists(), "기본 baseline 이 저장소에 없다"
+    if subprocess.run(["git", "rev-parse", "--git-dir"], cwd=ROOT,
+                      capture_output=True).returncode != 0:
+        pytest.skip("git 저장소가 아니다 (clean-checkout 모사 등)")
+    ignored = subprocess.run(["git", "check-ignore", str(default)],
+                             cwd=ROOT, capture_output=True, text=True)
+    assert ignored.returncode != 0, f"{default} 가 gitignore 대상이다"
+    tracked = subprocess.run(["git", "ls-files", "--error-unmatch", str(default)],
+                             cwd=ROOT, capture_output=True, text=True)
+    assert tracked.returncode == 0, f"{default} 가 추적되지 않는다"
+
+
+def test_no_test_reads_gitignored_output_directory():
+    for path in sorted((ROOT / "tests").glob("test_*.py")):
+        assert not re.search(r'ROOT\s*/\s*[\'"]out', path.read_text(encoding="utf-8")), path
+
+
+# --- 채점 집계 ------------------------------------------------------------
+
+def _graded(tmp_path, rows):
+    path = tmp_path / "diagnose.csv"
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
+        writer.writeheader()
+        for group, category, verdict in rows:
+            writer.writerow({"group": group, "primary_category": category, "verdict": verdict})
+    return path
+
+
+def test_score_reports_per_group_accuracy(tmp_path, capsys):
+    path = _graded(tmp_path, (
+        [("A_parent_child_resolved", "noodles", "correct")] * 8
+        + [("A_parent_child_resolved", "noodles", "incorrect")] * 2
+        + [("B_name_resolved_broad", "produce", "correct")] * 5
+        + [("B_name_resolved_broad", "produce", "ambiguous")] * 5
+    ))
+    dry_run.score(path)
+    out = capsys.readouterr().out
+    assert "집단별" in out
+    assert "A_parent_child_resolved" in out and "B_name_resolved_broad" in out
+    assert "80.0%" in out, "A 집단의 ambiguous 제외 정확도"
+    assert "100.0%" in out, "B 집단은 오답이 없다"
+    assert "50.0%" in out, "B 집단의 하한 (ambiguous 를 오답으로)"
+
+
+def test_score_rejects_unknown_verdicts(tmp_path, capsys):
+    path = _graded(tmp_path, [
+        ("A_parent_child_resolved", "noodles", "correct"),
+        ("A_parent_child_resolved", "noodles", "맞음"),
+        ("A_parent_child_resolved", "noodles", "yes"),
+        ("A_parent_child_resolved", "noodles", ""),
+    ])
+    dry_run.score(path)
+    out = capsys.readouterr().out
+    assert "허용되지 않는 verdict" in out
+    assert "맞음(1)" in out and "yes(1)" in out
+    assert "채점 1" in out and "미채점 1" in out
+
+
+def test_score_accepts_mixed_case_verdicts(tmp_path, capsys):
+    path = _graded(tmp_path, [("A", "noodles", "CORRECT"), ("A", "noodles", " Incorrect ")])
+    dry_run.score(path)
+    assert "채점 2" in capsys.readouterr().out
+
+
+def test_conflict_classes_sum_to_conflicting_specific():
+    """유형 분해가 충돌 총계와 어긋나면 안 된다."""
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    conflicts = [p for p in products if p.category_review_reason == "conflicting_specific"]
+    classes = collections.Counter(p.conflict_class for p in conflicts)
+    assert None not in classes, "유형이 붙지 않은 충돌이 있다"
+    assert sum(classes.values()) == len(conflicts)
+    assert set(classes) <= {"parent_child", "noisy_collection",
+                            "taxonomy_overlap", "genuine_conflict"}

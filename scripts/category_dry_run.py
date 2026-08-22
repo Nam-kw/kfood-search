@@ -14,7 +14,7 @@ import json
 import random
 import sys
 from pathlib import Path
-from typing import Any, Dict, List, Sequence
+from typing import Any, Dict, List, Sequence, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -181,10 +181,16 @@ DIAGNOSE_COLUMNS = [
 ]
 
 
+def load_baseline(path: Path) -> Dict[tuple, Dict[str, Any]]:
+    """compact fixture 와 전체 results.json 을 모두 받는다."""
+    payload = json.loads(Path(path).read_text(encoding="utf-8"))
+    entries = payload["results"] if isinstance(payload, dict) else payload
+    return {(r["shop"], r["source_product_id"]): r for r in entries}
+
+
 def diagnose_groups(products, baseline_path: Path):
     """v1 대비 실제로 바뀐 집단만 모은다. 바뀌지 않은 상품은 검증 대상이 아니다."""
-    old = {(r["shop"], r["source_product_id"]): r
-           for r in json.loads(baseline_path.read_text(encoding="utf-8"))}
+    old = load_baseline(baseline_path)
     groups: Dict[str, List] = collections.OrderedDict(
         (name, []) for name in ("A_parent_child_resolved", "B_name_resolved_broad",
                                 "C_reclassified_noisy", "D_narrowed_to_review")
@@ -246,27 +252,56 @@ def write_diagnosis(products, baseline_path: Path, out_dir: Path, per_group: int
     print(f"\n  {len(picked)}행 → {path}")
 
 
+VERDICTS = ("correct", "incorrect", "ambiguous")
+
+
+def _accuracy(tally: collections.Counter) -> Tuple[int, int, int]:
+    return tally["correct"], tally["correct"] + tally["incorrect"], sum(
+        tally[v] for v in VERDICTS)
+
+
+def _print_accuracy(label: str, tally: collections.Counter, width: int = 24) -> None:
+    correct, strict, loose = _accuracy(tally)
+    print(f"  {label:{width}} {_pct(correct, strict)} {correct:4}/{strict:<4}"
+          f"  하한 {_pct(correct, loose)}  ambiguous {tally['ambiguous']}")
+
+
 def score(path: Path) -> None:
     rows = list(csv.DictReader(path.open(encoding="utf-8")))
-    graded = [r for r in rows if (r.get("verdict") or "").strip()]
+    graded, invalid = [], collections.Counter()
+    for row in rows:
+        verdict = (row.get("verdict") or "").strip().lower()
+        if not verdict:
+            continue
+        if verdict not in VERDICTS:
+            invalid[verdict] += 1
+            continue
+        row["verdict"] = verdict
+        graded.append(row)
+
+    print(f"전체 {len(rows)}행 · 채점 {len(graded)} · 미채점 {len(rows) - len(graded) - sum(invalid.values())}")
+    if invalid:
+        print("  ✗ 허용되지 않는 verdict: "
+              + ", ".join(f"{k}({v})" for k, v in invalid.most_common())
+              + f"   허용값 {'|'.join(VERDICTS)}")
     if not graded:
         print(f"채점된 행이 없다. {path} 의 verdict 열을 채워라.")
         return
-    tally = collections.Counter(r["verdict"].strip().lower() for r in graded)
-    correct, incorrect, ambiguous = tally["correct"], tally["incorrect"], tally["ambiguous"]
-    strict, loose = correct + incorrect, correct + incorrect + ambiguous
-    print(f"채점 {len(graded)}/{len(rows)}행")
-    print(f"  정확도(ambiguous 제외)  {_pct(correct, strict)}   {correct}/{strict}   ← 주 지표")
-    print(f"  정확도(ambiguous 오답)  {_pct(correct, loose)}   {correct}/{loose}   ← 하한")
-    print(f"  ambiguous              {ambiguous} ({_pct(ambiguous, loose)})")
-    per = collections.defaultdict(collections.Counter)
-    for row in graded:
-        per[row.get("primary_category") or "REVIEW"][row["verdict"].strip().lower()] += 1
-    print("\n  카테고리별 (ambiguous 제외)")
-    for category in sorted(per):
-        c, i = per[category]["correct"], per[category]["incorrect"]
-        print(f"    {category:24} {_pct(c, c + i)}  {c}/{c + i}"
-              f"   ambiguous {per[category]['ambiguous']}")
+
+    overall = collections.Counter(r["verdict"] for r in graded)
+    print("\n== 전체 " + "-" * 54)
+    _print_accuracy("전체", overall)
+    print("  주 지표 = ambiguous 제외 · 하한 = ambiguous 를 오답으로 봄")
+
+    for key, title in (("group", "집단별"), ("primary_category", "카테고리별")):
+        if not any(r.get(key) for r in graded):
+            continue
+        per = collections.defaultdict(collections.Counter)
+        for row in graded:
+            per[row.get(key) or "(review)"][row["verdict"]] += 1
+        print(f"\n== {title} " + "-" * 52)
+        for name in sorted(per):
+            _print_accuracy(name, per[name], width=26)
 
 
 def summarize(products: List[Result], rows: List[Result], rules: Rules) -> None:
@@ -376,7 +411,7 @@ def main() -> int:
     parser.add_argument("--report", type=Path, help="상세 JSON 과 sample.csv 를 쓸 디렉터리")
     parser.add_argument("--score", type=Path, help="사람이 채점한 CSV")
     parser.add_argument("--diagnose", type=Path, help="변경 집단만 뽑을 디렉터리")
-    parser.add_argument("--baseline", type=Path, default=ROOT / "out/v1-baseline/results.json",
+    parser.add_argument("--baseline", type=Path, default=ROOT / "tests/fixtures/v1-baseline-compact.json",
                         help="--diagnose 가 대조할 이전 results.json")
     parser.add_argument("--rules", type=Path, default=ROOT / "config/category_rules.json")
     parser.add_argument("--shops", type=Path, default=ROOT / "data/shops")

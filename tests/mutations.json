@@ -472,8 +472,8 @@
     "label": "채점은 두 분모를 모두 낸다",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "    strict, loose = correct + incorrect, correct + incorrect + ambiguous",
-    "replace": "    strict, loose = correct + incorrect, correct + incorrect"
+    "find": "    return tally[\"correct\"], tally[\"correct\"] + tally[\"incorrect\"], sum(\n        tally[v] for v in VERDICTS)",
+    "replace": "    return tally[\"correct\"], tally[\"correct\"] + tally[\"incorrect\"], tally[\"correct\"] + tally[\"incorrect\"]"
   },
   {
     "label": "report 는 data/ 에 쓰지 않는다",
@@ -600,5 +600,26 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "        elif was[\"confidence\"] != \"review\" and row.confidence == \"review\":",
     "replace": "        elif False:"
+  },
+  {
+    "label": "verdict 허용값 제한",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if verdict not in VERDICTS:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "채점을 집단별로 낸다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    for key, title in ((\"group\", \"집단별\"), (\"primary_category\", \"카테고리별\")):",
+    "replace": "    for key, title in ((\"primary_category\", \"카테고리별\"),):"
+  },
+  {
+    "label": "baseline 은 두 형식을 받는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    entries = payload[\"results\"] if isinstance(payload, dict) else payload",
+    "replace": "    entries = payload"
   }
 ]
