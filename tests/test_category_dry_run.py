@@ -15,7 +15,8 @@ _spec = importlib.util.spec_from_file_location("category_dry_run", ROOT / "scrip
 dry_run = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(dry_run)
 
-from scraper.categorize import Result, Rules  # noqa: E402
+from scraper.categorize import Evidence, Result, Rules  # noqa: E402
+import collections
 
 RULES = Rules.load(ROOT / "config/category_rules.json")
 
@@ -134,3 +135,124 @@ def test_score_reports_both_ambiguous_denominators(tmp_path, capsys):
     assert "80.0%" in out, "ambiguous 제외 분모"
     assert "40.0%" in out, "ambiguous 를 오답으로 본 하한"
     assert "ambiguous              10" in out
+
+
+# --- 집계 불변식 ----------------------------------------------------------
+
+def test_transition_totals_match_source_counts():
+    """전이표 합계가 원본 합계와 어긋나면 안 된다 (행·고유 각각)."""
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    table = dry_run.transition_table(products, ROOT / "data/shops")
+
+    expect_products, expect_rows = collections.Counter(), collections.Counter()
+    for path in sorted((ROOT / "data/shops").glob("*.json")):
+        grouped = collections.defaultdict(list)
+        for item in json.loads(path.read_text(encoding="utf-8"))["products"]:
+            grouped[(path.stem, str(item["source_product_id"]))].append(
+                item.get("category_ids") or ["other"]
+            )
+        for variants in grouped.values():
+            for previous in dict.fromkeys(c for cats in variants for c in cats):
+                expect_products[previous] += 1
+                expect_rows[previous] += sum(1 for cats in variants if previous in cats)
+
+    for previous, entry in table.items():
+        assert sum(entry["products"].values()) == expect_products[previous], previous
+        assert sum(entry["rows"].values()) == expect_rows[previous], previous
+    assert set(table) == set(expect_products)
+
+
+def test_other_is_reported_on_both_bases():
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    other = dry_run.transition_table(products, ROOT / "data/shops")["other"]
+    products_total, rows_total = sum(other["products"].values()), sum(other["rows"].values())
+    assert products_total == 1159 and rows_total == 1174, "행 기준과 고유 기준이 실제로 다르다"
+    assert products_total != rows_total
+
+
+# --- 보호 경로 ------------------------------------------------------------
+
+@pytest.mark.parametrize("target", ["data", "data/out", "data/a/b/c",
+                                    "public/data", "public/data/out"])
+def test_report_refuses_protected_subpaths(target):
+    assert dry_run.is_protected(ROOT / target), target
+
+
+@pytest.mark.parametrize("target", ["out", "out/1d", "public/images"])
+def test_report_allows_other_paths(target):
+    assert not dry_run.is_protected(ROOT / target), target
+
+
+def test_report_subpath_is_refused_end_to_end():
+    proc = subprocess.run(
+        [sys.executable, str(ROOT / "scripts/category_dry_run.py"), "--report", str(ROOT / "data/out")],
+        cwd=ROOT, capture_output=True, text=True,
+    )
+    assert proc.returncode != 0 and not (ROOT / "data/out").exists()
+
+
+# --- variant 축 병합 ------------------------------------------------------
+
+def _variant(shop, spid, **kwargs):
+    return Result(shop=shop, source_product_id=spid, url="u", name_clean="n",
+                  primary_category="noodles", candidates=["noodles"], confidence="high", **kwargs)
+
+
+def test_variant_storage_disagreement_is_recorded():
+    rows = [_variant("asaks", "9", storage="frozen"), _variant("asaks", "9", storage="chilled")]
+    merged = dry_run.collapse_to_products(rows)[0]
+    assert merged.primary_category == "noodles", "카테고리는 합의했다"
+    assert merged.storage == "unknown"
+    assert merged.storage_review_reason.startswith("variant_storage_disagreement")
+
+
+def test_variant_halal_disagreement_keeps_store_statement():
+    rows = [_variant("asaks", "9", halal_status="non_halal"), _variant("asaks", "9")]
+    merged = dry_run.collapse_to_products(rows)[0]
+    assert merged.halal_status == "non_halal", "한 variant 의 매장 표시를 잃으면 안 된다"
+    assert merged.halal_review_reason.startswith("variant_halal_disagreement")
+
+
+def test_variant_flags_are_unioned_not_taken_from_first_row():
+    rows = [_variant("asaks", "9", marketing_flags=["new"]),
+            _variant("asaks", "9", marketing_flags=["promotion"], channel_flags=["sales_channel"])]
+    merged = dry_run.collapse_to_products(rows)[0]
+    assert set(merged.marketing_flags) == {"new", "promotion"}
+    assert merged.channel_flags == ["sales_channel"]
+
+
+def test_variant_evidence_is_unioned():
+    a = Evidence("source_tags", "면류", "specific", ("noodles",))
+    b = Evidence("source_collections", "라면/컵라면", "specific", ("noodles",))
+    rows = [_variant("asaks", "9", evidence=[a]), _variant("asaks", "9", evidence=[b])]
+    merged = dry_run.collapse_to_products(rows)[0]
+    assert merged.evidence == [a, b]
+
+
+# --- 충돌 유형 분해 -------------------------------------------------------
+
+@pytest.mark.parametrize(
+    "labels,expected",
+    [
+        ({"Instant & Ready Meals", "Instant Ramyun"}, "parent_child"),
+        ({"Kitchen Essentials", "Seaweed"}, "noisy_collection"),
+        ({"Beverages", "Milk"}, "taxonomy_overlap"),
+        ({"Drinks & Beverages", "Snacks & Sweets"}, "genuine_conflict"),
+    ],
+)
+def test_conflicts_are_decomposed_by_type(labels, expected):
+    cats = {c for label in labels for c in RULES.labels[label]["c"]}
+    assert RULES.classify_conflict(labels, cats) == expected
+
+
+def test_conflict_types_are_not_resolved_yet():
+    """분해만 한다. 이번 단계에서 카테고리를 확정하지 않는다."""
+    from scraper.categorize import classify
+    result = classify(
+        {"source_product_id": "1", "url": "u", "name_clean": "신라면",
+         "source_product_type": "Instant Ramyun", "source_tags": ["Instant & Ready Meals"]},
+        "1004", RULES,
+    )
+    assert result.conflict_class == "parent_child"
+    assert result.confidence == "review"
+    assert result.primary_category is None

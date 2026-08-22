@@ -458,7 +458,7 @@
     "label": "variant 불일치는 대표값을 쓰지 않는다",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "        if len(members) > 1 and len(cats) > 1:",
+    "find": "        if len(cats) > 1:",
     "replace": "        if False:"
   },
   {
@@ -479,7 +479,70 @@
     "label": "report 는 data/ 에 쓰지 않는다",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "        if target and target.resolve() in (ROOT / \"data\", ROOT / \"public/data\"):",
+    "find": "    if args.report and is_protected(args.report):",
+    "replace": "    if False:"
+  },
+  {
+    "label": "보호 경로는 하위까지 거부",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if resolved == guarded or guarded in resolved.parents:",
+    "replace": "        if resolved == guarded:"
+  },
+  {
+    "label": "variant 보관 불일치 기록",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    if len(storages) == 1:",
+    "replace": "    if True:"
+  },
+  {
+    "label": "variant 논할랄 표시 보존",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        merged.halal_status = \"non_halal\" if \"non_halal\" in halals else \"unknown\"",
+    "replace": "        merged.halal_status = \"unknown\""
+  },
+  {
+    "label": "variant 플래그는 합집합",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    merged.marketing_flags = union(\"marketing_flags\")",
+    "replace": "    merged.marketing_flags = list(members[0].marketing_flags)"
+  },
+  {
+    "label": "variant 근거는 합집합",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    merged.evidence = union(\"evidence\")",
+    "replace": "    merged.evidence = list(members[0].evidence)"
+  },
+  {
+    "label": "전이표 고유/행 기준 분리",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            entry[\"rows\"][target] += sum(1 for cats in variants if previous in cats)",
+    "replace": "            entry[\"rows\"][target] += 1"
+  },
+  {
+    "label": "충돌 유형 분해",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if any((a, b) in self.parent_child for a in labels for b in labels):",
+    "replace": "        if False:"
+  },
+  {
+    "label": "잡음 컬렉션 식별",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if labels & self.noisy_labels:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "분류 경계 중첩 식별",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if any(pair <= categories for pair in self.taxonomy_overlap):",
     "replace": "        if False:"
   }
 ]

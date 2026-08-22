@@ -14,7 +14,7 @@ import json
 import random
 import sys
 from pathlib import Path
-from typing import Dict, List, Sequence
+from typing import Any, Dict, List, Sequence
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -30,6 +30,16 @@ SAMPLE_COLUMNS = [
 ]
 
 
+def is_protected(target: Path) -> bool:
+    """data/ · public/data/ 와 그 모든 하위 경로를 거부한다."""
+    resolved = Path(target).resolve()
+    for name in ("data", "public/data"):
+        guarded = (ROOT / name).resolve()
+        if resolved == guarded or guarded in resolved.parents:
+            return True
+    return False
+
+
 def load_results(rules: Rules, shops_dir: Path) -> List[Result]:
     results: List[Result] = []
     for path in sorted(shops_dir.glob("*.json")):
@@ -38,29 +48,69 @@ def load_results(rules: Rules, shops_dir: Path) -> List[Result]:
     return results
 
 
+def _merge_axes(members: Sequence[Result], merged: Result) -> None:
+    """카테고리 외 축도 합치거나 불일치를 기록한다. 첫 행을 대표로 쓰지 않는다."""
+    storages = {m.storage for m in members}
+    if len(storages) == 1:
+        merged.storage = members[0].storage
+        merged.storage_review_reason = members[0].storage_review_reason
+    else:
+        merged.storage = "unknown"
+        merged.storage_review_reason = "variant_storage_disagreement:" + ",".join(sorted(storages))
+
+    halals = {m.halal_status for m in members}
+    if len(halals) == 1:
+        merged.halal_status = members[0].halal_status
+        merged.halal_review_reason = members[0].halal_review_reason
+    else:
+        # 한 variant 라도 매장이 논할랄로 표시했으면 그 상품은 논할랄이다.
+        merged.halal_status = "non_halal" if "non_halal" in halals else "unknown"
+        merged.halal_review_reason = "variant_halal_disagreement:" + ",".join(sorted(halals))
+
+    def union(attr):
+        seen = []
+        for member in members:
+            for item in getattr(member, attr):
+                if item not in seen:
+                    seen.append(item)
+        return seen
+
+    merged.marketing_flags = union("marketing_flags")
+    merged.channel_flags = union("channel_flags")
+    merged.evidence = union("evidence")
+    merged.ignored = union("ignored")
+    merged.unmapped_labels = union("unmapped_labels")
+
+
 def collapse_to_products(rows: Sequence[Result]) -> List[Result]:
-    """(shop, source_product_id) 단위로 접는다. variant 판정이 갈리면 review 로."""
+    """(shop, source_product_id) 단위로 접는다. 축마다 불일치를 따로 본다."""
     groups: Dict[tuple, List[Result]] = collections.OrderedDict()
     for row in rows:
         groups.setdefault(row.key, []).append(row)
+
     products: List[Result] = []
     for members in groups.values():
         head = members[0]
-        cats = {m.primary_category for m in members}
-        if len(members) > 1 and len(cats) > 1:
-            merged = Result(
-                shop=head.shop, source_product_id=head.source_product_id,
-                url=head.url, name_clean=head.name_clean,
-                candidates=sorted(c for c in cats if c),
-                confidence="review", category_review_reason="variant_disagreement",
-                storage=head.storage, halal_status=head.halal_status,
-                marketing_flags=head.marketing_flags, channel_flags=head.channel_flags,
-                evidence=head.evidence, ignored=head.ignored,
-                unmapped_labels=head.unmapped_labels,
-            )
-            products.append(merged)
-        else:
+        if len(members) == 1:
             products.append(head)
+            continue
+        cats = {m.primary_category for m in members}
+        merged = Result(
+            shop=head.shop, source_product_id=head.source_product_id,
+            url=head.url, name_clean=head.name_clean,
+        )
+        if len(cats) > 1:
+            merged.candidates = sorted(c for c in cats if c)
+            merged.confidence = "review"
+            merged.category_review_reason = "variant_disagreement"
+        else:
+            merged.primary_category = head.primary_category
+            merged.candidates = head.candidates
+            merged.confidence = head.confidence
+            merged.category_review_reason = head.category_review_reason
+            merged.conflict_class = head.conflict_class
+        _merge_axes(members, merged)
+        products.append(merged)
     return products
 
 
@@ -161,6 +211,12 @@ def summarize(products: List[Result], rows: List[Result], rules: Rules) -> None:
     ).most_common():
         print(f"  {str(reason):24} {count:6} {_pct(count, n_p)}")
 
+    conflicts = [p for p in products if p.category_review_reason == "conflicting_specific"]
+    if conflicts:
+        print("\n== 충돌 유형 분해 (해소하지 않음) " + "-" * 30)
+        for kind, count in _counts(conflicts, lambda r: r.conflict_class).most_common():
+            print(f"  {str(kind):24} {count:6} {_pct(count, len(conflicts))}")
+
     print("\n== 카테고리 분포 " + "-" * 45)
     cat_p = _counts(products, lambda r: r.primary_category or "(review)")
     cat_r = _counts(rows, lambda r: r.primary_category or "(review)")
@@ -198,25 +254,46 @@ def summarize(products: List[Result], rows: List[Result], rules: Rules) -> None:
     print("  " + "  ".join(f"{k} {v}" for k, v in flags.most_common()))
 
 
-def transition(products: List[Result], shops_dir: Path) -> None:
-    """기존 category_ids → 신규 15종 전이표."""
-    old: Dict[tuple, List[str]] = {}
+def transition_table(products: Sequence[Result], shops_dir: Path) -> Dict[str, Dict[str, Any]]:
+    """기존 category_ids → 신규 15종. 행·고유 상품 두 기준을 함께 낸다."""
+    old_rows: Dict[tuple, List[List[str]]] = collections.defaultdict(list)
     for path in sorted(shops_dir.glob("*.json")):
         for item in json.loads(path.read_text(encoding="utf-8")).get("products", []):
-            old[(path.stem, str(item.get("source_product_id") or ""))] = item.get("category_ids") or ["other"]
-    table: Dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
-    for row in products:
-        for previous in old.get(row.key, ["other"]):
-            table[previous][row.primary_category or f"(review:{row.category_review_reason})"] += 1
+            key = (path.stem, str(item.get("source_product_id") or ""))
+            old_rows[key].append(item.get("category_ids") or ["other"])
 
-    print("\n== 기존 other 의 이동 " + "-" * 40)
-    for target, count in table["other"].most_common():
-        print(f"  {count:6}  other → {target}")
+    table: Dict[str, Dict[str, Any]] = {}
+    for row in products:
+        variants = old_rows.get(row.key) or [["other"]]
+        target = row.primary_category or f"(review:{row.category_review_reason})"
+        for previous in dict.fromkeys(c for cats in variants for c in cats):
+            entry = table.setdefault(previous, {"products": collections.Counter(),
+                                                "rows": collections.Counter()})
+            entry["products"][target] += 1
+            entry["rows"][target] += sum(1 for cats in variants if previous in cats)
+    return table
+
+
+def transition(products: List[Result], shops_dir: Path) -> None:
+    table = transition_table(products, shops_dir)
+    other = table.get("other", {"products": collections.Counter(), "rows": collections.Counter()})
+    total_p, total_r = sum(other["products"].values()), sum(other["rows"].values())
+    classified = sum(v for k, v in other["products"].items() if not k.startswith("(review"))
+    review = total_p - classified
+
+    print(f"\n== 기존 other 의 이동 " + "-" * 40)
+    print(f"  기준        고유 상품 {total_p}      행 {total_r}")
+    print(f"  분류 성공   {classified:6} {_pct(classified, total_p)}      review {review}")
+    for target, count in other["products"].most_common():
+        print(f"    {count:6} {other['rows'][target]:6}  other → {target}")
+
     print("\n== 기존 카테고리 전체 전이 " + "-" * 35)
-    for previous in sorted(table, key=lambda k: -sum(table[k].values())):
-        total = sum(table[previous].values())
-        top = ", ".join(f"{k} {v}" for k, v in table[previous].most_common(4))
-        print(f"  {previous:16} {total:6}  →  {top}")
+    print(f"  {'기존':16} {'고유':>6} {'행':>6}   상위 이동")
+    for previous in sorted(table, key=lambda k: -sum(table[k]["products"].values())):
+        entry = table[previous]
+        top = ", ".join(f"{k} {v}" for k, v in entry["products"].most_common(4))
+        print(f"  {previous:16} {sum(entry['products'].values()):6} "
+              f"{sum(entry['rows'].values()):6}   {top}")
 
 
 def main() -> int:
@@ -231,9 +308,8 @@ def main() -> int:
         score(args.score)
         return 0
 
-    for target in (args.report,):
-        if target and target.resolve() in (ROOT / "data", ROOT / "public/data"):
-            parser.error("data/ 와 public/data/ 에는 쓰지 않는다")
+    if args.report and is_protected(args.report):
+        parser.error("data/ 와 public/data/ 아래에는 쓰지 않는다")
 
     rules = Rules.load(args.rules)
     rows = load_results(rules, args.shops)

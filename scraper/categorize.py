@@ -49,6 +49,7 @@ class Result:
     candidates: List[str] = field(default_factory=list)
     confidence: str = "review"
     category_review_reason: Optional[str] = None
+    conflict_class: Optional[str] = None
     storage: str = "unknown"
     storage_review_reason: Optional[str] = None
     halal_status: str = "unknown"
@@ -74,6 +75,7 @@ class Result:
             "candidates": self.candidates,
             "confidence": self.confidence,
             "category_review_reason": self.category_review_reason,
+            "conflict_class": self.conflict_class,
             "storage": self.storage,
             "storage_review_reason": self.storage_review_reason,
             "halal_status": self.halal_status,
@@ -98,6 +100,12 @@ class Rules:
         self.affixes: Dict[str, List[str]] = payload["affixes"]
         self.flag_kind: Dict[str, str] = payload["flag_kind"]
         self.name_terms = self._compile_terms(payload["name_terms"])
+        classes = payload.get("conflict_classes", {})
+        self.parent_child = {
+            (pair["parent"], pair["child"]) for pair in classes.get("parent_child", [])
+        }
+        self.noisy_labels = set(classes.get("noisy_labels", []))
+        self.taxonomy_overlap = {frozenset(pair) for pair in classes.get("taxonomy_overlap", [])}
         unknown = {
             cid
             for entry in self.labels.values()
@@ -139,6 +147,16 @@ class Rules:
                 if core.lower().startswith(prefix.lower()) and len(core) > len(prefix):
                     core, storage, changed = core[len(prefix):].strip(), "chilled", True
         return core, storage, halal
+
+    def classify_conflict(self, labels: Set[str], categories: Set[str]) -> str:
+        """충돌을 유형별로 분해만 한다. 여기서 해소하지 않는다."""
+        if any((a, b) in self.parent_child for a in labels for b in labels):
+            return "parent_child"
+        if labels & self.noisy_labels:
+            return "noisy_collection"
+        if any(pair <= categories for pair in self.taxonomy_overlap):
+            return "taxonomy_overlap"
+        return "genuine_conflict"
 
     def name_matches(self, name: str) -> List[str]:
         haystack = normalize_text(name)
@@ -255,6 +273,9 @@ def _decide_category(
         result.candidates = sorted(specific)
         result.confidence = "review"
         result.category_review_reason = "conflicting_specific"
+        result.conflict_class = rules.classify_conflict(
+            {e.value for e in result.evidence if e.specificity == "specific"}, specific
+        )
         return
 
     name_hits = rules.name_matches(result.name_clean)
