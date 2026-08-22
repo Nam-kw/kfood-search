@@ -152,29 +152,34 @@ def collect(
         failures: List[str] = []
         labels = _collect_category_labels(config, client, category_links, max_pages, failures)
         if failures:
-            warnings.append(f"{len(failures)} category pages failed: {', '.join(failures[:5])}")
-        unseen = 0
-        for product_id, names in labels.items():
+            warnings.append(f"{len(failures)} category pages failed: {', '.join(failures)}")
+
+        # `/shop` 전량 수집이 **상품 집합의 정본**이다. 카테고리 페이지는 기존
+        # 상품에 라벨만 덧붙인다. 여기서만 보이는 상품을 추가하면 상품 수가
+        # 말없이 늘고, 그 상품에는 가격·재고·이미지가 없다.
+        category_only: List[str] = []
+        for product_id, names in sorted(labels.items()):
             product = by_id.get(product_id)
             if product is None:
-                # 카테고리에만 있고 /shop 에는 없던 상품. 상품 수를 바꾸지 않기
-                # 위해 추가하지 않고 세기만 한다.
-                unseen += 1
+                category_only.append(product_id)
                 continue
             product.source_categories = sorted(set(product.source_categories) | names)
-        if unseen:
-            warnings.append(f"{unseen} products appear only in category pages")
-
-        # 완성된 원본 집합으로 한 번에 다시 분류한다. 카테고리마다 따로
-        # 분류하면 먼저 붙은 `other` 가 실제 카테고리 옆에 남는다.
-        # cafe24 어댑터가 같은 이유로 같은 방식을 쓴다.
-        for product in products:
-            product.category_ids = classify_categories(
-                product.name_clean,
-                product.source_categories,
-                category_definitions,
-                shop=config.id,
+        if category_only:
+            warnings.append(
+                f"category_only_count={len(category_only)} ids={','.join(category_only)}"
             )
+
+        # **category_ids 를 다시 계산하지 않는다.**
+        #
+        # 이번 단계는 원본 신호 수집만이다. 여기서 재분류하면 다음 cron 이
+        # 도는 순간 라이브 카테고리가 말없이 바뀐다. 새 신호로 분류를 바꾸는
+        # 것은 분류기를 따로 만들어 dry-run 으로 검증한 뒤에 할 일이다.
+        # 지금은 이름 기반 category_ids 를 그대로 둔다.
+        with_signal = sum(1 for product in products if product.source_categories)
+        warnings.append(
+            f"source_categories {with_signal}/{len(products)} "
+            f"from {len(category_links)} categories"
+        )
 
     return CollectionResult(config.id, products, len(discovered_ids), page_count, warnings)
 

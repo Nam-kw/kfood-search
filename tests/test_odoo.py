@@ -270,7 +270,8 @@ def test_a_product_only_in_a_category_page_does_not_change_the_count() -> None:
     result = _collect(client)
 
     assert [p.source_product_id for p in result.products] == ["101"]
-    assert any("only in category pages" in w for w in result.warnings), result.warnings
+    assert any("category_only_count=1" in w for w in result.warnings), result.warnings
+    assert any("ids=999" in w for w in result.warnings), "어떤 상품인지 남겨야 확인할 수 있다"
 
 
 def test_a_dead_category_link_does_not_fail_the_whole_shop() -> None:
@@ -301,3 +302,53 @@ def test_a_dead_category_link_does_not_fail_the_whole_shop() -> None:
     products = {p.source_product_id: p for p in result.products}
     assert products["101"].source_categories == ["Snacks & Sweets"], "다른 카테고리는 계속 붙는다"
     assert any("category pages failed" in w for w in result.warnings), result.warnings
+
+
+def test_source_categories_do_not_change_the_live_category_ids() -> None:
+    """이번 단계는 **원본 신호 수집만**이다.
+
+    여기서 재분류하면 다음 cron 이 도는 순간 라이브 카테고리가 말없이 바뀐다.
+    새 신호로 분류를 바꾸는 것은 분류기를 따로 만들어 dry-run 으로 검증한 뒤에
+    할 일이다. 지금은 이름 기반 category_ids 를 그대로 둔다.
+    """
+    import json
+    from pathlib import Path
+
+    # 실제 정의를 쓴다. 손으로 만든 픽스처는 형식이 어긋나 계약을 못 지킨다.
+    definitions = json.loads(
+        (Path(__file__).resolve().parents[1] / "config/categories.json").read_text(encoding="utf-8")
+    )
+
+    def run(nav, category_pages):
+        from scraper.adapters.odoo import collect
+
+        client = CategoryClient(
+            shop_pages={1: ["101"]}, category_pages=category_pages, nav=nav
+        )
+        client.shop_pages = {1: ["101"]}
+        return collect(SHOPS["shinsunmi"], client, definitions, max_pages=5).products[0]
+
+    without = run("", {})
+    with_signal = run(
+        _nav(("/shop/category/frozen-17", "Frozen Food")),
+        {"/shop/category/frozen-17": {1: ["101"]}},
+    )
+
+    assert with_signal.source_categories == ["Frozen Food"], "신호는 저장돼야 한다"
+    assert with_signal.category_ids == without.category_ids, (
+        f"원본 신호가 라이브 카테고리를 바꾸면 안 된다: "
+        f"{without.category_ids} → {with_signal.category_ids}"
+    )
+
+
+def test_the_signal_coverage_is_logged() -> None:
+    """실패한 카테고리와 최종 보유율을 남긴다. 조용히 줄어들면 알 수 없다."""
+    client = CategoryClient(
+        shop_pages={1: ["101", "102"]},
+        category_pages={"/shop/category/snacks-413": {1: ["101"]}},
+        nav=_nav(("/shop/category/snacks-413", "Snacks & Sweets")),
+    )
+    result = _collect(client)
+
+    assert any("source_categories 1/2" in w for w in result.warnings), result.warnings
+    assert any("from 1 categories" in w for w in result.warnings), result.warnings
