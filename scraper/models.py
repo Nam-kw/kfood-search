@@ -20,6 +20,16 @@ class Product:
     url: str
     source_image_url: Optional[str] = None
     source_categories: List[str] = field(default_factory=list)
+    # 매장이 준 원본 신호. **분류에 쓰지 않는다.** `source_categories` 가
+    # 분류기가 소비하는 라이브 전선이고, 이 셋은 그 옆에 쌓아 두는 정보함이다.
+    #
+    # `None` 과 빈 값은 다르다.
+    #   필드 없음   이 어댑터는 그 신호를 수집하지 않는다 (미확인)
+    #   "" 또는 []  수집했는데 원본이 비어 있었다 (확인 완료)
+    # 나중에 분류 신뢰도를 계산할 때 둘을 구분해야 한다.
+    source_product_type: Optional[str] = None
+    source_tags: Optional[List[str]] = None
+    source_collections: Optional[List[str]] = None
     category_ids: List[str] = field(default_factory=list)
     expiry_date: Optional[str] = None
     promotion_label: Optional[str] = None
@@ -30,8 +40,16 @@ class Product:
         variant = self.source_variant_id or "_"
         return f"{shop}:{self.source_product_id}:{variant}"
 
+    #: `None` 일 때 JSON 에서 통째로 빼는 필드. "미수집" 과 "확인했는데 없음" 을
+    #: 구분하기 위해서다. 비-Shopify 매장 2,887개에 빈 값을 적지 않는다.
+    OPTIONAL_SOURCE_FIELDS = ("source_product_type", "source_tags", "source_collections")
+
     def to_dict(self) -> Dict[str, Any]:
-        return asdict(self)
+        payload = asdict(self)
+        for name in self.OPTIONAL_SOURCE_FIELDS:
+            if payload.get(name) is None:
+                payload.pop(name, None)
+        return payload
 
 
 @dataclass

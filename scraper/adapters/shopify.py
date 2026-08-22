@@ -1,12 +1,62 @@
 from __future__ import annotations
 
-from typing import Any, List, Optional
+from typing import Any, Dict, List, Optional, Set
 from urllib.parse import urlencode
 
 from scraper.http import HttpClient
 from scraper.models import CollectionResult, Product
 from scraper.normalize import classify_categories, normalize_gtin
 from scraper.shops import ShopConfig
+
+
+def _collection_index(
+    config: ShopConfig,
+    client: HttpClient,
+    warnings: List[str],
+) -> Dict[str, Set[str]]:
+    """{상품 id: 컬렉션 제목들}. **실패해도 상품 수집을 막지 않는다.**
+
+    asaks 는 상품 250개 표본 중 201개가 `product_type`·`tags` 둘 다 비어 있다.
+    그 매장에서 유일하게 남은 분류 신호가 컬렉션이다.
+
+    shinsunmi 에서 카테고리 링크 하나가 404 라 989개 수집이 통째로 실패한 적이
+    있다. 같은 실수를 하지 않는다 — 여기서 실패하면 경고만 남기고 넘어간다.
+    """
+    index: Dict[str, Set[str]] = {}
+    try:
+        collections = client.get(f"{config.base_url}/collections.json?limit=250").json().get(
+            "collections", []
+        )
+    except Exception as error:  # noqa: BLE001
+        warnings.append(
+            f"collections.json failed: {config.base_url}/collections.json?limit=250 "
+            f"({type(error).__name__})"
+        )
+        return index
+
+    failures: List[str] = []
+    for collection in collections:
+        handle = collection.get("handle")
+        title = (collection.get("title") or "").strip()
+        if not handle or not title:
+            continue
+        for page in range(1, 51):
+            url = f"{config.base_url}/collections/{handle}/products.json?limit=250&page={page}"
+            try:
+                items = client.get(url).json().get("products", [])
+            except Exception as error:  # noqa: BLE001
+                # 어느 페이지가 깨졌는지 바로 재현할 수 있게 URL 을 그대로 남긴다.
+                # handle 만 남기면 페이지 번호를 잃어 다시 찾아야 한다.
+                failures.append(f"{url} ({type(error).__name__})")
+                break
+            if not items:
+                break
+            for item in items:
+                index.setdefault(str(item["id"]), set()).add(title)
+    if failures:
+        warnings.append(f"{len(failures)} collection pages failed: {', '.join(failures)}")
+    warnings.append(f"collections {len(collections)} indexed for {len(index)} products")
+    return index
 
 
 def collect(
@@ -17,6 +67,9 @@ def collect(
 ) -> CollectionResult:
     products: List[Product] = []
     page_count = 0
+    warnings: List[str] = []
+    collection_index = _collection_index(config, client, warnings)
+    seen_product_ids: Set[str] = set()
 
     for page in range(1, max_pages + 1):
         query = urlencode({"limit": 250, "page": page})
@@ -27,11 +80,21 @@ def collect(
         page_count += 1
 
         for source in source_products:
+            # **기존 그대로 둔다.** 이 필드는 분류기가 지금 소비하는 라이브
+            # 전선이다. 내용을 바꾸면 다음 일일 수집에서 실제 카테고리가
+            # 바뀐다. tags 의 `New` 오염 제거와 collections 반영은 새 분류기를
+            # 만들어 dry-run 으로 검증한 뒤에 할 일이다.
             source_categories = [
                 value
                 for value in [source.get("product_type"), *source.get("tags", [])]
                 if value
             ]
+            # 원본 신호는 따로 나눠 담는다. 확인했는데 비어 있었다는 것도
+            # 기록으로 남는다 — 필드가 없는 것(미수집)과 다르다.
+            product_type = str(source.get("product_type") or "")
+            tags = [str(tag) for tag in (source.get("tags") or [])]
+            collections = sorted(collection_index.get(str(source["id"]), set()))
+            seen_product_ids.add(str(source["id"]))
             for variant in source.get("variants", []):
                 variant_name = variant.get("title")
                 if variant_name == "Default Title":
@@ -54,6 +117,9 @@ def collect(
                         url=url,
                         source_image_url=_variant_image_url(source, variant),
                         source_categories=source_categories,
+                        source_product_type=product_type,
+                        source_tags=tags,
+                        source_collections=collections,
                         category_ids=classify_categories(
                             search_name, source_categories, category_definitions, shop=config.id
                         ),
@@ -62,7 +128,24 @@ def collect(
                     )
                 )
 
-    return CollectionResult(config.id, products, len(products), page_count)
+    # 컬렉션에만 있고 products.json 에는 없는 상품. products.json 이 상품
+    # 집합의 정본이므로 추가하지 않고 세기만 한다.
+    collection_only = sorted(set(collection_index) - seen_product_ids)
+    if collection_only:
+        warnings.append(
+            f"collection_only_count={len(collection_only)} ids={','.join(collection_only)}"
+        )
+    # 두 기준을 함께 남긴다. Shopify 상품 하나가 variant 수만큼 서비스 행이
+    # 되므로 숫자가 다르다. asaks 는 상품 약 575개가 행 590개다. 하나만 적으면
+    # 나중에 읽는 사람이 어느 쪽인지 알 수 없다.
+    rows_with_signal = sum(1 for product in products if product.source_collections)
+    products_with_signal = len(set(collection_index) & seen_product_ids)
+    warnings.append(
+        f"source_collection_products {products_with_signal}/{len(seen_product_ids)} "
+        f"rows {rows_with_signal}/{len(products)}"
+    )
+
+    return CollectionResult(config.id, products, len(products), page_count, warnings)
 
 
 def _variant_image_url(source: dict, variant: dict) -> Optional[str]:
