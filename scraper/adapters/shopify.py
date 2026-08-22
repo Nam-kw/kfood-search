@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-from typing import Any, Dict, List, Optional, Set
+from typing import Any, Dict, List, Optional, Set, Tuple
 from urllib.parse import urlencode
 
 from scraper.http import HttpClient
@@ -13,8 +13,14 @@ def _collection_index(
     config: ShopConfig,
     client: HttpClient,
     warnings: List[str],
-) -> Dict[str, Set[str]]:
-    """{상품 id: 컬렉션 제목들}. **실패해도 상품 수집을 막지 않는다.**
+) -> Tuple[Dict[str, Set[str]], bool]:
+    """`({상품 id: 컬렉션 제목들}, 전부 돌았는가)`.
+
+    **실패해도 상품 수집을 막지 않는다.** 대신 두 번째 값으로 완전성을 알린다.
+
+    빈 결과를 그냥 돌려주면 호출자가 "확인했는데 컬렉션이 없다" 로 오해한다.
+    그러면 `unknown` 과 `checked-empty` 를 나누려던 계약이 실패 경로에서
+    무너진다. 컬렉션 하나만 깨져도 부분 결과가 완전한 값처럼 저장된다.
 
     asaks 는 상품 250개 표본 중 201개가 `product_type`·`tags` 둘 다 비어 있다.
     그 매장에서 유일하게 남은 분류 신호가 컬렉션이다.
@@ -32,7 +38,7 @@ def _collection_index(
             f"collections.json failed: {config.base_url}/collections.json?limit=250 "
             f"({type(error).__name__})"
         )
-        return index
+        return index, False
 
     failures: List[str] = []
     for collection in collections:
@@ -55,8 +61,9 @@ def _collection_index(
                 index.setdefault(str(item["id"]), set()).add(title)
     if failures:
         warnings.append(f"{len(failures)} collection pages failed: {', '.join(failures)}")
+        return index, False
     warnings.append(f"collections {len(collections)} indexed for {len(index)} products")
-    return index
+    return index, True
 
 
 def collect(
@@ -68,7 +75,7 @@ def collect(
     products: List[Product] = []
     page_count = 0
     warnings: List[str] = []
-    collection_index = _collection_index(config, client, warnings)
+    collection_index, collections_complete = _collection_index(config, client, warnings)
     seen_product_ids: Set[str] = set()
 
     for page in range(1, max_pages + 1):
@@ -93,7 +100,13 @@ def collect(
             # 기록으로 남는다 — 필드가 없는 것(미수집)과 다르다.
             product_type = str(source.get("product_type") or "")
             tags = [str(tag) for tag in (source.get("tags") or [])]
-            collections = sorted(collection_index.get(str(source["id"]), set()))
+            # 한 번이라도 실패했으면 이 실행의 결과를 믿을 수 없다. 부분 결과를
+            # 완전한 값처럼 저장하지 않는다. 다음 수집이 성공하면 채워진다.
+            collections = (
+                sorted(collection_index.get(str(source["id"]), set()))
+                if collections_complete
+                else None
+            )
             seen_product_ids.add(str(source["id"]))
             for variant in source.get("variants", []):
                 variant_name = variant.get("title")
@@ -138,12 +151,15 @@ def collect(
     # 두 기준을 함께 남긴다. Shopify 상품 하나가 variant 수만큼 서비스 행이
     # 되므로 숫자가 다르다. asaks 는 상품 약 575개가 행 590개다. 하나만 적으면
     # 나중에 읽는 사람이 어느 쪽인지 알 수 없다.
-    rows_with_signal = sum(1 for product in products if product.source_collections)
-    products_with_signal = len(set(collection_index) & seen_product_ids)
-    warnings.append(
-        f"source_collection_products {products_with_signal}/{len(seen_product_ids)} "
-        f"rows {rows_with_signal}/{len(products)}"
-    )
+    if collections_complete:
+        rows_with_signal = sum(1 for product in products if product.source_collections)
+        products_with_signal = len(set(collection_index) & seen_product_ids)
+        warnings.append(
+            f"source_collection_products {products_with_signal}/{len(seen_product_ids)} "
+            f"rows {rows_with_signal}/{len(products)}"
+        )
+    else:
+        warnings.append("source_collections unknown for this run (collection crawl incomplete)")
 
     return CollectionResult(config.id, products, len(products), page_count, warnings)
 

@@ -221,23 +221,61 @@ def test_source_categories_keep_their_current_meaning() -> None:
     assert "Ramen" not in product.source_categories, "컬렉션은 분류 전선에 넣지 않는다"
 
 
-def test_a_collections_failure_does_not_fail_the_product_collection() -> None:
-    """컬렉션 보강 실패가 상품 수집을 막지 않는다.
+# ── 컬렉션 신호의 네 경로.
+#
+# `unknown(None)` 과 `checked-empty([])` 를 나누는 것이 이 필드의 존재 이유다.
+# 실패 경로에서 빈 리스트를 저장하면 "확인했는데 컬렉션이 없다" 로 읽혀 그
+# 구분이 무너진다. 네 경로를 각각 고정한다.
 
-    shinsunmi 에서 카테고리 링크 하나가 404 라 989개 수집이 통째로 실패한
-    적이 있다. 같은 실수를 하지 않는다.
+
+def test_a_complete_crawl_with_no_membership_records_an_empty_list() -> None:
+    """전부 돌았고 소속이 없다 = 확인 완료, 값 없음."""
+    client = SignalClient(
+        [_source()],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [999]},   # 이 상품은 어디에도 없다
+    )
+    product = _run(client).products[0]
+
+    assert product.source_collections == []
+    assert product.to_dict()["source_collections"] == []
+
+
+def test_a_complete_crawl_with_membership_records_the_titles() -> None:
+    client = SignalClient(
+        [_source()],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100]},
+    )
+    assert _run(client).products[0].source_collections == ["Ramen"]
+
+
+def test_a_failed_collections_list_leaves_the_signal_unknown() -> None:
+    """목록 자체를 못 받았다 = 확인 실패이지 "컬렉션 없음" 이 아니다.
+
+    빈 리스트로 저장하면 다음 단계가 그 상품에 컬렉션이 없다고 믿는다.
+    상품 수집은 그대로 성공해야 한다 — shinsunmi 에서 카테고리 링크 하나가
+    404 라 989개 수집이 통째로 실패한 적이 있다.
     """
     client = SignalClient([_source()], fail={"/collections.json"})
     result = _run(client)
 
-    assert len(result.products) == 1
-    assert result.products[0].source_collections == []
+    assert len(result.products) == 1, "상품 수집은 계속돼야 한다"
+    assert result.products[0].source_collections is None
+    assert "source_collections" not in result.products[0].to_dict()
+
     failed = [w for w in result.warnings if "collections.json failed" in w]
     assert failed, result.warnings
     assert "https://asaksuae.com/collections.json?limit=250" in failed[0]
+    assert any("unknown for this run" in w for w in result.warnings), result.warnings
 
 
-def test_a_single_broken_collection_page_is_skipped() -> None:
+def test_one_broken_collection_page_leaves_the_whole_run_unknown() -> None:
+    """부분 결과를 완전한 값처럼 저장하지 않는다.
+
+    성공한 컬렉션만 담긴 결과는 "이 상품은 Ramen 에만 속한다" 로 읽힌다.
+    실제로는 Broken 에 속했는지 알 수 없다. 다음 수집이 성공하면 채워진다.
+    """
     client = SignalClient(
         [_source()],
         collections=[{"handle": "broken", "title": "Broken"}, {"handle": "ramen", "title": "Ramen"}],
@@ -246,11 +284,10 @@ def test_a_single_broken_collection_page_is_skipped() -> None:
     )
     result = _run(client)
 
-    assert result.products[0].source_collections == ["Ramen"]
+    assert result.products[0].source_collections is None, "부분 결과를 저장하면 안 된다"
     failed = [w for w in result.warnings if "collection pages failed" in w]
     assert failed, result.warnings
-    # 어느 페이지가 깨졌는지 바로 재현할 수 있어야 한다. handle 만 남기면
-    # 페이지 번호를 잃어 다시 찾아야 한다.
+    # 어느 페이지가 깨졌는지 바로 재현할 수 있어야 한다.
     assert "https://asaksuae.com/collections/broken/products.json?limit=250&page=1" in failed[0]
 
 
