@@ -284,3 +284,45 @@ def test_grading_guide_lists_every_category_id():
     section = guide.split("## 카테고리 15종")[1].split("### 자주 갈리는 경계")[0]
     listed = re.findall(r"^\| `([a-z-]+)` \|", section, re.M)
     assert listed == RULES.categories, "가이드 표와 규칙의 카테고리가 다르다"
+
+
+# 한 상품을 두 카테고리로 안내하면 채점자마다 정답이 달라진다.
+GUIDE_TERMS = {
+    "조미김": "seaweed",
+    "즉석밥": "ready-meals",
+    "우유": "tofu-dairy-eggs",
+    "어묵": "seafood-fishcake-dried",
+    "냉동만두": "ready-meals",
+}
+
+
+def _guide_targets(line: str, ids) -> set:
+    """그 줄이 가리키는 카테고리. 표 행은 본문에 적힌 ID 가 행 자신을 이긴다."""
+    import re
+    if line.startswith("| `"):
+        own = line.split("`")[1]
+        body = line.split("|")[-2]
+        named = {cid for cid in ids if f"`{cid}`" in body}
+        return named or {own}
+    return {cid for cid in ids if re.search(rf"(?<![a-z-]){cid}(?![a-z-])", line)}
+
+
+@pytest.mark.parametrize("term,expected", sorted(GUIDE_TERMS.items()))
+def test_grading_guide_gives_one_answer_per_term(term, expected):
+    guide = (ROOT / "docs/category-grading-guide.md").read_text(encoding="utf-8")
+    targets = set()
+    for line in guide.splitlines():
+        if term in line:
+            targets |= _guide_targets(line, RULES.categories)
+    assert targets, f"'{term}' 을 언급하는 줄이 없다"
+    assert targets == {expected}, f"'{term}' 이 {sorted(targets)} 로 갈린다"
+
+
+def test_settled_boundaries_are_not_used_as_ambiguous_examples():
+    """경계가 정해진 상품을 ambiguous 예시로 쓰면 안 된다."""
+    guide = (ROOT / "docs/category-grading-guide.md").read_text(encoding="utf-8")
+    for line in guide.splitlines():
+        if "taxonomy_overlap" not in line and "taxonomy_gap" not in line:
+            continue
+        for term in GUIDE_TERMS:
+            assert term not in line, f"'{term}' 은 경계가 정해졌는데 ambiguous 예시에 있다: {line}"

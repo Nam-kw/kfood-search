@@ -29,7 +29,7 @@ python scripts/category_dry_run.py --merge <채점본>.csv --into out/diagnose/d
 |---|---|---|---|
 | `noodles` | 라면·면 | Noodles | 봉지·컵라면, 국수·냉면·당면. 조리된 국물요리는 `ready-meals` |
 | `rice-grains-flour` | 쌀·곡물·가루 | Rice, Grains & Flour | 생쌀·잡곡·부침가루. 즉석밥은 `ready-meals` |
-| `sauces-seasonings` | 장·소스·양념·오일 | Sauces & Seasonings | 고추장·간장·식용유·설탕·소금·잼. 조미김도 여기 |
+| `sauces-seasonings` | 장·소스·양념·오일 | Sauces & Seasonings | 고추장·간장·식용유·설탕·소금·잼. 김이 일부 들어간 복합 후리가케·시즈닝 |
 | `kimchi-sides` | 김치·반찬·절임 | Kimchi & Side Dishes | 김치·장아찌·젓갈·조림. 데워 먹는 한 끼는 `ready-meals` |
 | `ready-meals` | 즉석·간편식·떡·만두 | Ready Meals | 국·탕·찌개·죽·전·만두·떡·즉석밥·도시락 |
 | `snacks-bakery-desserts` | 과자·빵·디저트 | Snacks, Bakery & Desserts | 과자·사탕·초콜릿·빵·케이크·아이스크림·견과 |
@@ -38,23 +38,27 @@ python scripts/category_dry_run.py --merge <채점본>.csv --into out/diagnose/d
 | `tofu-dairy-eggs` | 두부·유제품·계란 | Tofu, Dairy & Eggs | 두부·묵·우유·치즈·요구르트·계란 |
 | `meat` | 육류 | Meat | 정육·햄·소시지·육포. 조리된 고기 요리는 `ready-meals` |
 | `seafood-fishcake-dried` | 수산·어묵·건해산물 | Seafood, Fishcake & Dried | 생선·회·어묵·맛살·건어물·수산 통조림 |
-| `seaweed` | 김·해조류 | Seaweed | 김·미역·다시마. 조미김·김자반도 여기 |
+| `seaweed` | 김·해조류 | Seaweed | 김·미역·다시마. 조미김·김자반·김가루처럼 김 자체가 상품이면 여기 |
 | `household-kitchen` | 생활·주방 | Household & Kitchen | 그릇·조리도구·세제·위생용품·밥솥·포장재 |
 | `beauty-personal-care` | 뷰티·퍼스널케어 | Beauty & Personal Care | 스킨케어·메이크업·샴푸·비누·치약 |
 | `lifestyle-stationery` | K-pop·문구·패션잡화 | Lifestyle & Stationery | K-pop 굿즈·앨범·문구·양말·의류·가방·잡화 |
 
 ### 자주 갈리는 경계
 
+각 줄은 왼쪽 상품이 오른쪽 카테고리로 **확정**이라는 뜻이다.
+
 ```
-조미김        sauces-seasonings 가 아니라 seaweed      김 자체가 상품이다
-어묵          meat 가 아니라 seafood-fishcake-dried
-마시는 우유    tofu-dairy-eggs                        유제품이 먼저다
-냉동만두       ready-meals                            frozen 은 카테고리가 아니다
-논할랄 라면    noodles                                할랄 여부는 카테고리가 아니다
-즉석밥        ready-meals 가 아니라 rice-grains-flour  ← 둘 다 타당하면 ambiguous
+조미김·김자반    seaweed                   김 자체가 상품이다
+어묵·맛살       seafood-fishcake-dried    수산 가공품이다
+마시는 우유      tofu-dairy-eggs           유제품이 먼저다
+즉석밥          ready-meals               데워서 바로 먹는다
+냉동만두        ready-meals               보관 상태는 카테고리가 아니다
+논할랄 라면      noodles                   할랄 여부는 카테고리가 아니다
 ```
 
-마지막 줄처럼 **둘 다 타당하면 억지로 고르지 말고** `ambiguous` + `notes=taxonomy_overlap` 이다.
+**위 여섯 줄은 경계가 확정된 것이라 `ambiguous` 가 아니다.** 여기에도 표에도 없고
+어느 한쪽으로 정할 근거도 없을 때만 `ambiguous` + `notes=taxonomy_overlap` 을 쓴다
+(예: 과자·차·주방용품이 비슷한 비중으로 섞인 혼합 선물세트).
 
 ## verdict — 셋만 허용한다
 
@@ -70,9 +74,11 @@ python scripts/category_dry_run.py --merge <채점본>.csv --into out/diagnose/d
 | `correct` | — | 도구 판정이 맞다. 또는 **URL 까지 봐도 정보가 부족해** 책임 있게 분류할 수 없어서 review 가 옳다 | — |
 
 `ambiguous` 의 `notes` 는 둘 중 하나여야 한다.
+**아래 표에서 경계가 이미 정해진 상품은 `ambiguous` 가 아니다.**
 
 ```
-taxonomy_overlap   두 카테고리가 동등하게 타당하다   (예: 우유 → beverages / tofu-dairy-eggs)
+taxonomy_overlap   두 카테고리가 동등하게 타당하다
+                   (예: 과자·차·주방용품이 비슷한 비중으로 섞인 혼합 선물세트)
 taxonomy_gap       15종에 맞는 항목이 없다          (예: 반려동물 용품, 건강기능식품)
 ```
 
