@@ -28,7 +28,10 @@ def _collection_index(
             "collections", []
         )
     except Exception as error:  # noqa: BLE001
-        warnings.append(f"collections.json failed: {type(error).__name__}")
+        warnings.append(
+            f"collections.json failed: {config.base_url}/collections.json?limit=250 "
+            f"({type(error).__name__})"
+        )
         return index
 
     failures: List[str] = []
@@ -42,7 +45,9 @@ def _collection_index(
             try:
                 items = client.get(url).json().get("products", [])
             except Exception as error:  # noqa: BLE001
-                failures.append(f"{handle}:{type(error).__name__}")
+                # 어느 페이지가 깨졌는지 바로 재현할 수 있게 URL 을 그대로 남긴다.
+                # handle 만 남기면 페이지 번호를 잃어 다시 찾아야 한다.
+                failures.append(f"{url} ({type(error).__name__})")
                 break
             if not items:
                 break
@@ -130,8 +135,15 @@ def collect(
         warnings.append(
             f"collection_only_count={len(collection_only)} ids={','.join(collection_only)}"
         )
-    with_signal = sum(1 for product in products if product.source_collections)
-    warnings.append(f"source_collections {with_signal}/{len(products)}")
+    # 두 기준을 함께 남긴다. Shopify 상품 하나가 variant 수만큼 서비스 행이
+    # 되므로 숫자가 다르다. asaks 는 상품 약 575개가 행 590개다. 하나만 적으면
+    # 나중에 읽는 사람이 어느 쪽인지 알 수 없다.
+    rows_with_signal = sum(1 for product in products if product.source_collections)
+    products_with_signal = len(set(collection_index) & seen_product_ids)
+    warnings.append(
+        f"source_collection_products {products_with_signal}/{len(seen_product_ids)} "
+        f"rows {rows_with_signal}/{len(products)}"
+    )
 
     return CollectionResult(config.id, products, len(products), page_count, warnings)
 

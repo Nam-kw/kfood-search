@@ -142,8 +142,12 @@ def _run(client, definitions=None):
     return collect(SHOPS["asaks"], client, definitions or [], max_pages=2)
 
 
-def test_old_json_without_the_new_fields_still_loads() -> None:
-    """기존 상품 JSON 에 세 필드가 없어도 정상 동작해야 한다."""
+def test_new_source_fields_default_to_unknown() -> None:
+    """어댑터가 설정하지 않으면 `None` 이다 = 그 신호를 수집하지 않았다.
+
+    옛 JSON 을 읽는 경로를 검사하는 것이 아니라 기본값 계약을 고정한다.
+    직렬화에서 빠지는지는 아래 `_omits_the_three_fields` 가 본다.
+    """
     from scraper.models import Product
 
     product = Product("1", None, None, "n", "n", 1.0, None, "in_stock", "https://x/1")
@@ -228,7 +232,9 @@ def test_a_collections_failure_does_not_fail_the_product_collection() -> None:
 
     assert len(result.products) == 1
     assert result.products[0].source_collections == []
-    assert any("collections.json failed" in w for w in result.warnings), result.warnings
+    failed = [w for w in result.warnings if "collections.json failed" in w]
+    assert failed, result.warnings
+    assert "https://asaksuae.com/collections.json?limit=250" in failed[0]
 
 
 def test_a_single_broken_collection_page_is_skipped() -> None:
@@ -241,7 +247,11 @@ def test_a_single_broken_collection_page_is_skipped() -> None:
     result = _run(client)
 
     assert result.products[0].source_collections == ["Ramen"]
-    assert any("collection pages failed" in w for w in result.warnings), result.warnings
+    failed = [w for w in result.warnings if "collection pages failed" in w]
+    assert failed, result.warnings
+    # 어느 페이지가 깨졌는지 바로 재현할 수 있어야 한다. handle 만 남기면
+    # 페이지 번호를 잃어 다시 찾아야 한다.
+    assert "https://asaksuae.com/collections/broken/products.json?limit=250&page=1" in failed[0]
 
 
 def test_a_collection_only_product_is_not_added() -> None:
@@ -266,7 +276,7 @@ def test_signal_coverage_is_logged() -> None:
     )
     result = _run(client)
 
-    assert any("source_collections 1/2" in w for w in result.warnings), result.warnings
+    assert any("source_collection_products 1/2 rows 1/2" in w for w in result.warnings), result.warnings
 
 
 def test_the_new_signals_do_not_change_the_live_categories() -> None:
@@ -295,3 +305,34 @@ def test_the_new_signals_do_not_change_the_live_categories() -> None:
         f"원본 신호가 라이브 카테고리를 바꾸면 안 된다: "
         f"{without.category_ids} → {with_signal.category_ids}"
     )
+
+
+def test_coverage_separates_products_from_variant_rows() -> None:
+    """Shopify 상품 하나가 variant 수만큼 서비스 행이 된다.
+
+    asaks 는 상품 약 575개가 행 590개다. 한 숫자만 적으면 나중에 읽는 사람이
+    어느 쪽인지 알 수 없다.
+    """
+    two_variants = _source(product_id=100)
+    two_variants["variants"].append(
+        {
+            "id": 102,
+            "title": "Large",
+            "price": "20.00",
+            "compare_at_price": None,
+            "available": True,
+            "barcode": None,
+            "sku": None,
+        }
+    )
+    client = SignalClient(
+        [two_variants, _source(product_id=300)],
+        collections=[{"handle": "ramen", "title": "Ramen"}],
+        collection_products={"ramen": [100]},
+    )
+    result = _run(client)
+
+    assert len(result.products) == 3, "상품 2개가 행 3개가 된다"
+    coverage = [w for w in result.warnings if "source_collection_products" in w]
+    assert coverage, result.warnings
+    assert "source_collection_products 1/2 rows 2/3" in coverage[0], coverage[0]
