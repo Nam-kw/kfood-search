@@ -20,6 +20,42 @@ python scripts/category_dry_run.py --merge <채점본>.csv --into out/diagnose/d
 전체 분류 정확도가 아니다. A·B 규칙이 안전한지, C·D 의 review 판단이
 옳은지만 본다. 전체 정확도 95% 관문은 규칙이 확정된 뒤 별도 표본으로 잰다.
 
+## 카테고리 15종
+
+`expected_category` 에는 **왼쪽 ID 를 그대로** 쓴다. 이 15개 밖의 값은 오류다.
+`frozen` · `chilled` 는 옛 분류에 있었지만 **지금은 없다** — 보관 상태는 카테고리가 아니다.
+
+| ID | 한국어 | English | 경계 |
+|---|---|---|---|
+| `noodles` | 라면·면 | Noodles | 봉지·컵라면, 국수·냉면·당면. 조리된 국물요리는 `ready-meals` |
+| `rice-grains-flour` | 쌀·곡물·가루 | Rice, Grains & Flour | 생쌀·잡곡·부침가루. 즉석밥은 `ready-meals` |
+| `sauces-seasonings` | 장·소스·양념·오일 | Sauces & Seasonings | 고추장·간장·식용유·설탕·소금·잼. 조미김도 여기 |
+| `kimchi-sides` | 김치·반찬·절임 | Kimchi & Side Dishes | 김치·장아찌·젓갈·조림. 데워 먹는 한 끼는 `ready-meals` |
+| `ready-meals` | 즉석·간편식·떡·만두 | Ready Meals | 국·탕·찌개·죽·전·만두·떡·즉석밥·도시락 |
+| `snacks-bakery-desserts` | 과자·빵·디저트 | Snacks, Bakery & Desserts | 과자·사탕·초콜릿·빵·케이크·아이스크림·견과 |
+| `beverages` | 음료·커피·차 | Beverages | 음료·주스·커피·차·생수. 마시는 우유는 `tofu-dairy-eggs` |
+| `produce` | 채소·과일 | Produce | 신선·건조 채소와 과일, 나물. 절인 것은 `kimchi-sides` |
+| `tofu-dairy-eggs` | 두부·유제품·계란 | Tofu, Dairy & Eggs | 두부·묵·우유·치즈·요구르트·계란 |
+| `meat` | 육류 | Meat | 정육·햄·소시지·육포. 조리된 고기 요리는 `ready-meals` |
+| `seafood-fishcake-dried` | 수산·어묵·건해산물 | Seafood, Fishcake & Dried | 생선·회·어묵·맛살·건어물·수산 통조림 |
+| `seaweed` | 김·해조류 | Seaweed | 김·미역·다시마. 조미김·김자반도 여기 |
+| `household-kitchen` | 생활·주방 | Household & Kitchen | 그릇·조리도구·세제·위생용품·밥솥·포장재 |
+| `beauty-personal-care` | 뷰티·퍼스널케어 | Beauty & Personal Care | 스킨케어·메이크업·샴푸·비누·치약 |
+| `lifestyle-stationery` | K-pop·문구·패션잡화 | Lifestyle & Stationery | K-pop 굿즈·앨범·문구·양말·의류·가방·잡화 |
+
+### 자주 갈리는 경계
+
+```
+조미김        sauces-seasonings 가 아니라 seaweed      김 자체가 상품이다
+어묵          meat 가 아니라 seafood-fishcake-dried
+마시는 우유    tofu-dairy-eggs                        유제품이 먼저다
+냉동만두       ready-meals                            frozen 은 카테고리가 아니다
+논할랄 라면    noodles                                할랄 여부는 카테고리가 아니다
+즉석밥        ready-meals 가 아니라 rice-grains-flour  ← 둘 다 타당하면 ambiguous
+```
+
+마지막 줄처럼 **둘 다 타당하면 억지로 고르지 말고** `ambiguous` + `notes=taxonomy_overlap` 이다.
+
 ## verdict — 셋만 허용한다
 
 `correct` · `incorrect` · `ambiguous` 외의 값은 **오류이며 집계가 중단된다.**

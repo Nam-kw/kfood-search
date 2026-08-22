@@ -275,3 +275,12 @@ def test_ready_meals_terms_have_no_stray_non_korean_characters():
     for cid, terms in RULES.name_terms.items():
         for term in terms:
             assert not re.search(r"[一-鿿]", term), f"{cid}: {term}"
+
+
+def test_grading_guide_lists_every_category_id():
+    """채점 AI 는 이 문서만 보고 expected_category 를 적는다. 어긋나면 채점이 막힌다."""
+    import re
+    guide = (ROOT / "docs/category-grading-guide.md").read_text(encoding="utf-8")
+    section = guide.split("## 카테고리 15종")[1].split("### 자주 갈리는 경계")[0]
+    listed = re.findall(r"^\| `([a-z-]+)` \|", section, re.M)
+    assert listed == RULES.categories, "가이드 표와 규칙의 카테고리가 다르다"
