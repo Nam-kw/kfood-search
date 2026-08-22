@@ -287,12 +287,40 @@ orphan 자동 삭제       위와 함께. 미구현
 이미지 파이프라인 자동화  신규·변경분 감지 워크플로. 미구현
 ```
 
+## 6개 매장 공개 완료 (2026-08-22)
+
+**매장 확대는 끝났다. 다시 하지 않는다.**
+
+```
+1004       1,443 / 1,444     남은 1개는 매장이 원본 주소를 주지 않는다
+dkj        1,200 / 1,200
+shinsunmi    989 /   989
+asaks        590 /   590
+onemart      480 /   480
+hmart        218 /   218
+           ─────
+합계       4,920 / 4,921
+```
+
+기존 로컬 사진은 다시 받지 않았다. 매장 서버에 나간 요청은 빠져 있던 것만
+합쳐 101건이다(shinsunmi 76 · onemart 12 · dkj 10 · 1004 3).
+
 ## 다음에 가장 먼저 할 일
 
 ```
-1  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
-                       asaks(1558px) → shinsunmi(800px) → 1004·dkj(500px) → onemart(322px)
-2  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
+1  신규·변경분 자동 감지    지금은 사람이 매장별로 publish_images.py 를 돌린다.
+                        상품이 새로 들어오면 사진 없이 공개된다
+2  GC                   prune_expired_pending → retired_objects 소비 →
+                        초기 시험 업로드로 남은 고아 객체 11개 정리
+```
+
+**새 상품에 사진을 붙이는 절차**(자동화 전까지 수동):
+
+```bash
+.venv/bin/python scripts/fetch_missing_images.py --shop {shop}   # 빠진 것만
+.venv/bin/python -m scraper.image_bootstrap --shops {shop}
+.venv/bin/python scripts/publish_images.py --shop {shop}
+.venv/bin/python -m scraper.main --reclassify --output data --public-output public/data
 ```
 
 ## 관련 브랜치·PR·커밋
@@ -302,7 +330,21 @@ PR #8   Phase 0·1 + 안전 다운로더        병합
 PR #9   manifest + canary               병합 (병합 커밋 7cf236b)
 PR #10  이미지 장애를 차단 경로에서 분리   병합 (병합 커밋 ea6c582)
 PR #14  일일 배포를 공식 도메인으로       병합 (병합 커밋 7847e93)
+PR #21  ASAK 590                       병합
+PR #23  빠진 사진만 받는 수집기          병합
+PR #24  Shin Sun Mi 990                병합
+PR #25  카탈로그를 Worker 번들에서 분리   병합
+PR #27  DKJ 1,200                      병합
+PR #28  1004 1,443                     병합
+PR #29  Dubai One Mart 480             병합
 ```
+
+**2026-08-22 사이트 전체 다운 사고를 기억할 것.** 전체 인덱스를 서버 번들에
+정적 import 하고 있었는데, 이미지 URL 이 늘며 무료 Worker 의 요청당 CPU 를
+넘겨 홈과 `/privacy` 까지 503 이 났다. 롤백으로도 복구되지 않았다.
+지금은 검색·카테고리 데이터를 브라우저가 `/data/**` 에서 받는다.
+**`public/data/*.json` 을 `app/` 에서 정적 import 하지 말 것.** `home.json`
+(5.8 KB)만 예외다.
 
 **2026-08-21 공식 도메인 전환 완료.** `korea-in-uae.com` 이 Worker 커스텀 도메인이
 됐고 일일 workflow 가 매일 배포한다. `test.korea-in-uae.com` 도 같은 Worker 를 가리키며
