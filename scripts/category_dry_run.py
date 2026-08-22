@@ -266,27 +266,51 @@ def _print_accuracy(label: str, tally: collections.Counter, width: int = 24) -> 
           f"  하한 {_pct(correct, loose)}  ambiguous {tally['ambiguous']}")
 
 
-def score(path: Path) -> None:
+def score(path: Path, rules: "Rules") -> int:
+    """채점 입력을 검증하고 집계한다. 입력 오류가 있으면 비영 종료한다."""
     rows = list(csv.DictReader(path.open(encoding="utf-8")))
-    graded, invalid = [], collections.Counter()
-    for row in rows:
+    valid_ids = set(rules.categories)
+    graded, errors, blank = [], [], 0
+    for number, row in enumerate(rows, start=2):     # 1행은 헤더
         verdict = (row.get("verdict") or "").strip().lower()
+        expected = (row.get("expected_category") or "").strip()
+        where = f"{number}행 [{row.get('shop', '')}:{row.get('source_product_id', '')}]"
         if not verdict:
+            blank += 1
+            if expected:
+                errors.append(f"{where} verdict 없이 expected_category='{expected}'")
             continue
         if verdict not in VERDICTS:
-            invalid[verdict] += 1
+            errors.append(f"{where} 허용되지 않는 verdict='{verdict}'"
+                          f" (허용 {'|'.join(VERDICTS)})")
             continue
+        if verdict == "incorrect" and not expected:
+            errors.append(f"{where} incorrect 인데 expected_category 가 비었다")
+            continue
+        if expected and expected not in valid_ids:
+            errors.append(f"{where} 없는 카테고리 ID expected_category='{expected}'")
+            continue
+        if verdict == "ambiguous":
+            note = (row.get("notes") or "").strip()
+            if note not in ("taxonomy_overlap", "taxonomy_gap"):
+                errors.append(f"{where} ambiguous 는 notes 에 "
+                              f"taxonomy_overlap 또는 taxonomy_gap 이 필요하다 (지금 '{note}')")
+                continue
         row["verdict"] = verdict
         graded.append(row)
 
-    print(f"전체 {len(rows)}행 · 채점 {len(graded)} · 미채점 {len(rows) - len(graded) - sum(invalid.values())}")
-    if invalid:
-        print("  ✗ 허용되지 않는 verdict: "
-              + ", ".join(f"{k}({v})" for k, v in invalid.most_common())
-              + f"   허용값 {'|'.join(VERDICTS)}")
+    print(f"전체 {len(rows)}행 · 채점 {len(graded)} · 미채점 {blank} · 입력 오류 {len(errors)}")
+    if errors:
+        print("\n== 채점 입력 오류 " + "-" * 44)
+        for message in errors[:30]:
+            print(f"  ✗ {message}")
+        if len(errors) > 30:
+            print(f"  … 그 밖 {len(errors) - 30}건")
+        print("\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.")
+        return 1
     if not graded:
         print(f"채점된 행이 없다. {path} 의 verdict 열을 채워라.")
-        return
+        return 1
 
     overall = collections.Counter(r["verdict"] for r in graded)
     print("\n== 전체 " + "-" * 54)
@@ -302,6 +326,7 @@ def score(path: Path) -> None:
         print(f"\n== {title} " + "-" * 52)
         for name in sorted(per):
             _print_accuracy(name, per[name], width=26)
+    return 0
 
 
 def summarize(products: List[Result], rows: List[Result], rules: Rules) -> None:
@@ -418,8 +443,7 @@ def main() -> int:
     args = parser.parse_args()
 
     if args.score:
-        score(args.score)
-        return 0
+        return score(args.score, Rules.load(args.rules))
 
     for target in (args.report, args.diagnose):
         if target and is_protected(target):

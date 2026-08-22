@@ -621,5 +621,33 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "    entries = payload[\"results\"] if isinstance(payload, dict) else payload",
     "replace": "    entries = payload"
+  },
+  {
+    "label": "incorrect 는 expected_category 필수",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if verdict == \"incorrect\" and not expected:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "expected_category 는 실재 ID",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if expected and expected not in valid_ids:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "ambiguous 는 taxonomy 사유 필수",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if note not in (\"taxonomy_overlap\", \"taxonomy_gap\"):",
+    "replace": "            if False:"
+  },
+  {
+    "label": "채점 입력 오류는 비영 종료",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 1",
+    "replace": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 0"
   }
 ]

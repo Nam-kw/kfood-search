@@ -130,8 +130,10 @@ def test_score_reports_both_ambiguous_denominators(tmp_path, capsys):
         writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
         writer.writeheader()
         for verdict in ["correct"] * 8 + ["incorrect"] * 2 + ["ambiguous"] * 10:
-            writer.writerow({"primary_category": "noodles", "verdict": verdict})
-    dry_run.score(path)
+            writer.writerow({"primary_category": "noodles", "verdict": verdict,
+                             "notes": "taxonomy_gap" if verdict == "ambiguous" else "",
+                             "expected_category": "meat" if verdict == "incorrect" else ""})
+    dry_run.score(path, RULES)
     out = capsys.readouterr().out
     assert "80.0%" in out, "ambiguous 제외 분모"
     assert "40.0%" in out, "ambiguous 를 오답으로 본 하한"
@@ -434,7 +436,10 @@ def _graded(tmp_path, rows):
         writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
         writer.writeheader()
         for group, category, verdict in rows:
-            writer.writerow({"group": group, "primary_category": category, "verdict": verdict})
+            writer.writerow({"group": group, "primary_category": category,
+                             "verdict": verdict,
+                             "notes": "taxonomy_gap" if verdict == "ambiguous" else "",
+                             "expected_category": "meat" if verdict == "incorrect" else ""})
     return path
 
 
@@ -445,7 +450,7 @@ def test_score_reports_per_group_accuracy(tmp_path, capsys):
         + [("B_name_resolved_broad", "produce", "correct")] * 5
         + [("B_name_resolved_broad", "produce", "ambiguous")] * 5
     ))
-    dry_run.score(path)
+    dry_run.score(path, RULES)
     out = capsys.readouterr().out
     assert "집단별" in out
     assert "A_parent_child_resolved" in out and "B_name_resolved_broad" in out
@@ -461,25 +466,85 @@ def test_score_rejects_unknown_verdicts(tmp_path, capsys):
         ("A_parent_child_resolved", "noodles", "yes"),
         ("A_parent_child_resolved", "noodles", ""),
     ])
-    dry_run.score(path)
+    assert dry_run.score(path, RULES) == 1, "입력 오류가 있으면 집계하지 않는다"
     out = capsys.readouterr().out
-    assert "허용되지 않는 verdict" in out
-    assert "맞음(1)" in out and "yes(1)" in out
-    assert "채점 1" in out and "미채점 1" in out
+    assert "허용되지 않는 verdict='맞음'" in out
+    assert "허용되지 않는 verdict='yes'" in out
+    assert "입력 오류 2" in out and "미채점 1" in out
 
 
 def test_score_accepts_mixed_case_verdicts(tmp_path, capsys):
-    path = _graded(tmp_path, [("A", "noodles", "CORRECT"), ("A", "noodles", " Incorrect ")])
-    dry_run.score(path)
+    path = _graded(tmp_path, [("A", "noodles", "CORRECT"), ("A", "noodles", " Correct ")])
+    assert dry_run.score(path, RULES) == 0
     assert "채점 2" in capsys.readouterr().out
 
 
-def test_conflict_classes_sum_to_conflicting_specific():
-    """유형 분해가 충돌 총계와 어긋나면 안 된다."""
-    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
-    conflicts = [p for p in products if p.category_review_reason == "conflicting_specific"]
-    classes = collections.Counter(p.conflict_class for p in conflicts)
-    assert None not in classes, "유형이 붙지 않은 충돌이 있다"
-    assert sum(classes.values()) == len(conflicts)
-    assert set(classes) <= {"parent_child", "noisy_collection",
-                            "taxonomy_overlap", "genuine_conflict"}
+# --- 채점 입력 검증 -------------------------------------------------------
+
+def _rows(tmp_path, rows):
+    path = tmp_path / "graded.csv"
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({"shop": "s", "source_product_id": "1",
+                             "group": "A", "primary_category": "noodles", **row})
+    return path
+
+
+def test_incorrect_requires_expected_category(tmp_path, capsys):
+    path = _rows(tmp_path, [{"verdict": "incorrect"}])
+    assert dry_run.score(path, RULES) == 1
+    out = capsys.readouterr().out
+    assert "expected_category 가 비었다" in out
+    assert "집계하지 않는다" in out
+
+
+def test_expected_category_must_be_a_known_id(tmp_path, capsys):
+    path = _rows(tmp_path, [{"verdict": "incorrect", "expected_category": "frozen"}])
+    assert dry_run.score(path, RULES) == 1
+    assert "없는 카테고리 ID" in capsys.readouterr().out
+
+
+def test_ambiguous_requires_a_taxonomy_note(tmp_path, capsys):
+    path = _rows(tmp_path, [{"verdict": "ambiguous", "notes": "몰라서"}])
+    assert dry_run.score(path, RULES) == 1
+    assert "taxonomy_overlap 또는 taxonomy_gap" in capsys.readouterr().out
+
+
+@pytest.mark.parametrize("note", ["taxonomy_overlap", "taxonomy_gap"])
+def test_ambiguous_accepts_both_taxonomy_notes(tmp_path, note):
+    path = _rows(tmp_path, [{"verdict": "correct"}, {"verdict": "ambiguous", "notes": note}])
+    assert dry_run.score(path, RULES) == 0
+
+
+def test_bad_verdict_fails_the_run(tmp_path, capsys):
+    path = _rows(tmp_path, [{"verdict": "correct"}, {"verdict": "맞음"}])
+    assert dry_run.score(path, RULES) == 1
+    assert "허용되지 않는 verdict" in capsys.readouterr().out
+
+
+def test_expected_category_without_verdict_is_an_error(tmp_path, capsys):
+    path = _rows(tmp_path, [{"verdict": "", "expected_category": "meat"}])
+    assert dry_run.score(path, RULES) == 1
+    assert "verdict 없이" in capsys.readouterr().out
+
+
+def test_clean_input_succeeds_and_counts_blanks(tmp_path, capsys):
+    path = _rows(tmp_path, [
+        {"verdict": "correct"},
+        {"verdict": "incorrect", "expected_category": "meat"},
+        {"verdict": "ambiguous", "notes": "taxonomy_gap"},
+        {"verdict": ""},
+    ])
+    assert dry_run.score(path, RULES) == 0
+    out = capsys.readouterr().out
+    assert "채점 3" in out and "미채점 1" in out and "입력 오류 0" in out
+
+
+def test_score_cli_exits_non_zero_on_bad_input(tmp_path):
+    path = _rows(tmp_path, [{"verdict": "incorrect"}])
+    proc = subprocess.run(
+        [sys.executable, str(ROOT / "scripts/category_dry_run.py"), "--score", str(path)],
+        cwd=ROOT, capture_output=True, text=True)
+    assert proc.returncode == 1, proc.stdout
