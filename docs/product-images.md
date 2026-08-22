@@ -2,15 +2,16 @@
 
 ## 현재 단계
 
-상품 이미지는 매장 단위로 공개합니다. **2026-08-21 현재 Hanarum Mart 218개가
-`korea-in-uae.com` 에 실제로 보입니다.** 나머지 5개 매장은 아직 비공개입니다.
+상품 이미지는 매장 단위로 공개합니다. **2026-08-22 현재 6개 매장 4,921개 상품 중
+4,920개가 `korea-in-uae.com` 에 실제로 보입니다.** 남은 1개는 1004 Gourmet가
+원본 이미지 주소를 제공하지 않는 상품입니다.
 
 ```
-주소 수집       완료   4,866개 중 4,865개 (99.98%)
+주소 수집       완료   4,921개 중 4,920개
 시험 변환       완료   매장별 100장, 실패 0건
-전량 미러링      완료   4,840장 / 87.2MB / 560px WebP / 실패 0건 / 40.3분
-                     로컬 보관. R2 에는 공개한 매장 것만 올립니다
-공개            hmart 218개 (canary)   나머지 5개 매장은 manifest 에도 없습니다
+초기 미러링      완료   당시 4,840장 / 87.2MB / 560px WebP / 실패 0건 / 40.3분
+빠진 사진 수집   완료   필요한 상품만 추가 수집. 기존 사진은 다시 받지 않음
+공개            6개 매장 4,920개 / image manifest active
 ```
 
 원본 주소는 원본 상품 데이터(`data/shops/*.json`)에만 저장합니다.
@@ -41,7 +42,7 @@
 - `source_image_url`: 매장 페이지에서 얻은 대표 이미지 원본 주소. 원본 매장 데이터에만 저장
 - 공개 검색 인덱스에는 `source_image_url`을 넣지 않음
 - 가격 이력의 `add|update|remove` 이벤트에는 이미지 변경을 넣지 않음
-- 이미지 갱신은 향후 별도 image manifest에서 추적
+- 이미지 공개 상태와 갱신은 `data/image-manifest.json`에서 가격 이력과 분리해 추적
 - Shopify는 variant 대표 이미지, `image_id` 대응 이미지, 상품 대표 이미지 순으로 선택
 - Cafe24와 Odoo는 상품 카드 내부의 실제 상품 이미지 속성만 사용하고 placeholder는 제외
 
@@ -83,8 +84,8 @@
 
 ### 나중에 갖춰도 되는 것
 4. 이미지 실패가 가격 수집과 카탈로그 배포를 막지 않는 독립 파이프라인
-   — 초기에는 사람이 한 번 전량 받는 방식이라 자동 파이프라인이 없습니다.
-   상품 사진은 거의 바뀌지 않으므로 매일 자동 갱신이 필요하지 않습니다
+   — 가격 배포와 이미지 상태 점검의 실패 경로는 분리했습니다. 다만 신규·변경 이미지의
+   주기적 수집은 아직 수동이며 자동화가 남아 있습니다
 5. 새 이미지 경로가 라이브 사이트에 전달되는 배포 경로
    — 2026-08-21 자동 배포로 충족됩니다. 일일 workflow 가 `korea-in-uae.com` 에
    최신 `main` 을 배포하고, 배포 후 스모크가 실패하면 rollback 합니다
@@ -157,14 +158,14 @@
 
 ## 지금 어디에 있나
 
-**기반 설계는 동결됐다.** 목표는 범용 이미지 시스템 완성이 아니라
-**한 매장(Hanarum Mart)의 사진을 실제 `korea-in-uae.com` 에 띄우는 것**이다.
+**기반 설계와 6개 매장 공개는 완료됐다.** 이 절의 canary 설명은 구현 경위를 보존한
+과거 기록이며, 현재 작업은 신규·변경분 자동 감지와 30일 GC다.
 
 ```
 Phase 0   Git 이력 정리 · 문서 정정                        ✅ main 병합 (PR #8)
 Phase 1   R2 버킷 · 도메인 · 캐시 · 카드 렌더 검증           ✅ main 병합 (PR #8)
 2a~2c     image_fetch.py (안전 다운로더) + robots.py 추출    ✅ main 병합 (PR #8)
-2d        image_manifest.py (상태·차단·CAS)                ✅ PR #9 Draft에 구현
+2d        image_manifest.py (상태·차단·CAS)                ✅ PR #9 병합
 2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ✅ 공식 도메인 확인
 ```
 
@@ -181,7 +182,7 @@ db117c7  pending 을 GC 보호 대상에 포함
 c4f039c  manifest 상태 전이
 ```
 
-## Hanarum Mart canary 의 완료 기준
+## Hanarum Mart canary 당시의 완료 기준
 
 **코드도 테스트도 아니다.** 이것 하나다.
 
@@ -229,7 +230,7 @@ rid 만 disabled → 공유 객체를 삭제하지 않음
 다른 object_key 로 바뀜 → 오래된 결과 폐기
 ```
 
-## canary 이후로 미룬 것
+## canary 당시 뒤로 미룬 것
 
 **이번에 하지 않는다.** 규모상 공개를 막지 않는다.
 
@@ -238,7 +239,6 @@ prune_expired_pending()      30일 넘게 없던 pending 행 제거
 30일 GC                      retired_objects 소비 + LastModified 대조
 orphan 자동 삭제              R2 목록 ↔ manifest 참조 대조
 주간 전수 점검 자동화           조건부 요청 sweep
-나머지 5개 매장 확대
 이미지 파이프라인 자동화        신규·변경분 감지 워크플로
 ```
 
@@ -250,7 +250,8 @@ R2 에 고아 객체가 잠시 남는 것은 현재 규모에서 공개를 막�
 ```
 Hanarum Mart canary   korea-in-uae.com 에서 hmart 218개 사진이 실제로 보인다
                       무작위 12장 해시 대조 · 브라우저 확인
-manifest              218 항목 전부 active, 고유 객체 215, blocked·retired 0
+6개 매장 확대          4,921개 중 4,920개 공개. 매장마다 R2 표본·브라우저 검증
+manifest              공개 상품 4,920개 active
 배포물 중복 제거        Vinext 가 public/ 를 dist/client/ 로 복사해 96MB 가 중복됐다
                       scripts/prune-build-assets.mjs 가 빌드 후 지운다
 이미지 장애 분리        R2 가 죽어도 가격 push·배포·롤백이 막히지 않는다 (아래)
@@ -283,16 +284,43 @@ prune_expired_pending  30일 넘게 없던 pending 행 제거. 미구현
 30일 GC               retired_objects 소비 + R2 목록 대조. 미구현
 orphan 자동 삭제       위와 함께. 미구현
 주간 전수 점검          조건부 요청 sweep 자동화. 미구현
-나머지 5개 매장         1004·asaks·dkj·onemart·shinsunmi. 미공개
 이미지 파이프라인 자동화  신규·변경분 감지 워크플로. 미구현
 ```
+
+## 6개 매장 공개 완료 (2026-08-22)
+
+**매장 확대는 끝났다. 다시 하지 않는다.**
+
+```
+1004       1,443 / 1,444     남은 1개는 매장이 원본 주소를 주지 않는다
+dkj        1,200 / 1,200
+shinsunmi    989 /   989
+asaks        590 /   590
+onemart      480 /   480
+hmart        218 /   218
+           ─────
+합계       4,920 / 4,921
+```
+
+기존 로컬 사진은 다시 받지 않았다. 매장 서버에 나간 요청은 빠져 있던 것만
+합쳐 101건이다(shinsunmi 76 · onemart 12 · dkj 10 · 1004 3).
 
 ## 다음에 가장 먼저 할 일
 
 ```
-1  나머지 매장 확대       publish_images.py 로 매장 하나씩. 순서는 품질순
-                       asaks(1558px) → shinsunmi(800px) → 1004·dkj(500px) → onemart(322px)
-2  GC                  prune_expired_pending → retired_objects 소비 → orphan 정리
+1  신규·변경분 자동 감지    지금은 사람이 매장별로 publish_images.py 를 돌린다.
+                        상품이 새로 들어오면 사진 없이 공개된다
+2  GC                   prune_expired_pending → retired_objects 소비 →
+                        초기 시험 업로드로 남은 고아 객체 11개 정리
+```
+
+**새 상품에 사진을 붙이는 절차**(자동화 전까지 수동):
+
+```bash
+.venv/bin/python scripts/fetch_missing_images.py --shop {shop}   # 빠진 것만
+.venv/bin/python -m scraper.image_bootstrap --shops {shop}
+.venv/bin/python scripts/publish_images.py --shop {shop}
+.venv/bin/python -m scraper.main --reclassify --output data --public-output public/data
 ```
 
 ## 관련 브랜치·PR·커밋
@@ -302,7 +330,21 @@ PR #8   Phase 0·1 + 안전 다운로더        병합
 PR #9   manifest + canary               병합 (병합 커밋 7cf236b)
 PR #10  이미지 장애를 차단 경로에서 분리   병합 (병합 커밋 ea6c582)
 PR #14  일일 배포를 공식 도메인으로       병합 (병합 커밋 7847e93)
+PR #21  ASAK 590                       병합
+PR #23  빠진 사진만 받는 수집기          병합
+PR #24  Shin Sun Mi 990                병합
+PR #25  카탈로그를 Worker 번들에서 분리   병합
+PR #27  DKJ 1,200                      병합
+PR #28  1004 1,443                     병합
+PR #29  Dubai One Mart 480             병합
 ```
+
+**2026-08-22 사이트 전체 다운 사고를 기억할 것.** 전체 인덱스를 서버 번들에
+정적 import 하고 있었는데, 이미지 URL 이 늘며 무료 Worker 의 요청당 CPU 를
+넘겨 홈과 `/privacy` 까지 503 이 났다. 롤백으로도 복구되지 않았다.
+지금은 검색·카테고리 데이터를 브라우저가 `/data/**` 에서 받는다.
+**`public/data/*.json` 을 `app/` 에서 정적 import 하지 말 것.** `home.json`
+(5.8 KB)만 예외다.
 
 **2026-08-21 공식 도메인 전환 완료.** `korea-in-uae.com` 이 Worker 커스텀 도메인이
 됐고 일일 workflow 가 매일 배포한다. `test.korea-in-uae.com` 도 같은 Worker 를 가리키며
