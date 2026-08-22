@@ -171,8 +171,17 @@ def write_report(products, rows, out_dir: Path) -> None:
     print(f"전체 결과 {len(products)}개 → {out_dir / 'results.json'}")
 
 
+GRADING_COLUMNS = [
+    "row_id", "group", "shop", "source_product_id", "name_clean", "url",
+    "old_category", "primary_category", "confidence", "category_review_reason",
+    "conflict_class", "candidates", "evidence",
+    "verdict", "expected_category", "notes",
+]
+
+GRADED_FIELDS = ("verdict", "expected_category", "notes")
+
 DIAGNOSE_COLUMNS = [
-    "group", "shop", "source_product_id", "url", "name_clean",
+    "row_id", "group", "shop", "source_product_id", "url", "name_clean",
     "old_category", "old_confidence", "old_review_reason",
     "primary_category", "candidates", "confidence",
     "resolution_reason", "conflict_class", "category_review_reason",
@@ -230,9 +239,9 @@ def write_diagnosis(products, baseline_path: Path, out_dir: Path, per_group: int
     with path.open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=DIAGNOSE_COLUMNS)
         writer.writeheader()
-        for name, row, was in picked:
+        for row_id, (name, row, was) in enumerate(picked, start=1):
             writer.writerow({
-                "group": name, "shop": row.shop,
+                "row_id": row_id, "group": name, "shop": row.shop,
                 "source_product_id": row.source_product_id,
                 "url": row.url, "name_clean": row.name_clean,
                 "old_category": was["primary_category"] or "",
@@ -249,7 +258,59 @@ def write_diagnosis(products, baseline_path: Path, out_dir: Path, per_group: int
                 "ignored": " | ".join(f"{i.value}({i.reason})" for i in row.ignored),
                 "verdict": "", "expected_category": "", "notes": "",
             })
+    grading = out_dir / "grading.csv"
+    with path.open(encoding="utf-8") as source, \
+            grading.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=GRADING_COLUMNS)
+        writer.writeheader()
+        for row in csv.DictReader(source):
+            writer.writerow({key: row[key] for key in GRADING_COLUMNS})
     print(f"\n  {len(picked)}행 → {path}")
+    print(f"  {len(picked)}행 → {grading}   (채점용, {len(GRADING_COLUMNS)}열)")
+
+
+def merge_grades(graded_path: Path, original_path: Path) -> int:
+    """row_id 로만 합친다. 중복·누락·알 수 없는 row_id 는 실패다."""
+    original = list(csv.DictReader(original_path.open(encoding="utf-8")))
+    by_id = {row["row_id"]: row for row in original}
+    problems: List[str] = []
+
+    seen: Dict[str, int] = collections.Counter()
+    for number, row in enumerate(csv.DictReader(graded_path.open(encoding="utf-8")), start=2):
+        row_id = (row.get("row_id") or "").strip()
+        if not row_id:
+            problems.append(f"{number}행 row_id 가 비었다")
+            continue
+        seen[row_id] += 1
+        target = by_id.get(row_id)
+        if target is None:
+            problems.append(f"{number}행 알 수 없는 row_id={row_id}")
+            continue
+        for key in ("shop", "source_product_id"):
+            if (row.get(key) or "").strip() and row[key].strip() != target[key]:
+                problems.append(
+                    f"{number}행 row_id={row_id} 의 {key} 가 원본과 다르다"
+                    f" ('{row[key].strip()}' vs '{target[key]}')")
+        for key in GRADED_FIELDS:
+            target[key] = (row.get(key) or "").strip()
+
+    problems += [f"row_id={rid} 가 {count}번 나온다" for rid, count in seen.items() if count > 1]
+    problems += [f"row_id={rid} 가 채점본에 없다" for rid in by_id if rid not in seen]
+
+    if problems:
+        print(f"== 병합 실패 ({len(problems)}건) " + "-" * 38)
+        for message in problems[:30]:
+            print(f"  ✗ {message}")
+        if len(problems) > 30:
+            print(f"  … 그 밖 {len(problems) - 30}건")
+        return 1
+
+    with original_path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=original[0].keys())
+        writer.writeheader()
+        writer.writerows(original)
+    print(f"병합 완료 {len(original)}행 → {original_path}\n")
+    return 0
 
 
 VERDICTS = ("correct", "incorrect", "ambiguous")
@@ -435,6 +496,8 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--report", type=Path, help="상세 JSON 과 sample.csv 를 쓸 디렉터리")
     parser.add_argument("--score", type=Path, help="사람이 채점한 CSV")
+    parser.add_argument("--merge", type=Path, help="채점본 CSV. row_id 로 --into 에 합친다")
+    parser.add_argument("--into", type=Path, help="--merge 가 갱신할 원본 diagnose.csv")
     parser.add_argument("--diagnose", type=Path, help="변경 집단만 뽑을 디렉터리")
     parser.add_argument("--baseline", type=Path, default=ROOT / "tests/fixtures/v1-baseline-compact.json",
                         help="--diagnose 가 대조할 이전 results.json")
@@ -442,6 +505,13 @@ def main() -> int:
     parser.add_argument("--shops", type=Path, default=ROOT / "data/shops")
     args = parser.parse_args()
 
+    if args.merge:
+        if not args.into:
+            parser.error("--merge 는 --into 가 필요하다")
+        if is_protected(args.into):
+            parser.error("data/ 와 public/data/ 아래에는 쓰지 않는다")
+        failed = merge_grades(args.merge, args.into)
+        return failed or score(args.into, Rules.load(args.rules))
     if args.score:
         return score(args.score, Rules.load(args.rules))
 

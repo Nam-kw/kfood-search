@@ -548,3 +548,91 @@ def test_score_cli_exits_non_zero_on_bad_input(tmp_path):
         [sys.executable, str(ROOT / "scripts/category_dry_run.py"), "--score", str(path)],
         cwd=ROOT, capture_output=True, text=True)
     assert proc.returncode == 1, proc.stdout
+
+
+# --- row_id 병합 ----------------------------------------------------------
+
+def _pair(tmp_path, graded_rows, original_rows=None):
+    original_rows = original_rows or [
+        {"row_id": "1", "shop": "s", "source_product_id": "a", "primary_category": "noodles"},
+        {"row_id": "2", "shop": "s", "source_product_id": "b", "primary_category": "meat"},
+    ]
+    original = tmp_path / "diagnose.csv"
+    with original.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
+        writer.writeheader()
+        writer.writerows(original_rows)
+    graded = tmp_path / "graded.csv"
+    with graded.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=dry_run.GRADING_COLUMNS)
+        writer.writeheader()
+        writer.writerows(graded_rows)
+    return graded, original
+
+
+def test_merge_writes_grades_back_by_row_id(tmp_path):
+    graded, original = _pair(tmp_path, [
+        {"row_id": "2", "verdict": "incorrect", "expected_category": "produce"},
+        {"row_id": "1", "verdict": "correct"},
+    ])
+    assert dry_run.merge_grades(graded, original) == 0
+    merged = {r["row_id"]: r for r in csv.DictReader(original.open(encoding="utf-8"))}
+    assert merged["1"]["verdict"] == "correct"
+    assert merged["2"]["expected_category"] == "produce", "순서가 달라도 row_id 로 붙는다"
+    assert merged["2"]["primary_category"] == "meat", "원본 열이 덮이면 안 된다"
+
+
+def test_merge_rejects_duplicate_row_id(tmp_path, capsys):
+    graded, original = _pair(tmp_path, [
+        {"row_id": "1", "verdict": "correct"},
+        {"row_id": "1", "verdict": "correct"},
+        {"row_id": "2", "verdict": "correct"},
+    ])
+    assert dry_run.merge_grades(graded, original) == 1
+    assert "2번 나온다" in capsys.readouterr().out
+
+
+def test_merge_rejects_missing_row(tmp_path, capsys):
+    graded, original = _pair(tmp_path, [{"row_id": "1", "verdict": "correct"}])
+    assert dry_run.merge_grades(graded, original) == 1
+    assert "채점본에 없다" in capsys.readouterr().out
+
+
+def test_merge_rejects_unknown_row_id(tmp_path, capsys):
+    graded, original = _pair(tmp_path, [
+        {"row_id": "1", "verdict": "correct"},
+        {"row_id": "2", "verdict": "correct"},
+        {"row_id": "99", "verdict": "correct"},
+    ])
+    assert dry_run.merge_grades(graded, original) == 1
+    assert "알 수 없는 row_id=99" in capsys.readouterr().out
+
+
+def test_merge_rejects_row_id_pointing_at_a_different_product(tmp_path, capsys):
+    """AI 가 행을 재정렬하며 내용이 밀리면 잡아야 한다."""
+    graded, original = _pair(tmp_path, [
+        {"row_id": "1", "shop": "s", "source_product_id": "b", "verdict": "correct"},
+        {"row_id": "2", "shop": "s", "source_product_id": "a", "verdict": "correct"},
+    ])
+    assert dry_run.merge_grades(graded, original) == 1
+    assert "원본과 다르다" in capsys.readouterr().out
+
+
+def test_merge_failure_leaves_the_original_untouched(tmp_path):
+    graded, original = _pair(tmp_path, [{"row_id": "99", "verdict": "correct"}])
+    before = original.read_text(encoding="utf-8")
+    assert dry_run.merge_grades(graded, original) == 1
+    assert original.read_text(encoding="utf-8") == before
+
+
+def test_grading_csv_keeps_the_judgement_context(tmp_path):
+    products, base = _synthetic_world(tmp_path)
+    dry_run.write_diagnosis(products, base, tmp_path)
+    with (tmp_path / "grading.csv").open(encoding="utf-8") as handle:
+        reader = csv.DictReader(handle)
+        assert reader.fieldnames == dry_run.GRADING_COLUMNS
+        rows = list(reader)
+    assert {"url", "evidence", "candidates", "old_category", "conflict_class",
+            "category_review_reason"} <= set(dry_run.GRADING_COLUMNS)
+    assert all(r["row_id"] for r in rows)
+    assert len({r["row_id"] for r in rows}) == len(rows)

@@ -3,9 +3,22 @@
 결과를 보기 전에 고정한다. 채점 도중에 기준을 바꾸지 않는다.
 
 ```bash
-python scripts/category_dry_run.py --diagnose out/diagnose   # 표본 생성
-python scripts/category_dry_run.py --score out/diagnose/diagnose.csv   # 집계
+# 1. 표본 생성 — diagnose.csv(전체 열) 와 grading.csv(채점용 16열) 가 나온다
+python scripts/category_dry_run.py --diagnose out/diagnose
+
+# 2. grading.csv 의 verdict·expected_category·notes 를 채운다 (사람 또는 다른 AI)
+
+# 3. row_id 로 원본에 합치고 바로 집계한다
+python scripts/category_dry_run.py --merge <채점본>.csv --into out/diagnose/diagnose.csv
 ```
+
+**`row_id` 를 바꾸거나 지우지 않는다.** 병합은 오직 `row_id` 로 한다.
+행 순서는 바뀌어도 되지만, 중복·누락·모르는 `row_id` 나 `shop`·`source_product_id`
+가 어긋나는 행이 있으면 병합이 실패하고 원본은 그대로 남는다.
+
+**이 표본은 이번에 규칙이 바뀐 상품만 모은 진단용이다.**
+전체 분류 정확도가 아니다. A·B 규칙이 안전한지, C·D 의 review 판단이
+옳은지만 본다. 전체 정확도 95% 관문은 규칙이 확정된 뒤 별도 표본으로 잰다.
 
 ## verdict — 셋만 허용한다
 
@@ -45,7 +58,9 @@ taxonomy_gap       15종에 맞는 항목이 없다          (예: 반려동물 
 URL 까지 봐도 상품 정보가 부족하다          → correct   (review 가 옳다)
 ```
 
-상품명만으로 확신할 수 없으면 반드시 `url` 을 열어 실제 상품을 본다.
+**확신이 없으면 반드시 `url` 을 열어 실제 상품을 본다.** 이름만 보고 넘겨짚어
+`correct` 를 주면 이 평가 자체가 무의미해진다. 열어봐도 모르겠으면 `correct`
+(분류 불가가 맞다) 이지 추측이 아니다.
 
 ## 집단별로 묻는 것이 다르다
 

@@ -649,5 +649,40 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 1",
     "replace": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 0"
+  },
+  {
+    "label": "병합은 중복 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    problems += [f\"row_id={rid} 가 {count}번 나온다\" for rid, count in seen.items() if count > 1]",
+    "replace": "    problems += []"
+  },
+  {
+    "label": "병합은 누락 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    problems += [f\"row_id={rid} 가 채점본에 없다\" for rid in by_id if rid not in seen]",
+    "replace": "    problems += []"
+  },
+  {
+    "label": "병합은 모르는 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if target is None:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "병합은 상품 어긋남을 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if (row.get(key) or \"\").strip() and row[key].strip() != target[key]:",
+    "replace": "            if False:"
+  },
+  {
+    "label": "병합 실패 시 원본 유지",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    if problems:\n        print(f\"== 병합 실패",
+    "replace": "    if []:\n        print(f\"== 병합 실패"
   }
 ]
