@@ -369,5 +369,117 @@
     "tests": "tests/test_image_runner.py",
     "find": "if rid.startswith(prefix) and item.get(\"publication_status\") == PENDING",
     "replace": "if item.get(\"publication_status\") == PENDING"
+  },
+  {
+    "label": "shopify 파생 필드 제외",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if shop in SHOPIFY_SHOPS:\n        return tuple(f for f in SIGNAL_FIELDS if f != DERIVED_FIELD)",
+    "replace": "    if False:\n        return tuple(f for f in SIGNAL_FIELDS if f != DERIVED_FIELD)"
+  },
+  {
+    "label": "specific 충돌이면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if len(specific) > 1:",
+    "replace": "    if False:"
+  },
+  {
+    "label": "review 는 primary 를 비운다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.candidates = sorted(specific)\n        result.confidence = \"review\"",
+    "replace": "        result.candidates = sorted(specific)\n        result.primary_category = sorted(specific)[0]\n        result.confidence = \"review\""
+  },
+  {
+    "label": "broad 는 필드 순서로 고르지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        chosen = narrowed if len(narrowed) == 1 else (pool if len(pool) == 1 else set())",
+    "replace": "        chosen = narrowed if len(narrowed) == 1 else {sorted(pool)[0]}"
+  },
+  {
+    "label": "이름 후보 복수면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if len(unique_hits) == 1:",
+    "replace": "    if len(unique_hits) >= 1:"
+  },
+  {
+    "label": "복합 라벨에서 속성 분리",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        core, affix_storage, affix_halal = rules.split_attributes(label)",
+    "replace": "        core, affix_storage, affix_halal = label, None, None"
+  },
+  {
+    "label": "모호한 보관 라벨은 unknown",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    real = {s for s in storages if s != \"ambiguous\"}",
+    "replace": "    real = set(storages)"
+  },
+  {
+    "label": "근거 없는 논할랄은 판정하지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.halal_review_reason = \"name_suggests_non_halal\"",
+    "replace": "        result.halal_status = \"non_halal\""
+  },
+  {
+    "label": "할랄 검토가 카테고리를 오염시키지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if NON_HALAL_NAME_RE.search(result.name_clean):",
+    "replace": "    if NON_HALAL_NAME_RE.search(result.name_clean) and not setattr(result, 'category_review_reason', 'pork'):"
+  },
+  {
+    "label": "채널 신호를 프로모션으로 세지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        target = result.channel_flags if rules.flag_kind.get(flag) == \"channel\" else result.marketing_flags",
+    "replace": "        target = result.marketing_flags"
+  },
+  {
+    "label": "한 글자 CJK 이름 단어 제외",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "            kept = [t for t in terms if not (CJK_RE.search(t) and len(t.strip()) < 2)]",
+    "replace": "            kept = list(terms)"
+  },
+  {
+    "label": "고유 상품 키는 매장 단위",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        return (self.shop, self.source_product_id)",
+    "replace": "        return (self.source_product_id,)"
+  },
+  {
+    "label": "variant 불일치는 대표값을 쓰지 않는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if len(members) > 1 and len(cats) > 1:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "표본 seed 고정",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    rng = random.Random(SAMPLE_SEED)",
+    "replace": "    rng = random.Random()"
+  },
+  {
+    "label": "채점은 두 분모를 모두 낸다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    strict, loose = correct + incorrect, correct + incorrect + ambiguous",
+    "replace": "    strict, loose = correct + incorrect, correct + incorrect"
+  },
+  {
+    "label": "report 는 data/ 에 쓰지 않는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if target and target.resolve() in (ROOT / \"data\", ROOT / \"public/data\"):",
+    "replace": "        if False:"
   }
 ]

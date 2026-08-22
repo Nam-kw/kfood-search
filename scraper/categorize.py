@@ -1,0 +1,321 @@
+"""1D dry-run 분류기. 저장된 원본 신호만 읽는다. 네트워크·쓰기 없음.
+
+라이브 분류(`scraper.normalize.classify_categories`)를 대체하지 않는다.
+"""
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass, field
+from pathlib import Path
+from typing import Any, Dict, Iterable, List, Optional, Sequence, Set, Tuple
+
+from .normalize import normalize_text
+
+# Shopify 어댑터가 source_categories 를 product_type + tags 로 만든다. 같은
+# 신호를 두 번 세면 합의가 아닌데도 근거가 부풀어 오른다.
+SHOPIFY_SHOPS = frozenset({"asaks", "1004"})
+DERIVED_FIELD = "source_categories"
+SIGNAL_FIELDS = ("source_product_type", "source_categories", "source_tags", "source_collections")
+
+# 매장이 명시하지 않은 논할랄은 판정하지 않는다. 검토 사유로만 남긴다.
+NON_HALAL_NAME_RE = re.compile(
+    r"(?:\bpork\b|\bbacon\b|\bham\b|\blard\b|삼겹|목살|돼지|베이컨)", re.I
+)
+CJK_RE = re.compile(r"[㄰-㆏가-힯一-鿿]")
+
+
+@dataclass(frozen=True)
+class Evidence:
+    field: str
+    value: str
+    specificity: str            # specific | broad | attribute | name
+    maps_to: Tuple[str, ...]
+
+
+@dataclass(frozen=True)
+class Ignored:
+    value: str
+    reason: str
+
+
+@dataclass
+class Result:
+    shop: str
+    source_product_id: str
+    url: str
+    name_clean: str
+    primary_category: Optional[str] = None
+    candidates: List[str] = field(default_factory=list)
+    confidence: str = "review"
+    category_review_reason: Optional[str] = None
+    storage: str = "unknown"
+    storage_review_reason: Optional[str] = None
+    halal_status: str = "unknown"
+    halal_review_reason: Optional[str] = None
+    marketing_flags: List[str] = field(default_factory=list)
+    channel_flags: List[str] = field(default_factory=list)
+    evidence: List[Evidence] = field(default_factory=list)
+    ignored: List[Ignored] = field(default_factory=list)
+    unmapped_labels: List[str] = field(default_factory=list)
+
+    @property
+    def key(self) -> Tuple[str, str]:
+        # 매장이 다르면 같은 상품 ID 가 겹친다 (dkj/shinsunmi 206건).
+        return (self.shop, self.source_product_id)
+
+    def to_dict(self) -> Dict[str, Any]:
+        return {
+            "shop": self.shop,
+            "source_product_id": self.source_product_id,
+            "url": self.url,
+            "name_clean": self.name_clean,
+            "primary_category": self.primary_category,
+            "candidates": self.candidates,
+            "confidence": self.confidence,
+            "category_review_reason": self.category_review_reason,
+            "storage": self.storage,
+            "storage_review_reason": self.storage_review_reason,
+            "halal_status": self.halal_status,
+            "halal_review_reason": self.halal_review_reason,
+            "marketing_flags": self.marketing_flags,
+            "channel_flags": self.channel_flags,
+            "evidence": [
+                {"field": e.field, "value": e.value,
+                 "specificity": e.specificity, "maps_to": list(e.maps_to)}
+                for e in self.evidence
+            ],
+            "ignored": [{"value": i.value, "reason": i.reason} for i in self.ignored],
+            "unmapped_labels": self.unmapped_labels,
+        }
+
+
+class Rules:
+    def __init__(self, payload: Dict[str, Any]) -> None:
+        self.categories = [c["id"] for c in payload["categories"]]
+        self.category_meta = {c["id"]: c for c in payload["categories"]}
+        self.labels: Dict[str, Dict[str, Any]] = payload["labels"]
+        self.affixes: Dict[str, List[str]] = payload["affixes"]
+        self.flag_kind: Dict[str, str] = payload["flag_kind"]
+        self.name_terms = self._compile_terms(payload["name_terms"])
+        unknown = {
+            cid
+            for entry in self.labels.values()
+            for cid in entry.get("c", [])
+            if cid not in self.category_meta
+        } | {cid for cid in self.name_terms if cid not in self.category_meta}
+        if unknown:
+            raise ValueError(f"규칙이 없는 카테고리를 가리킨다: {sorted(unknown)}")
+
+    @staticmethod
+    def _compile_terms(raw: Dict[str, List[str]]) -> Dict[str, List[str]]:
+        # 한 글자 CJK 단어는 substring 매칭에서 오탐이 심하다("김"→"김치","김밥").
+        compiled: Dict[str, List[str]] = {}
+        for cid, terms in raw.items():
+            kept = [t for t in terms if not (CJK_RE.search(t) and len(t.strip()) < 2)]
+            compiled[cid] = kept
+        return compiled
+
+    @classmethod
+    def load(cls, path: Path) -> "Rules":
+        return cls(json.loads(path.read_text(encoding="utf-8")))
+
+    def split_attributes(self, label: str) -> Tuple[str, Optional[str], Optional[str]]:
+        """복합 라벨에서 보관·할랄 속성을 떼어내고 카테고리 근거만 남긴다."""
+        core, storage, halal = label.strip(), None, None
+        changed = True
+        while changed:
+            changed = False
+            for suffix in self.affixes["halal_suffix"]:
+                if core.lower().endswith(suffix.lower()) and len(core) > len(suffix):
+                    core, halal, changed = core[: -len(suffix)].strip(), "non_halal", True
+            for suffix in self.affixes["frozen_suffix"]:
+                if core.lower().endswith(suffix.lower()) and len(core) > len(suffix):
+                    core, storage, changed = core[: -len(suffix)].strip(), "frozen", True
+            for prefix in self.affixes["frozen_prefix"]:
+                if core.lower().startswith(prefix.lower()) and len(core) > len(prefix):
+                    core, storage, changed = core[len(prefix):].strip(), "frozen", True
+            for prefix in self.affixes["chilled_prefix"]:
+                if core.lower().startswith(prefix.lower()) and len(core) > len(prefix):
+                    core, storage, changed = core[len(prefix):].strip(), "chilled", True
+        return core, storage, halal
+
+    def name_matches(self, name: str) -> List[str]:
+        haystack = normalize_text(name)
+        tokens = set(haystack.split())
+        hits: List[str] = []
+        for cid, terms in self.name_terms.items():
+            for raw in terms:
+                term = normalize_text(raw)
+                if not term:
+                    continue
+                matched = term in haystack if (CJK_RE.search(term) or " " in term) else term in tokens
+                if matched:
+                    hits.append(cid)
+                    break
+        return hits
+
+
+def signal_fields(shop: str) -> Tuple[str, ...]:
+    """shopify 매장에서는 파생 필드를 독립 근거로 세지 않는다."""
+    if shop in SHOPIFY_SHOPS:
+        return tuple(f for f in SIGNAL_FIELDS if f != DERIVED_FIELD)
+    return SIGNAL_FIELDS
+
+
+def _labels_of(product: Dict[str, Any], fields: Sequence[str]) -> List[Tuple[str, str]]:
+    out: List[Tuple[str, str]] = []
+    for name in fields:
+        value = product.get(name)
+        values = [value] if isinstance(value, str) else (value or [])
+        for item in values:
+            if isinstance(item, str) and item.strip():
+                out.append((name, item.strip()))
+    return out
+
+
+def classify(product: Dict[str, Any], shop: str, rules: Rules) -> Result:
+    result = Result(
+        shop=shop,
+        source_product_id=str(product.get("source_product_id") or ""),
+        url=product.get("url") or "",
+        name_clean=product.get("name_clean") or product.get("name_raw") or "",
+    )
+
+    specific: Set[str] = set()
+    broad_sets: List[Set[str]] = []
+    storages: Set[str] = set()
+    flags: List[str] = []
+    seen_labels: Set[str] = set()
+    had_label = False
+
+    for field_name, label in _labels_of(product, signal_fields(shop)):
+        had_label = True
+        if label in seen_labels:
+            continue
+        seen_labels.add(label)
+
+        core, affix_storage, affix_halal = rules.split_attributes(label)
+        if affix_storage:
+            storages.add(affix_storage)
+        if affix_halal:
+            result.halal_status = "non_halal"
+
+        entry = rules.labels.get(core) or rules.labels.get(label)
+        if entry is None:
+            if core and not affix_storage and not affix_halal:
+                result.unmapped_labels.append(label)
+            continue
+
+        if entry.get("storage"):
+            storages.add(entry["storage"])
+        if entry.get("halal"):
+            result.halal_status = entry["halal"]
+        flag = entry.get("flag")
+        if flag:
+            flags.append(flag)
+            result.ignored.append(Ignored(value=label, reason=flag))
+
+        cats = tuple(entry.get("c", []))
+        if not cats:
+            if not flag:
+                result.ignored.append(
+                    Ignored(value=label, reason="storage" if entry.get("storage") else "halal")
+                )
+            continue
+        kind = "specific" if len(cats) == 1 else "broad"
+        result.evidence.append(Evidence(field_name, label, kind, cats))
+        if kind == "specific":
+            specific.add(cats[0])
+        else:
+            broad_sets.append(set(cats))
+
+    if shop in SHOPIFY_SHOPS and product.get(DERIVED_FIELD):
+        result.ignored.append(Ignored(value=DERIVED_FIELD, reason="shopify_derived"))
+
+    for flag in dict.fromkeys(flags):
+        target = result.channel_flags if rules.flag_kind.get(flag) == "channel" else result.marketing_flags
+        target.append(flag)
+
+    _decide_category(result, rules, specific, broad_sets, had_label)
+    _decide_storage(result, storages)
+    _decide_halal(result)
+    return result
+
+
+def _decide_category(
+    result: Result, rules: Rules, specific: Set[str], broad_sets: List[Set[str]], had_label: bool
+) -> None:
+    if len(specific) == 1:
+        result.primary_category = next(iter(specific))
+        result.candidates = [result.primary_category]
+        result.confidence = "high"
+        return
+    if len(specific) > 1:
+        result.candidates = sorted(specific)
+        result.confidence = "review"
+        result.category_review_reason = "conflicting_specific"
+        return
+
+    name_hits = rules.name_matches(result.name_clean)
+    if broad_sets:
+        union: Set[str] = set().union(*broad_sets)
+        intersection: Set[str] = set(broad_sets[0]).intersection(*broad_sets[1:])
+        pool = intersection if len(intersection) == 1 else union
+        narrowed = pool & set(name_hits)
+        chosen = narrowed if len(narrowed) == 1 else (pool if len(pool) == 1 else set())
+        if len(chosen) == 1:
+            result.primary_category = next(iter(chosen))
+            result.candidates = [result.primary_category]
+            result.confidence = "medium"
+            if narrowed:
+                result.evidence.append(
+                    Evidence("name_clean", result.name_clean, "name", tuple(sorted(narrowed)))
+                )
+            return
+        result.candidates = sorted(pool)
+        result.confidence = "review"
+        result.category_review_reason = "unresolved_broad"
+        return
+
+    unique_hits = list(dict.fromkeys(name_hits))
+    if len(unique_hits) == 1:
+        result.primary_category = unique_hits[0]
+        result.candidates = unique_hits
+        result.confidence = "low"
+        result.evidence.append(
+            Evidence("name_clean", result.name_clean, "name", (unique_hits[0],))
+        )
+        return
+    if len(unique_hits) > 1:
+        result.candidates = sorted(unique_hits)
+        result.confidence = "review"
+        result.category_review_reason = "unresolved_name"
+        return
+
+    result.candidates = []
+    result.confidence = "review"
+    result.category_review_reason = "no_matching_rule" if had_label else "no_signal"
+
+
+def _decide_storage(result: Result, storages: Set[str]) -> None:
+    real = {s for s in storages if s != "ambiguous"}
+    if "ambiguous" in storages and not real:
+        result.storage_review_reason = "ambiguous_label"
+        return
+    if len(real) == 1:
+        result.storage = next(iter(real))
+    elif len(real) > 1:
+        result.storage_review_reason = "conflicting_storage:" + ",".join(sorted(real))
+
+
+def _decide_halal(result: Result) -> None:
+    if result.halal_status != "unknown":
+        return
+    if NON_HALAL_NAME_RE.search(result.name_clean):
+        # 카테고리 판정은 건드리지 않는다. 검토 사유로만 남긴다.
+        result.halal_review_reason = "name_suggests_non_halal"
+
+
+def classify_shop(products: Iterable[Dict[str, Any]], shop: str, rules: Rules) -> List[Result]:
+    return [classify(product, shop, rules) for product in products]
