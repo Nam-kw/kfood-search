@@ -465,8 +465,8 @@
     "label": "표본 seed 고정",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "    rng = random.Random(SAMPLE_SEED)",
-    "replace": "    rng = random.Random()"
+    "find": "    rng = random.Random(SAMPLE_SEED)\n    strata:",
+    "replace": "    rng = random.Random()\n    strata:"
   },
   {
     "label": "채점은 두 분모를 모두 낸다",
@@ -479,8 +479,8 @@
     "label": "report 는 data/ 에 쓰지 않는다",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "    if args.report and is_protected(args.report):",
-    "replace": "    if False:"
+    "find": "    for target in (args.report, args.diagnose):\n        if target and is_protected(target):",
+    "replace": "    for target in (args.report, args.diagnose):\n        if False:"
   },
   {
     "label": "보호 경로는 하위까지 거부",
@@ -579,5 +579,26 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "        if losers and len(survivors) == 1:",
     "replace": "        if losers and len(survivors) >= 1:"
+  },
+  {
+    "label": "진단은 바뀐 상품만 모은다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if was[\"confidence\"] == \"review\" and row.confidence != \"review\":",
+    "replace": "        if True:"
+  },
+  {
+    "label": "진단이 해결 경로를 구분한다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if row.resolution_reason == \"parent_child_precedence\":",
+    "replace": "            if False:"
+  },
+  {
+    "label": "판정을 잃은 상품도 진단한다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        elif was[\"confidence\"] != \"review\" and row.confidence == \"review\":",
+    "replace": "        elif False:"
   }
 ]

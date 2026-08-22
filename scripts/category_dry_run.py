@@ -171,6 +171,81 @@ def write_report(products, rows, out_dir: Path) -> None:
     print(f"전체 결과 {len(products)}개 → {out_dir / 'results.json'}")
 
 
+DIAGNOSE_COLUMNS = [
+    "group", "shop", "source_product_id", "url", "name_clean",
+    "old_category", "old_confidence", "old_review_reason",
+    "primary_category", "candidates", "confidence",
+    "resolution_reason", "conflict_class", "category_review_reason",
+    "evidence", "ignored",
+    "verdict", "expected_category", "notes",
+]
+
+
+def diagnose_groups(products, baseline_path: Path):
+    """v1 대비 실제로 바뀐 집단만 모은다. 바뀌지 않은 상품은 검증 대상이 아니다."""
+    old = {(r["shop"], r["source_product_id"]): r
+           for r in json.loads(baseline_path.read_text(encoding="utf-8"))}
+    groups: Dict[str, List] = collections.OrderedDict(
+        (name, []) for name in ("A_parent_child_resolved", "B_name_resolved_broad",
+                                "C_reclassified_noisy", "D_narrowed_to_review")
+    )
+    for row in products:
+        was = old.get(row.key)
+        if was is None:
+            continue
+        if was["confidence"] == "review" and row.confidence != "review":
+            if row.resolution_reason == "parent_child_precedence":
+                groups["A_parent_child_resolved"].append((row, was))
+            elif was["category_review_reason"] == "unresolved_broad":
+                groups["B_name_resolved_broad"].append((row, was))
+        elif was["confidence"] != "review" and row.confidence == "review":
+            groups["D_narrowed_to_review"].append((row, was))
+        if (was.get("conflict_class") == "parent_child"
+                and row.conflict_class == "noisy_collection"):
+            groups["C_reclassified_noisy"].append((row, was))
+    return groups
+
+
+def write_diagnosis(products, baseline_path: Path, out_dir: Path, per_group: int = 45) -> None:
+    groups = diagnose_groups(products, baseline_path)
+    rng = random.Random(SAMPLE_SEED)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    print(f"\n== 진단 표본 (seed {SAMPLE_SEED}) " + "-" * 33)
+    print(f"  {'집단':26} {'모집단':>6} {'표본':>6}")
+    picked = []
+    for name, members in groups.items():
+        members = sorted(members, key=lambda pair: pair[0].key)
+        take = members if len(members) <= per_group else rng.sample(members, per_group)
+        print(f"  {name:26} {len(members):6} {len(take):6}")
+        picked.extend((name, row, was) for row, was in sorted(take, key=lambda p: p[0].key))
+
+    path = out_dir / "diagnose.csv"
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=DIAGNOSE_COLUMNS)
+        writer.writeheader()
+        for name, row, was in picked:
+            writer.writerow({
+                "group": name, "shop": row.shop,
+                "source_product_id": row.source_product_id,
+                "url": row.url, "name_clean": row.name_clean,
+                "old_category": was["primary_category"] or "",
+                "old_confidence": was["confidence"],
+                "old_review_reason": was["category_review_reason"] or "",
+                "primary_category": row.primary_category or "",
+                "candidates": "/".join(row.candidates),
+                "confidence": row.confidence,
+                "resolution_reason": row.resolution_reason or "",
+                "conflict_class": row.conflict_class or "",
+                "category_review_reason": row.category_review_reason or "",
+                "evidence": " | ".join(
+                    f"{e.field}={e.value}→{'/'.join(e.maps_to)}" for e in row.evidence),
+                "ignored": " | ".join(f"{i.value}({i.reason})" for i in row.ignored),
+                "verdict": "", "expected_category": "", "notes": "",
+            })
+    print(f"\n  {len(picked)}행 → {path}")
+
+
 def score(path: Path) -> None:
     rows = list(csv.DictReader(path.open(encoding="utf-8")))
     graded = [r for r in rows if (r.get("verdict") or "").strip()]
@@ -299,7 +374,10 @@ def transition(products: List[Result], shops_dir: Path) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--report", type=Path, help="상세 JSON 과 sample.csv 를 쓸 디렉터리")
-    parser.add_argument("--score", type=Path, help="사람이 채점한 sample.csv")
+    parser.add_argument("--score", type=Path, help="사람이 채점한 CSV")
+    parser.add_argument("--diagnose", type=Path, help="변경 집단만 뽑을 디렉터리")
+    parser.add_argument("--baseline", type=Path, default=ROOT / "out/v1-baseline/results.json",
+                        help="--diagnose 가 대조할 이전 results.json")
     parser.add_argument("--rules", type=Path, default=ROOT / "config/category_rules.json")
     parser.add_argument("--shops", type=Path, default=ROOT / "data/shops")
     args = parser.parse_args()
@@ -308,8 +386,9 @@ def main() -> int:
         score(args.score)
         return 0
 
-    if args.report and is_protected(args.report):
-        parser.error("data/ 와 public/data/ 아래에는 쓰지 않는다")
+    for target in (args.report, args.diagnose):
+        if target and is_protected(target):
+            parser.error("data/ 와 public/data/ 아래에는 쓰지 않는다")
 
     rules = Rules.load(args.rules)
     rows = load_results(rules, args.shops)
@@ -318,6 +397,10 @@ def main() -> int:
     transition(products, args.shops)
     if args.report:
         write_report(products, rows, args.report)
+    if args.diagnose:
+        if not args.baseline.exists():
+            parser.error(f"대조할 baseline 이 없다: {args.baseline}")
+        write_diagnosis(products, args.baseline, args.diagnose)
     return 0
 
 

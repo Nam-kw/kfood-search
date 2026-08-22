@@ -281,3 +281,86 @@ def test_other_conflict_types_stay_in_review(signals):
     assert result.primary_category is None
     assert result.resolution_reason is None
     assert result.conflict_class in {"noisy_collection", "taxonomy_overlap", "genuine_conflict"}
+
+
+# --- 진단 표본 ------------------------------------------------------------
+
+def _baseline(tmp_path, entries):
+    path = tmp_path / "baseline.json"
+    path.write_text(json.dumps(entries, ensure_ascii=False), encoding="utf-8")
+    return path
+
+
+def _base_entry(shop, spid, **kwargs):
+    entry = {"shop": shop, "source_product_id": spid, "primary_category": None,
+             "confidence": "review", "category_review_reason": "unresolved_broad",
+             "conflict_class": None}
+    entry.update(kwargs)
+    return entry
+
+
+def test_diagnose_groups_only_include_changed_products(tmp_path):
+    unchanged = row("dkj", "1", "noodles")
+    resolved = Result(shop="dkj", source_product_id="2", url="u", name_clean="n",
+                      primary_category="noodles", confidence="medium",
+                      resolution_reason="parent_child_precedence")
+    base = _baseline(tmp_path, [
+        _base_entry("dkj", "1", primary_category="noodles", confidence="high",
+                    category_review_reason=None),
+        _base_entry("dkj", "2"),
+    ])
+    groups = dry_run.diagnose_groups([unchanged, resolved], base)
+    assert [r.key for r, _ in groups["A_parent_child_resolved"]] == [("dkj", "2")]
+    assert all(not members for name, members in groups.items()
+               if name != "A_parent_child_resolved")
+
+
+def test_diagnose_separates_parent_child_from_name_resolution(tmp_path):
+    by_parent = Result(shop="dkj", source_product_id="1", url="u", name_clean="n",
+                       primary_category="noodles", confidence="medium",
+                       resolution_reason="parent_child_precedence")
+    by_name = Result(shop="dkj", source_product_id="2", url="u", name_clean="n",
+                     primary_category="produce", confidence="medium")
+    base = _baseline(tmp_path, [
+        _base_entry("dkj", "1", category_review_reason="conflicting_specific",
+                    conflict_class="parent_child"),
+        _base_entry("dkj", "2"),
+    ])
+    groups = dry_run.diagnose_groups([by_parent, by_name], base)
+    assert len(groups["A_parent_child_resolved"]) == 1
+    assert len(groups["B_name_resolved_broad"]) == 1
+
+
+def test_diagnose_catches_products_narrowed_into_review(tmp_path):
+    """규칙을 좁혀서 판정을 잃은 상품도 검증 대상이다."""
+    lost = Result(shop="dkj", source_product_id="1", url="u", name_clean="n",
+                  confidence="review", category_review_reason="unresolved_broad")
+    base = _baseline(tmp_path, [
+        _base_entry("dkj", "1", primary_category="produce", confidence="medium",
+                    category_review_reason=None)])
+    groups = dry_run.diagnose_groups([lost], base)
+    assert len(groups["D_narrowed_to_review"]) == 1
+
+
+def test_diagnose_csv_carries_the_new_decision_fields(tmp_path):
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    dry_run.write_diagnosis(products, ROOT / "out/v1-baseline/results.json", tmp_path)
+    with (tmp_path / "diagnose.csv").open(encoding="utf-8") as handle:
+        reader = csv.DictReader(handle)
+        assert {"resolution_reason", "conflict_class", "category_review_reason",
+                "candidates", "old_category", "group"} <= set(reader.fieldnames)
+        rows = list(reader)
+    assert {r["group"] for r in rows} == {
+        "A_parent_child_resolved", "B_name_resolved_broad",
+        "C_reclassified_noisy", "D_narrowed_to_review"}
+    assert all(r["verdict"] == "" for r in rows)
+
+
+def test_parent_child_population_splits_into_resolved_and_review():
+    """v1 후보 126 = 자동 해결 109 + review 유지 17."""
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    groups = dry_run.diagnose_groups(products, ROOT / "out/v1-baseline/results.json")
+    resolved = len(groups["A_parent_child_resolved"])
+    still_review = len(groups["C_reclassified_noisy"])
+    assert (resolved, still_review) == (109, 17)
+    assert resolved + still_review == 126
