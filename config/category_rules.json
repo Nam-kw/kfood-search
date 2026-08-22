@@ -972,7 +972,8 @@
     "간편식/통조림": {
       "c": [
         "ready-meals",
-        "seafood-fishcake-dried"
+        "seafood-fishcake-dried",
+        "kimchi-sides"
       ]
     },
     "즉석식품": {
@@ -1431,7 +1432,9 @@
       "무침",
       "조림",
       "절임",
-      "시래기"
+      "고추지",
+      "깻잎통조림",
+      "깻잎지"
     ],
     "ready-meals": [
       "만두",
@@ -1560,7 +1563,10 @@
       "애호박",
       "깻잎",
       "상추",
-      "아보카도"
+      "아보카도",
+      "시래기",
+      "건고사리",
+      "무청"
     ],
     "tofu-dairy-eggs": [
       "두부",
@@ -1629,7 +1635,6 @@
       "다시마",
       "건어물",
       "젓",
-      "통조림",
       "참치",
       "꽁치",
       "연어",
@@ -1840,6 +1845,21 @@
         "rice-grains-flour",
         "ready-meals"
       ]
+    ]
+  },
+  "_priority_terms": "이름에 있으면 다른 이름 신호를 무시한다. 좁게 유지한다.",
+  "priority_terms": {
+    "ready-meals": [
+      "만두"
+    ],
+    "seafood-fishcake-dried": [
+      "참치"
+    ]
+  },
+  "_name_term_exceptions": "term 을 찾기 전에 이 낱말을 지운다. '통조림' 의 '조림' 오탐 방지.",
+  "name_term_exceptions": {
+    "조림": [
+      "통조림"
     ]
   }
 }

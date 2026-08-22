@@ -108,6 +108,9 @@ class Rules:
             (pair["parent"], pair["child"]) for pair in classes.get("parent_child", [])
         }
         self.noisy_labels = set(classes.get("noisy_labels", []))
+        self.priority_terms: Dict[str, List[str]] = payload.get("priority_terms", {})
+        # '통조림' 안의 '조림' 처럼, 더 긴 낱말에 삼켜지는 오탐을 막는다.
+        self.term_exceptions: Dict[str, List[str]] = payload.get("name_term_exceptions", {})
         self.taxonomy_overlap = {frozenset(pair) for pair in classes.get("taxonomy_overlap", [])}
         unknown = {
             cid
@@ -168,7 +171,29 @@ class Rules:
             return "taxonomy_overlap"
         return "genuine_conflict"
 
+    @staticmethod
+    def strip_accessories(name: str) -> str:
+        """'국밥 1.6kg/부추무침,양념장,새우젓 포함' 의 구성품 나열을 떼어낸다.
+
+        쉼표가 있는 꼬리만 자른다. '소불고기/볶음 700g' 처럼 상품명 자체에
+        슬래시가 들어간 경우를 지우면 안 된다.
+        """
+        head, sep, tail = name.partition("/")
+        return head.strip() if sep and "," in tail else name
+
+    def priority_hit(self, name: str) -> Optional[str]:
+        """상품 본체를 정하는 단어. 재료·용도 표시를 이긴다."""
+        haystack = normalize_text(name)
+        for cid, terms in self.priority_terms.items():
+            if any(normalize_text(term) in haystack for term in terms):
+                return cid
+        return None
+
     def name_matches(self, name: str) -> List[str]:
+        name = self.strip_accessories(name)
+        priority = self.priority_hit(name)
+        if priority:
+            return [priority]
         haystack = normalize_text(name)
         tokens = set(haystack.split())
         hits: List[str] = []
@@ -177,7 +202,11 @@ class Rules:
                 term = normalize_text(raw)
                 if not term:
                     continue
-                matched = term in haystack if (CJK_RE.search(term) or " " in term) else term in tokens
+                field = haystack
+                for blocker in self.term_exceptions.get(raw, ()):
+                    field = field.replace(normalize_text(blocker), " ")
+                matched = (term in field if (CJK_RE.search(term) or " " in term)
+                           else term in set(field.split()))
                 if matched:
                     hits.append(cid)
                     break
@@ -283,6 +312,10 @@ def _decide_category(
         specific_evidence = [e for e in result.evidence if e.specificity == "specific"]
         cores = {e.core for e in specific_evidence}
         losers = rules.outranked_parents(cores)
+        # 잡음 컬렉션(예: Kitchen Essentials)은 카테고리 근거에서 진다.
+        # 잡음만 남으면 survivors 가 비어 아래 분기가 실패하고 review 로 간다.
+        noisy = cores & rules.noisy_labels
+        losers = losers | noisy
         survivors = {
             cat for e in specific_evidence if e.core not in losers for cat in e.maps_to
         }
@@ -291,10 +324,15 @@ def _decide_category(
             result.primary_category = next(iter(survivors))
             result.candidates = [result.primary_category]
             result.confidence = "medium"
-            result.conflict_class = "parent_child"
-            result.resolution_reason = "parent_child_precedence"
-            for label in sorted({e.value for e in specific_evidence if e.core in losers}):
-                result.ignored.append(Ignored(value=label, reason="outranked_by_child"))
+            result.conflict_class = "parent_child" if losers - noisy else "noisy_collection"
+            result.resolution_reason = (
+                "parent_child_precedence" if losers - noisy else "noisy_collection_ignored"
+            )
+            for evidence in specific_evidence:
+                if evidence.core in losers:
+                    result.ignored.append(Ignored(
+                        value=evidence.value,
+                        reason="noisy_collection" if evidence.core in noisy else "outranked_by_child"))
             return
         result.candidates = sorted(specific)
         result.confidence = "review"

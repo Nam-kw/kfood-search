@@ -1,0 +1,143 @@
+# 1D.2 카테고리 dry-run — v1.2 (2026-08-23)
+
+112행 진단 표본 채점 결과로 고친 판이다. 그 112행은 이제 개발 표본이며
+최종 정확도 평가에 재사용하지 않는다.
+
+## 채점 결과 (v1.1 기준, 112/112 · 미채점 0 · 입력 오류 0)
+
+```
+전체                     77.3%   85/110   하한 75.9%   ambiguous 2
+A_parent_child_resolved 100.0%   45/45              상하위 규칙 안전
+B_name_resolved_broad    93.0%   40/43    하한 88.9%  ambiguous 2
+C_reclassified_noisy      0.0%    0/17              전부 seaweed 여야 함
+D_narrowed_to_review      0.0%    0/5               전부 판정이 있어야 함
+```
+
+## 고친 것
+
+```
+A  변경 없음
+B  시래기 → produce           (반찬이 아니라 말린 채소)
+   깻잎 통조림 → kimchi-sides
+   generic '통조림' 규칙 제거   내용물이 카테고리를 정한다
+   백도·황도 통조림           taxonomy_gap 으로 review 유지
+C  잡음 컬렉션(Kitchen Essentials)이 카테고리 근거에서 지도록
+D  국밥·죽·만두 → ready-meals · 고추지 → kimchi-sides · 참치 → seafood
+   구성품 나열('본품/부재료,부재료 포함')을 이름 근거에서 제외
+   상품 본체 우선 단어 2개(만두·참치)
+```
+
+## v1.1 → v1.2
+
+```
+high     3536 → 3536    +0     기존 확정 판정 무변경
+medium    529 →  571   +42
+low       111 →  111    +0
+review    735 →  691   -44
+
+conflicting_specific  119 → 74   -45   (noisy_collection 45 전부 해소)
+unresolved_broad      504 → 504   +0
+```
+
+품질 관문:  review 14.1% (≤3% 미달) · low 2.3% (≤10% 통과)
+            표본 정확도 — 새 독립 표본(seed 20260823, 316개) 채점 대기
+
+행 4924 · 고유 상품 4909
+
+== 신뢰도 ----------------------------------------------------
+                        고유 상품                  행
+  high         3536  72.0%     3536  71.8%
+  medium        571  11.6%      571  11.6%
+  low           111   2.3%      111   2.3%
+  review        691  14.1%      706  14.3%
+
+== 검토 사유 -------------------------------------------------
+  unresolved_broad            504  10.3%
+  conflicting_specific         74   1.5%
+  no_matching_rule             70   1.4%
+  unresolved_name              33   0.7%
+  no_signal                    10   0.2%
+
+== 충돌 유형 분해 (해소하지 않음) ------------------------------
+  genuine_conflict             54  73.0%
+  taxonomy_overlap             20  27.0%
+
+== 카테고리 분포 ---------------------------------------------
+  noodles                     244   5.0%      244
+  rice-grains-flour            90   1.8%       90
+  sauces-seasonings           734  15.0%      734
+  kimchi-sides                201   4.1%      201
+  ready-meals                 505  10.3%      505
+  snacks-bakery-desserts      439   8.9%      439
+  beverages                   325   6.6%      325
+  produce                     168   3.4%      168
+  tofu-dairy-eggs              17   0.3%       17
+  meat                        167   3.4%      167
+  seafood-fishcake-dried      158   3.2%      158
+  seaweed                      42   0.9%       42
+  household-kitchen           562  11.4%      562
+  beauty-personal-care         85   1.7%       85
+  lifestyle-stationery        481   9.8%      481
+  (review)                    691  14.1%      706
+
+== 매장별 ----------------------------------------------------
+  매장             상품    high  medium     low  review
+  1004         1454  84.8%  12.2%   0.0%   3.0%
+  asaks         575  90.3%   0.0%   2.6%   7.1%
+  dkj          1196  48.2%  24.6%   0.0%  27.2%
+  hmart         218  88.1%   1.8%   1.8%   8.3%
+  onemart       477  38.6%  13.6%  11.5%  36.3%
+  shinsunmi     989  84.0%   3.0%   3.7%   9.2%
+
+== 보관 / 논할랄 ---------------------------------------------
+  storage    unknown 4380  frozen 365  chilled 164
+  halal      unknown 4688  non_halal 221
+  storage 검토 ambiguous_label 71  conflicting_storage:chilled,frozen 3
+  halal 검토   name_suggests_non_halal 36
+
+== 미매핑 원본 라벨 ------------------------------------------
+       3  3분류
+       1  Korean
+
+== 마케팅 / 채널 신호 ----------------------------------------
+  promotion 318  new 232  sales_channel 106  brand 62  merchandising 57
+
+== 기존 other 의 이동 ----------------------------------------
+  기준        고유 상품 1159      행 1174
+  분류 성공     1051  90.7%      review 108
+       480    480  other → lifestyle-stationery
+       174    174  other → household-kitchen
+       100    100  other → sauces-seasonings
+        73     73  other → beauty-personal-care
+        54     54  other → beverages
+        54     69  other → (review:no_matching_rule)
+        48     48  other → snacks-bakery-desserts
+        45     45  other → kimchi-sides
+        33     33  other → rice-grains-flour
+        29     29  other → ready-meals
+        20     20  other → (review:conflicting_specific)
+        16     16  other → (review:unresolved_broad)
+        10     10  other → (review:no_signal)
+         8      8  other → (review:unresolved_name)
+         8      8  other → seafood-fishcake-dried
+         3      3  other → tofu-dairy-eggs
+         1      1  other → produce
+         1      1  other → noodles
+         1      1  other → meat
+         1      1  other → seaweed
+
+== 기존 카테고리 전체 전이 -----------------------------------
+  기존                   고유      행   상위 이동
+  other              1159   1174   lifestyle-stationery 480, household-kitchen 174, sauces-seasonings 100, beauty-personal-care 73
+  ready-meals         722    722   ready-meals 298, (review:unresolved_broad) 215, noodles 109, kimchi-sides 68
+  sauces              630    630   sauces-seasonings 593, (review:unresolved_broad) 11, ready-meals 10, (review:conflicting_specific) 6
+  snacks              567    567   snacks-bakery-desserts 293, (review:unresolved_broad) 179, beverages 38, seaweed 18
+  drinks              528    528   beverages 264, (review:unresolved_broad) 179, snacks-bakery-desserts 42, (review:conflicting_specific) 25
+  frozen              398    398   seafood-fishcake-dried 92, ready-meals 83, snacks-bakery-desserts 72, (review:unresolved_broad) 57
+  household           383    383   household-kitchen 383
+  meat-seafood        376    376   meat 156, seafood-fishcake-dried 66, sauces-seasonings 52, ready-meals 39
+  chilled             375    375   produce 151, kimchi-sides 56, ready-meals 32, (review:unresolved_broad) 29
+  noodles             343    343   noodles 240, ready-meals 74, (review:unresolved_broad) 10, sauces-seasonings 6
+  rice-grains         161    161   rice-grains-flour 53, ready-meals 44, sauces-seasonings 16, noodles 13
+  kimchi-sides        130    130   kimchi-sides 84, ready-meals 18, (review:unresolved_broad) 8, noodles 5
+  seaweed              92     92   seaweed 41, snacks-bakery-desserts 29, sauces-seasonings 17, ready-meals 3

@@ -465,8 +465,8 @@
     "label": "표본 seed 고정",
     "file": "scripts/category_dry_run.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "    rng = random.Random(SAMPLE_SEED)\n    strata:",
-    "replace": "    rng = random.Random()\n    strata:"
+    "find": "    rng = random.Random(seed)",
+    "replace": "    rng = random.Random()"
   },
   {
     "label": "채점은 두 분모를 모두 낸다",
@@ -563,8 +563,8 @@
     "label": "상위 근거를 보존한다",
     "file": "scraper/categorize.py",
     "tests": "tests/test_category_dry_run.py",
-    "find": "                result.ignored.append(Ignored(value=label, reason=\"outranked_by_child\"))",
-    "replace": "                pass"
+    "find": "                    result.ignored.append(Ignored(\n                        value=evidence.value,",
+    "replace": "                    pass\n                if False:\n                    result.ignored.append(Ignored(\n                        value=evidence.value,"
   },
   {
     "label": "안 풀린 충돌은 유형 재판정",
@@ -684,5 +684,40 @@
     "tests": "tests/test_category_dry_run.py",
     "find": "    if problems:\n        print(f\"== 병합 실패",
     "replace": "    if []:\n        print(f\"== 병합 실패"
+  },
+  {
+    "label": "잡음 컬렉션은 카테고리 근거에서 진다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        losers = losers | noisy",
+    "replace": "        losers = losers"
+  },
+  {
+    "label": "구성품 나열 제거",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        return head.strip() if sep and \",\" in tail else name",
+    "replace": "        return name"
+  },
+  {
+    "label": "구성품 아닌 슬래시는 보존",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        head, sep, tail = name.partition(\"/\")\n        return head.strip() if sep and \",\" in tail else name",
+    "replace": "        head, sep, tail = name.partition(\"/\")\n        return head.strip() if sep else name"
+  },
+  {
+    "label": "상품 본체 우선 단어",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        priority = self.priority_hit(name)\n        if priority:\n            return [priority]",
+    "replace": "        priority = None\n        if priority:\n            return [priority]"
+  },
+  {
+    "label": "통조림 안의 조림 오탐 차단",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "                for blocker in self.term_exceptions.get(raw, ()):\n                    field = field.replace(normalize_text(blocker), \" \")",
+    "replace": "                pass"
   }
 ]

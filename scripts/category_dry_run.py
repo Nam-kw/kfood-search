@@ -14,7 +14,7 @@ import json
 import random
 import sys
 from pathlib import Path
-from typing import Any, Dict, List, Sequence, Tuple
+from typing import Any, Dict, List, Optional, Sequence, Tuple
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
@@ -122,9 +122,16 @@ def _counts(rows: Sequence[Result], key) -> collections.Counter:
     return collections.Counter(key(r) for r in rows)
 
 
-def build_sample(products: Sequence[Result]) -> List[Result]:
-    """고정 seed 의 매장 × 카테고리 × 신뢰도 층화 표본."""
-    rng = random.Random(SAMPLE_SEED)
+def build_sample(products: Sequence[Result], seed: int = SAMPLE_SEED,
+                 exclude: Optional[set] = None) -> List[Result]:
+    """고정 seed 의 매장 × 카테고리 × 신뢰도 층화 표본.
+
+    exclude 는 개발 표본으로 이미 본 상품이다. 규칙을 고칠 때 쓴 상품으로
+    최종 정확도를 재면 시험문제를 미리 보고 푸는 셈이 된다.
+    """
+    if exclude:
+        products = [p for p in products if p.key not in exclude]
+    rng = random.Random(seed)
     strata: Dict[tuple, List[Result]] = collections.defaultdict(list)
     for row in products:
         strata[(row.shop, row.primary_category, row.confidence)].append(row)
@@ -147,13 +154,20 @@ def build_sample(products: Sequence[Result]) -> List[Result]:
     return sorted(picked.values(), key=lambda r: (r.primary_category or "", r.shop, r.key))
 
 
-def write_report(products, rows, out_dir: Path) -> None:
+def read_keys(path: Path) -> set:
+    """이전 표본 CSV 에서 (shop, source_product_id) 를 읽는다."""
+    with Path(path).open(encoding="utf-8") as handle:
+        return {(r["shop"], r["source_product_id"]) for r in csv.DictReader(handle)}
+
+
+def write_report(products, rows, out_dir: Path, seed: int = SAMPLE_SEED,
+                 exclude: Optional[set] = None) -> None:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "results.json").write_text(
         json.dumps([p.to_dict() for p in products], ensure_ascii=False, indent=1),
         encoding="utf-8",
     )
-    sample = build_sample(products)
+    sample = build_sample(products, seed=seed, exclude=exclude)
     with (out_dir / "sample.csv").open("w", newline="", encoding="utf-8") as handle:
         writer = csv.DictWriter(handle, fieldnames=SAMPLE_COLUMNS)
         writer.writeheader()
@@ -167,7 +181,8 @@ def write_report(products, rows, out_dir: Path) -> None:
                 "ignored": " | ".join(f"{i.value}({i.reason})" for i in row.ignored),
                 "verdict": "", "expected_category": "", "notes": "",
             })
-    print(f"\n표본 {len(sample)}개 → {out_dir / 'sample.csv'}  (seed {SAMPLE_SEED})")
+    print(f"\n표본 {len(sample)}개 → {out_dir / 'sample.csv'}  (seed {seed}"
+          + (f", 개발 표본 {len(exclude)}개 제외)" if exclude else ")"))
     print(f"전체 결과 {len(products)}개 → {out_dir / 'results.json'}")
 
 
@@ -496,6 +511,9 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--report", type=Path, help="상세 JSON 과 sample.csv 를 쓸 디렉터리")
     parser.add_argument("--score", type=Path, help="사람이 채점한 CSV")
+    parser.add_argument("--seed", type=int, default=SAMPLE_SEED, help="표본 seed")
+    parser.add_argument("--exclude", type=Path,
+                        help="이 CSV 의 상품을 표본에서 뺀다 (개발 표본 재사용 방지)")
     parser.add_argument("--merge", type=Path, help="채점본 CSV. row_id 로 --into 에 합친다")
     parser.add_argument("--into", type=Path, help="--merge 가 갱신할 원본 diagnose.csv")
     parser.add_argument("--diagnose", type=Path, help="변경 집단만 뽑을 디렉터리")
@@ -525,7 +543,8 @@ def main() -> int:
     summarize(products, rows, rules)
     transition(products, args.shops)
     if args.report:
-        write_report(products, rows, args.report)
+        write_report(products, rows, args.report, seed=args.seed,
+                     exclude=read_keys(args.exclude) if args.exclude else None)
     if args.diagnose:
         if not args.baseline.exists():
             parser.error(f"대조할 baseline 이 없다: {args.baseline}")

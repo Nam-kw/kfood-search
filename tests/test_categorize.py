@@ -1,5 +1,7 @@
 from __future__ import annotations
 
+import json
+
 import csv
 import hashlib
 import json
@@ -202,11 +204,11 @@ def test_single_char_cjk_terms_are_dropped():
 
 def test_multiple_name_matches_go_to_review_not_first_hit():
     """라벨 근거가 없고 상품명이 두 카테고리를 가리키면 하나를 고르지 않는다."""
-    result = classify(product(name_clean="라면 만두 세트"), "dkj", RULES)
+    result = classify(product(name_clean="김치 우동 선물 상자"), "dkj", RULES)
     assert result.confidence == "review"
     assert result.category_review_reason == "unresolved_name"
     assert result.primary_category is None
-    assert set(result.candidates) >= {"noodles", "ready-meals"}
+    assert set(result.candidates) >= {"noodles", "kimchi-sides"}
 
 
 # --- 1D.1 이름 규칙 회귀: 정답 표본 + 오탐 표본 ---------------------------
@@ -229,7 +231,7 @@ def _broad(label, name, shop="dkj"):
         ("수산/어묵/맛살/햄/냉동식품", "[목우촌] 주부9단살코기햄 1kg", "meat"),
         ("채소/과일/절임류/두부/묵", "[Local] 오이 500g", "produce"),
         ("채소/과일/절임류/두부/묵", "[DKJ] 청포묵 420g", "tofu-dairy-eggs"),
-        ("채소/과일/절임류/두부/묵", "[마수아] 건무청시래기 100g", "kimchi-sides"),
+        ("채소/과일/절임류/두부/묵", "[마수아] 건무청시래기 100g", "produce"),
     ],
 )
 def test_name_terms_narrow_broad_labels(label, name, expected):
@@ -326,3 +328,105 @@ def test_settled_boundaries_are_not_used_as_ambiguous_examples():
             continue
         for term in GUIDE_TERMS:
             assert term not in line, f"'{term}' 은 경계가 정해졌는데 ambiguous 예시에 있다: {line}"
+
+
+# --- 1D.2: 채점 결과로 고친 규칙 (정답 · 반례 쌍) -------------------------
+
+KJ = "김치/반찬/국/전/튀김/김밥/죽"
+GT = "간편식/통조림"
+CH = "채소/과일/절임류/두부/묵"
+
+
+@pytest.mark.parametrize(
+    "label,name,expected",
+    [
+        # 구성품 나열은 카테고리 근거가 아니다
+        (KJ, "[DKJ] 돼지국밥 1.6kg(2-3인분)/부추무침,양념장,새우젓,들깨가루 포함", "ready-meals"),
+        (KJ, "[DKJ] 전복죽950-1kg(1-2인분)/죽750-800g,반찬200g(김치,동치미", "ready-meals"),
+        (KJ, "[DKJ]고추지 (약간 매운맛) 350g/해장국, 칼국수, 고기 반찬에 활용", "kimchi-sides"),
+        # 상품 본체가 재료·용도를 이긴다
+        (GT, "청정원 호밍스 집만두 고기 부추 400gm*2", "ready-meals"),
+        (GT, "사조 찌개전용 참치 100gm", "seafood-fishcake-dried"),
+        # 통조림은 내용물이 정한다
+        (GT, "[샘표] 우리엄마매콤한깻잎통조림 70g", "kimchi-sides"),
+        (GT, "사조 꽁치 통조림 300gm", "seafood-fishcake-dried"),
+        # 말린 채소는 반찬이 아니다
+        (CH, "[마수아] 건무청시래기 (국산) 100g", "produce"),
+        (CH, "[DKJ] 삶은 건무청시래기(껍질 벗겨냄) 300g", "produce"),
+    ],
+)
+def test_graded_corrections_are_fixed(label, name, expected):
+    result = classify(product(source_categories=[label], name_clean=name), "dkj", RULES)
+    assert result.primary_category == expected, result.candidates
+
+
+def test_generic_canned_label_alone_does_not_mean_seafood():
+    """'통조림' 자체는 카테고리 근거가 아니다. 백도·황도는 review 로 남는다."""
+    for name in ("오뚜기 백도(반절) 통조림 400 GM", "오뚜기 황도(반절) 통조림 400 GM"):
+        assert RULES.name_matches(name) == [], name
+        result = classify(product(source_categories=[GT], name_clean=name), "onemart", RULES)
+        assert result.primary_category is None
+        assert result.category_review_reason == "unresolved_broad"
+
+
+def test_canned_does_not_trigger_the_braised_side_dish_rule():
+    """'통조림' 안의 '조림' 이 반찬으로 읽히면 안 된다."""
+    assert "kimchi-sides" not in RULES.name_matches("사조 꽁치 통조림 300gm")
+    assert "kimchi-sides" in RULES.name_matches("[DKJ] 갈치조림 1kg"), "진짜 조림은 살아야 한다"
+
+
+def test_accessory_list_is_stripped_only_when_it_is_a_list():
+    strip = RULES.strip_accessories
+    assert strip("[DKJ] 돼지국밥 1.6kg/부추무침,양념장,새우젓") == "[DKJ] 돼지국밥 1.6kg"
+    # 상품명 자체의 슬래시는 자르지 않는다
+    assert strip("[DKJ] 소불고기/볶음 700g(2인분)") == "[DKJ] 소불고기/볶음 700g(2인분)"
+    assert strip("[Local] 오이 500g & 1kg") == "[Local] 오이 500g & 1kg"
+
+
+def test_priority_terms_stay_narrow():
+    """넓게 퍼지면 다른 판정을 덮어쓴다. 좁게 유지한다."""
+    assert RULES.priority_terms == {"ready-meals": ["만두"],
+                                    "seafood-fishcake-dried": ["참치"]}
+    assert RULES.name_matches("[local] 부추 200g") == ["produce"], "만두가 없으면 그대로다"
+    hits = set(RULES.name_matches("[DKJ] 꽁치간장조림 350g"))
+    assert {"kimchi-sides", "seafood-fishcake-dried"} <= hits, "참치가 없으면 우선권도 없다"
+
+
+def test_noisy_collection_loses_when_other_evidence_exists():
+    """Kitchen Essentials 가 김을 주방용품으로 만들면 안 된다."""
+    result = classify(
+        product(source_product_type="Seaweed", name_clean="Bibigo Seasoned Seaweed",
+                source_tags=["Kitchen Essentials", "Seaweed Snacks", "Snacks & Sweets"]),
+        "1004", RULES)
+    assert result.primary_category == "seaweed"
+    assert result.confidence == "medium", "충돌을 거쳤으므로 high 가 아니다"
+    assert any(i.reason == "noisy_collection" for i in result.ignored)
+
+
+def test_noisy_collection_survives_when_it_is_the_only_evidence():
+    """진짜 주방용품은 잡음 취급으로 잃으면 안 된다."""
+    result = classify(
+        product(source_product_type="Kitchen Essentials", name_clean="Stainless Rice Bowl"),
+        "1004", RULES)
+    assert result.primary_category == "household-kitchen"
+    assert result.confidence == "high"
+
+
+def test_noisy_labels_do_not_erase_the_only_remaining_evidence():
+    """잡음 라벨만 남으면 지우지 않는다. 지우면 카테고리가 통째로 사라진다.
+
+    현재 규칙의 잡음 라벨은 모두 household-kitchen 이라 이 상황이 나오지 않는다.
+    가드가 무엇을 막는지 보이도록 합성 규칙으로 확인한다.
+    """
+    payload = json.loads((ROOT / "config/category_rules.json").read_text(encoding="utf-8"))
+    payload["labels"]["Noisy A"] = {"c": ["household-kitchen"]}
+    payload["labels"]["Noisy B"] = {"c": ["lifestyle-stationery"]}
+    payload["conflict_classes"]["noisy_labels"] = ["Noisy A", "Noisy B"]
+    rules = Rules(payload)
+
+    result = classify(
+        product(source_product_type="Noisy A", source_tags=["Noisy B"], name_clean="???"),
+        "dkj", rules)
+    assert result.confidence == "review", "근거를 전부 지우고 아무거나 고르면 안 된다"
+    assert result.primary_category is None
+    assert set(result.candidates) == {"household-kitchen", "lifestyle-stationery"}

@@ -267,7 +267,6 @@ def test_parent_child_resolves_to_medium_keeping_parent_evidence():
 @pytest.mark.parametrize(
     "signals",
     [
-        {"source_product_type": "Kitchen Essentials", "source_tags": ["Seaweed"]},
         {"source_product_type": "Beverages", "source_tags": ["Milk"]},
         {"source_product_type": "Drinks & Beverages", "source_tags": ["Snacks & Sweets"]},
     ],
@@ -636,3 +635,28 @@ def test_grading_csv_keeps_the_judgement_context(tmp_path):
             "category_review_reason"} <= set(dry_run.GRADING_COLUMNS)
     assert all(r["row_id"] for r in rows)
     assert len({r["row_id"] for r in rows}) == len(rows)
+
+
+def test_final_sample_excludes_the_development_sample(tmp_path):
+    """규칙을 고칠 때 쓴 상품으로 최종 정확도를 재면 안 된다."""
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    first = dry_run.build_sample(products, seed=1)
+    seen = {r.key for r in first}
+    second = dry_run.build_sample(products, seed=2, exclude=seen)
+    assert second, "제외 후에도 표본이 남아야 한다"
+    assert not ({r.key for r in second} & seen), "개발 표본이 최종 표본에 섞였다"
+
+
+def test_sample_seed_changes_the_draw(tmp_path):
+    products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
+    assert [r.key for r in dry_run.build_sample(products, seed=1)] \
+        != [r.key for r in dry_run.build_sample(products, seed=2)]
+
+
+def test_read_keys_round_trips_a_sample_csv(tmp_path):
+    path = tmp_path / "sample.csv"
+    with path.open("w", newline="", encoding="utf-8") as handle:
+        writer = csv.DictWriter(handle, fieldnames=dry_run.DIAGNOSE_COLUMNS)
+        writer.writeheader()
+        writer.writerow({"shop": "dkj", "source_product_id": "12855"})
+    assert dry_run.read_keys(path) == {("dkj", "12855")}
