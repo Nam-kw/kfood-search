@@ -210,8 +210,7 @@ def test_siteverify_checks_action_and_hostname_not_just_success():
     """success 만 보면 다른 화면·다른 호스트의 토큰이 그대로 통한다."""
     assert 'const TURNSTILE_ACTION = "product_report";' in SOURCE
     assert "outcome.success !== true" in SOURCE
-    assert "env.TURNSTILE_EXPECTED_ACTION || TURNSTILE_ACTION" in SOURCE
-    assert "outcome.action !== expectedAction" in SOURCE
+    assert "outcome.action !== TURNSTILE_ACTION" in SOURCE
     assert "allowedHosts.includes(outcome.hostname)" in SOURCE
 
 
@@ -239,8 +238,14 @@ def test_preview_and_production_do_not_share_turnstile_settings():
     config = _config()
     preview = config["env"]["preview"]["vars"]
     assert preview["TURNSTILE_HOSTNAMES"] != config["vars"]["TURNSTILE_HOSTNAMES"]
-    assert "TURNSTILE_EXPECTED_ACTION" not in config["vars"]
-    assert preview["TURNSTILE_EXPECTED_ACTION"] == "test"
+    assert "TURNSTILE_TEST_MODE" not in config["vars"]
+    assert preview["TURNSTILE_TEST_MODE"] == "1"
+
+
+def test_preview_test_mode_requires_cloudflare_testing_marker():
+    """preview 도 success 만 보지 않고 공개 시험 키의 명시적 표시를 확인한다."""
+    assert 'env.TURNSTILE_TEST_MODE === "1"' in SOURCE
+    assert "outcome.metadata?.result_with_testing_key === true" in SOURCE
 
 
 def test_pr4_turnstile_runbook_appears_exactly_once_and_in_order():

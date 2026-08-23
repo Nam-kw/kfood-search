@@ -836,8 +836,15 @@
     "label": "Turnstile action 대조",
     "file": "worker-feedback/src/index.ts",
     "tests": "tests/test_feedback_worker.py",
-    "find": "  if (outcome.action !== expectedAction) return false;",
+    "find": "  if (outcome.action !== TURNSTILE_ACTION) return false;",
     "replace": "  if (false) return false;"
+  },
+  {
+    "label": "preview 는 시험 키 표시를 확인",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    return outcome.metadata?.result_with_testing_key === true;",
+    "replace": "    return true;"
   },
   {
     "label": "Turnstile hostname 대조",

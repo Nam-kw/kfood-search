@@ -14,8 +14,8 @@ export interface Env {
   EXTRA_ORIGIN?: string;
   /** Turnstile 이 돌아도 되는 hostname. 공백 구분. production 은 공식 도메인뿐. */
   TURNSTILE_HOSTNAMES?: string;
-  /** 시험 키는 action 을 항상 `test` 로 돌려준다. preview 에서만 덮어쓴다. */
-  TURNSTILE_EXPECTED_ACTION?: string;
+  /** Cloudflare 공개 시험 키를 쓰는 preview 에만 `1`. production 에는 없다. */
+  TURNSTILE_TEST_MODE?: string;
 }
 
 // 부분 일치를 쓰지 않는다. evil-korea-in-uae.com 이 통과하면 안 된다.
@@ -87,6 +87,7 @@ type SiteverifyOutcome = {
   action?: string;
   hostname?: string;
   "error-codes"?: string[];
+  metadata?: { result_with_testing_key?: boolean };
 };
 
 /**
@@ -122,8 +123,13 @@ async function verifyTurnstile(env: Env, token: unknown, ip: string): Promise<bo
     return false;
   }
   if (outcome.success !== true) return false;
-  const expectedAction = env.TURNSTILE_EXPECTED_ACTION || TURNSTILE_ACTION;
-  if (outcome.action !== expectedAction) return false;
+
+  // 공개 시험 키의 현재 응답에는 action 이 없고 hostname 은 example.com 이다.
+  // production 검사를 느슨하게 하지 않고, preview 에서 시험 키 표시를 확인한다.
+  if (env.TURNSTILE_TEST_MODE === "1") {
+    return outcome.metadata?.result_with_testing_key === true;
+  }
+  if (outcome.action !== TURNSTILE_ACTION) return false;
 
   // 허용 hostname 을 설정하지 않았으면 검사할 근거가 없다. 열어두지 않는다.
   const allowedHosts = (env.TURNSTILE_HOSTNAMES || "").split(/\s+/).filter(Boolean);
