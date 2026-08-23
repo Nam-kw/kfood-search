@@ -1,0 +1,169 @@
+# 1D.3 카테고리 dry-run — v1.3 (2026-08-23)
+
+316행 최종 표본 채점(78.8%)의 오답 67건을 7유형으로 분해하고, 승인된 범위만
+한 차례 고쳤다. T2(broad 미해소)·T3 카테고리·T5(신호 전무)는 손대지 않았다.
+
+## 기존 316행 재평가
+
+```
+정확도   78.8% → 86.4%   (249 → 273 / 316)
+고침 24 · 새 오탐 0 · 여전히 틀림 43
+
+confidence 별      n   정확도    전체 비율
+  high           172   93.0%     64.0%
+  medium          76   88.2%     19.9%
+  low             50   92.0%      2.4%
+  review          18    0.0%     13.7%
+
+매장별   1004 95.7% · asaks 92.1% · hmart 88.1% · dkj 81.8%
+        shinsunmi 78.7% · onemart 74.4%
+
+자동 적용 후보
+  high         precision 93.0%   coverage 64.0%
+  high+medium  precision 91.5%   coverage 83.9%
+```
+
+## 고친 것
+
+```
+T4  Dairy·Dairy & Cheese  → broad (코코넛 밀크가 유제품으로 확정되던 문제)
+    Canned·Canned Goods   → attribute (보관 형태다. 내용물이 정한다)
+T6  Beverages ⊃ Milk 를 상하위로. taxonomy_overlap 에서 우유 쌍 제거
+T1  상품 형태어 추가: 교자 mandu gyoza corn dog 떡갈비 까스 볶이
+    꿔바로우 samosa siomai tteokbokki 족발
+    실데이터 오탐 확인 후 제외: 곱창(생곱창) 수육(탕수육용 생고기)
+                              삼겹(소스·볶음밥) spam(즉석밥)
+T7  단어를 지우지 않고 조합으로 좁힘
+    shrimp/salted shrimp · cake/cake mix · cream/cream sandwich · milk/coconut milk
+조건5 넓은 매장 라벨 하나만으로는 high 를 주지 않는다 (medium + broad_store_label_only)
+    선정은 측정치 기준 — 라벨이 붙은 상품 이름이 라벨 카테고리 밖을 가리키는 비율 55% 이상
+    Kitchen Essentials 100% · Instant & Ready Meals 82.8% · 떡 80.0%
+    Instant Food 67.6% · Household & Daily Goods 66.7% · Household 63.6%
+    Instant Meals 62.1% · 냉동식품/만두류 61.1% · Kimchi & Side Dishes 55.6%
+```
+
+## v1.2 → v1.3
+
+```
+high    3536 → 3143   -393   넓은 라벨 단독을 medium 으로 내렸다
+medium   571 →  975   +404
+low      111 →  120     +9
+review   691 →  671    -20
+```
+
+high 가 줄어든 것은 품질 저하가 아니라 **high 의 의미를 좁힌 결과**다.
+이전 high 는 '신호가 하나뿐이라 충돌이 없었다' 도 포함했다.
+
+## 손대지 않은 것
+
+```
+T2  broad 라벨 미해소 17건 → review 유지. 브랜드 상품명 어휘를 늘리지 않는다
+T3  매장 라벨 카테고리 매핑 → 대규모 수정 안 함 (confidence 만 낮췄다)
+T5  원본 신호 전무 5건 → 규칙으로 풀 수 없다
+라이브 category_ids · data/ · public/data/ · 화면
+```
+
+## holdout
+
+out/v1.3-holdout/sample.csv — seed 20260824, 297개.
+개발 표본 112 + 채점 표본 316 = 428개와 겹침 0.
+
+행 4924 · 고유 상품 4909
+
+== 신뢰도 ----------------------------------------------------
+                        고유 상품                  행
+  high         3143  64.0%     3143  63.8%
+  medium        975  19.9%      975  19.8%
+  low           120   2.4%      120   2.4%
+  review        671  13.7%      686  13.9%
+
+== 검토 사유 -------------------------------------------------
+  unresolved_broad            510  10.4%
+  no_matching_rule             67   1.4%
+  conflicting_specific         57   1.2%
+  unresolved_name              26   0.5%
+  no_signal                    11   0.2%
+
+== 충돌 유형 분해 (해소하지 않음) ------------------------------
+  genuine_conflict             51  89.5%
+  taxonomy_overlap              6  10.5%
+
+== 카테고리 분포 ---------------------------------------------
+  noodles                     242   4.9%      242
+  rice-grains-flour            90   1.8%       90
+  sauces-seasonings           741  15.1%      741
+  kimchi-sides                203   4.1%      203
+  ready-meals                 518  10.6%      518
+  snacks-bakery-desserts      442   9.0%      442
+  beverages                   325   6.6%      325
+  produce                     167   3.4%      167
+  tofu-dairy-eggs              26   0.5%       26
+  meat                        160   3.3%      160
+  seafood-fishcake-dried      156   3.2%      156
+  seaweed                      42   0.9%       42
+  household-kitchen           562  11.4%      562
+  beauty-personal-care         84   1.7%       84
+  lifestyle-stationery        480   9.8%      480
+  (review)                    671  13.7%      686
+
+== 매장별 ----------------------------------------------------
+  매장             상품    high  medium     low  review
+  1004         1454  80.6%  16.3%   0.0%   3.1%
+  asaks         575  90.3%   0.0%   2.6%   7.1%
+  dkj          1196  40.7%  33.2%   0.0%  26.1%
+  hmart         218  79.8%  10.1%   1.8%   8.3%
+  onemart       477  38.6%  13.6%  11.7%  36.1%
+  shinsunmi     989  61.4%  25.7%   4.6%   8.4%
+
+== 보관 / 논할랄 ---------------------------------------------
+  storage    unknown 4380  frozen 365  chilled 164
+  halal      unknown 4688  non_halal 221
+  storage 검토 ambiguous_label 71  conflicting_storage:chilled,frozen 3
+  halal 검토   name_suggests_non_halal 36
+
+== 미매핑 원본 라벨 ------------------------------------------
+       3  3분류
+       1  Korean
+
+== 마케팅 / 채널 신호 ----------------------------------------
+  promotion 318  new 232  sales_channel 106  brand 62  merchandising 57
+
+== 기존 other 의 이동 ----------------------------------------
+  기준        고유 상품 1159      행 1174
+  분류 성공     1059  91.4%      review 100
+       480    480  other → lifestyle-stationery
+       174    174  other → household-kitchen
+       103    103  other → sauces-seasonings
+        72     72  other → beauty-personal-care
+        54     54  other → beverages
+        52     67  other → (review:no_matching_rule)
+        51     51  other → snacks-bakery-desserts
+        46     46  other → kimchi-sides
+        34     34  other → rice-grains-flour
+        33     33  other → ready-meals
+        17     17  other → (review:conflicting_specific)
+        16     16  other → (review:unresolved_broad)
+        11     11  other → (review:no_signal)
+         7      7  other → seafood-fishcake-dried
+         4      4  other → (review:unresolved_name)
+         1      1  other → tofu-dairy-eggs
+         1      1  other → produce
+         1      1  other → noodles
+         1      1  other → meat
+         1      1  other → seaweed
+
+== 기존 카테고리 전체 전이 -----------------------------------
+  기존                   고유      행   상위 이동
+  other              1159   1174   lifestyle-stationery 480, household-kitchen 174, sauces-seasonings 103, beauty-personal-care 72
+  ready-meals         722    722   ready-meals 287, (review:unresolved_broad) 222, noodles 109, kimchi-sides 71
+  sauces              630    630   sauces-seasonings 594, ready-meals 11, (review:unresolved_broad) 9, (review:conflicting_specific) 6
+  snacks              567    567   snacks-bakery-desserts 293, (review:unresolved_broad) 180, beverages 38, seaweed 18
+  drinks              528    528   beverages 264, (review:unresolved_broad) 179, snacks-bakery-desserts 42, tofu-dairy-eggs 14
+  frozen              398    398   ready-meals 101, seafood-fishcake-dried 91, snacks-bakery-desserts 72, (review:unresolved_broad) 56
+  household           383    383   household-kitchen 383
+  meat-seafood        376    376   meat 152, seafood-fishcake-dried 65, sauces-seasonings 52, ready-meals 46
+  chilled             375    375   produce 150, kimchi-sides 55, ready-meals 43, (review:unresolved_broad) 29
+  noodles             343    343   noodles 240, ready-meals 74, (review:unresolved_broad) 10, sauces-seasonings 6
+  rice-grains         161    161   rice-grains-flour 53, ready-meals 44, sauces-seasonings 16, noodles 13
+  kimchi-sides        130    130   kimchi-sides 82, ready-meals 16, (review:unresolved_broad) 12, noodles 5
+  seaweed              92     92   seaweed 41, snacks-bakery-desserts 29, sauces-seasonings 17, ready-meals 3

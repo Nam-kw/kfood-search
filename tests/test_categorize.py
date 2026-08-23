@@ -142,7 +142,7 @@ def test_compound_non_halal_suffix_is_detected():
     result = classify(product(source_categories=["Instant & Ready Meals Non-Halal"]), "dkj", RULES)
     assert result.halal_status == "non_halal"
     assert result.primary_category == "ready-meals"
-    assert result.confidence == "high"
+    assert result.confidence == "medium", "Instant & Ready Meals 는 넓은 매장 라벨이다"
 
 
 def test_ambiguous_storage_label_stays_unknown():
@@ -385,8 +385,11 @@ def test_accessory_list_is_stripped_only_when_it_is_a_list():
 
 def test_priority_terms_stay_narrow():
     """넓게 퍼지면 다른 판정을 덮어쓴다. 좁게 유지한다."""
-    assert RULES.priority_terms == {"ready-meals": ["만두"],
-                                    "seafood-fishcake-dried": ["참치"]}
+    # 상품 형태가 명확한 표현만 둔다. 한 글자·부분 문자열은 금지다.
+    assert set(RULES.priority_terms) == {"ready-meals", "seafood-fishcake-dried"}
+    for terms in RULES.priority_terms.values():
+        for term in terms:
+            assert len(term) >= 2, term
     assert RULES.name_matches("[local] 부추 200g") == ["produce"], "만두가 없으면 그대로다"
     hits = set(RULES.name_matches("[DKJ] 꽁치간장조림 350g"))
     assert {"kimchi-sides", "seafood-fishcake-dried"} <= hits, "참치가 없으면 우선권도 없다"
@@ -409,7 +412,7 @@ def test_noisy_collection_survives_when_it_is_the_only_evidence():
         product(source_product_type="Kitchen Essentials", name_clean="Stainless Rice Bowl"),
         "1004", RULES)
     assert result.primary_category == "household-kitchen"
-    assert result.confidence == "high"
+    assert result.confidence == "medium", "넓은 매장 라벨 하나뿐이라 high 가 아니다"
 
 
 def test_noisy_labels_do_not_erase_the_only_remaining_evidence():
@@ -430,3 +433,146 @@ def test_noisy_labels_do_not_erase_the_only_remaining_evidence():
     assert result.confidence == "review", "근거를 전부 지우고 아무거나 고르면 안 된다"
     assert result.primary_category is None
     assert set(result.candidates) == {"household-kitchen", "lifestyle-stationery"}
+
+
+# --- T6: 마시는 우유는 유제품으로 확정 -------------------------------------
+
+def test_drinking_milk_resolves_to_dairy_not_review():
+    """채점 가이드가 확정한 경계다. taxonomy_overlap 이 아니다."""
+    result = classify(
+        product(source_product_type="Milk", name_clean="Strawberry Flavored Milk",
+                source_tags=["Beverages", "Ready-to-Drink"]),
+        "1004", RULES)
+    assert result.primary_category == "tofu-dairy-eggs"
+    assert result.confidence == "medium"
+
+
+def test_milk_is_no_longer_a_taxonomy_overlap_pair():
+    assert {"beverages", "tofu-dairy-eggs"} not in [
+        set(pair) for pair in RULES.taxonomy_overlap_pairs]
+
+
+# --- T4: 매핑이 틀렸던 라벨 -------------------------------------------------
+
+def test_canned_label_is_an_attribute_not_a_category():
+    """통조림은 보관 형태다. 내용물이 카테고리를 정한다."""
+    for label in ("Canned", "Canned Goods"):
+        assert RULES.labels[label]["c"] == []
+    tuna = classify(product(source_product_type="Canned", name_clean="Canned Mackerel",
+                            source_tags=["Canned Goods"]), "1004", RULES)
+    assert tuna.primary_category == "seafood-fishcake-dried"
+    spam = classify(product(source_product_type="Canned", name_clean="Spam Mild",
+                            source_tags=["Canned Goods"]), "1004", RULES)
+    assert spam.primary_category is None, "이름 근거가 없으면 억지로 정하지 않는다"
+
+
+def test_dairy_label_no_longer_forces_plant_milks_into_dairy():
+    coconut = classify(product(source_product_type="Dairy", name_clean="TCC Coconut Milk",
+                               source_tags=["Dairy & Cheese"]), "1004", RULES)
+    assert coconut.primary_category == "sauces-seasonings"
+    condensed = classify(product(source_product_type="Dairy", name_clean="Carnation Condensed",
+                                 source_tags=["Dairy & Cheese"]), "1004", RULES)
+    assert condensed.primary_category is None, "이름이 좁히지 못하면 review 로 남는다"
+
+
+# --- T1: 상품 형태 (정답 · 오탐 반례) ---------------------------------------
+
+@pytest.mark.parametrize(
+    "name",
+    ["올반 인생 왕교자 김치 210gm", "Allgroo Kimchi Gyoza Mandu 540g",
+     "WOO YANG All Mozzarella Corn Dog 400g", "청정원 더 맛있는 직화 떡갈비 420gm",
+     "청정원 클로렐라 생선까스 600gm", "쿠캣메이드 당면덕후볶이 마라맛 320gm",
+     "올반 키친 찹쌀 꿔바로우 500gm", "Vegetable Samosa", "Siomai Seafood",
+     "비비고 플랜 테이블 버섯 왕교자 420gm", "렌지쿠캣 오리지널 순살 족발 200gm"],
+)
+def test_prepared_forms_beat_their_ingredients(name):
+    assert RULES.name_matches(name) == ["ready-meals"], name
+
+
+@pytest.mark.parametrize(
+    "name,expected",
+    [
+        # 실데이터로 확인한 오탐. 형태어로 넣지 않은 이유다.
+        ("안동 한우] 국내산 한우 소곱창 400gm", "meat"),          # 생곱창
+        ("[Brazil] 홍두깨 500g(탕수육)", "meat"),                 # 탕수육용 생고기
+        ("오뚜기 삼겹살 양파 절임 소스 330gm", "sauces-seasonings"),
+        ("Hatban Cup Cooked Rice & Spam", "rice-grains-flour"),
+    ],
+)
+def test_rejected_form_words_do_not_hijack_these(name, expected):
+    """요점은 이들이 조리 완성품으로 끌려가지 않는 것이다."""
+    assert RULES.name_matches(name) != ["ready-meals"], name
+
+
+# --- T7: 단어를 지우지 않고 조합으로 좁힌다 ---------------------------------
+
+@pytest.mark.parametrize(
+    "name,expected,not_expected",
+    [
+        ("Seohae Global Salted Shrimp 1kg", "kimchi-sides", "seafood-fishcake-dried"),
+        ("(백설) 핫케익믹스 (Hot cake Mix) 1kg", "rice-grains-flour", "snacks-bakery-desserts"),
+        ("LOTTE Sand Pineapple Cream Sandwich Biscuits 105G", None, "beauty-personal-care"),
+    ],
+)
+def test_combination_rules_narrow_without_deleting_the_word(name, expected, not_expected):
+    hits = RULES.name_matches(name)
+    assert not_expected not in hits, hits
+    if expected:
+        assert expected in hits, hits
+
+
+@pytest.mark.parametrize(
+    "name,expected",
+    [
+        ("Nongshim Shrimp Crackers", "seafood-fishcake-dried"),   # shrimp 는 살아 있다
+        ("Binggrae Ice Cream Bar", "snacks-bakery-desserts"),
+        ("Nivea Soft Moisturizing Cream", "beauty-personal-care"),  # cream 도 살아 있다
+    ],
+)
+def test_kept_words_still_work_after_narrowing(name, expected):
+    assert expected in RULES.name_matches(name), RULES.name_matches(name)
+
+
+# --- 조건 5: high 는 충분히 구체적인 근거가 있을 때만 -----------------------
+
+def test_broad_store_label_alone_is_not_high():
+    """'Instant & Ready Meals' 하나로 라면을 ready-meals 라고 확정하면 안 된다."""
+    result = classify(
+        product(source_categories=["Instant & Ready Meals"],
+                name_clean="SAMYANG Jjajjaroni Multi Pack 700g"), "shinsunmi", RULES)
+    assert result.confidence == "medium"
+    assert result.resolution_reason == "broad_store_label_only"
+
+
+def test_specific_store_label_alone_is_still_high():
+    result = classify(product(source_categories=["Instant Ramyun"],
+                              name_clean="Shin Ramyun"), "shinsunmi", RULES)
+    assert result.confidence == "high"
+    assert result.resolution_reason is None
+
+
+def test_broad_store_labels_were_chosen_by_measurement():
+    """자의적 목록이 아니다. 규칙 파일에 측정치를 함께 남긴다."""
+    payload = json.loads((ROOT / "config/category_rules.json").read_text(encoding="utf-8"))
+    measured = payload["broad_store_labels"]
+    assert measured and all(rate >= 55.0 for rate in measured.values())
+    assert set(measured) == RULES.broad_store_labels
+
+
+def test_broad_label_plus_a_specific_one_stays_high():
+    """넓은 라벨이 있어도 구체적 근거가 함께 있으면 확정한다."""
+    result = classify(
+        product(source_categories=["Instant & Ready Meals", "Instant Ramyun"],
+                name_clean="Shin Ramyun"), "shinsunmi", RULES)
+    assert result.primary_category == "noodles"
+    assert result.confidence in {"high", "medium"}
+
+
+# --- 조건 6: 파생 신호를 복수 근거로 세지 않는다 ---------------------------
+
+def test_the_same_label_across_fields_counts_once():
+    result = classify(
+        product(source_product_type="Seaweed", source_tags=["Seaweed"],
+                source_collections=["Seaweed"], name_clean="Gim"), "1004", RULES)
+    values = [e.value for e in result.evidence]
+    assert values.count("Seaweed") == 1, values

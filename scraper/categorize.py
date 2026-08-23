@@ -108,6 +108,8 @@ class Rules:
             (pair["parent"], pair["child"]) for pair in classes.get("parent_child", [])
         }
         self.noisy_labels = set(classes.get("noisy_labels", []))
+        self.broad_store_labels = set(payload.get("broad_store_labels", {}))
+        self.taxonomy_overlap_pairs = [list(p) for p in classes.get("taxonomy_overlap", [])]
         self.priority_terms: Dict[str, List[str]] = payload.get("priority_terms", {})
         # '통조림' 안의 '조림' 처럼, 더 긴 낱말에 삼켜지는 오탐을 막는다.
         self.term_exceptions: Dict[str, List[str]] = payload.get("name_term_exceptions", {})
@@ -306,7 +308,13 @@ def _decide_category(
     if len(specific) == 1:
         result.primary_category = next(iter(specific))
         result.candidates = [result.primary_category]
-        result.confidence = "high"
+        # high 는 '충돌이 없었다' 가 아니라 '충분히 구체적인 근거가 있다' 여야 한다.
+        # 매장이 넓게 쓰는 라벨 하나만으로는 확정하지 않는다.
+        sources = {e.core for e in result.evidence if e.specificity == "specific"}
+        only_broad = bool(sources) and sources <= rules.broad_store_labels
+        result.confidence = "medium" if only_broad else "high"
+        if only_broad:
+            result.resolution_reason = "broad_store_label_only"
         return
     if len(specific) > 1:
         specific_evidence = [e for e in result.evidence if e.specificity == "specific"]

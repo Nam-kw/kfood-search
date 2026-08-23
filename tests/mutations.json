@@ -719,5 +719,26 @@
     "tests": "tests/test_categorize.py",
     "find": "                for blocker in self.term_exceptions.get(raw, ()):\n                    field = field.replace(normalize_text(blocker), \" \")",
     "replace": "                pass"
+  },
+  {
+    "label": "넓은 매장 라벨 단독은 high 아님",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        only_broad = bool(sources) and sources <= rules.broad_store_labels",
+    "replace": "        only_broad = False"
+  },
+  {
+    "label": "구체 라벨은 high 유지",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.confidence = \"medium\" if only_broad else \"high\"",
+    "replace": "        result.confidence = \"medium\""
+  },
+  {
+    "label": "같은 라벨은 한 번만 센다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        if label in seen_labels:\n            continue",
+    "replace": "        if False:\n            continue"
   }
 ]

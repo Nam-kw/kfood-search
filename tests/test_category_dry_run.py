@@ -237,7 +237,7 @@ def test_variant_evidence_is_unioned():
     [
         ({"Instant & Ready Meals", "Instant Ramyun"}, "parent_child"),
         ({"Kitchen Essentials", "Seaweed"}, "noisy_collection"),
-        ({"Beverages", "Milk"}, "taxonomy_overlap"),
+        ({"Seaweed", "Snacks & Sweets"}, "taxonomy_overlap"),
         ({"Drinks & Beverages", "Snacks & Sweets"}, "genuine_conflict"),
     ],
 )
@@ -267,7 +267,6 @@ def test_parent_child_resolves_to_medium_keeping_parent_evidence():
 @pytest.mark.parametrize(
     "signals",
     [
-        {"source_product_type": "Beverages", "source_tags": ["Milk"]},
         {"source_product_type": "Drinks & Beverages", "source_tags": ["Snacks & Sweets"]},
     ],
 )

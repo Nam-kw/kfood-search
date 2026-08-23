@@ -470,12 +470,14 @@
     },
     "Dairy": {
       "c": [
-        "tofu-dairy-eggs"
+        "tofu-dairy-eggs",
+        "sauces-seasonings"
       ]
     },
     "Dairy & Cheese": {
       "c": [
-        "tofu-dairy-eggs"
+        "tofu-dairy-eggs",
+        "sauces-seasonings"
       ]
     },
     "Beef": {
@@ -848,18 +850,10 @@
       ]
     },
     "Canned Goods": {
-      "c": [
-        "seafood-fishcake-dried",
-        "meat",
-        "ready-meals"
-      ]
+      "c": []
     },
     "Canned": {
-      "c": [
-        "seafood-fishcake-dried",
-        "meat",
-        "ready-meals"
-      ]
+      "c": []
     },
     "Processed Food": {
       "c": [
@@ -1391,7 +1385,11 @@
       "부침가루",
       "튀김가루",
       "전분",
-      "미숫가루"
+      "미숫가루",
+      "cake mix",
+      "케익믹스",
+      "케이크믹스",
+      "pancake mix"
     ],
     "sauces-seasonings": [
       "고추장",
@@ -1417,7 +1415,10 @@
       "마요네즈",
       "케찹",
       "잼",
-      "spread"
+      "spread",
+      "coconut milk",
+      "coconut cream",
+      "연유"
     ],
     "kimchi-sides": [
       "김치",
@@ -1434,7 +1435,9 @@
       "절임",
       "고추지",
       "깻잎통조림",
-      "깻잎지"
+      "깻잎지",
+      "salted shrimp",
+      "새우젓"
     ],
     "ready-meals": [
       "만두",
@@ -1648,7 +1651,11 @@
       "다슬기",
       "임연수",
       "볼락",
-      "아구"
+      "아구",
+      "mackerel",
+      "pollack",
+      "anchovy",
+      "laver"
     ],
     "seaweed": [
       "김",
@@ -1816,6 +1823,22 @@
       {
         "parent": "Meat & Seafood",
         "child": "Seafood"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Milk"
+      },
+      {
+        "parent": "Ready-to-Drink",
+        "child": "Milk"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Binggrae Fresh Milk"
+      },
+      {
+        "parent": "Ready-to-Drink",
+        "child": "Binggrae Fresh Milk"
       }
     ],
     "noisy_labels": [
@@ -1825,10 +1848,6 @@
       "Pantry & Food Essentials"
     ],
     "taxonomy_overlap": [
-      [
-        "beverages",
-        "tofu-dairy-eggs"
-      ],
       [
         "seaweed",
         "snacks-bakery-desserts"
@@ -1850,7 +1869,19 @@
   "_priority_terms": "이름에 있으면 다른 이름 신호를 무시한다. 좁게 유지한다.",
   "priority_terms": {
     "ready-meals": [
-      "만두"
+      "만두",
+      "교자",
+      "mandu",
+      "gyoza",
+      "corn dog",
+      "떡갈비",
+      "까스",
+      "볶이",
+      "꿔바로우",
+      "samosa",
+      "siomai",
+      "tteokbokki",
+      "족발"
     ],
     "seafood-fishcake-dried": [
       "참치"
@@ -1860,6 +1891,45 @@
   "name_term_exceptions": {
     "조림": [
       "통조림"
+    ],
+    "shrimp": [
+      "salted shrimp"
+    ],
+    "cake": [
+      "cake mix",
+      "케익믹스",
+      "케이크믹스",
+      "pancake mix",
+      "rice cake"
+    ],
+    "cream": [
+      "cream sandwich",
+      "cream biscuit",
+      "ice cream",
+      "cream bread",
+      "coconut cream",
+      "cream cheese"
+    ],
+    "크림": [
+      "아이스크림",
+      "크림빵",
+      "크림 샌드"
+    ],
+    "milk": [
+      "coconut milk",
+      "coconut cream"
     ]
+  },
+  "_broad_store_labels": "매장이 넓게 쓰는 라벨. 이것만 근거면 high 를 주지 않는다. 선정 근거: 이 라벨이 붙은 상품(표본 15건 이상)의 이름이 라벨 카테고리 밖을 가리키는 비율 55% 이상. 2026-08-23 측정.",
+  "broad_store_labels": {
+    "Kitchen Essentials": 100.0,
+    "Instant & Ready Meals": 82.8,
+    "떡": 80.0,
+    "Instant Food": 67.6,
+    "Household & Daily Goods": 66.7,
+    "Household": 63.6,
+    "Instant Meals": 62.1,
+    "냉동식품/만두류": 61.1,
+    "Kimchi & Side Dishes": 55.6
   }
 }
