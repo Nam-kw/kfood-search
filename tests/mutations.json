@@ -822,8 +822,8 @@
     "label": "OFF 면 신고 API 를 내보내지 않는다",
     "file": "scraper/indexer.py",
     "tests": "tests/test_classified.py",
-    "find": "    if beta_categories:\n        # 신고 화면은 이 블록이 있을 때만 존재한다.",
-    "replace": "    if True:\n        # 신고 화면은 이 블록이 있을 때만 존재한다."
+    "find": "    if beta_categories:",
+    "replace": "    if True:"
   },
   {
     "label": "접수 주소와 sitekey 가 둘 다 필요",
