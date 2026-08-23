@@ -5,6 +5,11 @@
   "compatibility_date": "2026-05-22",
   // 본 사이트와 완전히 분리한다. 이 Worker 가 죽어도 korea-in-uae 는 영향이 없다.
   "workers_dev": false,
+  // production 은 공식 도메인에서 렌더된 위젯의 토큰만 받는다.
+  // localhost 를 여기 넣지 않는다. EXTRA_ORIGIN 도 두지 않는다.
+  "vars": {
+    "TURNSTILE_HOSTNAMES": "korea-in-uae.com"
+  },
   "preview_urls": false,
   "d1_databases": [
     {
@@ -20,6 +25,11 @@
   "env": {
     "preview": {
       "workers_dev": true,
+      // 시험 전용. production 과 키·secret·hostname 을 섞지 않는다.
+      "vars": {
+        "TURNSTILE_HOSTNAMES": "localhost",
+        "EXTRA_ORIGIN": "http://localhost:3000"
+      },
       "d1_databases": [
         {
           "binding": "DB",

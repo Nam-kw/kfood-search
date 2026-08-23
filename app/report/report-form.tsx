@@ -4,7 +4,13 @@ import { useEffect, useRef, useState } from "react";
 
 const TURNSTILE_SCRIPT = "https://challenges.cloudflare.com/turnstile/v0/api.js";
 
-type TurnstileApi = { render: (el: HTMLElement, options: Record<string, unknown>) => void };
+type TurnstileApi = {
+  render: (el: HTMLElement, options: Record<string, unknown>) => string | undefined;
+  reset: (widgetId?: string) => void;
+};
+
+// 서버가 이 action 으로 발급된 토큰만 받는다.
+const TURNSTILE_ACTION = "product_report";
 
 function turnstileApi(): TurnstileApi | undefined {
   return (window as unknown as { turnstile?: TurnstileApi }).turnstile;
@@ -32,6 +38,8 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
   const [widgetState, setWidgetState] = useState<"loading" | "ready" | "failed">("loading");
   // 스크립트가 실린 것과 토큰이 발급된 것은 다르다. 토큰 없이 보내면 서버가 400 이다.
   const [token, setToken] = useState<string | null>(null);
+  // reset 하려면 render 가 돌려준 id 가 있어야 한다. 토큰은 한 번 쓰면 끝이다.
+  const widgetId = useRef<string | undefined>(undefined);
 
   useEffect(() => {
     // 이미 실려 있으면 load 이벤트가 다시 오지 않는다. 페이지를 나갔다 들어오면
@@ -65,8 +73,9 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
       setWidgetState("failed");
       return;
     }
-    api.render(widget.current, {
+    widgetId.current = api.render(widget.current, {
       sitekey,
+      action: TURNSTILE_ACTION,
       theme: "light",
       callback: (issued: string) => setToken(issued),
       // 토큰은 몇 분 뒤 만료된다. 만료되면 다시 잠근다.
@@ -95,6 +104,12 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
     );
   }
 
+  // 실패한 요청의 토큰은 이미 소모됐다. 그대로 다시 보내면 서버가 또 막는다.
+  const resetWidget = () => {
+    setToken(null);
+    turnstileApi()?.reset(widgetId.current);
+  };
+
   const submit = async (event: React.FormEvent) => {
     event.preventDefault();
     setState("sending");
@@ -112,9 +127,15 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
           turnstile_token: token,
         }),
       });
-      setState(response.ok ? "done" : "error");
+      if (response.ok) {
+        setState("done");
+        return;
+      }
+      setState("error");
+      resetWidget();
     } catch {
       setState("error");
+      resetWidget();
     }
   };
 

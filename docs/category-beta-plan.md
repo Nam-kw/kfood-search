@@ -92,19 +92,42 @@ PR 4  베타 공개                        스위치를 켜고 도메인을 붙�
 
 **마지막 줄이 PR 4 의 첫 단계다.** 순서를 못 박는다.
 
-```
-1  wrangler deploy -e preview   (env.preview 만 workers_dev 가 켜져 있다)
-2  실제 Turnstile 등록 · 시크릿 둘 입력 (TURNSTILE_SECRET · REPORTER_HASH_SECRET)
-3  원격 D1 바인딩으로 신고 1건 왕복 확인
-4  성공한 뒤에만 REPORT_API_URL·TURNSTILE_SITEKEY 를 넣고 스위치를 켠다
+### preview 구간 — 테스트 키로만
 
-신고 창구는 접수 주소와 sitekey 가 **둘 다** 있을 때만 열린다. 하나라도 없으면
-카드 링크도 /report 도 열리지 않는다 — 폼만 열리고 제출이 실패하면 신고가
-조용히 사라진다.
+```
+1  wrangler deploy -e preview        env.preview 만 workers_dev 가 켜져 있다
+2  로컬 브라우저 → preview Worker → 원격 D1 왕복
+   Cloudflare 공식 테스트 sitekey/secret 을 쓴다. production 키를 쓰지 않는다
+3  신고 저장 · 중복 차단 · 승인 · override · 재생성 확인
+4  시험 행 삭제 확인 (D1 에서 지우고 0건을 눈으로 본다)
 ```
 
-3 이 실패하면 4 로 넘어가지 않는다. 공식 UI 를 켜놓고 접수 창구가 죽어 있으면
-사용자 신고가 조용히 사라진다.
+### production 구간 — 여기서부터 실제 키
+
+```
+5  production Turnstile 생성 · production secret 설정
+   preview 와 키·secret 을 섞지 않는다
+6  production feedback Worker 배포. 신고 UI 는 아직 OFF
+7  마지막에만 베타 카테고리와 신고 링크를 켠다
+8  실제 토큰으로 신고 1건 성공 · 같은 토큰 재사용이 거부되는지 확인
+9  실패하면 스위치 OFF 로 즉시 복구
+```
+
+**8 번은 자동 테스트로 대체되지 않는다.** 진짜 Turnstile 토큰은 브라우저에서
+위젯이 렌더돼야 나온다. curl 로는 실패 경로만 확인할 수 있다.
+
+### Turnstile 검증 계약
+
+```
+action      product_report — 위젯이 설정하고 서버가 대조한다
+hostname    production 은 korea-in-uae.com 만. localhost 를 넣지 않는다
+            www 에서 실제로 렌더되면 그때 추가한다
+            허용 목록이 비어 있으면 통과시키지 않는다 (fail-closed)
+토큰 길이    2,048자 상한
+siteverify  5초 제한 · HTTP 오류 · JSON 오류 전부 실패로 본다
+재시도      요청이 실패하면 토큰을 지우고 turnstile.reset(widgetId)
+            소모된 토큰을 다시 보내지 않는다
+```
 
 ## 롤백
 

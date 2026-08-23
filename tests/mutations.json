@@ -831,5 +831,47 @@
     "tests": "tests/test_classified.py",
     "find": "            \"report_api\": api if (api and sitekey) else \"\",",
     "replace": "            \"report_api\": api,"
+  },
+  {
+    "label": "Turnstile action 대조",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "  if (outcome.action !== TURNSTILE_ACTION) return false;",
+    "replace": "  if (false) return false;"
+  },
+  {
+    "label": "Turnstile hostname 대조",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "  return typeof outcome.hostname === \"string\" && allowedHosts.includes(outcome.hostname);",
+    "replace": "  return true;"
+  },
+  {
+    "label": "hostname 목록 없으면 거부",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "  if (!allowedHosts.length) return false;",
+    "replace": "  if (!allowedHosts.length) return true;"
+  },
+  {
+    "label": "siteverify HTTP 오류 거부",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "  if (!response.ok) return false;",
+    "replace": "  if (false) return false;"
+  },
+  {
+    "label": "토큰 길이 상한",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "if (typeof token !== \"string\" || !token || token.length > TOKEN_MAX) return false;",
+    "replace": "if (typeof token !== \"string\" || !token) return false;"
+  },
+  {
+    "label": "PR 4 실행 계획 중복 방지",
+    "file": "docs/category-beta-plan.md",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "### Turnstile 검증 계약",
+    "replace": "### Turnstile 검증 계약\n\n### Turnstile 검증 계약"
   }
 ]

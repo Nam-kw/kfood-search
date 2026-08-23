@@ -10,8 +10,10 @@ export interface Env {
   DB: D1Database;
   TURNSTILE_SECRET: string;
   REPORTER_HASH_SECRET: string;
-  /** 로컬 E2E 전용. `wrangler dev` 의 .dev.vars 에만 있고 배포에는 없다. */
+  /** 로컬 E2E 전용. `wrangler dev` 의 .dev.vars 와 env.preview 에만 있다. */
   EXTRA_ORIGIN?: string;
+  /** Turnstile 이 돌아도 되는 hostname. 공백 구분. production 은 공식 도메인뿐. */
+  TURNSTILE_HOSTNAMES?: string;
 }
 
 // 부분 일치를 쓰지 않는다. evil-korea-in-uae.com 이 통과하면 안 된다.
@@ -33,6 +35,12 @@ const CATEGORIES = new Set([
 
 const COMMENT_MAX = 200;
 const HOURLY_LIMIT = 5;
+
+// 위젯이 이 action 으로 발급한 토큰만 받는다. 다른 화면에서 받은 토큰을
+// 여기로 가져오는 것을 막는다.
+const TURNSTILE_ACTION = "product_report";
+const TOKEN_MAX = 2048;
+const SITEVERIFY_TIMEOUT_MS = 5000;
 
 /** 배포에는 EXTRA_ORIGIN 이 없다. 로컬 시험 때만 하나가 더 늘어난다. */
 function allowed(origin: string | null, env: Env): origin is string {
@@ -72,17 +80,52 @@ export async function reporterHash(secret: string, day: string, ip: string): Pro
   return [...new Uint8Array(mac)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-async function verifyTurnstile(secret: string, token: unknown, ip: string): Promise<boolean> {
-  if (typeof token !== "string" || !token) return false;
+type SiteverifyOutcome = {
+  success?: boolean;
+  action?: string;
+  hostname?: string;
+  "error-codes"?: string[];
+};
+
+/**
+ * Turnstile 검증. 의심스러우면 통과시키지 않는다(fail-closed).
+ *
+ * success 만 보면 부족하다. 같은 sitekey 로 다른 화면·다른 호스트에서 받은
+ * 토큰이 그대로 통한다. action 과 hostname 을 함께 본다.
+ */
+async function verifyTurnstile(env: Env, token: unknown, ip: string): Promise<boolean> {
+  if (typeof token !== "string" || !token || token.length > TOKEN_MAX) return false;
+
   const body = new FormData();
-  body.append("secret", secret);
+  body.append("secret", env.TURNSTILE_SECRET);
   body.append("response", token);
   body.append("remoteip", ip);
-  const response = await fetch(
-    "https://challenges.cloudflare.com/turnstile/v0/siteverify", { method: "POST", body },
-  );
-  const outcome = (await response.json()) as { success?: boolean };
-  return outcome.success === true;
+
+  let response: Response;
+  try {
+    response = await fetch(
+      "https://challenges.cloudflare.com/turnstile/v0/siteverify",
+      { method: "POST", body, signal: AbortSignal.timeout(SITEVERIFY_TIMEOUT_MS) },
+    );
+  } catch {
+    // 시간 초과·네트워크 실패. 통과시키지 않는다.
+    return false;
+  }
+  if (!response.ok) return false;
+
+  let outcome: SiteverifyOutcome;
+  try {
+    outcome = (await response.json()) as SiteverifyOutcome;
+  } catch {
+    return false;
+  }
+  if (outcome.success !== true) return false;
+  if (outcome.action !== TURNSTILE_ACTION) return false;
+
+  // 허용 hostname 을 설정하지 않았으면 검사할 근거가 없다. 열어두지 않는다.
+  const allowedHosts = (env.TURNSTILE_HOSTNAMES || "").split(/\s+/).filter(Boolean);
+  if (!allowedHosts.length) return false;
+  return typeof outcome.hostname === "string" && allowedHosts.includes(outcome.hostname);
 }
 
 export default {
@@ -134,7 +177,7 @@ export default {
     }
 
     const ip = request.headers.get("cf-connecting-ip") ?? "0.0.0.0";
-    if (!(await verifyTurnstile(env.TURNSTILE_SECRET, payload.turnstile_token, ip))) {
+    if (!(await verifyTurnstile(env, payload.turnstile_token, ip))) {
       return json({ error: "turnstile_failed" }, 400, origin, env);
     }
 
