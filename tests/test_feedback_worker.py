@@ -75,7 +75,7 @@ def test_raw_ip_is_never_inserted():
 
 def test_turnstile_is_verified_on_the_server():
     assert "challenges.cloudflare.com/turnstile/v0/siteverify" in SOURCE
-    assert "outcome.success === true" in SOURCE
+    assert "outcome.success !== true" in SOURCE
 
 
 def test_non_halal_is_not_exposed_in_the_form_yet():
@@ -153,12 +153,19 @@ def test_patterns_needs_repetition_before_proposing_a_rule_change():
 
 # --- 로컬 시험 전용 Origin 이 배포로 새지 않는가 ---------------------------
 
-def test_extra_origin_is_not_in_the_deployed_config():
-    """EXTRA_ORIGIN 은 .dev.vars 에만 있어야 한다. 배포 설정에 있으면 안 된다."""
+def _config():
     raw = (ROOT / "worker-feedback/wrangler.jsonc").read_text(encoding="utf-8")
-    assert "EXTRA_ORIGIN" not in raw
-    config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+    return json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+
+
+def test_extra_origin_is_never_in_the_production_config():
+    """시험용 Origin 이 production 으로 새면 아무 사이트나 신고를 넣을 수 있다."""
+    config = _config()
     assert "EXTRA_ORIGIN" not in json.dumps(config.get("vars", {}))
+    # top-level 은 production 설정이다. preview 에만 있어야 한다.
+    top_level = {k: v for k, v in config.items() if k != "env"}
+    assert "EXTRA_ORIGIN" not in json.dumps(top_level)
+    assert "EXTRA_ORIGIN" in json.dumps(config["env"]["preview"]["vars"])
 
 
 def test_dev_vars_are_not_committed():
@@ -194,3 +201,64 @@ def test_preview_env_exists_for_prelaunch_verification():
     assert preview["d1_databases"][0]["binding"] == "DB"
     assert preview["d1_databases"][0]["database_id"] == \
         config["d1_databases"][0]["database_id"]
+
+
+# --- Turnstile 서버 검증 (계약 1) -------------------------------------------
+
+def test_siteverify_checks_action_and_hostname_not_just_success():
+    """success 만 보면 다른 화면·다른 호스트의 토큰이 그대로 통한다."""
+    assert 'const TURNSTILE_ACTION = "product_report";' in SOURCE
+    assert "outcome.success !== true" in SOURCE
+    assert "outcome.action !== TURNSTILE_ACTION" in SOURCE
+    assert "allowedHosts.includes(outcome.hostname)" in SOURCE
+
+
+def test_missing_hostname_allowlist_fails_closed():
+    """설정이 없으면 검사할 근거가 없다. 열어두지 않는다."""
+    assert "if (!allowedHosts.length) return false;" in SOURCE
+
+
+def test_siteverify_failures_are_fail_closed():
+    verify = SOURCE[SOURCE.index("async function verifyTurnstile"):SOURCE.index("export default {")]
+    assert "AbortSignal.timeout(SITEVERIFY_TIMEOUT_MS)" in verify, "무한 대기 금지"
+    assert "if (!response.ok) return false;" in verify, "HTTP 오류"
+    assert verify.count("} catch {\n    return false;\n  }") >= 1, "네트워크·JSON 오류"
+    assert "token.length > TOKEN_MAX" in verify and "TOKEN_MAX = 2048" in SOURCE
+
+
+def test_production_hostnames_exclude_localhost():
+    config = _config()
+    production = config["vars"]["TURNSTILE_HOSTNAMES"].split()
+    assert production == ["korea-in-uae.com"], production
+    assert "localhost" not in production
+
+
+def test_preview_and_production_do_not_share_turnstile_settings():
+    config = _config()
+    preview = config["env"]["preview"]["vars"]
+    assert preview["TURNSTILE_HOSTNAMES"] != config["vars"]["TURNSTILE_HOSTNAMES"]
+
+
+# --- 위젯 재설정 (계약 2) ----------------------------------------------------
+
+FORM = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+
+
+def test_widget_sets_the_same_action_the_server_requires():
+    assert 'const TURNSTILE_ACTION = "product_report";' in FORM
+    assert "action: TURNSTILE_ACTION," in FORM
+
+
+def test_widget_id_is_kept_for_reset():
+    assert "widgetId = useRef<string | undefined>(undefined)" in FORM
+    assert "widgetId.current = api.render(" in FORM
+
+
+def test_failed_submission_resets_the_widget():
+    """실패한 요청의 토큰은 이미 소모됐다. 그대로 다시 보내면 또 막힌다."""
+    assert "turnstileApi()?.reset(widgetId.current)" in FORM
+    reset = FORM[FORM.index("const resetWidget"):]
+    reset = reset[:reset.index("};")]
+    assert "setToken(null)" in reset
+    submit = FORM[FORM.index("const submit ="):]
+    assert submit.count("resetWidget();") == 2, "HTTP 실패와 예외 양쪽에서 재설정한다"
