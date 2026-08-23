@@ -13,6 +13,7 @@ MIGRATION = ROOT / "worker-feedback/migrations/0001_init.sql"
 SOURCE = WORKER.read_text(encoding="utf-8")
 SQL = MIGRATION.read_text(encoding="utf-8")
 REPORTS = (ROOT / "scripts/reports.py").read_text(encoding="utf-8")
+PLAN = (ROOT / "docs/category-beta-plan.md").read_text(encoding="utf-8")
 
 
 # --- 본 사이트와의 분리 -----------------------------------------------------
@@ -237,6 +238,21 @@ def test_preview_and_production_do_not_share_turnstile_settings():
     config = _config()
     preview = config["env"]["preview"]["vars"]
     assert preview["TURNSTILE_HOSTNAMES"] != config["vars"]["TURNSTILE_HOSTNAMES"]
+
+
+def test_pr4_turnstile_runbook_appears_exactly_once_and_in_order():
+    """문구 존재만 검사하면 문서가 수천 번 복제돼도 테스트가 통과한다."""
+    markers = (
+        "### preview 구간 — 테스트 키로만",
+        "### production 구간 — 여기서부터 실제 키",
+        "### Turnstile 검증 계약",
+        "action      product_report",
+    )
+    for marker in markers:
+        assert PLAN.count(marker) == 1, f"PR 4 계획 문구가 중복되거나 빠졌다: {marker!r}"
+    assert [PLAN.index(marker) for marker in markers] == sorted(
+        PLAN.index(marker) for marker in markers
+    )
 
 
 # --- 위젯 재설정 (계약 2) ----------------------------------------------------

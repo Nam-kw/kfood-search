@@ -866,5 +866,12 @@
     "tests": "tests/test_feedback_worker.py",
     "find": "if (typeof token !== \"string\" || !token || token.length > TOKEN_MAX) return false;",
     "replace": "if (typeof token !== \"string\" || !token) return false;"
+  },
+  {
+    "label": "PR 4 실행 계획 중복 방지",
+    "file": "docs/category-beta-plan.md",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "### Turnstile 검증 계약",
+    "replace": "### Turnstile 검증 계약\n\n### Turnstile 검증 계약"
   }
 ]
