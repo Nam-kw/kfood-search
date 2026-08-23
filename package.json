@@ -11,7 +11,10 @@
     "start": "WRANGLER_LOG_PATH=.wrangler/wrangler.log vinext start",
     "typecheck": "tsc --noEmit",
     "test:e2e": "playwright test --grep-invert @image-health",
-    "test:image-health": "playwright test --grep @image-health"
+    "test:image-health": "playwright test --grep @image-health",
+    "feedback:migrate": "cd worker-feedback && wrangler d1 execute korea-in-uae-feedback --local --file=migrations/0001_init.sql",
+    "feedback:dev": "cd worker-feedback && wrangler dev",
+    "reports": "python3 scripts/reports.py"
   },
   "dependencies": {
     "lucide-react": "0.468.0",

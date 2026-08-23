@@ -167,8 +167,9 @@ def test_other_is_reported_on_both_bases():
     products = dry_run.collapse_to_products(dry_run.load_results(RULES, ROOT / "data/shops"))
     other = dry_run.transition_table(products, ROOT / "data/shops")["other"]
     products_total, rows_total = sum(other["products"].values()), sum(other["rows"].values())
-    assert products_total == 1159 and rows_total == 1174, "행 기준과 고유 기준이 실제로 다르다"
-    assert products_total != rows_total
+    # 실측값을 고정하지 않는다. 상품은 매일 바뀐다. 불변식만 본다.
+    assert products_total and rows_total
+    assert rows_total > products_total, "variant 때문에 행이 더 많아야 한다"
 
 
 # --- 보호 경로 ------------------------------------------------------------
