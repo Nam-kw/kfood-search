@@ -305,6 +305,15 @@ def test_beta_home_uses_the_new_category_names(tmp_path):
     assert "frozen" in off and "frozen" not in on
 
 
+def test_selected_category_uses_the_generated_name_list():
+    """선택 화면 제목도 home.json 과 같은 이름을 써야 한다."""
+    page = (ROOT / "app/category/page.tsx").read_text(encoding="utf-8")
+    catalog = (ROOT / "app/lib/catalog.ts").read_text(encoding="utf-8")
+    assert "new Map(home.category_definitions" in page
+    assert "categoryLabel(selected)" in page
+    assert "export const categoryNames" not in catalog
+
+
 def test_override_wins_over_the_classifier(tmp_path):
     """순서는 override > high·medium > other 다."""
     from scraper.indexer import _beta_categories
