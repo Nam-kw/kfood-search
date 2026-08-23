@@ -4,7 +4,7 @@ import { ProductCard } from "@/app/components/product-card";
 import { RemoteCatalog } from "@/app/components/remote-catalog";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
-import { categoryNames, type Product, type Shops } from "@/app/lib/catalog";
+import type { Product, Shops } from "@/app/lib/catalog";
 import homeData from "@/public/data/home.json";
 
 /**
@@ -25,12 +25,14 @@ const home = homeData as unknown as HomeFile;
  * 임의 문자열이 fetch 경로로 들어가면 안 된다.
  */
 const allowedCategories = new Set(home.category_definitions.map((entry) => entry.id));
+const categoryNames = new Map(home.category_definitions.map((entry) => [entry.id, entry.ko]));
 const resolveCategory = (value?: string) => (value && allowedCategories.has(value) ? value : undefined);
+const categoryLabel = (id: string) => categoryNames.get(id) || id;
 
 export async function generateMetadata({ searchParams }: { searchParams: Promise<{ c?: string; promo?: string }> }): Promise<Metadata> {
   const params = await searchParams;
   const selected = resolveCategory(params.c);
-  const label = params.promo === "1" ? "할인·프로모션" : selected ? categoryNames[selected] : "카테고리";
+  const label = params.promo === "1" ? "할인·프로모션" : selected ? categoryLabel(selected) : "카테고리";
   const title = `${label} | Korea in UAE`;
   const description = `UAE 한인마트 6곳의 ${label} 상품을 둘러보세요.`;
   return { title, description, openGraph: { title, description, images: [] }, twitter: { title, description, images: [] } };
@@ -70,7 +72,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
             reportable={Boolean((homeData as { beta?: { report_api?: string } }).beta?.report_api)}
             url={`/data/categories/${selected}.json`}
             eyebrow="카테고리"
-            title={categoryNames[selected]}
+            title={categoryLabel(selected)}
             emptyTitle="이 카테고리에 상품이 없어요"
             emptyBody="다른 카테고리를 둘러보세요."
           />
