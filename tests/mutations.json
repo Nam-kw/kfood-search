@@ -824,5 +824,12 @@
     "tests": "tests/test_classified.py",
     "find": "    if beta_categories:\n        # 신고 화면은 이 블록이 있을 때만 존재한다.",
     "replace": "    if True:\n        # 신고 화면은 이 블록이 있을 때만 존재한다."
+  },
+  {
+    "label": "접수 주소와 sitekey 가 둘 다 필요",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "            \"report_api\": api if (api and sitekey) else \"\",",
+    "replace": "            \"report_api\": api,"
   }
 ]

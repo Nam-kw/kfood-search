@@ -35,7 +35,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
         </div>
         {query ? (
           <RemoteCatalog
-            reportable={Boolean((homeData as { beta?: unknown }).beta)}
+            reportable={Boolean((homeData as { beta?: { report_api?: string } }).beta?.report_api)}
             url="/data/search-index.json"
             eyebrow="통합검색"
             title={`‘${query}’ 검색 결과`}

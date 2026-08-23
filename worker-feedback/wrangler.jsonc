@@ -14,5 +14,20 @@
       "database_id": "d46c8cb4-89ed-47ac-bc9b-a9c34d4f0105",
       "migrations_dir": "migrations"
     }
-  ]
+  ],
+  // 비공개 사전 검증 환경. PR 4 의 첫 단계가 여기에 배포해 원격 D1 바인딩을
+  // 확인하는 것이다. 기본(프로덕션) 설정은 workers_dev 를 계속 끈 채로 둔다.
+  "env": {
+    "preview": {
+      "workers_dev": true,
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "korea-in-uae-feedback",
+          "database_id": "d46c8cb4-89ed-47ac-bc9b-a9c34d4f0105",
+          "migrations_dir": "migrations"
+        }
+      ]
+    }
+  }
 }

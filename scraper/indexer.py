@@ -103,11 +103,15 @@ def build_public_indexes(
         "promotions": _balanced_preview(promotions, 12),
     }
     if beta_categories:
-        # 신고 화면은 이 블록이 있을 때만 존재한다. 꺼져 있으면 API 주소도
-        # 공개 산출물에 나가지 않는다.
+        # 신고 창구는 접수 주소와 Turnstile sitekey 가 **둘 다** 있을 때만 연다.
+        # 하나라도 없으면 폼이 열려도 제출이 실패한다. 그 상태로 링크를 보이면
+        # 사용자 신고가 조용히 사라진다.
+        api = os.environ.get("REPORT_API_URL", "")
+        sitekey = os.environ.get("TURNSTILE_SITEKEY", "")
         home["beta"] = {
             "classifier_version": (classified or {}).get("classifier_version", ""),
-            "report_api": os.environ.get("REPORT_API_URL", ""),
+            "report_api": api if (api and sitekey) else "",
+            "turnstile_sitekey": sitekey if (api and sitekey) else "",
         }
     _write_json(public_root / "home.json", home, compact=True)
 

@@ -245,21 +245,23 @@ def test_lock_files_are_ignored_by_git():
 
 # --- 베타 OFF 에서 신고 창구가 완전히 닫히는가 -----------------------------
 
-def _home(tmp_path, beta, api="https://feedback.example/reports"):
+def _home(tmp_path, beta, api="https://feedback.example/reports", sitekey="0xTEST"):
     import os
-    previous = os.environ.get("REPORT_API_URL")
-    if beta:
-        os.environ["REPORT_API_URL"] = api
-    else:
-        os.environ.pop("REPORT_API_URL", None)
+    keep = {k: os.environ.get(k) for k in ("REPORT_API_URL", "TURNSTILE_SITEKEY")}
+    for key, value in (("REPORT_API_URL", api), ("TURNSTILE_SITEKEY", sitekey)):
+        if beta and value:
+            os.environ[key] = value
+        else:
+            os.environ.pop(key, None)
     try:
         build_public_indexes(ROOT / "data", tmp_path, beta)
         return json.loads((tmp_path / "home.json").read_text(encoding="utf-8"))
     finally:
-        if previous is None:
-            os.environ.pop("REPORT_API_URL", None)
-        else:
-            os.environ["REPORT_API_URL"] = previous
+        for key, value in keep.items():
+            if value is None:
+                os.environ.pop(key, None)
+            else:
+                os.environ[key] = value
 
 
 def test_beta_off_publishes_no_report_api(tmp_path):
@@ -279,7 +281,7 @@ def test_beta_on_publishes_the_report_api(tmp_path):
 def test_report_page_is_inert_without_the_beta_block():
     """② /report 직접 접근이 막힌다. 링크를 숨기는 것만으로는 부족하다."""
     page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
-    assert "if (!beta?.report_api)" in page
+    assert "!beta?.report_api" in page
     assert "아직 열리지 않았습니다" in page
     assert "index: false" in page, "접수 페이지가 색인되면 안 된다"
 
@@ -291,7 +293,7 @@ def test_card_link_only_appears_when_reportable():
     assert "/report?rid=" in card
     for path in ("app/category/page.tsx", "app/search/page.tsx"):
         source = (ROOT / path).read_text(encoding="utf-8")
-        assert "reportable={Boolean((homeData as { beta?: unknown }).beta)}" in source, path
+        assert "beta?.report_api)}" in source, path
 
 
 def test_beta_home_uses_the_new_category_names(tmp_path):
@@ -319,3 +321,31 @@ def test_override_applies_even_to_low_confidence(tmp_path):
     low = {"results": {"dkj": {"1": {"c": "noodles", "cf": "low"}}}}
     assert _beta_categories(low, {}, "dkj", "1") == ["other"]
     assert _beta_categories(low, {"dkj": {"1": {"category": "meat"}}}, "dkj", "1") == ["meat"]
+
+
+def test_report_api_needs_both_the_endpoint_and_a_sitekey(tmp_path):
+    """둘 중 하나만 있으면 폼이 열려도 제출이 실패한다. 링크를 보이면 안 된다."""
+    only_api = _home(tmp_path / "a", True, sitekey="")
+    assert only_api["beta"]["report_api"] == ""
+    assert only_api["beta"]["turnstile_sitekey"] == ""
+
+    only_key = _home(tmp_path / "b", True, api="")
+    assert only_key["beta"]["report_api"] == ""
+
+    both = _home(tmp_path / "c", True)
+    assert both["beta"]["report_api"] and both["beta"]["turnstile_sitekey"]
+
+
+def test_report_page_requires_a_sitekey_too():
+    page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
+    assert "!beta?.report_api || !beta?.turnstile_sitekey" in page
+
+
+def test_form_renders_a_real_turnstile_widget():
+    """읽기만 하고 그리지 않으면 실제 공개 신고가 전부 실패한다."""
+    form = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+    assert "challenges.cloudflare.com/turnstile/v0/api.js" in form
+    assert "api.render(widget.current" in form
+    assert '|| "test"' not in form, "토큰을 지어내면 안 된다"
+    assert 'widgetState !== "ready"' in form, "위젯이 준비되기 전에는 제출을 막는다"
+    assert 'widgetState === "failed"' in form, "실패를 사용자에게 알린다"

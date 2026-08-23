@@ -181,3 +181,16 @@ def test_database_id_is_set_and_is_not_a_secret():
     config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
     database_id = config["d1_databases"][0]["database_id"]
     assert database_id and "PLACEHOLDER" not in database_id
+
+
+def test_preview_env_exists_for_prelaunch_verification():
+    """기본은 workers_dev 를 끈 채로 두고, 사전 검증만 별도 환경에서 한다."""
+    raw = (ROOT / "worker-feedback/wrangler.jsonc").read_text(encoding="utf-8")
+    config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+    assert config["workers_dev"] is False
+    preview = config["env"]["preview"]
+    assert preview["workers_dev"] is True
+    # 환경은 top-level 바인딩을 물려받지 않는다. 빠지면 배포는 되고 저장이 죽는다.
+    assert preview["d1_databases"][0]["binding"] == "DB"
+    assert preview["d1_databases"][0]["database_id"] == \
+        config["d1_databases"][0]["database_id"]

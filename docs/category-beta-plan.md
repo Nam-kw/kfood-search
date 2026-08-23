@@ -93,10 +93,14 @@ PR 4  베타 공개                        스위치를 켜고 도메인을 붙�
 **마지막 줄이 PR 4 의 첫 단계다.** 순서를 못 박는다.
 
 ```
-1  feedback Worker 를 workers.dev 에 배포 (공식 UI 는 아직 꺼둠)
-2  실제 Turnstile 등록 · 시크릿 둘 입력
+1  wrangler deploy -e preview   (env.preview 만 workers_dev 가 켜져 있다)
+2  실제 Turnstile 등록 · 시크릿 둘 입력 (TURNSTILE_SECRET · REPORTER_HASH_SECRET)
 3  원격 D1 바인딩으로 신고 1건 왕복 확인
-4  성공한 뒤에만 베타 스위치를 켜고 공식 도메인을 붙인다
+4  성공한 뒤에만 REPORT_API_URL·TURNSTILE_SITEKEY 를 넣고 스위치를 켠다
+
+신고 창구는 접수 주소와 sitekey 가 **둘 다** 있을 때만 열린다. 하나라도 없으면
+카드 링크도 /report 도 열리지 않는다 — 폼만 열리고 제출이 실패하면 신고가
+조용히 사라진다.
 ```
 
 3 이 실패하면 4 로 넘어가지 않는다. 공식 UI 를 켜놓고 접수 창구가 죽어 있으면
