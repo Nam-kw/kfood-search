@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-23T01:59:32Z",
-    "product_count": 989,
-    "discovered_count": 989,
-    "page_count": 50,
+    "fetched_at": "2026-08-23T11:12:17Z",
+    "product_count": 1004,
+    "discovered_count": 1004,
+    "page_count": 51,
     "price_success_rate": 1.0,
-    "image_count": 989,
+    "image_count": 1004,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 973/989 from 29 categories"
+      "source_categories 988/1004 from 29 categories"
     ]
   },
   "products": [
@@ -4621,6 +4621,50 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13162",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chip Potato Original 60g",
+      "name_clean": "NONGSHIM Chip Potato Original 60g",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0018-nongshim-chip-potato-original-60g-13162",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12715/image_1024/%5BGR-SNACK-0018%5D%20NONGSHIM%20Chip%20Potato%20Original%2060g?unique=68a11dc",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13164",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Mini Shrimp Crackers 30G*4EA",
+      "name_clean": "NONGSHIM Mini Shrimp Crackers 30G*4EA",
+      "price": 14.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0020-nongshim-mini-shrimp-crackers-30g4ea-13164",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12717/image_1024/%5BGR-SNACK-0020%5D%20NONGSHIM%20Mini%20Shrimp%20Crackers%2030G*4EA?unique=a125165",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13165",
       "source_variant_id": null,
       "variant_name": null,
@@ -4653,6 +4697,50 @@
       "availability": "out_of_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0022-nongshim-snack-hot-shrimp-90g20ea-13166",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12719/image_1024/%5BGR-SNACK-0022%5D%20NONGSHIM%20Snack%20%E2%80%93%20Hot%20Shrimp%20(90G*20EA)?unique=69aee6c",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13167",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Sweet Potato Snack 83G (Domestic)",
+      "name_clean": "NONGSHIM Sweet Potato Snack 83G (Domestic)",
+      "price": 8.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0023-nongshim-sweet-potato-snack-83g-domestic-13167",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12720/image_1024/%5BGR-SNACK-0023%5D%20NONGSHIM%20Sweet%20Potato%20Snack%2083G%20(Domestic)?unique=fdd70ce",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13168",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Potato Stick Snack 84g",
+      "name_clean": "NONGSHIM Potato Stick Snack 84g",
+      "price": 7.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0024-nongshim-potato-stick-snack-84g-13168",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12721/image_1024/%5BGR-SNACK-0024%5D%20NONGSHIM%20Potato%20Stick%20Snack%2084g?unique=b570739",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5347,28 +5435,6 @@
       "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/alchan-roasted-seaweed-13253",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12806/image_1024/%5BGR-SNACK-0109%5D%20ALCHAN%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%2012%20Dan%2012P*8SHT(4G)?unique=184cd9b",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13254",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ALCHAN Roasted Laver – Doshirak 3P*9SHT(6G)",
-      "name_clean": "ALCHAN Roasted Laver – Doshirak 3P*9SHT(6G)",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0110-alchan-roasted-laver-doshirak-3p9sht6g-13254",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12807/image_1024/%5BGR-SNACK-0110%5D%20ALCHAN%20Roasted%20Laver%20%E2%80%93%20Doshirak%203P*9SHT(6G)?unique=184cd9b",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -12082,9 +12148,9 @@
       "name_clean": "BEKSUL Crispy Pancake Mix 1KG",
       "price": 17.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-break-0011-beksul-crispy-pancake-mix-1kg-14541",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14094/image_1024/%5BGR-BREAK-0011%5D%20BEKSUL%20Crispy%20Pancake%20Mix%201KG?unique=1cab0ed",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14094/image_1024/%5BGR-BREAK-0011%5D%20BEKSUL%20Crispy%20Pancake%20Mix%201KG?unique=dd8cdfe",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -14387,7 +14453,7 @@
       "compare_at_price": null,
       "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801007310572-cj-instant-cooked-white-rice-210g-17228",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16763/image_1024/%5B8801007310572%5D%20CJ%20Instant%20Cooked%20White%20Rice%20210g?unique=ec3551a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16763/image_1024/%5B8801007310572%5D%20CJ%20Instant%20Cooked%20White%20Rice%20210g?unique=68309e1",
       "source_categories": [
         "Instant & Ready Meals",
         "Rice, Noodles & Grains"
@@ -15612,6 +15678,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17301",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "OTTOGI Sanuki Udon Noodle 1150G",
+      "name_clean": "OTTOGI Sanuki Udon Noodle 1150G",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801045966878-ottogi-sanuki-udon-noodle-1150g-17301",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16836/image_1024/%5B8801045966878%5D%20OTTOGI%20Sanuki%20Udon%20Noodle%201150G?unique=9c509a7",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801045966878",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17302",
       "source_variant_id": null,
       "variant_name": null,
@@ -16800,6 +16889,30 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8805489001515",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17712",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "HOT ISSUE Rice Cake Tteokbokki 1kg",
+      "name_clean": "HOT ISSUE Rice Cake Tteokbokki 1kg",
+      "price": 27.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809171360027-hot-issue-rice-cake-tteokbokki-1kg-17712",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17247/image_1024/%5B8809171360027%5D%20HOT%20ISSUE%20Rice%20Cake%20Tteokbokki%201kg?unique=ff54053",
+      "source_categories": [
+        "Frozen Food",
+        "Instant & Ready Meals",
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809171360027",
       "price_status": "valid"
     },
     {
@@ -18727,7 +18840,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8808024024918-jardin-signature-americano-sweet-230ml-x-10ea-18258",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17793/image_1024/%5B8808024024918%5D%20Jardin%20Signature%20Americano%20Sweet%20-%20230ml%20x%2010EA?unique=582e3fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17793/image_1024/%5B8808024024918%5D%20Jardin%20Signature%20Americano%20Sweet%20-%20230ml%20x%2010EA?unique=d4e34ef",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -19762,7 +19875,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052431499-chungjungone-hongcho-pomegranate-drinking-vinegar-900ml-18309",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17844/image_1024/%5B8801052431499%5D%20CHUNGJUNGONE%20Hongcho%20Pomegranate%20Drinking%20Vinegar%20900ml?unique=ca4ec6b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17844/image_1024/%5B8801052431499%5D%20CHUNGJUNGONE%20Hongcho%20Pomegranate%20Drinking%20Vinegar%20900ml?unique=8571527",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -19784,7 +19897,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052723457-chungjungone-hongcho-bokbunja-korean-black-raspberry-drinking-vinegar-900ml-18310",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17845/image_1024/%5B8801052723457%5D%20CHUNGJUNGONE%20Hongcho%20Bokbunja%20(Korean%20Black%20Raspberry)%20Drinking%20Vinegar%20900ml?unique=ca4ec6b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17845/image_1024/%5B8801052723457%5D%20CHUNGJUNGONE%20Hongcho%20Bokbunja%20(Korean%20Black%20Raspberry)%20Drinking%20Vinegar%20900ml?unique=40d5b59",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -19828,7 +19941,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052030784-chungjungone-hongcho-strawberry-grapefruit-drinking-vinegar-900ml-halal-18312",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17847/image_1024/%5B8801052030784%5D%20CHUNGJUNGONE%20Hongcho%20Strawberry%20%26%20Grapefruit%20Drinking%20Vinegar%20900ml%20(Halal)?unique=ca4ec6b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17847/image_1024/%5B8801052030784%5D%20CHUNGJUNGONE%20Hongcho%20Strawberry%20%26%20Grapefruit%20Drinking%20Vinegar%20900ml%20(Halal)?unique=d3ce583",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -20584,7 +20697,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8808024025038-jardin-cafe-real-iced-tea-peach-230ml-x-10ea-18359",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17894/image_1024/%5B8808024025038%5D%20Jardin%20Caf%C3%A9%20Real%20Iced%20Tea%20Peach%20-%20230ml%20x%2010EA?unique=582e3fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17894/image_1024/%5B8808024025038%5D%20Jardin%20Caf%C3%A9%20Real%20Iced%20Tea%20Peach%20-%20230ml%20x%2010EA?unique=d4e34ef",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -20607,7 +20720,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8808024033569-jardin-cafe-real-watermelon-ade-230ml-x-10ea-18360",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17895/image_1024/%5B8808024033569%5D%20Jardin%20Caf%C3%A9%20Real%20Watermelon%20Ade%20-%20230ml%20x%2010EA?unique=582e3fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17895/image_1024/%5B8808024033569%5D%20Jardin%20Caf%C3%A9%20Real%20Watermelon%20Ade%20-%20230ml%20x%2010EA?unique=d4e34ef",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -20630,7 +20743,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8808024030834-jardin-cafe-real-shine-muscat-ade-230ml-x-10ea-18361",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17896/image_1024/%5B8808024030834%5D%20Jardin%20Caf%C3%A9%20Real%20Shine%20Muscat%20Ade%20-%20230ml%20x%2010EA?unique=582e3fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17896/image_1024/%5B8808024030834%5D%20Jardin%20Caf%C3%A9%20Real%20Shine%20Muscat%20Ade%20-%20230ml%20x%2010EA?unique=d4e34ef",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -20653,7 +20766,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8808024025052-jardin-cafe-real-blue-lemonade-230ml-x-10ea-18362",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17897/image_1024/%5B8808024025052%5D%20Jardin%20Caf%C3%A9%20Real%20Blue%20Lemonade%20-%20230ml%20x%2010EA?unique=582e3fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17897/image_1024/%5B8808024025052%5D%20Jardin%20Caf%C3%A9%20Real%20Blue%20Lemonade%20-%20230ml%20x%2010EA?unique=d4e34ef",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -20778,6 +20891,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18381",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BEKSUL Fine Sea Salt 500g",
+      "name_clean": "BEKSUL Fine Sea Salt 500g",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007028705-beksul-fine-sea-salt-500g-18381",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17916/image_1024/%5B8801007028705%5D%20BEKSUL%20Fine%20Sea%20Salt%20500g?unique=5f0e7f1",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007028705",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18385",
       "source_variant_id": null,
       "variant_name": null,
@@ -20787,7 +20922,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801392011368-bibigo-rice-porridge-with-abalone-420g-18385",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17920/image_1024/%5B8801392011368%5D%20BIBIGO%20Rice%20Porridge%20with%20Abalone%20420g?unique=4ef69f1",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17920/image_1024/%5B8801392011368%5D%20BIBIGO%20Rice%20Porridge%20with%20Abalone%20420g?unique=0203f16",
       "source_categories": [
         "Instant & Ready Meals",
         "Promotion"
@@ -21176,6 +21311,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18418",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BEKSUL All-Purpose Wheat Flour 1kg",
+      "name_clean": "BEKSUL All-Purpose Wheat Flour 1kg",
+      "price": 12.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007039442-beksul-all-purpose-wheat-flour-1kg-18418",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17953/image_1024/%5B8801007039442%5D%20BEKSUL%20All-Purpose%20Wheat%20Flour%201kg?unique=a37f3f1",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007039442",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18419",
       "source_variant_id": null,
       "variant_name": null,
@@ -21195,6 +21352,29 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007159232",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18420",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ DADAM Soft Tofu Stew Seasoning 130g",
+      "name_clean": "CJ DADAM Soft Tofu Stew Seasoning 130g",
+      "price": 9.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007709352-cj-dadam-soft-tofu-stew-seasoning-130g-18420",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17955/image_1024/%5B8801007709352%5D%20CJ%20DADAM%20Soft%20Tofu%20Stew%20Seasoning%20130g?unique=6ba1261",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces",
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007709352",
       "price_status": "valid"
     },
     {
@@ -21313,29 +21493,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18426",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ HAECHANDLE Apple Bibim Sauce 300g",
-      "name_clean": "CJ HAECHANDLE Apple Bibim Sauce 300g",
-      "price": 14.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007406602-cj-haechandle-apple-bibim-sauce-300g-18426",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17961/image_1024/%5B8801007406602%5D%20CJ%20HAECHANDLE%20Apple%20Bibim%20Sauce%20300g?unique=e0bca44",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007406602",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18427",
       "source_variant_id": null,
       "variant_name": null,
@@ -21401,6 +21558,28 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007241043",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18431",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ DASIDA Anchovy Soup Stock 1kg",
+      "name_clean": "CJ DASIDA Anchovy Soup Stock 1kg",
+      "price": 75.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007241029-cj-dasida-anchovy-soup-stock-1kg-18431",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17966/image_1024/%5B8801007241029%5D%20CJ%20DASIDA%20Anchovy%20Soup%20Stock%201kg?unique=e5aba3d",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007241029",
       "price_status": "valid"
     },
     {
@@ -21537,6 +21716,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18438",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ DASIDA Clam Soup Stock 1kg",
+      "name_clean": "CJ DASIDA Clam Soup Stock 1kg",
+      "price": 99.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007315393-cj-dasida-clam-soup-stock-1kg-18438",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17973/image_1024/%5B8801007315393%5D%20CJ%20DASIDA%20Clam%20Soup%20Stock%201kg?unique=24bc49b",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007315393",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18441",
       "source_variant_id": null,
       "variant_name": null,
@@ -21558,6 +21759,28 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007026671",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18443",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Honey Twist Snack 90g (Domestic)",
+      "name_clean": "NONGSHIM Honey Twist Snack 90g (Domestic)",
+      "price": 7.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043036177-nongshim-honey-twist-snack-90g-domestic-18443",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17978/image_1024/%5B8801043036177%5D%20NONGSHIM%20Honey%20Twist%20Snack%2090g%20(Domestic)?unique=691aa2d",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043036177",
       "price_status": "valid"
     },
     {
@@ -21584,6 +21807,94 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18447",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Banana Kick Snack 75g",
+      "name_clean": "NONGSHIM Banana Kick Snack 75g",
+      "price": 7.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043036634-nongshim-banana-kick-snack-75g-18447",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17982/image_1024/%5B8801043036634%5D%20NONGSHIM%20Banana%20Kick%20Snack%2075g?unique=60444f3",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043036634",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18448",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Bbang Bujang Salt Bread Snack 55g",
+      "name_clean": "NONGSHIM Bbang Bujang Salt Bread Snack 55g",
+      "price": 7.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043070034-nongshim-bbang-bujang-salt-bread-snack-55g-18448",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17983/image_1024/%5B8801043070034%5D%20NONGSHIM%20Bbang%20Bujang%20Salt%20Bread%20Snack%2055g?unique=465706b",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043070034",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18449",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Crackers 90g",
+      "name_clean": "NONGSHIM Shrimp Crackers 90g",
+      "price": 7.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043035989-nongshim-shrimp-crackers-90g-18449",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17984/image_1024/%5B8801043035989%5D%20NONGSHIM%20Shrimp%20Crackers%2090g?unique=c4eff9d",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043035989",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18450",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Crackers Large Pack 400g",
+      "name_clean": "NONGSHIM Shrimp Crackers Large Pack 400g",
+      "price": 27.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043026505-nongshim-shrimp-crackers-large-pack-400g-18450",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17985/image_1024/%5B8801043026505%5D%20NONGSHIM%20Shrimp%20Crackers%20Large%20Pack%20400g?unique=28a33a9",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043026505",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18452",
       "source_variant_id": null,
       "variant_name": null,
@@ -21605,6 +21916,28 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043010047",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18456",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Indian Bap Corn Snack 83g",
+      "name_clean": "NONGSHIM Indian Bap Corn Snack 83g",
+      "price": 7.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043036672-nongshim-indian-bap-corn-snack-83g-18456",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17991/image_1024/%5B8801043036672%5D%20NONGSHIM%20Indian%20Bap%20Corn%20Snack%2083g?unique=676973b",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043036672",
       "price_status": "valid"
     },
     {
