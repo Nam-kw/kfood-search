@@ -391,3 +391,60 @@ def test_error_callback_clears_the_token_and_shows_failure():
 def test_submission_uses_the_stored_token_not_a_dom_lookup():
     assert "turnstile_token: token," in FORM
     assert "cf-turnstile-response" not in FORM, "전역 input 을 다시 찾지 않는다"
+
+
+# --- CI 의 일반 재생성이 라이브 카테고리를 흔들지 않는가 --------------------
+
+def test_ci_regeneration_does_not_reclassify():
+    """--reclassify 는 저장된 category_ids 를 현재 규칙으로 다시 계산한다.
+
+    일반 재생성 경로에서 부르면 규칙이나 원본 신호가 바뀔 때마다 베타가
+    꺼져 있어도 라이브 카테고리가 흔들린다. 1B 이후 shinsunmi 659개가
+    이렇게 움직였다.
+    """
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    for line in workflow.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("run:") and "scraper.main" in stripped:
+            assert "--reclassify" not in stripped, stripped
+
+
+def test_ci_regeneration_writes_to_the_committed_public_dir():
+    """--public-output 을 명시하지 않으면 무엇과 대조하는지 불분명해진다."""
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    regenerate = [
+        line.strip() for line in workflow.splitlines()
+        if line.strip().startswith("run:") and "--check" in line
+    ]
+    assert regenerate, "재생성 단계가 없다"
+    assert all("--public-output public/data" in line for line in regenerate), regenerate
+    assert "git diff --exit-code -- public/data" in workflow
+
+
+def test_beta_off_keeps_stored_category_ids_even_when_rules_moved():
+    """저장된 category_ids 와 현재 규칙의 결과가 달라도 OFF 면 저장된 값을 쓴다."""
+    from scraper.normalize import classify_categories
+
+    definitions = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))
+    drifted = None
+    for path in sorted((ROOT / "data/shops").glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        shop = payload.get("meta", {}).get("shop") or path.stem
+        for item in payload.get("products", []):
+            stored = item.get("category_ids") or ["other"]
+            fresh = classify_categories(
+                item.get("name_clean") or item.get("name_raw") or "",
+                item.get("source_categories") or [], definitions, shop)
+            if sorted(stored) != sorted(fresh):
+                drifted = (shop, item, stored, fresh)
+                break
+        if drifted:
+            break
+    if drifted is None:
+        pytest.skip("현재 데이터에는 어긋난 상품이 없다")
+
+    shop, item, stored, fresh = drifted
+    from scraper.indexer import _compact_product
+    compact = _compact_product(shop, item, None, None, None)
+    assert compact["c"] == stored, f"OFF 인데 재계산됐다: {stored} → {compact['c']}"
+    assert compact["c"] != fresh
