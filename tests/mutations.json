@@ -775,5 +775,33 @@
     "tests": "tests/test_classified.py",
     "find": "    return atomic_json.save_json(path, payload, expected)",
     "replace": "    return atomic_json.save_json(path, payload)"
+  },
+  {
+    "label": "승인은 없는 rid 를 거부한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "        raise SystemExit(\n            f\"rid={report['rid']} 가 현재 상품 데이터에 없다. 승인하지 않는다.\")",
+    "replace": "        product = {\"shop\": \"?\", \"source_product_id\": \"?\", \"name\": \"\"}"
+  },
+  {
+    "label": "override 는 중첩 키",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    bucket = payload[\"overrides\"].setdefault(product[\"shop\"], {})",
+    "replace": "    bucket = payload[\"overrides\"]"
+  },
+  {
+    "label": "mark-applied 는 대기 중인 것만",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "          f\"WHERE id IN ({joined}) AND status = 'accepted_pending_apply'\", args.local)",
+    "replace": "          f\"WHERE id IN ({joined})\", args.local)"
+  },
+  {
+    "label": "규칙 후보는 반복될 때만",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "        f\"HAVING n >= {int(args.min)} ORDER BY n DESC\", args.local)",
+    "replace": "        f\"ORDER BY n DESC\", args.local)"
   }
 ]

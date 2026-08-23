@@ -232,6 +232,9 @@ def test_check_catches_a_classifier_version_bump(tmp_path):
 
 def test_lock_files_are_ignored_by_git():
     import subprocess
+    if subprocess.run(["git", "rev-parse", "--git-dir"], cwd=ROOT,
+                      capture_output=True).returncode != 0:
+        pytest.skip("git 저장소가 아니다 (뮤테이션 임시 사본 등)")
     proc = subprocess.run(["git", "check-ignore", "data/classified.json.lock"],
                           cwd=ROOT, capture_output=True, text=True)
     assert proc.returncode == 0, "lock 파일이 추적된다"
