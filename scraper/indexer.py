@@ -7,6 +7,8 @@ from collections import defaultdict, deque
 from pathlib import Path
 from typing import Any, Deque, Dict, Iterable, List
 
+from .classified import APPLIED_CONFIDENCE
+
 
 DEFAULT_GZIP_BUDGET_BYTES = 1_500_000
 
@@ -14,7 +16,14 @@ DEFAULT_GZIP_BUDGET_BYTES = 1_500_000
 IMAGE_BASE_URL = "https://images.korea-in-uae.com"
 
 
-def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
+def build_public_indexes(
+    data_root: Path, public_root: Path, beta_categories: bool = False
+) -> Dict[str, int]:
+    """공개 인덱스를 만든다.
+
+    `beta_categories` 가 켜지면 카테고리를 신규 15종으로 바꾼다. 기본은 꺼짐이라
+    이 인자를 넘기지 않는 호출은 지금까지와 똑같이 동작한다.
+    """
     project_root = Path(__file__).resolve().parents[1]
     categories = _read_json(project_root / "config/categories.json", [])
     aliases = _read_json(project_root / "config/aliases.json", [])
@@ -26,6 +35,11 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
     # 내보내면 아직 없는 주소를 카드가 요청해 404 가 된다.
     image_manifest = _read_json(data_root / "image-manifest.json", {"items": {}})
     image_items = image_manifest.get("items", {})
+
+    # 베타가 꺼져 있으면 빈 값을 넘긴다. 기존 category_ids 를 그대로 쓴다.
+    classified = (
+        _read_json(data_root / "classified.json", {"results": {}}) if beta_categories else None
+    )
     items: List[Dict[str, Any]] = []
 
     for shop_file in sorted((data_root / "shops").glob("*.json")):
@@ -34,7 +48,7 @@ def build_public_indexes(data_root: Path, public_root: Path) -> Dict[str, int]:
         if not shop or shop_meta.get(shop, {}).get("status") == "unavailable":
             continue
         for product in payload.get("products", []):
-            items.append(_compact_product(shop, product, image_items))
+            items.append(_compact_product(shop, product, image_items, classified))
     items.sort(key=lambda item: item["rid"])
 
     shops = {
@@ -104,8 +118,24 @@ def _compact_shop_meta(shop: str, meta: Dict[str, Any]) -> Dict[str, Any]:
     }
 
 
+def _beta_categories(
+    classified: Dict[str, Any], shop: str, source_product_id: Any
+) -> List[str]:
+    """베타 카테고리 하나. 적용 대상이 아니면 other.
+
+    기존 12종과 섞지 않는다. high·medium 이 아니면 신규 분류가 있어도 쓰지 않는다.
+    """
+    entry = classified.get("results", {}).get(shop, {}).get(str(source_product_id))
+    if entry and entry.get("cf") in APPLIED_CONFIDENCE and entry.get("c"):
+        return [entry["c"]]
+    return ["other"]
+
+
 def _compact_product(
-    shop: str, product: Dict[str, Any], image_items: Dict[str, Any] | None = None
+    shop: str,
+    product: Dict[str, Any],
+    image_items: Dict[str, Any] | None = None,
+    classified: Dict[str, Any] | None = None,
 ) -> Dict[str, Any]:
     variant = product.get("source_variant_id") or "_"
     compact = {
@@ -119,7 +149,11 @@ def _compact_product(
         "a": product.get("availability", "unknown"),
         "exp": product.get("expiry_date"),
         "promo": product.get("promotion_label"),
-        "c": product.get("category_ids") or ["other"],
+        "c": (
+            _beta_categories(classified, shop, product["source_product_id"])
+            if classified is not None
+            else (product.get("category_ids") or ["other"])
+        ),
         "u": product.get("url"),
     }
     if image_items:

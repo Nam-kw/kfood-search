@@ -1,0 +1,1935 @@
+{
+  "_comment": "1D 오프라인 dry-run 전용. config/categories.json (라이브 분류) 을 대체하지 않는다.",
+  "categories": [
+    {
+      "id": "noodles",
+      "ko": "라면·면",
+      "en": "Noodles"
+    },
+    {
+      "id": "rice-grains-flour",
+      "ko": "쌀·곡물·가루",
+      "en": "Rice, Grains & Flour"
+    },
+    {
+      "id": "sauces-seasonings",
+      "ko": "장·소스·양념·오일",
+      "en": "Sauces & Seasonings"
+    },
+    {
+      "id": "kimchi-sides",
+      "ko": "김치·반찬·절임",
+      "en": "Kimchi & Side Dishes"
+    },
+    {
+      "id": "ready-meals",
+      "ko": "즉석·간편식·떡·만두",
+      "en": "Ready Meals"
+    },
+    {
+      "id": "snacks-bakery-desserts",
+      "ko": "과자·빵·디저트",
+      "en": "Snacks, Bakery & Desserts"
+    },
+    {
+      "id": "beverages",
+      "ko": "음료·커피·차",
+      "en": "Beverages"
+    },
+    {
+      "id": "produce",
+      "ko": "채소·과일",
+      "en": "Produce"
+    },
+    {
+      "id": "tofu-dairy-eggs",
+      "ko": "두부·유제품·계란",
+      "en": "Tofu, Dairy & Eggs"
+    },
+    {
+      "id": "meat",
+      "ko": "육류",
+      "en": "Meat"
+    },
+    {
+      "id": "seafood-fishcake-dried",
+      "ko": "수산·어묵·건해산물",
+      "en": "Seafood, Fishcake & Dried"
+    },
+    {
+      "id": "seaweed",
+      "ko": "김·해조류",
+      "en": "Seaweed"
+    },
+    {
+      "id": "household-kitchen",
+      "ko": "생활·주방",
+      "en": "Household & Kitchen"
+    },
+    {
+      "id": "beauty-personal-care",
+      "ko": "뷰티·퍼스널케어",
+      "en": "Beauty & Personal Care"
+    },
+    {
+      "id": "lifestyle-stationery",
+      "ko": "K-pop·문구·패션잡화",
+      "en": "Lifestyle & Stationery"
+    }
+  ],
+  "_affixes": "복합 라벨에서 속성을 떼어낸 나머지로 카테고리를 판정한다.",
+  "affixes": {
+    "halal_suffix": [
+      " Non-Halal",
+      " (Non-Halal)",
+      "(Non-Halal)"
+    ],
+    "frozen_suffix": [
+      " (Frozen)"
+    ],
+    "frozen_prefix": [
+      "Frozen "
+    ],
+    "chilled_prefix": [
+      "Chilled & Fresh ",
+      "Chilled "
+    ]
+  },
+  "_labels": "c=카테고리 후보. 비면 속성 전용이라 카테고리 근거에서 빠진다.",
+  "labels": {
+    "Munch & Sip": {
+      "c": [
+        "snacks-bakery-desserts",
+        "beverages"
+      ]
+    },
+    "Snacks & Sweets": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Snacks": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "SNACKS": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Korean Snacks": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Confectionery": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Ice Cream": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Ice Cream & Dessert": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Bakery": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Bread": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Cheesecake": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Chocolate": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Nuts": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "Instant & Ready Meals": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Instant Meals": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Instant Food": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Instant Soups": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Ready-to-Eat": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Ready To Eat": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Dumplings": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Dumpling": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Rice Cake": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Soup": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Curry": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "Ramyun & Instant Noodles": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "Instant Ramyun": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "Instant Noodles": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "Cup Noodles": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "Noodle": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "Sauces & Marinades": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Sauces & Seasonings & Oils": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Sauces Seasonings & Oils": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Sauces & Cooking Ingredients": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Seasonings & Spices": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Seasonings & Sauces": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Sauce": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Sauces": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Condiments & Sauces": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Korean Condiments": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Thai Condiments": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Japanese Condiments": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Cooking Ingredients": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Cooking Ingredients & Spreads": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Cooking Oil": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Soy Sauce": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Korean Pastes": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Dwenjang": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Gochujang": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Miso": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Vinegar": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Salt & Seasoning": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Jams & Spreads": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Jam & Spread": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "Beverages": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Beverage": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Drinks & Beverages": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Drinks": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Korean Drinks": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Ready-to-Drink": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Instant Beverage": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Instant Beverages": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Tea": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Tea Bags": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Tea & Coffee Powders": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Coffee": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Coffee Sachets": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "Fresh Vegetables": {
+      "c": [
+        "produce"
+      ]
+    },
+    "Vegetables": {
+      "c": [
+        "produce"
+      ]
+    },
+    "Fruits & Vegetables": {
+      "c": [
+        "produce"
+      ]
+    },
+    "Fresh Fruits": {
+      "c": [
+        "produce"
+      ]
+    },
+    "Fruits": {
+      "c": [
+        "produce"
+      ]
+    },
+    "Tofu": {
+      "c": [
+        "tofu-dairy-eggs"
+      ]
+    },
+    "Milk": {
+      "c": [
+        "tofu-dairy-eggs"
+      ]
+    },
+    "Binggrae Fresh Milk": {
+      "c": [
+        "tofu-dairy-eggs"
+      ]
+    },
+    "Dairy": {
+      "c": [
+        "tofu-dairy-eggs",
+        "sauces-seasonings"
+      ]
+    },
+    "Dairy & Cheese": {
+      "c": [
+        "tofu-dairy-eggs",
+        "sauces-seasonings"
+      ]
+    },
+    "Beef": {
+      "c": [
+        "meat"
+      ]
+    },
+    "Pork": {
+      "c": [
+        "meat"
+      ]
+    },
+    "Poultry": {
+      "c": [
+        "meat"
+      ]
+    },
+    "Seafood": {
+      "c": [
+        "seafood-fishcake-dried"
+      ]
+    },
+    "Sea food": {
+      "c": [
+        "seafood-fishcake-dried"
+      ]
+    },
+    "Fish Cake": {
+      "c": [
+        "seafood-fishcake-dried"
+      ]
+    },
+    "Canned Seafood": {
+      "c": [
+        "seafood-fishcake-dried"
+      ]
+    },
+    "Seaweed": {
+      "c": [
+        "seaweed"
+      ]
+    },
+    "Seaweed Snacks": {
+      "c": [
+        "seaweed"
+      ]
+    },
+    "Seaweed Bundle": {
+      "c": [
+        "seaweed"
+      ]
+    },
+    "Rice & Grains": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Grains": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Rice": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Premium Rice": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Cereal": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Flour": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Flour & Baking": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "Kimchi": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Kimchi & Side Dishes": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Banchan & Side Dishes": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Side Dish": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Pickles": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Pickle": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "Kitchenware": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Kitchen Essentials": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Home & Living": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Household": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Household & Daily Goods": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Dishware & Utensils": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Plates": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Homewares": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Cushion": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Cushions": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Water Bottles": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Packing Material": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "Korean Beauty": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Skin Care": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Hair Care": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Hair Treatment": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Hair Shampoo": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Body Care": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Makeup": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Masks": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Cosmetics": {
+      "c": [
+        "beauty-personal-care"
+      ]
+    },
+    "Socks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "SOCKS": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "socks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Winter Socks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Long Socks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Ankle Socks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Slippers": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Clothing": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Accessories": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Stationery": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Notebook": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Notebooks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Cards & Others": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Character Goods": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Merch": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Merchandise": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Albums": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Album": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Accessories": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Photocards": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Stationeries": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "KPOP Lightsticks": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Eco Bag and Pouches": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Eco Bag & Pouches": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Musical Instruments": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Kalimba": {
+      "c": [
+        "lifestyle-stationery"
+      ]
+    },
+    "Meat & Seafood": {
+      "c": [
+        "meat",
+        "seafood-fishcake-dried"
+      ]
+    },
+    "Pantry & Food Essentials": {
+      "c": [
+        "sauces-seasonings",
+        "rice-grains-flour",
+        "ready-meals"
+      ]
+    },
+    "Powder": {
+      "c": [
+        "rice-grains-flour",
+        "sauces-seasonings"
+      ]
+    },
+    "Canned Goods": {
+      "c": []
+    },
+    "Canned": {
+      "c": []
+    },
+    "Processed Food": {
+      "c": [
+        "meat",
+        "seafood-fishcake-dried",
+        "ready-meals"
+      ]
+    },
+    "Dried Foods": {
+      "c": [
+        "seafood-fishcake-dried",
+        "produce"
+      ]
+    },
+    "Dried Food": {
+      "c": [
+        "seafood-fishcake-dried",
+        "produce"
+      ]
+    },
+    "Rice, Noodles & Grains": {
+      "c": [
+        "rice-grains-flour",
+        "noodles"
+      ]
+    },
+    "Noodles & Rice": {
+      "c": [
+        "noodles",
+        "rice-grains-flour"
+      ]
+    },
+    "Noodles & Grains": {
+      "c": [
+        "noodles",
+        "rice-grains-flour"
+      ]
+    },
+    "Lifestyle": {
+      "c": [
+        "household-kitchen",
+        "lifestyle-stationery"
+      ]
+    },
+    "Health & Wellness": {
+      "c": [
+        "beauty-personal-care",
+        "beverages"
+      ]
+    },
+    "Healthy Food": {
+      "c": [
+        "ready-meals",
+        "produce"
+      ]
+    },
+    "Wraps": {
+      "c": [
+        "seaweed",
+        "ready-meals"
+      ]
+    },
+    "생활용품": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "전기밥솥/잡화": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "전기밥솥": {
+      "c": [
+        "household-kitchen"
+      ]
+    },
+    "잡화": {
+      "c": [
+        "household-kitchen",
+        "lifestyle-stationery"
+      ]
+    },
+    "김치/반찬/국/전/튀김/김밥/죽": {
+      "c": [
+        "kimchi-sides",
+        "ready-meals"
+      ]
+    },
+    "김치/반찬류": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "김치": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "반찬": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "젓갈류": {
+      "c": [
+        "kimchi-sides"
+      ]
+    },
+    "간편식/통조림": {
+      "c": [
+        "ready-meals",
+        "seafood-fishcake-dried",
+        "kimchi-sides"
+      ]
+    },
+    "즉석식품": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "떡": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "죽/스프": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "탕/국": {
+      "c": [
+        "ready-meals"
+      ]
+    },
+    "햇반": {
+      "c": [
+        "rice-grains-flour",
+        "ready-meals"
+      ]
+    },
+    "간식/음료": {
+      "c": [
+        "snacks-bakery-desserts",
+        "beverages"
+      ]
+    },
+    "스낵/음료": {
+      "c": [
+        "snacks-bakery-desserts",
+        "beverages"
+      ]
+    },
+    "과자/빵/차/음료/아이스크림": {
+      "c": [
+        "snacks-bakery-desserts",
+        "beverages"
+      ]
+    },
+    "과자/캔디": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "안주류": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "빵종류": {
+      "c": [
+        "snacks-bakery-desserts"
+      ]
+    },
+    "음료": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "커피/차": {
+      "c": [
+        "beverages"
+      ]
+    },
+    "장류/소스/양념/분말/기름": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "양념.장.소스": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "양념/소스/장류": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "장류/간장": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "소스류": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "조미료/설탕/소금": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "기름류": {
+      "c": [
+        "sauces-seasonings"
+      ]
+    },
+    "수산/어묵/맛살/햄/냉동식품": {
+      "c": [
+        "seafood-fishcake-dried",
+        "meat"
+      ],
+      "storage": "frozen"
+    },
+    "생선/건해산물/건나물": {
+      "c": [
+        "seafood-fishcake-dried",
+        "produce"
+      ]
+    },
+    "생선/해산물": {
+      "c": [
+        "seafood-fishcake-dried"
+      ]
+    },
+    "건오징어/육포/어포": {
+      "c": [
+        "seafood-fishcake-dried",
+        "meat"
+      ]
+    },
+    "스팸/통조림": {
+      "c": [
+        "meat",
+        "seafood-fishcake-dried"
+      ]
+    },
+    "만두/햄/어묵류": {
+      "c": [
+        "ready-meals",
+        "meat",
+        "seafood-fishcake-dried"
+      ]
+    },
+    "정육/육류가공품": {
+      "c": [
+        "meat"
+      ]
+    },
+    "정육": {
+      "c": [
+        "meat"
+      ]
+    },
+    "육류": {
+      "c": [
+        "meat"
+      ]
+    },
+    "면류": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "라면 / 면류/ 만두": {
+      "c": [
+        "noodles",
+        "ready-meals"
+      ]
+    },
+    "라면/컵라면": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "냉면/쫄면/당면": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "소면/국수/생면": {
+      "c": [
+        "noodles"
+      ]
+    },
+    "냉동면류": {
+      "c": [
+        "noodles"
+      ],
+      "storage": "frozen"
+    },
+    "냉동식품/만두류": {
+      "c": [
+        "ready-meals"
+      ],
+      "storage": "frozen"
+    },
+    "채소/과일/절임류/두부/묵": {
+      "c": [
+        "produce",
+        "tofu-dairy-eggs",
+        "kimchi-sides"
+      ]
+    },
+    "채소/두부/콩나물": {
+      "c": [
+        "produce",
+        "tofu-dairy-eggs"
+      ]
+    },
+    "과일/채소": {
+      "c": [
+        "produce"
+      ]
+    },
+    "과일": {
+      "c": [
+        "produce"
+      ]
+    },
+    "건나물": {
+      "c": [
+        "produce"
+      ]
+    },
+    "쌀/잡곡": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "쌀": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "콩류/조": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "가루/믹스류": {
+      "c": [
+        "rice-grains-flour"
+      ]
+    },
+    "김/미역": {
+      "c": [
+        "seaweed"
+      ]
+    },
+    "Frozen": {
+      "c": [],
+      "storage": "frozen"
+    },
+    "Frozen Food": {
+      "c": [],
+      "storage": "frozen"
+    },
+    "Frozen Processed": {
+      "c": [],
+      "storage": "frozen"
+    },
+    "Frozen Processed Foods": {
+      "c": [],
+      "storage": "frozen"
+    },
+    "냉동식품": {
+      "c": [],
+      "storage": "frozen"
+    },
+    "Chilled & Fresh": {
+      "c": [],
+      "storage": "chilled"
+    },
+    "Chilled Food": {
+      "c": [],
+      "storage": "chilled"
+    },
+    "Fresh": {
+      "c": [],
+      "storage": "chilled"
+    },
+    "냉장/냉동": {
+      "c": [],
+      "storage": "ambiguous"
+    },
+    "Non-Halal": {
+      "c": [],
+      "halal": "non_halal"
+    },
+    "Non-Muslim": {
+      "c": [],
+      "halal": "non_halal"
+    },
+    "New": {
+      "c": [],
+      "flag": "new"
+    },
+    "New Arrivals": {
+      "c": [],
+      "flag": "new"
+    },
+    "Newly Arrived Products": {
+      "c": [],
+      "flag": "new"
+    },
+    "★특가★": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Promotion": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Promotion Items": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Special Promotion": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Weekend Promotion": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Sale": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Clearance Sale": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "세일품목": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "weekly-deals": {
+      "c": [],
+      "flag": "promotion"
+    },
+    "Best Seller": {
+      "c": [],
+      "flag": "merchandising"
+    },
+    "Bundles & Sets": {
+      "c": [],
+      "flag": "merchandising"
+    },
+    "Gifts": {
+      "c": [],
+      "flag": "merchandising"
+    },
+    "B2B & Wholesale": {
+      "c": [],
+      "flag": "sales_channel"
+    },
+    "Consignment": {
+      "c": [],
+      "flag": "sales_channel"
+    },
+    "HARIBO": {
+      "c": [],
+      "flag": "brand"
+    },
+    "PRETTYSKIN.": {
+      "c": [],
+      "flag": "brand"
+    },
+    "TEAM WORK KOREA": {
+      "c": [],
+      "flag": "brand"
+    },
+    "Dream World Korea": {
+      "c": [],
+      "flag": "brand"
+    }
+  },
+  "_flag_kind": "marketing_flags 로 갈지 channel_flags 로 갈지.",
+  "flag_kind": {
+    "new": "marketing",
+    "promotion": "marketing",
+    "merchandising": "marketing",
+    "brand": "marketing",
+    "sales_channel": "channel"
+  },
+  "_name_terms": "라벨이 없거나 broad 만 남았을 때 쓰는 상품명 근거.",
+  "name_terms": {
+    "noodles": [
+      "라면",
+      "ramyun",
+      "ramyeon",
+      "ramen",
+      "noodle",
+      "noodles",
+      "우동",
+      "udon",
+      "소면",
+      "국수",
+      "쫄면",
+      "당면",
+      "칼국수",
+      "짜장",
+      "짬뽕"
+    ],
+    "rice-grains-flour": [
+      "쌀",
+      "rice",
+      "현미",
+      "찹쌀",
+      "잡곡",
+      "grain",
+      "flour",
+      "밀가루",
+      "부침가루",
+      "튀김가루",
+      "전분",
+      "미숫가루",
+      "cake mix",
+      "케익믹스",
+      "케이크믹스",
+      "pancake mix"
+    ],
+    "sauces-seasonings": [
+      "고추장",
+      "된장",
+      "간장",
+      "쌈장",
+      "gochujang",
+      "doenjang",
+      "sauce",
+      "소스",
+      "양념",
+      "식초",
+      "vinegar",
+      "참기름",
+      "들기름",
+      "oil",
+      "설탕",
+      "소금",
+      "salt",
+      "sugar",
+      "seasoning",
+      "다시다",
+      "마요네즈",
+      "케찹",
+      "잼",
+      "spread",
+      "coconut milk",
+      "coconut cream",
+      "연유"
+    ],
+    "kimchi-sides": [
+      "김치",
+      "kimchi",
+      "깍두기",
+      "단무지",
+      "장아찌",
+      "반찬",
+      "banchan",
+      "젓갈",
+      "pickle",
+      "무침",
+      "조림",
+      "절임",
+      "고추지",
+      "깻잎통조림",
+      "깻잎지",
+      "salted shrimp",
+      "새우젓"
+    ],
+    "ready-meals": [
+      "만두",
+      "dumpling",
+      "떡볶이",
+      "떡",
+      "즉석",
+      "instant",
+      "레토르트",
+      "국",
+      "탕",
+      "찌개",
+      "죽",
+      "카레",
+      "curry",
+      "볶음밥",
+      "김밥",
+      "핫도그",
+      "너겟",
+      "돈까스",
+      "국밥",
+      "미역국",
+      "무국",
+      "사골",
+      "감자탕",
+      "갈비탕",
+      "추어탕",
+      "마라탕",
+      "순댓국",
+      "순대국",
+      "우거지국",
+      "곰탕",
+      "설렁탕",
+      "육개장",
+      "전복죽",
+      "호박죽",
+      "닭죽",
+      "파전",
+      "부침개",
+      "지짐",
+      "갈비찜",
+      "찜닭",
+      "강정",
+      "전골",
+      "떡국",
+      "만둣국",
+      "해장국",
+      "우거지지짐",
+      "부대찌개"
+    ],
+    "snacks-bakery-desserts": [
+      "과자",
+      "snack",
+      "스낵",
+      "칩",
+      "chip",
+      "쿠키",
+      "cookie",
+      "비스킷",
+      "초콜릿",
+      "chocolate",
+      "캔디",
+      "candy",
+      "사탕",
+      "젤리",
+      "jelly",
+      "아이스크림",
+      "ice cream",
+      "빵",
+      "bread",
+      "케이크",
+      "cake",
+      "파이",
+      "웨하스",
+      "뻥튀기",
+      "약과",
+      "견과"
+    ],
+    "beverages": [
+      "음료",
+      "drink",
+      "beverage",
+      "주스",
+      "juice",
+      "커피",
+      "coffee",
+      "차",
+      "tea",
+      "녹차",
+      "탄산",
+      "soda",
+      "cola",
+      "우유음료",
+      "식혜",
+      "수정과",
+      "water",
+      "생수"
+    ],
+    "produce": [
+      "채소",
+      "vegetable",
+      "야채",
+      "과일",
+      "fruit",
+      "배추",
+      "무",
+      "양파",
+      "마늘",
+      "대파",
+      "고추",
+      "버섯",
+      "사과",
+      "배",
+      "감자",
+      "고구마",
+      "콩나물",
+      "나물",
+      "오이",
+      "부추",
+      "양상추",
+      "알마늘",
+      "고사리",
+      "참마",
+      "양배추",
+      "시금치",
+      "애호박",
+      "깻잎",
+      "상추",
+      "아보카도",
+      "시래기",
+      "건고사리",
+      "무청"
+    ],
+    "tofu-dairy-eggs": [
+      "두부",
+      "tofu",
+      "순두부",
+      "우유",
+      "milk",
+      "치즈",
+      "cheese",
+      "요구르트",
+      "yogurt",
+      "요거트",
+      "계란",
+      "달걀",
+      "egg",
+      "묵",
+      "청포묵",
+      "도토리묵",
+      "연두부"
+    ],
+    "meat": [
+      "소고기",
+      "돼지고기",
+      "닭고기",
+      "beef",
+      "pork",
+      "chicken",
+      "삼겹",
+      "목살",
+      "등심",
+      "안심",
+      "갈비",
+      "불고기",
+      "햄",
+      "ham",
+      "베이컨",
+      "bacon",
+      "소시지",
+      "sausage",
+      "육포",
+      "살코기",
+      "비엔나",
+      "런천미트",
+      "프랑크"
+    ],
+    "seafood-fishcake-dried": [
+      "어묵",
+      "fish cake",
+      "fishcake",
+      "맛살",
+      "생선",
+      "fish",
+      "오징어",
+      "squid",
+      "새우",
+      "shrimp",
+      "멸치",
+      "김치찌개용",
+      "해산물",
+      "seafood",
+      "고등어",
+      "갈치",
+      "명태",
+      "북어",
+      "황태",
+      "다시마",
+      "건어물",
+      "젓",
+      "참치",
+      "꽁치",
+      "연어",
+      "광어회",
+      "우럭회",
+      "횟감",
+      "필렛",
+      "과메기",
+      "가오리",
+      "문어",
+      "다슬기",
+      "임연수",
+      "볼락",
+      "아구",
+      "mackerel",
+      "pollack",
+      "anchovy",
+      "laver"
+    ],
+    "seaweed": [
+      "김",
+      "gim",
+      "laver",
+      "seaweed",
+      "미역",
+      "다시마",
+      "조미김",
+      "김자반"
+    ],
+    "household-kitchen": [
+      "주방",
+      "kitchen",
+      "그릇",
+      "bowl",
+      "접시",
+      "plate",
+      "냄비",
+      "pot",
+      "프라이팬",
+      "수저",
+      "젓가락",
+      "chopstick",
+      "컵",
+      "cup",
+      "세제",
+      "detergent",
+      "휴지",
+      "비닐",
+      "장갑",
+      "밥솥",
+      "도시락",
+      "보관",
+      "용기",
+      "container",
+      "쿠킹호일",
+      "랩"
+    ],
+    "beauty-personal-care": [
+      "스킨",
+      "skin",
+      "로션",
+      "lotion",
+      "크림",
+      "cream",
+      "마스크팩",
+      "mask",
+      "샴푸",
+      "shampoo",
+      "린스",
+      "비누",
+      "soap",
+      "치약",
+      "toothpaste",
+      "선크림",
+      "cushion",
+      "essence",
+      "toner",
+      "serum",
+      "cleanser",
+      "beauty",
+      "cosmetic"
+    ],
+    "lifestyle-stationery": [
+      "양말",
+      "sock",
+      "노트",
+      "notebook",
+      "펜",
+      "pen",
+      "스티커",
+      "sticker",
+      "포토카드",
+      "photocard",
+      "앨범",
+      "album",
+      "kpop",
+      "k-pop",
+      "인형",
+      "키링",
+      "keyring",
+      "슬리퍼",
+      "slipper",
+      "에코백",
+      "가방",
+      "bag"
+    ]
+  },
+  "_conflict_classes": "conflicting_specific 를 유형별로 분해만 한다. 이번 단계에서 해소하지 않는다. parent_child=상하위, noisy_collection=잡음 컬렉션, taxonomy_overlap=분류 경계 중첩, genuine_conflict=상품별 확인 필요",
+  "conflict_classes": {
+    "parent_child": [
+      {
+        "parent": "Instant & Ready Meals",
+        "child": "Instant Ramyun"
+      },
+      {
+        "parent": "Instant & Ready Meals",
+        "child": "Ramyun & Instant Noodles"
+      },
+      {
+        "parent": "Instant & Ready Meals",
+        "child": "Instant Noodles"
+      },
+      {
+        "parent": "Instant & Ready Meals",
+        "child": "Cup Noodles"
+      },
+      {
+        "parent": "Instant & Ready Meals",
+        "child": "Noodle"
+      },
+      {
+        "parent": "Instant Food",
+        "child": "Instant Ramyun"
+      },
+      {
+        "parent": "Instant Meals",
+        "child": "Instant Ramyun"
+      },
+      {
+        "parent": "Snacks & Sweets",
+        "child": "Seaweed Snacks"
+      },
+      {
+        "parent": "Snacks",
+        "child": "Seaweed Snacks"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Coffee"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Tea"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Tea Bags"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Coffee Sachets"
+      },
+      {
+        "parent": "Ready-to-Drink",
+        "child": "Coffee"
+      },
+      {
+        "parent": "Meat & Seafood",
+        "child": "Beef"
+      },
+      {
+        "parent": "Meat & Seafood",
+        "child": "Pork"
+      },
+      {
+        "parent": "Meat & Seafood",
+        "child": "Poultry"
+      },
+      {
+        "parent": "Meat & Seafood",
+        "child": "Fish Cake"
+      },
+      {
+        "parent": "Meat & Seafood",
+        "child": "Seafood"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Milk"
+      },
+      {
+        "parent": "Ready-to-Drink",
+        "child": "Milk"
+      },
+      {
+        "parent": "Beverages",
+        "child": "Binggrae Fresh Milk"
+      },
+      {
+        "parent": "Ready-to-Drink",
+        "child": "Binggrae Fresh Milk"
+      }
+    ],
+    "noisy_labels": [
+      "Kitchen Essentials",
+      "Home & Living",
+      "Household",
+      "Pantry & Food Essentials"
+    ],
+    "taxonomy_overlap": [
+      [
+        "seaweed",
+        "snacks-bakery-desserts"
+      ],
+      [
+        "ready-meals",
+        "noodles"
+      ],
+      [
+        "meat",
+        "seafood-fishcake-dried"
+      ],
+      [
+        "rice-grains-flour",
+        "ready-meals"
+      ]
+    ]
+  },
+  "_priority_terms": "이름에 있으면 다른 이름 신호를 무시한다. 좁게 유지한다.",
+  "priority_terms": {
+    "ready-meals": [
+      "만두",
+      "교자",
+      "mandu",
+      "gyoza",
+      "corn dog",
+      "떡갈비",
+      "까스",
+      "볶이",
+      "꿔바로우",
+      "samosa",
+      "siomai",
+      "tteokbokki",
+      "족발"
+    ],
+    "seafood-fishcake-dried": [
+      "참치"
+    ]
+  },
+  "_name_term_exceptions": "term 을 찾기 전에 이 낱말을 지운다. '통조림' 의 '조림' 오탐 방지.",
+  "name_term_exceptions": {
+    "조림": [
+      "통조림"
+    ],
+    "shrimp": [
+      "salted shrimp"
+    ],
+    "cake": [
+      "cake mix",
+      "케익믹스",
+      "케이크믹스",
+      "pancake mix",
+      "rice cake"
+    ],
+    "cream": [
+      "cream sandwich",
+      "cream biscuit",
+      "ice cream",
+      "cream bread",
+      "coconut cream",
+      "cream cheese"
+    ],
+    "크림": [
+      "아이스크림",
+      "크림빵",
+      "크림 샌드"
+    ],
+    "milk": [
+      "coconut milk",
+      "coconut cream"
+    ]
+  },
+  "_broad_store_labels": "매장이 넓게 쓰는 라벨. 이것만 근거면 high 를 주지 않는다. 선정 근거: 이 라벨이 붙은 상품(표본 15건 이상)의 이름이 라벨 카테고리 밖을 가리키는 비율 55% 이상. 2026-08-23 측정.",
+  "broad_store_labels": {
+    "Kitchen Essentials": 100.0,
+    "Instant & Ready Meals": 82.8,
+    "떡": 80.0,
+    "Instant Food": 67.6,
+    "Household & Daily Goods": 66.7,
+    "Household": 63.6,
+    "Instant Meals": 62.1,
+    "냉동식품/만두류": 61.1,
+    "Kimchi & Side Dishes": 55.6
+  }
+}

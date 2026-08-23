@@ -20,3 +20,9 @@ playwright-report/
 test-results/
 blob-report/
 .playwright/
+
+# 1D dry-run 산출물 (읽기 전용 도구의 출력)
+out/
+
+# 원자적 저장의 잠금 파일
+*.json.lock

@@ -15,6 +15,8 @@ from scraper.history import (
     ensure_history_baseline,
 )
 from scraper.http import HttpClient
+from scraper import classified
+from scraper.categorize import Rules
 from scraper.indexer import build_public_indexes
 from scraper.models import CollectionResult
 from scraper.normalize import classify_categories
@@ -43,6 +45,24 @@ def collect_shop(
     if config.platform == "cafe24":
         return cafe24.collect(config, client, categories, max_pages=max_pages)
     raise RuntimeError(f"Unsupported platform: {config.platform}")
+
+
+def regenerate_classified(data_root: Path, generated_at: str) -> Dict[str, Any]:
+    """상품 데이터에서 분류 결과를 다시 만든다.
+
+    **수집 뒤 공개 인덱스 생성 전에 반드시 돈다.** 빠뜨리면 새 상품이 영원히
+    분류되지 않는다. 네트워크를 쓰지 않는다.
+    """
+    project_root = Path(__file__).resolve().parents[1]
+    rules = Rules.load(project_root / "config/category_rules.json")
+    shops = {
+        path.stem: read_json(path, {}).get("products", [])
+        for path in sorted((data_root / "shops").glob("*.json"))
+    }
+    payload = classified.build(shops, rules, generated_at)
+    _, expected = classified.load(data_root / "classified.json")
+    classified.save(data_root / "classified.json", payload, expected)
+    return payload
 
 
 def run_collection(args: argparse.Namespace) -> int:
@@ -177,7 +197,13 @@ def run_collection(args: argparse.Namespace) -> int:
     manifest["generated_at"] = isoformat(now)
     write_json(manifest_path, manifest)
 
-    index_stats = build_public_indexes(data_root, public_root)
+    # 순서를 지킨다: 수집 → 분류 재생성 → 공개 인덱스.
+    payload = regenerate_classified(data_root, isoformat(now))
+    counts = classified.stats(payload)
+    print(f"classified: {counts['applied']}/{counts['total']} applied "
+          f"(high {counts.get('high', 0)} · medium {counts.get('medium', 0)} · "
+          f"low {counts.get('low', 0)} · review {counts.get('review', 0)})", flush=True)
+    index_stats = build_public_indexes(data_root, public_root, args.beta_categories)
     run_payload = {
         "started_at": isoformat(now),
         "shops": run_results,
@@ -213,7 +239,23 @@ def run_check(args: argparse.Namespace) -> int:
         for error in errors:
             print(error, file=sys.stderr)
         return 1
-    stats = build_public_indexes(data_root, public_root)
+    saved, _ = classified.load(data_root / "classified.json")
+    if saved.get("results"):
+        rules = Rules.load(project_root / "config/category_rules.json")
+        shops = {
+            path.stem: read_json(path, {}).get("products", [])
+            for path in sorted((data_root / "shops").glob("*.json"))
+        }
+        fresh = classified.build(shops, rules, saved.get("generated_at", ""))
+        if fresh["results"] != saved["results"]:
+            print("classified.json 이 현재 상품 데이터와 어긋난다. 재생성이 빠졌다.",
+                  file=sys.stderr)
+            return 1
+        if fresh["classifier_version"] != saved.get("classifier_version"):
+            print("classifier_version 이 다르다. 재생성이 필요하다.", file=sys.stderr)
+            return 1
+
+    stats = build_public_indexes(data_root, public_root, args.beta_categories)
     print(f"check ok: {stats['item_count']} items, {stats['gzip_bytes']} gzip bytes")
     return 0
 
@@ -339,6 +381,11 @@ def build_parser() -> argparse.ArgumentParser:
         "--bootstrap-history",
         action="store_true",
         help="create the immutable price-history baseline from saved shop files",
+    )
+    parser.add_argument(
+        "--beta-categories",
+        action="store_true",
+        help="공개 인덱스에 신규 15종 분류를 쓴다. 기본은 기존 분류(꺼짐)",
     )
     parser.add_argument("--verbose", action="store_true")
     return parser

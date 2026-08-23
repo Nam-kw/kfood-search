@@ -281,35 +281,35 @@
   },
   {
     "label": "save 의 원자적 교체",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "                os.replace(temp, path)",
     "replace": "                pass"
   },
   {
     "label": "CAS 지문 검사",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "if expected is not None and fingerprint(path) != expected:",
     "replace": "if False:"
   },
   {
     "label": "save 가 새 지문을 반환",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
-    "find": "    return fingerprint(path)\n\n\n# ---- 항목 상태",
-    "replace": "    return \"\"\n\n\n# ---- 항목 상태"
+    "find": "    return fingerprint(path)\n",
+    "replace": "    return expected or \"\"\n"
   },
   {
     "label": "임시 파일 이름이 고유",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "temp = path.with_name(f\"{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp\")",
     "replace": "temp = path.with_name(f\"{path.name}.tmp\")"
   },
   {
     "label": "임시 파일 정리",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "    finally:\n        temp.unlink(missing_ok=True)",
     "replace": "    finally:\n        pass"
@@ -369,5 +369,411 @@
     "tests": "tests/test_image_runner.py",
     "find": "if rid.startswith(prefix) and item.get(\"publication_status\") == PENDING",
     "replace": "if item.get(\"publication_status\") == PENDING"
+  },
+  {
+    "label": "shopify 파생 필드 제외",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if shop in SHOPIFY_SHOPS:\n        return tuple(f for f in SIGNAL_FIELDS if f != DERIVED_FIELD)",
+    "replace": "    if False:\n        return tuple(f for f in SIGNAL_FIELDS if f != DERIVED_FIELD)"
+  },
+  {
+    "label": "specific 충돌이면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if len(specific) > 1:",
+    "replace": "    if False:"
+  },
+  {
+    "label": "review 는 primary 를 비운다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.candidates = sorted(specific)\n        result.confidence = \"review\"",
+    "replace": "        result.candidates = sorted(specific)\n        result.primary_category = sorted(specific)[0]\n        result.confidence = \"review\""
+  },
+  {
+    "label": "broad 는 필드 순서로 고르지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        chosen = narrowed if len(narrowed) == 1 else (pool if len(pool) == 1 else set())",
+    "replace": "        chosen = narrowed if len(narrowed) == 1 else {sorted(pool)[0]}"
+  },
+  {
+    "label": "이름 후보 복수면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if len(unique_hits) == 1:",
+    "replace": "    if len(unique_hits) >= 1:"
+  },
+  {
+    "label": "복합 라벨에서 속성 분리",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        core, affix_storage, affix_halal = rules.split_attributes(label)",
+    "replace": "        core, affix_storage, affix_halal = label, None, None"
+  },
+  {
+    "label": "모호한 보관 라벨은 unknown",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    real = {s for s in storages if s != \"ambiguous\"}",
+    "replace": "    real = set(storages)"
+  },
+  {
+    "label": "근거 없는 논할랄은 판정하지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.halal_review_reason = \"name_suggests_non_halal\"",
+    "replace": "        result.halal_status = \"non_halal\""
+  },
+  {
+    "label": "할랄 검토가 카테고리를 오염시키지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "    if NON_HALAL_NAME_RE.search(result.name_clean):",
+    "replace": "    if NON_HALAL_NAME_RE.search(result.name_clean) and not setattr(result, 'category_review_reason', 'pork'):"
+  },
+  {
+    "label": "채널 신호를 프로모션으로 세지 않는다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        target = result.channel_flags if rules.flag_kind.get(flag) == \"channel\" else result.marketing_flags",
+    "replace": "        target = result.marketing_flags"
+  },
+  {
+    "label": "한 글자 CJK 이름 단어 제외",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "            kept = [t for t in terms if not (CJK_RE.search(t) and len(t.strip()) < 2)]",
+    "replace": "            kept = list(terms)"
+  },
+  {
+    "label": "고유 상품 키는 매장 단위",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        return (self.shop, self.source_product_id)",
+    "replace": "        return (self.source_product_id,)"
+  },
+  {
+    "label": "variant 불일치는 대표값을 쓰지 않는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if len(cats) > 1:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "표본 seed 고정",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    rng = random.Random(seed)",
+    "replace": "    rng = random.Random()"
+  },
+  {
+    "label": "채점은 두 분모를 모두 낸다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    return tally[\"correct\"], tally[\"correct\"] + tally[\"incorrect\"], sum(\n        tally[v] for v in VERDICTS)",
+    "replace": "    return tally[\"correct\"], tally[\"correct\"] + tally[\"incorrect\"], tally[\"correct\"] + tally[\"incorrect\"]"
+  },
+  {
+    "label": "report 는 data/ 에 쓰지 않는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    for target in (args.report, args.diagnose):\n        if target and is_protected(target):",
+    "replace": "    for target in (args.report, args.diagnose):\n        if False:"
+  },
+  {
+    "label": "보호 경로는 하위까지 거부",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if resolved == guarded or guarded in resolved.parents:",
+    "replace": "        if resolved == guarded:"
+  },
+  {
+    "label": "variant 보관 불일치 기록",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    if len(storages) == 1:",
+    "replace": "    if True:"
+  },
+  {
+    "label": "variant 논할랄 표시 보존",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        merged.halal_status = \"non_halal\" if \"non_halal\" in halals else \"unknown\"",
+    "replace": "        merged.halal_status = \"unknown\""
+  },
+  {
+    "label": "variant 플래그는 합집합",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    merged.marketing_flags = union(\"marketing_flags\")",
+    "replace": "    merged.marketing_flags = list(members[0].marketing_flags)"
+  },
+  {
+    "label": "variant 근거는 합집합",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    merged.evidence = union(\"evidence\")",
+    "replace": "    merged.evidence = list(members[0].evidence)"
+  },
+  {
+    "label": "전이표 고유/행 기준 분리",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            entry[\"rows\"][target] += sum(1 for cats in variants if previous in cats)",
+    "replace": "            entry[\"rows\"][target] += 1"
+  },
+  {
+    "label": "충돌 유형 분해",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if any((a, b) in self.parent_child for a in labels for b in labels):",
+    "replace": "        if False:"
+  },
+  {
+    "label": "잡음 컬렉션 식별",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if labels & self.noisy_labels:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "분류 경계 중첩 식별",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if any(pair <= categories for pair in self.taxonomy_overlap):",
+    "replace": "        if False:"
+  },
+  {
+    "label": "상하위는 core 라벨로 본다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        cores = {e.core for e in specific_evidence}",
+    "replace": "        cores = {e.value for e in specific_evidence}"
+  },
+  {
+    "label": "상하위 해소는 medium",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            result.confidence = \"medium\"\n            result.conflict_class = \"parent_child\"",
+    "replace": "            result.confidence = \"high\"\n            result.conflict_class = \"parent_child\""
+  },
+  {
+    "label": "상위 근거를 보존한다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "                    result.ignored.append(Ignored(\n                        value=evidence.value,",
+    "replace": "                    pass\n                if False:\n                    result.ignored.append(Ignored(\n                        value=evidence.value,"
+  },
+  {
+    "label": "안 풀린 충돌은 유형 재판정",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        remaining = {e.core for e in specific_evidence if e.core not in losers} or cores",
+    "replace": "        remaining = cores"
+  },
+  {
+    "label": "상하위가 하나로 안 좁으면 review",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if losers and len(survivors) == 1:",
+    "replace": "        if losers and len(survivors) >= 1:"
+  },
+  {
+    "label": "진단은 바뀐 상품만 모은다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if was[\"confidence\"] == \"review\" and row.confidence != \"review\":",
+    "replace": "        if True:"
+  },
+  {
+    "label": "진단이 해결 경로를 구분한다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if row.resolution_reason == \"parent_child_precedence\":",
+    "replace": "            if False:"
+  },
+  {
+    "label": "판정을 잃은 상품도 진단한다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        elif was[\"confidence\"] != \"review\" and row.confidence == \"review\":",
+    "replace": "        elif False:"
+  },
+  {
+    "label": "verdict 허용값 제한",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if verdict not in VERDICTS:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "채점을 집단별로 낸다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    for key, title in ((\"group\", \"집단별\"), (\"primary_category\", \"카테고리별\")):",
+    "replace": "    for key, title in ((\"primary_category\", \"카테고리별\"),):"
+  },
+  {
+    "label": "baseline 은 두 형식을 받는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    entries = payload[\"results\"] if isinstance(payload, dict) else payload",
+    "replace": "    entries = payload"
+  },
+  {
+    "label": "incorrect 는 expected_category 필수",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if verdict == \"incorrect\" and not expected:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "expected_category 는 실재 ID",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if expected and expected not in valid_ids:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "ambiguous 는 taxonomy 사유 필수",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if note not in (\"taxonomy_overlap\", \"taxonomy_gap\"):",
+    "replace": "            if False:"
+  },
+  {
+    "label": "채점 입력 오류는 비영 종료",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 1",
+    "replace": "        print(\"\\n입력 오류가 있어 집계하지 않는다. 고친 뒤 다시 실행해라.\")\n        return 0"
+  },
+  {
+    "label": "병합은 중복 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    problems += [f\"row_id={rid} 가 {count}번 나온다\" for rid, count in seen.items() if count > 1]",
+    "replace": "    problems += []"
+  },
+  {
+    "label": "병합은 누락 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    problems += [f\"row_id={rid} 가 채점본에 없다\" for rid in by_id if rid not in seen]",
+    "replace": "    problems += []"
+  },
+  {
+    "label": "병합은 모르는 row_id 를 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "        if target is None:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "병합은 상품 어긋남을 막는다",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "            if (row.get(key) or \"\").strip() and row[key].strip() != target[key]:",
+    "replace": "            if False:"
+  },
+  {
+    "label": "병합 실패 시 원본 유지",
+    "file": "scripts/category_dry_run.py",
+    "tests": "tests/test_category_dry_run.py",
+    "find": "    if problems:\n        print(f\"== 병합 실패",
+    "replace": "    if []:\n        print(f\"== 병합 실패"
+  },
+  {
+    "label": "잡음 컬렉션은 카테고리 근거에서 진다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        losers = losers | noisy",
+    "replace": "        losers = losers"
+  },
+  {
+    "label": "구성품 나열 제거",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        return head.strip() if sep and \",\" in tail else name",
+    "replace": "        return name"
+  },
+  {
+    "label": "구성품 아닌 슬래시는 보존",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        head, sep, tail = name.partition(\"/\")\n        return head.strip() if sep and \",\" in tail else name",
+    "replace": "        head, sep, tail = name.partition(\"/\")\n        return head.strip() if sep else name"
+  },
+  {
+    "label": "상품 본체 우선 단어",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        priority = self.priority_hit(name)\n        if priority:\n            return [priority]",
+    "replace": "        priority = None\n        if priority:\n            return [priority]"
+  },
+  {
+    "label": "통조림 안의 조림 오탐 차단",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "                for blocker in self.term_exceptions.get(raw, ()):\n                    field = field.replace(normalize_text(blocker), \" \")",
+    "replace": "                pass"
+  },
+  {
+    "label": "넓은 매장 라벨 단독은 high 아님",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        only_broad = bool(sources) and sources <= rules.broad_store_labels",
+    "replace": "        only_broad = False"
+  },
+  {
+    "label": "구체 라벨은 high 유지",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        result.confidence = \"medium\" if only_broad else \"high\"",
+    "replace": "        result.confidence = \"medium\""
+  },
+  {
+    "label": "같은 라벨은 한 번만 센다",
+    "file": "scraper/categorize.py",
+    "tests": "tests/test_categorize.py",
+    "find": "        if label in seen_labels:\n            continue",
+    "replace": "        if False:\n            continue"
+  },
+  {
+    "label": "베타 스위치 기본 꺼짐",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "        _read_json(data_root / \"classified.json\", {\"results\": {}}) if beta_categories else None",
+    "replace": "        _read_json(data_root / \"classified.json\", {\"results\": {}})"
+  },
+  {
+    "label": "high·medium 만 적용",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "    if entry and entry.get(\"cf\") in APPLIED_CONFIDENCE and entry.get(\"c\"):",
+    "replace": "    if entry and entry.get(\"c\"):"
+  },
+  {
+    "label": "variant 불일치는 확정하지 않는다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "            if previous and previous != entry:",
+    "replace": "            if False:"
+  },
+  {
+    "label": "분류 결과는 최소 필드만",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "            entry: Dict[str, Any] = {\"c\": outcome.primary_category, \"cf\": outcome.confidence}",
+    "replace": "            entry: Dict[str, Any] = {\"c\": outcome.primary_category, \"cf\": outcome.confidence, \"ev\": [e.value for e in outcome.evidence]}"
+  },
+  {
+    "label": "분류 저장도 CAS 를 쓴다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "    return atomic_json.save_json(path, payload, expected)",
+    "replace": "    return atomic_json.save_json(path, payload)"
   }
 ]
