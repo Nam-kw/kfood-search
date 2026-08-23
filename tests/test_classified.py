@@ -149,3 +149,92 @@ def test_atomic_json_is_not_owned_by_the_image_module():
 def test_image_manifest_still_uses_the_shared_utility():
     from scraper import image_manifest
     assert image_manifest.ConcurrentUpdate is atomic_json.ConcurrentUpdate
+
+
+# --- CI --check 가 잡는 것 (계약 5) ---------------------------------------
+
+def _workspace(tmp_path):
+    """추적 파일을 복사한 작업 공간. 원본 data/ 는 건드리지 않는다."""
+    import shutil
+    work = tmp_path / "data"
+    shutil.copytree(ROOT / "data", work, ignore=shutil.ignore_patterns("*.lock", "runs", "history"))
+    return work
+
+
+def _check(work, tmp_path):
+    import subprocess, sys
+    proc = subprocess.run(
+        [sys.executable, "-m", "scraper.main", "--check",
+         "--output", str(work), "--public-output", str(tmp_path / "pub")],
+        cwd=ROOT, capture_output=True, text=True)
+    return proc.returncode
+
+
+def _edit_shop(work, mutate):
+    path = work / "shops" / "dkj.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    mutate(payload)
+    path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+
+
+def test_check_passes_on_untouched_data(tmp_path):
+    work = _workspace(tmp_path)
+    assert _check(work, tmp_path) == 0
+
+
+def test_check_catches_a_new_product(tmp_path):
+    """재생성을 빠뜨리면 새 상품이 영원히 분류되지 않는다."""
+    work = _workspace(tmp_path)
+
+    def add(payload):
+        fresh = dict(payload["products"][0])
+        fresh["source_product_id"] = "99999999"
+        fresh["name_clean"] = "신규 테스트 라면"
+        payload["products"].append(fresh)
+
+    _edit_shop(work, add)
+    assert _check(work, tmp_path) == 1
+
+
+def test_check_catches_a_removed_product(tmp_path):
+    work = _workspace(tmp_path)
+    _edit_shop(work, lambda payload: payload["products"].pop())
+    assert _check(work, tmp_path) == 1
+
+
+def test_check_catches_new_variant_disagreement(tmp_path):
+    work = _workspace(tmp_path)
+
+    def split(payload):
+        first = dict(payload["products"][0])
+        first["source_categories"] = ["면류"]
+        first["name_clean"] = "라면"
+        other = dict(first)
+        other["source_variant_id"] = "v2"
+        other["source_categories"] = ["김치"]
+        other["name_clean"] = "김치"
+        payload["products"][0] = first
+        payload["products"].insert(1, other)
+
+    _edit_shop(work, split)
+    assert _check(work, tmp_path) == 1
+
+
+def test_check_catches_a_classifier_version_bump(tmp_path):
+    """규칙이 바뀌었는데 재생성하지 않은 경우."""
+    work = _workspace(tmp_path)
+    path = work / "classified.json"
+    payload = json.loads(path.read_text(encoding="utf-8"))
+    payload["classifier_version"] = "0.9"
+    path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    assert _check(work, tmp_path) == 1
+
+
+def test_lock_files_are_ignored_by_git():
+    import subprocess
+    proc = subprocess.run(["git", "check-ignore", "data/classified.json.lock"],
+                          cwd=ROOT, capture_output=True, text=True)
+    assert proc.returncode == 0, "lock 파일이 추적된다"
+    tracked = subprocess.run(["git", "ls-files", "*.lock"], cwd=ROOT,
+                             capture_output=True, text=True)
+    assert not tracked.stdout.strip(), tracked.stdout
