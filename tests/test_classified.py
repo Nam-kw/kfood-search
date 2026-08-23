@@ -347,5 +347,47 @@ def test_form_renders_a_real_turnstile_widget():
     assert "challenges.cloudflare.com/turnstile/v0/api.js" in form
     assert "api.render(widget.current" in form
     assert '|| "test"' not in form, "토큰을 지어내면 안 된다"
-    assert 'widgetState !== "ready"' in form, "위젯이 준비되기 전에는 제출을 막는다"
     assert 'widgetState === "failed"' in form, "실패를 사용자에게 알린다"
+
+
+# --- Turnstile 연결 (소스 계약) --------------------------------------------
+
+FORM = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+
+
+def test_already_loaded_script_is_detected_by_the_global():
+    """페이지를 나갔다 들어오면 load 이벤트가 다시 오지 않는다.
+
+    dataset 표시에 기대면 최초 로드 때 표시를 남기지 않아 loading 에 멈춘다.
+    """
+    assert "if (turnstileApi()) {" in FORM
+    assert 'setWidgetState("ready");' in FORM
+    assert "dataset.loaded" not in FORM
+
+
+def test_token_is_kept_in_state_from_the_callback():
+    assert "const [token, setToken] = useState<string | null>(null);" in FORM
+    assert "callback: (issued: string) => setToken(issued)," in FORM
+
+
+def test_submit_is_locked_until_a_token_arrives():
+    """스크립트가 실린 것과 토큰이 발급된 것은 다르다."""
+    submit = next(line for line in FORM.splitlines() if 'type="submit"' in line)
+    assert "!token" in submit, submit
+    assert "widgetState" not in submit, "스크립트 로딩만으로 열면 안 된다"
+
+
+def test_expired_token_locks_submission_again():
+    assert '"expired-callback": () => setToken(null),' in FORM
+
+
+def test_error_callback_clears_the_token_and_shows_failure():
+    error_block = FORM[FORM.index('"error-callback"'):]
+    error_block = error_block[:error_block.index("});")]
+    assert "setToken(null)" in error_block
+    assert 'setWidgetState("failed")' in error_block
+
+
+def test_submission_uses_the_stored_token_not_a_dom_lookup():
+    assert "turnstile_token: token," in FORM
+    assert "cf-turnstile-response" not in FORM, "전역 input 을 다시 찾지 않는다"

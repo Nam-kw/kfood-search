@@ -4,6 +4,12 @@ import { useEffect, useRef, useState } from "react";
 
 const TURNSTILE_SCRIPT = "https://challenges.cloudflare.com/turnstile/v0/api.js";
 
+type TurnstileApi = { render: (el: HTMLElement, options: Record<string, unknown>) => void };
+
+function turnstileApi(): TurnstileApi | undefined {
+  return (window as unknown as { turnstile?: TurnstileApi }).turnstile;
+}
+
 type Category = { id: string; ko: string; en: string };
 
 type ReportFormProps = {
@@ -24,9 +30,16 @@ const ISSUE_TYPES: Array<{ id: string; label: string }> = [
 export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categories }: ReportFormProps) {
   const widget = useRef<HTMLDivElement>(null);
   const [widgetState, setWidgetState] = useState<"loading" | "ready" | "failed">("loading");
+  // 스크립트가 실린 것과 토큰이 발급된 것은 다르다. 토큰 없이 보내면 서버가 400 이다.
+  const [token, setToken] = useState<string | null>(null);
 
   useEffect(() => {
-    // 스크립트를 한 번만 넣는다. 실패하면 제출 버튼을 잠근 채 알린다.
+    // 이미 실려 있으면 load 이벤트가 다시 오지 않는다. 페이지를 나갔다 들어오면
+    // 그 상태로 loading 에 멈춘다. 전역 객체로 판정한다.
+    if (turnstileApi()) {
+      setWidgetState("ready");
+      return;
+    }
     const existing = document.querySelector<HTMLScriptElement>(`script[src^="${TURNSTILE_SCRIPT}"]`);
     const script = existing ?? document.createElement("script");
     const onLoad = () => setWidgetState("ready");
@@ -38,8 +51,6 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
       script.async = true;
       script.defer = true;
       document.head.appendChild(script);
-    } else if (existing.dataset.loaded === "1") {
-      setWidgetState("ready");
     }
     return () => {
       script.removeEventListener("load", onLoad);
@@ -49,12 +60,22 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
 
   useEffect(() => {
     if (widgetState !== "ready" || !widget.current || widget.current.childElementCount) return;
-    const api = (window as unknown as { turnstile?: { render: (el: HTMLElement, options: object) => void } }).turnstile;
+    const api = turnstileApi();
     if (!api) {
       setWidgetState("failed");
       return;
     }
-    api.render(widget.current, { sitekey, theme: "light" });
+    api.render(widget.current, {
+      sitekey,
+      theme: "light",
+      callback: (issued: string) => setToken(issued),
+      // 토큰은 몇 분 뒤 만료된다. 만료되면 다시 잠근다.
+      "expired-callback": () => setToken(null),
+      "error-callback": () => {
+        setToken(null);
+        setWidgetState("failed");
+      },
+    });
   }, [widgetState, sitekey]);
 
   const [issueType, setIssueType] = useState(ISSUE_TYPES[0].id);
@@ -88,9 +109,7 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
           comment: comment || null,
           page_url: window.location.href,
           classifier_version: classifierVersion,
-          turnstile_token: document.querySelector<HTMLInputElement>(
-            "input[name=cf-turnstile-response]",
-          )?.value,
+          turnstile_token: token,
         }),
       });
       setState(response.ok ? "done" : "error");
@@ -145,6 +164,9 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
 
       <div ref={widget} />
       {widgetState === "loading" && <p><small>확인 절차를 불러오는 중이에요.</small></p>}
+      {widgetState === "ready" && !token && (
+        <p><small>위 확인을 마치면 보낼 수 있어요.</small></p>
+      )}
       {widgetState === "failed" && (
         <p role="alert">확인 절차를 불러오지 못했어요. 새로고침해 주세요.</p>
       )}
@@ -152,7 +174,7 @@ export function ReportForm({ rid, endpoint, sitekey, classifierVersion, categori
       {/* 이름·이메일·연락처는 받지 않는다. 입력란 자체를 두지 않는다. */}
       <p><small>개인정보는 받지 않아요. 답장은 드릴 수 없습니다.</small></p>
 
-      <button type="submit" disabled={state === "sending" || widgetState !== "ready"}>
+      <button type="submit" disabled={state === "sending" || !token}>
         {state === "sending" ? "보내는 중" : "보내기"}
       </button>
       {state === "error" && <p role="alert">보내지 못했어요. 잠시 뒤 다시 시도해 주세요.</p>}
