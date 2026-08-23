@@ -34,7 +34,9 @@ CATEGORIES = ROOT / "config/category_rules.json"
 
 def query(sql: str, local: bool) -> List[Dict[str, Any]]:
     """D1 조회. 로컬과 원격을 같은 코드로 다룬다."""
-    command = [str(WRANGLER), "d1", "execute", DB_NAME,
+    # -c 를 명시한다. 루트의 .wrangler/deploy/config.json 과 충돌하면
+    # wrangler 가 어느 설정을 쓸지 몰라 멈춘다.
+    command = [str(WRANGLER), "d1", "execute", DB_NAME, "-c", "wrangler.jsonc",
                "--local" if local else "--remote", "--json", "--command", sql]
     proc = subprocess.run(command, cwd=ROOT / "worker-feedback",
                           capture_output=True, text=True)

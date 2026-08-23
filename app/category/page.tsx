@@ -67,6 +67,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
 
         {!isPromo && selected && (
           <RemoteCatalog
+            reportable={Boolean((homeData as { beta?: unknown }).beta)}
             url={`/data/categories/${selected}.json`}
             eyebrow="카테고리"
             title={categoryNames[selected]}

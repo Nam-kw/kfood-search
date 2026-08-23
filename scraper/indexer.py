@@ -40,6 +40,11 @@ def build_public_indexes(
     classified = (
         _read_json(data_root / "classified.json", {"results": {}}) if beta_categories else None
     )
+    # 운영자가 승인한 개별 수정. 분류 결과보다 우선한다.
+    overrides = (
+        _read_json(data_root / "category-overrides.json", {"overrides": {}}).get("overrides", {})
+        if beta_categories else {}
+    )
     items: List[Dict[str, Any]] = []
 
     for shop_file in sorted((data_root / "shops").glob("*.json")):
@@ -48,7 +53,7 @@ def build_public_indexes(
         if not shop or shop_meta.get(shop, {}).get("status") == "unavailable":
             continue
         for product in payload.get("products", []):
-            items.append(_compact_product(shop, product, image_items, classified))
+            items.append(_compact_product(shop, product, image_items, classified, overrides))
     items.sort(key=lambda item: item["rid"])
 
     shops = {
@@ -85,18 +90,26 @@ def build_public_indexes(
     # home.json 은 홈·카테고리·구매목록 세 경로가 서버 번들에 정적 import 하는
     # 유일한 데이터라, 여기 붙는 무게는 요청마다 CPU 로 돌아온다.
     promotions = [item for item in items if item.get("promo") or item.get("cp")]
-    _write_json(
-        public_root / "home.json",
-        {
-            "shops": shops,
-            "category_definitions": [
-                {"id": category["id"], "ko": category["ko"], "en": category["en"]}
-                for category in categories
-            ],
-            "promotions": _balanced_preview(promotions, 12),
-        },
-        compact=True,
-    )
+    # 베타면 카테고리 이름도 신규 15종이어야 한다. 이름 목록과 상품의 카테고리가
+    # 어긋나면 화면에 이름 없는 ID 가 뜬다.
+    definitions = _read_json(project_root / "config/category_rules.json", {}).get(
+        "categories", []) if beta_categories else categories
+    home: Dict[str, Any] = {
+        "shops": shops,
+        "category_definitions": [
+            {"id": entry["id"], "ko": entry["ko"], "en": entry["en"]}
+            for entry in definitions
+        ],
+        "promotions": _balanced_preview(promotions, 12),
+    }
+    if beta_categories:
+        # 신고 화면은 이 블록이 있을 때만 존재한다. 꺼져 있으면 API 주소도
+        # 공개 산출물에 나가지 않는다.
+        home["beta"] = {
+            "classifier_version": (classified or {}).get("classifier_version", ""),
+            "report_api": os.environ.get("REPORT_API_URL", ""),
+        }
+    _write_json(public_root / "home.json", home, compact=True)
 
     search_bytes = (public_root / "search-index.json").read_bytes()
     compressed_size = len(gzip.compress(search_bytes, compresslevel=9))
@@ -119,13 +132,17 @@ def _compact_shop_meta(shop: str, meta: Dict[str, Any]) -> Dict[str, Any]:
 
 
 def _beta_categories(
-    classified: Dict[str, Any], shop: str, source_product_id: Any
+    classified: Dict[str, Any], overrides: Dict[str, Any], shop: str, source_product_id: Any
 ) -> List[str]:
-    """베타 카테고리 하나. 적용 대상이 아니면 other.
+    """베타 카테고리 하나. 순서는 override > high·medium > other 다.
 
     기존 12종과 섞지 않는다. high·medium 이 아니면 신규 분류가 있어도 쓰지 않는다.
     """
-    entry = classified.get("results", {}).get(shop, {}).get(str(source_product_id))
+    spid = str(source_product_id)
+    approved = overrides.get(shop, {}).get(spid)
+    if approved and approved.get("category"):
+        return [approved["category"]]
+    entry = classified.get("results", {}).get(shop, {}).get(spid)
     if entry and entry.get("cf") in APPLIED_CONFIDENCE and entry.get("c"):
         return [entry["c"]]
     return ["other"]
@@ -136,6 +153,7 @@ def _compact_product(
     product: Dict[str, Any],
     image_items: Dict[str, Any] | None = None,
     classified: Dict[str, Any] | None = None,
+    overrides: Dict[str, Any] | None = None,
 ) -> Dict[str, Any]:
     variant = product.get("source_variant_id") or "_"
     compact = {
@@ -150,7 +168,7 @@ def _compact_product(
         "exp": product.get("expiry_date"),
         "promo": product.get("promotion_label"),
         "c": (
-            _beta_categories(classified, shop, product["source_product_id"])
+            _beta_categories(classified, overrides or {}, shop, product["source_product_id"])
             if classified is not None
             else (product.get("category_ids") or ["other"])
         ),

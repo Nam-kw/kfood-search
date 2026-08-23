@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { ArrowLeft, ArrowRight, Search } from "lucide-react";
+import homeData from "@/public/data/home.json";
 import { RemoteCatalog } from "@/app/components/remote-catalog";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
@@ -34,6 +35,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
         </div>
         {query ? (
           <RemoteCatalog
+            reportable={Boolean((homeData as { beta?: unknown }).beta)}
             url="/data/search-index.json"
             eyebrow="통합검색"
             title={`‘${query}’ 검색 결과`}

@@ -9,9 +9,11 @@ type CatalogBrowserProps = {
   products: Product[];
   shops: Shops;
   defaultSort?: "relevance" | "low" | "high";
+  /** 베타에서만 상품 카드에 신고 링크를 단다. */
+  reportable?: boolean;
 };
 
-export function CatalogBrowser({ products, shops, defaultSort = "relevance" }: CatalogBrowserProps) {
+export function CatalogBrowser({ products, shops, defaultSort = "relevance", reportable }: CatalogBrowserProps) {
   const [shop, setShop] = useState("all");
   const [inStockOnly, setInStockOnly] = useState(true);
   const [sort, setSort] = useState(defaultSort);
@@ -48,7 +50,7 @@ export function CatalogBrowser({ products, shops, defaultSort = "relevance" }: C
       </div>
       <p className="filtered-count">현재 조건에서 {filtered.length.toLocaleString("ko-KR")}개</p>
       <div className="product-grid results-grid">
-        {filtered.slice(0, limit).map((product) => <ProductCard product={product} shopName={shops[product.s]?.name || product.s} key={product.rid} />)}
+        {filtered.slice(0, limit).map((product) => <ProductCard product={product} shopName={shops[product.s]?.name || product.s} reportable={reportable} key={product.rid} />)}
       </div>
       {filtered.length === 0 && <div className="empty-state"><h2>조건에 맞는 상품이 없어요</h2><p>다른 매장을 선택하거나 품절 제외를 해제해보세요.</p></div>}
       {filtered.length > limit && <div className="load-more"><button type="button" disabled={!ready} onClick={() => setLimit((value) => value + 36)}>상품 더 보기</button></div>}
