@@ -5,6 +5,8 @@ import json
 import re
 from pathlib import Path
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[1]
 WORKER = ROOT / "worker-feedback/src/index.ts"
 MIGRATION = ROOT / "worker-feedback/migrations/0001_init.sql"
@@ -45,7 +47,7 @@ def test_origin_is_an_exact_allowlist_not_a_substring_match():
 
 
 def test_page_url_keeps_only_the_same_origin_path():
-    assert "ALLOWED_ORIGINS.has(parsed.origin)" in SOURCE
+    assert "allowed(parsed.origin, env)" in SOURCE
     assert "parsed.pathname + parsed.search" in SOURCE
 
 
@@ -147,3 +149,48 @@ def test_non_halal_has_its_own_queue_and_no_auto_change():
 def test_patterns_needs_repetition_before_proposing_a_rule_change():
     """한 건으로 규칙을 바꾸지 않는다."""
     assert "HAVING n >=" in REPORTS
+
+
+# --- 로컬 시험 전용 Origin 이 배포로 새지 않는가 ---------------------------
+
+def test_extra_origin_is_not_in_the_deployed_config():
+    """EXTRA_ORIGIN 은 .dev.vars 에만 있어야 한다. 배포 설정에 있으면 안 된다."""
+    raw = (ROOT / "worker-feedback/wrangler.jsonc").read_text(encoding="utf-8")
+    assert "EXTRA_ORIGIN" not in raw
+    config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+    assert "EXTRA_ORIGIN" not in json.dumps(config.get("vars", {}))
+
+
+def test_dev_vars_are_not_committed():
+    import subprocess
+    tracked = subprocess.run(["git", "ls-files", "worker-feedback/.dev.vars"],
+                             cwd=ROOT, capture_output=True, text=True)
+    if tracked.returncode != 0:
+        pytest.skip("git 저장소가 아니다")
+    assert not tracked.stdout.strip(), "로컬 시험용 변수가 커밋됐다"
+
+
+def test_allowed_origin_check_is_a_single_function():
+    """두 곳에서 따로 검사하면 한쪽만 고쳐지는 사고가 난다."""
+    assert "function allowed(origin: string | null, env: Env): origin is string" in SOURCE
+    assert SOURCE.count("ALLOWED_ORIGINS.has(") == 1
+
+
+def test_database_id_is_set_and_is_not_a_secret():
+    raw = (ROOT / "worker-feedback/wrangler.jsonc").read_text(encoding="utf-8")
+    config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+    database_id = config["d1_databases"][0]["database_id"]
+    assert database_id and "PLACEHOLDER" not in database_id
+
+
+def test_preview_env_exists_for_prelaunch_verification():
+    """기본은 workers_dev 를 끈 채로 두고, 사전 검증만 별도 환경에서 한다."""
+    raw = (ROOT / "worker-feedback/wrangler.jsonc").read_text(encoding="utf-8")
+    config = json.loads(re.sub(r"^\s*//.*$", "", raw, flags=re.M))
+    assert config["workers_dev"] is False
+    preview = config["env"]["preview"]
+    assert preview["workers_dev"] is True
+    # 환경은 top-level 바인딩을 물려받지 않는다. 빠지면 배포는 되고 저장이 죽는다.
+    assert preview["d1_databases"][0]["binding"] == "DB"
+    assert preview["d1_databases"][0]["database_id"] == \
+        config["d1_databases"][0]["database_id"]

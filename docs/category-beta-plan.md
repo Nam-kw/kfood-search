@@ -59,6 +59,7 @@ data/classified.json          커밋. 최소 필드만 (441 KB · gzip 25 KB)
                               evidence 를 넣으면 3.8 MB — 넣지 않는다
                               상세는 scripts/category_dry_run.py --report 가 out/ 에
 data/category-overrides.json  커밋. 승인된 개별 수정
+                              적용 순서: override > high·medium > other
 Cloudflare D1                 들어온 신고. 커밋하지 않는 외부 입력
                               중복·유형 집계에 SQL 이 필요하다
 ```
@@ -75,11 +76,35 @@ korea-in-uae-feedback   신규. 신고 API · D1 · Turnstile · rate limit
 ## PR 계획
 
 ```
-PR 1  shadow 분류                    화면 변경 없음 · 위험 낮음   ← 이번 범위
-PR 2  feedback Worker + D1 + 운영 명령  본 사이트 무변경 · 비공개
-PR 3  end-to-end 비공개 시험           커밋 없음. 검증만
-PR 4  베타 공개                       임시 Worker 검증 후 병합 · 위험 높음
+PR 1  shadow 분류                     완료 (839db10 · bae20f2)
+PR 2  feedback Worker + D1 + 운영 명령  완료 (5a2d52e · 312d1d4)
+PR 3  override 적용 + 신고 화면 + E2E    스위치 뒤. 기본 OFF
+PR 4  베타 공개                        스위치를 켜고 도메인을 붙인다
 ```
+
+## PR 3 이 검증한 범위 — 정확히
+
+```
+전체 흐름   로컬 E2E 만       wrangler dev + 로컬 D1 + Turnstile 테스트 키
+원격        D1 마이그레이션까지  2회 실행 안전 · 인덱스 4개 · 행 0
+검증 안 됨   배포된 feedback Worker 와 원격 D1 바인딩
+```
+
+**마지막 줄이 PR 4 의 첫 단계다.** 순서를 못 박는다.
+
+```
+1  wrangler deploy -e preview   (env.preview 만 workers_dev 가 켜져 있다)
+2  실제 Turnstile 등록 · 시크릿 둘 입력 (TURNSTILE_SECRET · REPORTER_HASH_SECRET)
+3  원격 D1 바인딩으로 신고 1건 왕복 확인
+4  성공한 뒤에만 REPORT_API_URL·TURNSTILE_SITEKEY 를 넣고 스위치를 켠다
+
+신고 창구는 접수 주소와 sitekey 가 **둘 다** 있을 때만 열린다. 하나라도 없으면
+카드 링크도 /report 도 열리지 않는다 — 폼만 열리고 제출이 실패하면 신고가
+조용히 사라진다.
+```
+
+3 이 실패하면 4 로 넘어가지 않는다. 공식 UI 를 켜놓고 접수 창구가 죽어 있으면
+사용자 신고가 조용히 사라진다.
 
 ## 롤백
 

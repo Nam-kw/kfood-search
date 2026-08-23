@@ -10,9 +10,9 @@ import {
   type Product,
 } from "@/app/lib/catalog";
 
-type ProductCardProps = { product: Product; shopName: string };
+type ProductCardProps = { product: Product; shopName: string; reportable?: boolean };
 
-export function ProductCard({ product, shopName }: ProductCardProps) {
+export function ProductCard({ product, shopName, reportable }: ProductCardProps) {
   const [added, setAdded] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
   // 서버 HTML 의 버튼은 아직 onClick 이 붙어 있지 않다. 그대로 두면 하이드레이션
@@ -80,6 +80,12 @@ export function ProductCard({ product, shopName }: ProductCardProps) {
         </button>
         <a href={product.u} target="_blank" rel="noreferrer">매장에서 보기 <ExternalLink size={14} /></a>
       </div>
+      {/* 베타가 꺼져 있으면 링크 자체가 없다. /report 도 404 다. */}
+      {reportable && (
+        <p className="product-report">
+          <a href={`/report?rid=${encodeURIComponent(product.rid)}`}>정보 수정 제안</a>
+        </p>
+      )}
     </article>
   );
 }

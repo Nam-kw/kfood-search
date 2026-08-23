@@ -241,3 +241,210 @@ def test_lock_files_are_ignored_by_git():
     tracked = subprocess.run(["git", "ls-files", "*.lock"], cwd=ROOT,
                              capture_output=True, text=True)
     assert not tracked.stdout.strip(), tracked.stdout
+
+
+# --- 베타 OFF 에서 신고 창구가 완전히 닫히는가 -----------------------------
+
+def _home(tmp_path, beta, api="https://feedback.example/reports", sitekey="0xTEST"):
+    import os
+    keep = {k: os.environ.get(k) for k in ("REPORT_API_URL", "TURNSTILE_SITEKEY")}
+    for key, value in (("REPORT_API_URL", api), ("TURNSTILE_SITEKEY", sitekey)):
+        if beta and value:
+            os.environ[key] = value
+        else:
+            os.environ.pop(key, None)
+    try:
+        build_public_indexes(ROOT / "data", tmp_path, beta)
+        return json.loads((tmp_path / "home.json").read_text(encoding="utf-8"))
+    finally:
+        for key, value in keep.items():
+            if value is None:
+                os.environ.pop(key, None)
+            else:
+                os.environ[key] = value
+
+
+def test_beta_off_publishes_no_report_api(tmp_path):
+    """① 신고 API 주소가 공개 산출물에 나가지 않는다."""
+    home = _home(tmp_path, False)
+    assert "beta" not in home
+    for path in sorted(tmp_path.rglob("*.json")):
+        assert "report" not in path.read_text(encoding="utf-8").lower(), path
+
+
+def test_beta_on_publishes_the_report_api(tmp_path):
+    home = _home(tmp_path, True)
+    assert home["beta"]["report_api"] == "https://feedback.example/reports"
+    assert home["beta"]["classifier_version"]
+
+
+def test_report_page_is_inert_without_the_beta_block():
+    """② /report 직접 접근이 막힌다. 링크를 숨기는 것만으로는 부족하다."""
+    page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
+    assert "!beta?.report_api" in page
+    assert "아직 열리지 않았습니다" in page
+    assert "index: false" in page, "접수 페이지가 색인되면 안 된다"
+
+
+def test_card_link_only_appears_when_reportable():
+    """③ 카드 링크가 베타에서만 붙는다."""
+    card = (ROOT / "app/components/product-card.tsx").read_text(encoding="utf-8")
+    assert "{reportable && (" in card
+    assert "/report?rid=" in card
+    for path in ("app/category/page.tsx", "app/search/page.tsx"):
+        source = (ROOT / path).read_text(encoding="utf-8")
+        assert "beta?.report_api)}" in source, path
+
+
+def test_beta_home_uses_the_new_category_names(tmp_path):
+    """이름 목록과 상품 카테고리가 어긋나면 이름 없는 ID 가 화면에 뜬다."""
+    off = {entry["id"] for entry in _home(tmp_path / "off", False)["category_definitions"]}
+    on = {entry["id"] for entry in _home(tmp_path / "on", True)["category_definitions"]}
+    rules = json.loads((ROOT / "config/category_rules.json").read_text(encoding="utf-8"))
+    assert on == {entry["id"] for entry in rules["categories"]}
+    assert "frozen" in off and "frozen" not in on
+
+
+def test_override_wins_over_the_classifier(tmp_path):
+    """순서는 override > high·medium > other 다."""
+    from scraper.indexer import _beta_categories
+    classified_payload = {"results": {"dkj": {"1": {"c": "noodles", "cf": "high"}}}}
+    overrides = {"dkj": {"1": {"category": "ready-meals"}}}
+    assert _beta_categories(classified_payload, overrides, "dkj", "1") == ["ready-meals"]
+    assert _beta_categories(classified_payload, {}, "dkj", "1") == ["noodles"]
+    assert _beta_categories({"results": {}}, {}, "dkj", "1") == ["other"]
+
+
+def test_override_applies_even_to_low_confidence(tmp_path):
+    """사람이 승인한 것은 confidence 와 무관하게 이긴다."""
+    from scraper.indexer import _beta_categories
+    low = {"results": {"dkj": {"1": {"c": "noodles", "cf": "low"}}}}
+    assert _beta_categories(low, {}, "dkj", "1") == ["other"]
+    assert _beta_categories(low, {"dkj": {"1": {"category": "meat"}}}, "dkj", "1") == ["meat"]
+
+
+def test_report_api_needs_both_the_endpoint_and_a_sitekey(tmp_path):
+    """둘 중 하나만 있으면 폼이 열려도 제출이 실패한다. 링크를 보이면 안 된다."""
+    only_api = _home(tmp_path / "a", True, sitekey="")
+    assert only_api["beta"]["report_api"] == ""
+    assert only_api["beta"]["turnstile_sitekey"] == ""
+
+    only_key = _home(tmp_path / "b", True, api="")
+    assert only_key["beta"]["report_api"] == ""
+
+    both = _home(tmp_path / "c", True)
+    assert both["beta"]["report_api"] and both["beta"]["turnstile_sitekey"]
+
+
+def test_report_page_requires_a_sitekey_too():
+    page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
+    assert "!beta?.report_api || !beta?.turnstile_sitekey" in page
+
+
+def test_form_renders_a_real_turnstile_widget():
+    """읽기만 하고 그리지 않으면 실제 공개 신고가 전부 실패한다."""
+    form = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+    assert "challenges.cloudflare.com/turnstile/v0/api.js" in form
+    assert "api.render(widget.current" in form
+    assert '|| "test"' not in form, "토큰을 지어내면 안 된다"
+    assert 'widgetState === "failed"' in form, "실패를 사용자에게 알린다"
+
+
+# --- Turnstile 연결 (소스 계약) --------------------------------------------
+
+FORM = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+
+
+def test_already_loaded_script_is_detected_by_the_global():
+    """페이지를 나갔다 들어오면 load 이벤트가 다시 오지 않는다.
+
+    dataset 표시에 기대면 최초 로드 때 표시를 남기지 않아 loading 에 멈춘다.
+    """
+    assert "if (turnstileApi()) {" in FORM
+    assert 'setWidgetState("ready");' in FORM
+    assert "dataset.loaded" not in FORM
+
+
+def test_token_is_kept_in_state_from_the_callback():
+    assert "const [token, setToken] = useState<string | null>(null);" in FORM
+    assert "callback: (issued: string) => setToken(issued)," in FORM
+
+
+def test_submit_is_locked_until_a_token_arrives():
+    """스크립트가 실린 것과 토큰이 발급된 것은 다르다."""
+    submit = next(line for line in FORM.splitlines() if 'type="submit"' in line)
+    assert "!token" in submit, submit
+    assert "widgetState" not in submit, "스크립트 로딩만으로 열면 안 된다"
+
+
+def test_expired_token_locks_submission_again():
+    assert '"expired-callback": () => setToken(null),' in FORM
+
+
+def test_error_callback_clears_the_token_and_shows_failure():
+    error_block = FORM[FORM.index('"error-callback"'):]
+    error_block = error_block[:error_block.index("});")]
+    assert "setToken(null)" in error_block
+    assert 'setWidgetState("failed")' in error_block
+
+
+def test_submission_uses_the_stored_token_not_a_dom_lookup():
+    assert "turnstile_token: token," in FORM
+    assert "cf-turnstile-response" not in FORM, "전역 input 을 다시 찾지 않는다"
+
+
+# --- CI 의 일반 재생성이 라이브 카테고리를 흔들지 않는가 --------------------
+
+def test_ci_regeneration_does_not_reclassify():
+    """--reclassify 는 저장된 category_ids 를 현재 규칙으로 다시 계산한다.
+
+    일반 재생성 경로에서 부르면 규칙이나 원본 신호가 바뀔 때마다 베타가
+    꺼져 있어도 라이브 카테고리가 흔들린다. 1B 이후 shinsunmi 659개가
+    이렇게 움직였다.
+    """
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    for line in workflow.splitlines():
+        stripped = line.strip()
+        if stripped.startswith("run:") and "scraper.main" in stripped:
+            assert "--reclassify" not in stripped, stripped
+
+
+def test_ci_regeneration_writes_to_the_committed_public_dir():
+    """--public-output 을 명시하지 않으면 무엇과 대조하는지 불분명해진다."""
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    regenerate = [
+        line.strip() for line in workflow.splitlines()
+        if line.strip().startswith("run:") and "--check" in line
+    ]
+    assert regenerate, "재생성 단계가 없다"
+    assert all("--public-output public/data" in line for line in regenerate), regenerate
+    assert "git diff --exit-code -- public/data" in workflow
+
+
+def test_beta_off_keeps_stored_category_ids_even_when_rules_moved():
+    """저장된 category_ids 와 현재 규칙의 결과가 달라도 OFF 면 저장된 값을 쓴다."""
+    from scraper.normalize import classify_categories
+
+    definitions = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))
+    drifted = None
+    for path in sorted((ROOT / "data/shops").glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        shop = payload.get("meta", {}).get("shop") or path.stem
+        for item in payload.get("products", []):
+            stored = item.get("category_ids") or ["other"]
+            fresh = classify_categories(
+                item.get("name_clean") or item.get("name_raw") or "",
+                item.get("source_categories") or [], definitions, shop)
+            if sorted(stored) != sorted(fresh):
+                drifted = (shop, item, stored, fresh)
+                break
+        if drifted:
+            break
+    if drifted is None:
+        pytest.skip("현재 데이터에는 어긋난 상품이 없다")
+
+    shop, item, stored, fresh = drifted
+    from scraper.indexer import _compact_product
+    compact = _compact_product(shop, item, None, None, None)
+    assert compact["c"] == stored, f"OFF 인데 재계산됐다: {stored} → {compact['c']}"
+    assert compact["c"] != fresh
