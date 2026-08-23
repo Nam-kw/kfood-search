@@ -1,4 +1,4 @@
-# 카테고리 베타 공개 + 신고 운영 계획 (2026-08-23)
+# 카테고리 베타 공개 + 신고 운영 계획 (2026-08-24 현행)
 
 분류 규칙 개발은 1D.3 에서 종료했다. 독립 holdout 채점 결과:
 
@@ -78,40 +78,44 @@ korea-in-uae-feedback   신규. 신고 API · D1 · Turnstile · rate limit
 ```
 PR 1  shadow 분류                     완료 (839db10 · bae20f2)
 PR 2  feedback Worker + D1 + 운영 명령  완료 (5a2d52e · 312d1d4)
-PR 3  override 적용 + 신고 화면 + E2E    스위치 뒤. 기본 OFF
-PR 4  베타 공개                        스위치를 켜고 도메인을 붙인다
+PR 3  override 적용 + 신고 화면 + E2E    완료 (PR #36)
+보안 보강 Turnstile 검증·토큰 재시도      완료 (PR #37)
+preview 실제 왕복·라벨 수정               완료 (PR #38)
+PR 4  production 베타 공개              대기 — 운영 Turnstile 준비가 선행 조건
 ```
 
-## PR 3 이 검증한 범위 — 정확히
+## preview에서 검증 완료한 범위 — 정확히
 
 ```
-전체 흐름   로컬 E2E 만       wrangler dev + 로컬 D1 + Turnstile 테스트 키
-원격        D1 마이그레이션까지  2회 실행 안전 · 인덱스 4개 · 행 0
-검증 안 됨   배포된 feedback Worker 와 원격 D1 바인딩
+로컬        신고 화면 + Turnstile 테스트 키
+원격        배포된 preview Worker + 원격 D1 바인딩
+전체 흐름   신고 → 저장 → 승인 → override → 재생성 → 화면 이동
+정리        시험 신고 삭제 후 원격 D1 reports 0건 확인
 ```
-
-**마지막 줄이 PR 4 의 첫 단계다.** 순서를 못 박는다.
 
 ### preview 구간 — 테스트 키로만
 
 ```
-1  wrangler deploy -e preview        env.preview 만 workers_dev 가 켜져 있다
-2  로컬 브라우저 → preview Worker → 원격 D1 왕복
+1  ✅ wrangler deploy -e preview        env.preview 만 workers_dev 가 켜져 있다
+2  ✅ 로컬 브라우저 → preview Worker → 원격 D1 왕복
    Cloudflare 공식 테스트 sitekey/secret 을 쓴다. production 키를 쓰지 않는다
-3  신고 저장 · 중복 차단 · 승인 · override · 재생성 확인
-4  시험 행 삭제 확인 (D1 에서 지우고 0건을 눈으로 본다)
+3  ✅ 신고 저장 · 승인 · override · 재생성 · 화면 반영 확인
+4  ✅ 시험 행 삭제 확인 (D1 reports 0건)
 ```
 
 ### production 구간 — 여기서부터 실제 키
 
 ```
-5  production Turnstile 생성 · production secret 설정
+5  ⏳ production Turnstile 생성 · production secret 설정
    preview 와 키·secret 을 섞지 않는다
-6  production feedback Worker 배포. 신고 UI 는 아직 OFF
-7  마지막에만 베타 카테고리와 신고 링크를 켠다
-8  실제 토큰으로 신고 1건 성공 · 같은 토큰 재사용이 거부되는지 확인
+6  ⏳ production feedback Worker 배포. 신고 UI 는 아직 OFF
+7  ⏳ 실제 토큰으로 신고 1건 성공 · 같은 토큰 재사용이 거부되는지 확인
+8  ⏳ 성공한 뒤에만 베타 카테고리와 신고 링크를 켠다
 9  실패하면 스위치 OFF 로 즉시 복구
 ```
+
+현재 차단점은 코드가 아니다. Turnstile widget을 만들 권한의 운영 API token이 이 환경에
+없다. `Account.Turnstile:Edit` 범위 토큰을 로컬 파일에만 저장한 뒤 5번부터 재개한다.
 
 **8 번은 자동 테스트로 대체되지 않는다.** 진짜 Turnstile 토큰은 브라우저에서
 위젯이 렌더돼야 나온다. curl 로는 실패 경로만 확인할 수 있다.
