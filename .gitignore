@@ -26,3 +26,6 @@ out/
 
 # 원자적 저장의 잠금 파일
 *.json.lock
+
+# 로컬 D1 (wrangler --local). 원격은 PR 3 직전에 만든다
+worker-feedback/.wrangler/

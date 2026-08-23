@@ -1,0 +1,217 @@
+#!/usr/bin/env python3
+"""신고 조회·승인 운영 명령.
+
+  reports.py list [--status new] [--limit 50]
+  reports.py non-halal                     긴급 경로. 최소 매일 확인한다
+  reports.py patterns [--min 3]            반복되는 오류를 규칙 후보로
+  reports.py accept <id> <category>        rid 재조회 → override 기록
+  reports.py mark-applied                  배포가 끝난 뒤에만
+
+상태는 new → accepted_pending_apply → applied 다. override 가 main 에 병합되고
+실제로 배포된 뒤에만 applied 로 바꾼다. 승인 직후 PR 이나 배포가 실패할 수 있다.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, Dict, List, Optional
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+
+from scraper import atomic_json  # noqa: E402
+from scraper.classified import CLASSIFIER_VERSION  # noqa: E402
+
+DB_NAME = "korea-in-uae-feedback"
+OVERRIDES = ROOT / "data/category-overrides.json"
+WRANGLER = ROOT / "node_modules/.bin/wrangler"
+CATEGORIES = ROOT / "config/category_rules.json"
+
+
+def query(sql: str, local: bool) -> List[Dict[str, Any]]:
+    """D1 조회. 로컬과 원격을 같은 코드로 다룬다."""
+    command = [str(WRANGLER), "d1", "execute", DB_NAME,
+               "--local" if local else "--remote", "--json", "--command", sql]
+    proc = subprocess.run(command, cwd=ROOT / "worker-feedback",
+                          capture_output=True, text=True)
+    if proc.returncode != 0:
+        raise SystemExit(f"D1 조회 실패:\n{proc.stderr}")
+    payload = json.loads(proc.stdout)
+    return payload[0].get("results", []) if payload else []
+
+
+def product_index() -> Dict[str, Dict[str, str]]:
+    """rid → shop·source_product_id. 문자열을 쪼개지 않고 현재 데이터로 만든다.
+
+    상품 ID 에 구분자가 섞여 있으면 rid 를 잘라내는 방식은 깨진다.
+    인덱서와 같은 규칙으로 rid 를 만들어 정확히 대조한다.
+    """
+    index: Dict[str, Dict[str, str]] = {}
+    for path in sorted((ROOT / "data/shops").glob("*.json")):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        shop = payload.get("meta", {}).get("shop") or path.stem
+        for product in payload.get("products", []):
+            spid = str(product["source_product_id"])
+            variant = product.get("source_variant_id") or "_"
+            index[f"{shop}:{spid}:{variant}"] = {
+                "shop": shop,
+                "source_product_id": spid,
+                "name": product.get("name_clean") or product.get("name_raw") or "",
+            }
+    return index
+
+
+def valid_categories() -> set:
+    payload = json.loads(CATEGORIES.read_text(encoding="utf-8"))
+    return {entry["id"] for entry in payload["categories"]}
+
+
+def show(rows: List[Dict[str, Any]], index: Dict[str, Dict[str, str]]) -> None:
+    if not rows:
+        print("  없음")
+        return
+    for row in rows:
+        product = index.get(row["rid"])
+        name = product["name"][:40] if product else "(현재 데이터에 없음)"
+        print(f"  #{row['id']:<5} {row['status']:22} {row['issue_type']:16} {name}")
+        print(f"        rid={row['rid']}")
+        if row.get("suggested_category"):
+            print(f"        제안: {row['suggested_category']}")
+        if row.get("comment"):
+            # 자유 입력은 텍스트로만 다룬다. 링크로 만들지 않는다.
+            print(f"        설명: {row['comment'][:160]!r}")
+
+
+def cmd_list(args: argparse.Namespace) -> int:
+    rows = query(
+        f"SELECT * FROM reports WHERE status = '{args.status}' "
+        f"ORDER BY created_at DESC LIMIT {int(args.limit)}", args.local)
+    print(f"== {args.status} {len(rows)}건")
+    show(rows, product_index())
+    return 0
+
+
+def cmd_non_halal(args: argparse.Namespace) -> int:
+    """논할랄은 category override 로 처리할 수 없다. 별도 큐로 본다."""
+    rows = query(
+        "SELECT * FROM reports WHERE issue_type = 'non_halal' "
+        "AND status IN ('new','accepted_pending_apply') ORDER BY created_at", args.local)
+    print(f"== 논할랄 신고 {len(rows)}건  (최소 매일 확인)")
+    show(rows, product_index())
+    if rows:
+        print("\n  ⚠ 이 경로는 아직 자동 처리가 없다. 상품 정보를 자동으로 바꾸지 않는다.")
+    return 0
+
+
+def cmd_patterns(args: argparse.Namespace) -> int:
+    """한 건으로 규칙을 바꾸지 않는다. 반복될 때만 후보로 올린다."""
+    rows = query(
+        "SELECT json_extract(as_submitted,'$.current_category') AS was, "
+        "suggested_category AS should, COUNT(*) AS n FROM reports "
+        "WHERE suggested_category IS NOT NULL GROUP BY was, should "
+        f"HAVING n >= {int(args.min)} ORDER BY n DESC", args.local)
+    print(f"== 규칙 변경 후보 ({args.min}건 이상 반복)")
+    for row in rows:
+        print(f"  {row['n']:4}  {row['was']} → {row['should']}")
+    if not rows:
+        print("  없음")
+    return 0
+
+
+def cmd_accept(args: argparse.Namespace) -> int:
+    allowed = valid_categories()
+    if args.category not in allowed:
+        raise SystemExit(f"없는 카테고리: {args.category}")
+
+    rows = query(f"SELECT * FROM reports WHERE id = {int(args.id)}", args.local)
+    if not rows:
+        raise SystemExit(f"신고 #{args.id} 가 없다")
+    report = rows[0]
+    if report["status"] != "new":
+        raise SystemExit(f"#{args.id} 는 이미 {report['status']} 다")
+
+    # 브라우저가 보낸 shop·category 를 믿지 않는다. 지금 데이터에서 다시 찾는다.
+    product = product_index().get(report["rid"])
+    if product is None:
+        raise SystemExit(
+            f"rid={report['rid']} 가 현재 상품 데이터에 없다. 승인하지 않는다.")
+
+    payload, token = (json.loads(OVERRIDES.read_text(encoding="utf-8")), atomic_json.fingerprint(OVERRIDES)) \
+        if OVERRIDES.exists() else ({"schema_version": 1, "overrides": {}}, "")
+    payload.setdefault("overrides", {})
+    bucket = payload["overrides"].setdefault(product["shop"], {})
+    bucket[product["source_product_id"]] = {
+        "category": args.category,
+        "report_id": int(args.id),
+        "approved_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "classifier_version": CLASSIFIER_VERSION,
+    }
+    atomic_json.save_json(OVERRIDES, payload, token or None)
+
+    query(f"UPDATE reports SET status = 'accepted_pending_apply', "
+          f"status_changed_at = '{datetime.now(timezone.utc).isoformat(timespec='seconds')}' "
+          f"WHERE id = {int(args.id)}", args.local)
+    print(f"#{args.id} → accepted_pending_apply")
+    print(f"  {product['shop']}:{product['source_product_id']} → {args.category}")
+    print(f"  {OVERRIDES.relative_to(ROOT)} 를 커밋·병합·배포한 뒤 mark-applied 를 실행해라.")
+    return 0
+
+
+def cmd_mark_applied(args: argparse.Namespace) -> int:
+    """override 가 실제로 배포된 뒤에만 부른다. 재실행해도 중복되지 않는다."""
+    if not OVERRIDES.exists():
+        raise SystemExit("overrides 파일이 없다")
+    payload = json.loads(OVERRIDES.read_text(encoding="utf-8"))
+    ids = sorted({
+        entry["report_id"]
+        for bucket in payload.get("overrides", {}).values()
+        for entry in bucket.values()
+        if entry.get("report_id")
+    })
+    if not ids:
+        print("적용 대기 중인 신고가 없다")
+        return 0
+    joined = ",".join(str(i) for i in ids)
+    query(f"UPDATE reports SET status = 'applied', "
+          f"status_changed_at = '{datetime.now(timezone.utc).isoformat(timespec='seconds')}' "
+          f"WHERE id IN ({joined}) AND status = 'accepted_pending_apply'", args.local)
+    print(f"applied 로 표시: {joined}")
+    return 0
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--local", action="store_true", default=True,
+                        help="로컬 D1 (기본). 원격은 --remote")
+    parser.add_argument("--remote", dest="local", action="store_false")
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    listing = sub.add_parser("list")
+    listing.add_argument("--status", default="new")
+    listing.add_argument("--limit", type=int, default=50)
+    listing.set_defaults(func=cmd_list)
+
+    sub.add_parser("non-halal").set_defaults(func=cmd_non_halal)
+
+    patterns = sub.add_parser("patterns")
+    patterns.add_argument("--min", type=int, default=3)
+    patterns.set_defaults(func=cmd_patterns)
+
+    accept = sub.add_parser("accept")
+    accept.add_argument("id")
+    accept.add_argument("category")
+    accept.set_defaults(func=cmd_accept)
+
+    sub.add_parser("mark-applied").set_defaults(func=cmd_mark_applied)
+
+    args = parser.parse_args()
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
