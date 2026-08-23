@@ -836,7 +836,7 @@
     "label": "Turnstile action 대조",
     "file": "worker-feedback/src/index.ts",
     "tests": "tests/test_feedback_worker.py",
-    "find": "  if (outcome.action !== TURNSTILE_ACTION) return false;",
+    "find": "  if (outcome.action !== expectedAction) return false;",
     "replace": "  if (false) return false;"
   },
   {

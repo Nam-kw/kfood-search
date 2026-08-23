@@ -28,6 +28,7 @@
       // 시험 전용. production 과 키·secret·hostname 을 섞지 않는다.
       "vars": {
         "TURNSTILE_HOSTNAMES": "localhost",
+        "TURNSTILE_EXPECTED_ACTION": "test",
         "EXTRA_ORIGIN": "http://localhost:3000"
       },
       "d1_databases": [
