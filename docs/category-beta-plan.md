@@ -156098,4 +156098,3 @@ siteverify  5초 제한 · HTTP 오류 · JSON 오류 전부 실패로 본다
 재시도      요청이 실패하면 토큰을 지우고 turnstile.reset(widgetId)
             소모된 토큰을 다시 보내지 않는다
 ```
-
