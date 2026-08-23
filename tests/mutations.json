@@ -281,35 +281,35 @@
   },
   {
     "label": "save 의 원자적 교체",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "                os.replace(temp, path)",
     "replace": "                pass"
   },
   {
     "label": "CAS 지문 검사",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "if expected is not None and fingerprint(path) != expected:",
     "replace": "if False:"
   },
   {
     "label": "save 가 새 지문을 반환",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
-    "find": "    return fingerprint(path)\n\n\n# ---- 항목 상태",
-    "replace": "    return \"\"\n\n\n# ---- 항목 상태"
+    "find": "    return fingerprint(path)\n",
+    "replace": "    return expected or \"\"\n"
   },
   {
     "label": "임시 파일 이름이 고유",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "temp = path.with_name(f\"{path.name}.{os.getpid()}.{uuid.uuid4().hex[:8]}.tmp\")",
     "replace": "temp = path.with_name(f\"{path.name}.tmp\")"
   },
   {
     "label": "임시 파일 정리",
-    "file": "scraper/image_manifest.py",
+    "file": "scraper/atomic_json.py",
     "tests": "tests/test_image_manifest.py",
     "find": "    finally:\n        temp.unlink(missing_ok=True)",
     "replace": "    finally:\n        pass"
@@ -740,5 +740,40 @@
     "tests": "tests/test_categorize.py",
     "find": "        if label in seen_labels:\n            continue",
     "replace": "        if False:\n            continue"
+  },
+  {
+    "label": "베타 스위치 기본 꺼짐",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "        _read_json(data_root / \"classified.json\", {\"results\": {}}) if beta_categories else None",
+    "replace": "        _read_json(data_root / \"classified.json\", {\"results\": {}})"
+  },
+  {
+    "label": "high·medium 만 적용",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "    if entry and entry.get(\"cf\") in APPLIED_CONFIDENCE and entry.get(\"c\"):",
+    "replace": "    if entry and entry.get(\"c\"):"
+  },
+  {
+    "label": "variant 불일치는 확정하지 않는다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "            if previous and previous != entry:",
+    "replace": "            if False:"
+  },
+  {
+    "label": "분류 결과는 최소 필드만",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "            entry: Dict[str, Any] = {\"c\": outcome.primary_category, \"cf\": outcome.confidence}",
+    "replace": "            entry: Dict[str, Any] = {\"c\": outcome.primary_category, \"cf\": outcome.confidence, \"ev\": [e.value for e in outcome.evidence]}"
+  },
+  {
+    "label": "분류 저장도 CAS 를 쓴다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "    return atomic_json.save_json(path, payload, expected)",
+    "replace": "    return atomic_json.save_json(path, payload)"
   }
 ]

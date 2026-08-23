@@ -40,6 +40,9 @@ jobs:
           KFOOD_BOT_CONTACT: https://korea-in-uae.com/
         run: python -m scraper.main --output data --public-output public/data
 
+      - name: Verify classified.json is in step with the products
+        run: python -m scraper.main --check --output data --public-output public/data
+
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
