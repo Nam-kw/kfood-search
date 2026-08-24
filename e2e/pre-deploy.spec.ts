@@ -256,4 +256,26 @@ test.describe("배포 전 전체 검증", () => {
     }
     watch.assertClean("매장 이동 버튼");
   });
+
+  test("상품 카드의 조용한 신고 링크가 같은 화면에서 신고 창을 연다", async ({ page }) => {
+    // 외부 Turnstile 상태에 기대지 않고, 우리 화면의 연결만 검증합니다.
+    await page.route("https://challenges.cloudflare.com/**", (route) => route.fulfill({
+      contentType: "application/javascript",
+      body: "window.turnstile={render:()=>\"e2e-widget\",reset:()=>{}};",
+    }));
+    const watch = watchForFailures(page);
+    await page.goto("/category?c=noodles");
+    await waitForCatalog(page);
+
+    const firstCard = page.locator(".product-card").first();
+    await firstCard.getByRole("button", { name: "정보가 잘못됐나요?" }).click();
+    const dialog = page.getByRole("dialog", { name: "어떤 정보가 잘못됐나요?" });
+    await expect(dialog).toBeVisible();
+    for (const reason of ["카테고리", "가격", "품절 여부", "상품명", "이미지", "기타"]) {
+      await expect(dialog.getByText(reason, { exact: true })).toBeVisible();
+    }
+    await dialog.getByRole("button", { name: "신고 창 닫기" }).click();
+    await expect(dialog).toHaveCount(0);
+    watch.assertClean("상품 카드 신고 창");
+  });
 });

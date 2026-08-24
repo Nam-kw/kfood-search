@@ -38,10 +38,15 @@ jobs:
         continue-on-error: true
         env:
           KFOOD_BOT_CONTACT: https://korea-in-uae.com/
-        run: python -m scraper.main --output data --public-output public/data
+          REPORT_API_URL: https://feedback.korea-in-uae.com/reports
+          TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
+        run: python -m scraper.main --beta-categories --output data --public-output public/data
 
       - name: Verify classified.json is in step with the products
-        run: python -m scraper.main --check --output data --public-output public/data
+        env:
+          REPORT_API_URL: https://feedback.korea-in-uae.com/reports
+          TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
 
       - uses: actions/setup-node@v4
         with:

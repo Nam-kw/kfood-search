@@ -90,11 +90,20 @@ def _index_categories(tmp_path, beta):
     return {c for item in items for c in item["c"]}
 
 
-def test_beta_off_matches_the_live_index_byte_for_byte(tmp_path):
-    """스위치를 끄면 지금 화면과 같아야 한다. 이것이 롤백의 증거다."""
+def test_beta_off_recreates_the_legacy_catalogue_without_report_metadata(tmp_path):
+    """공개 뒤에도 스위치 하나로 기존 12종과 닫힌 신고 창구로 돌아간다."""
     build_public_indexes(ROOT / "data", tmp_path, False)
-    live = (ROOT / "public/data/search-index.json").read_bytes()
-    assert (tmp_path / "search-index.json").read_bytes() == live
+    home = json.loads((tmp_path / "home.json").read_text(encoding="utf-8"))
+    legacy = json.loads((ROOT / "config/categories.json").read_text(encoding="utf-8"))
+    assert home["category_definitions"] == [
+        {"id": entry["id"], "ko": entry["ko"], "en": entry["en"]}
+        for entry in legacy
+    ]
+    assert "beta" not in home
+
+    items = json.loads((tmp_path / "search-index.json").read_text(encoding="utf-8"))["items"]
+    allowed = {entry["id"] for entry in legacy} | {"other"}
+    assert {category for item in items for category in item["c"]} <= allowed
 
 
 def test_beta_on_does_not_mix_old_and_new_categories(tmp_path):
@@ -443,6 +452,38 @@ def test_ci_regeneration_writes_to_the_committed_public_dir():
     assert regenerate, "재생성 단계가 없다"
     assert all("--public-output public/data" in line for line in regenerate), regenerate
     assert "git diff --exit-code -- public/data" in workflow
+
+
+def test_ci_regenerates_the_same_category_beta_as_the_daily_workflow():
+    """PR 검사는 일일 수집과 같은 스위치·신고 설정으로 공개 파일을 만들어야 한다."""
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    regenerate = [
+        line.strip() for line in workflow.splitlines()
+        if line.strip().startswith("run: python -m scraper.main") and "--check" in line
+    ]
+    assert len(regenerate) == 1, regenerate
+    assert "--beta-categories" in regenerate[0]
+    assert "REPORT_API_URL: https://feedback.korea-in-uae.com/reports" in workflow
+    assert "TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2" in workflow
+
+
+def test_daily_collection_keeps_the_category_beta_enabled():
+    """오늘 공개한 베타가 다음 cron에서 옛 12종으로 되돌아가면 안 된다."""
+    workflow = (ROOT / ".github/workflows/scrape.yml").read_text(encoding="utf-8")
+    commands = [
+        line.strip() for line in workflow.splitlines()
+        if line.strip().startswith("run: python -m scraper.main")
+    ]
+    assert len(commands) == 2, commands
+    assert all("--beta-categories" in command for command in commands), commands
+    assert all("--public-output public/data" in command for command in commands), commands
+
+
+def test_daily_collection_publishes_the_complete_report_configuration():
+    """신고 주소와 sitekey 중 하나만 빠져도 카드의 신고 링크가 조용히 사라진다."""
+    workflow = (ROOT / ".github/workflows/scrape.yml").read_text(encoding="utf-8")
+    assert workflow.count("REPORT_API_URL: https://feedback.korea-in-uae.com/reports") == 2
+    assert workflow.count("TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2") == 2
 
 
 def test_beta_off_keeps_stored_category_ids_even_when_rules_moved():

@@ -54,7 +54,10 @@ jobs:
       # (1B 이후 shinsunmi 659개가 이렇게 흔들렸습니다.)
       # 카테고리 규칙을 의도적으로 옮길 때만 사람이 수동으로 실행합니다.
       - name: Validate stored data and regenerate public index
-        run: python -m scraper.main --check --output data --public-output public/data
+        env:
+          REPORT_API_URL: https://feedback.korea-in-uae.com/reports
+          TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
 
       - name: Public index must match committed output
         run: git diff --exit-code -- public/data
