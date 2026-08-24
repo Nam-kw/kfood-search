@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-24T07:33:26Z",
-    "product_count": 1001,
-    "discovered_count": 1001,
-    "page_count": 51,
+    "fetched_at": "2026-08-24T10:00:10Z",
+    "product_count": 1000,
+    "discovered_count": 1000,
+    "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 1001,
+    "image_count": 1000,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 985/1001 from 29 categories"
+      "source_categories 984/1000 from 29 categories"
     ]
   },
   "products": [
@@ -21930,7 +21930,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043004985-nongshim-doongji-cold-noodles-dongchimi-water-naengmyeon-multi-pack-644g-161g4-18461",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17996/image_1024/%5B8801043004985%5D%20NONGSHIM%20Doongji%20Cold%20Noodles%20Dongchimi%20Water%20Naengmyeon%20Multi%20Pack%20644g%20(161g*4)?unique=cc1ae62",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17996/image_1024/%5B8801043004985%5D%20NONGSHIM%20Doongji%20Cold%20Noodles%20Dongchimi%20Water%20Naengmyeon%20Multi%20Pack%20644g%20(161g*4)?unique=1e10136",
       "source_categories": [
         "Instant & Ready Meals",
         "Newly Arrived Products",
@@ -22449,30 +22449,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801128508865",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18484",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "PALDO Bibim Myun Multi Pack 650g",
-      "name_clean": "PALDO Bibim Myun Multi Pack 650g",
-      "price": 21.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801128503051-paldo-bibim-myun-multi-pack-650g-18484",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18019/image_1024/%5B8801128503051%5D%20PALDO%20Bibim%20Myun%20Multi%20Pack%20650g?unique=4da11d9",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Newly Arrived Products",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801128503051",
       "price_status": "valid"
     },
     {
