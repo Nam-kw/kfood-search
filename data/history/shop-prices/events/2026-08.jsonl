@@ -1214,3 +1214,5 @@
 {"date":"2026-08-24","event_id":"614717d5f69e598fa0de","observed_at":"2026-08-24T11:58:38Z","rid":"shinsunmi:13196:_","schema_version":1,"shop":"shinsunmi","state":{"availability":"in_stock","category_ids":["rice-grains","snacks"],"compare_at_price":null,"expiry_date":null,"price":8.3,"promotion_label":null},"type":"add"}
 {"date":"2026-08-24","event_id":"5c747796ca81dbb2f708","observed_at":"2026-08-24T11:58:38Z","rid":"shinsunmi:13390:_","schema_version":1,"shop":"shinsunmi","type":"remove"}
 {"date":"2026-08-24","event_id":"27c570597a79e4410af5","observed_at":"2026-08-24T11:58:38Z","rid":"hmart:1519:_","schema_version":1,"shop":"hmart","type":"remove"}
+{"date":"2026-08-24","event_id":"85313110d6c1c542b932","observed_at":"2026-08-24T14:26:50Z","schema_version":1,"shop":"1004","status":"failure","type":"shop_observation"}
+{"changes":{"availability":"out_of_stock"},"date":"2026-08-24","event_id":"263b036eaa5d9ea92ec3","observed_at":"2026-08-24T14:26:50Z","rid":"onemart:1943:_","schema_version":1,"shop":"onemart","type":"update"}

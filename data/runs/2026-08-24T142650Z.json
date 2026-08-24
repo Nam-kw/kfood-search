@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-08-24T14:26:50Z",
+  "shops": [
+    {
+      "shop": "1004",
+      "ok": false,
+      "error": "ValidationError: 1004: duplicate record ids: ['1004:8289512194114:43912570699842', '1004:8290432581698:43913504161858', '1004:8293081808962:43916386828354', '1004:8295402569794:43919438807106', '1004:8295406501954:43919442739266']"
+    },
+    {
+      "shop": "asaks",
+      "ok": true,
+      "product_count": 590,
+      "price_success_rate": 1.0,
+      "image_count": 590,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "shinsunmi",
+      "ok": true,
+      "product_count": 1000,
+      "price_success_rate": 1.0,
+      "image_count": 1000,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "onemart",
+      "ok": true,
+      "product_count": 469,
+      "price_success_rate": 1.0,
+      "image_count": 469,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "dkj",
+      "ok": true,
+      "product_count": 1195,
+      "price_success_rate": 1.0,
+      "image_count": 1195,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "hmart",
+      "ok": true,
+      "product_count": 217,
+      "price_success_rate": 1.0,
+      "image_count": 217,
+      "image_coverage_rate": 1.0
+    }
+  ],
+  "index": {
+    "item_count": 4938,
+    "gzip_bytes": 434267
+  },
+  "success_count": 5,
+  "failure_count": 1
+}
