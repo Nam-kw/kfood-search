@@ -14,7 +14,7 @@
 html { background: var(--page); }
 body { margin: 0; background: var(--page); color: var(--text); font-family: Inter, Pretendard, "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
 a { color: inherit; text-decoration: none; }
-button, input, select { font: inherit; }
+button, input, select, textarea { font: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
 .site-shell { min-height: 100vh; overflow: hidden; }
@@ -73,6 +73,41 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .catalog-toolbar button:disabled, .catalog-toolbar select:disabled,
 .load-more button:disabled, .menu-button:disabled { opacity: 0.55; cursor: progress; }
 .product-actions a { border: 1px solid var(--line); background: var(--surface); color: var(--green); }
+.product-report { margin: 8px 2px 0; text-align: right; }
+.product-report button { padding: 3px 0; border: 0; background: transparent; color: var(--muted); font-size: 11px; text-decoration: underline; text-decoration-color: #c8cec5; text-underline-offset: 3px; cursor: pointer; }
+.product-report button:hover { color: var(--text); text-decoration-color: currentColor; }
+.product-report button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 3px; }
+
+.report-dialog { width: min(520px, calc(100% - 24px)); max-width: none; max-height: min(720px, calc(100dvh - 24px)); margin: auto auto 12px; padding: 0; overflow: auto; border: 0; border-radius: 18px; background: var(--surface); color: var(--text); box-shadow: 0 24px 80px rgb(18 31 22 / 28%); }
+.report-dialog::backdrop { background: rgb(25 31 27 / 42%); backdrop-filter: blur(2px); }
+.report-sheet { padding: 21px; }
+.report-sheet-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; }
+.report-sheet-header p { margin: 0 0 5px; color: var(--green); font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+.report-sheet-header h2 { margin: 0; font-size: 22px; line-height: 1.25; letter-spacing: -.025em; }
+.report-sheet-header > button { width: 36px; height: 36px; flex: 0 0 auto; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--muted); cursor: pointer; }
+.report-product { margin: 16px 0 18px; padding: 11px 12px; display: grid; gap: 3px; border-radius: 9px; background: var(--soft); font-size: 13px; line-height: 1.45; }
+.report-product span { color: var(--muted); font-size: 11px; }
+.report-form { display: grid; gap: 14px; }
+.report-reasons { margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; border: 0; }
+.report-reasons label { position: relative; min-width: 0; cursor: pointer; }
+.report-reasons input { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.report-reasons span { min-height: 40px; padding: 8px 7px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--muted); font-size: 12px; font-weight: 600; text-align: center; }
+.report-reasons input:checked + span { border-color: #8ba08f; background: var(--green-soft); color: var(--green); }
+.report-reasons input:focus-visible + span { outline: 2px solid var(--green); outline-offset: 2px; }
+.report-comment { display: grid; gap: 7px; color: var(--text); font-size: 13px; font-weight: 600; }
+.report-comment small { color: var(--muted); font-weight: 400; }
+.report-comment textarea { width: 100%; min-height: 82px; padding: 11px 12px; resize: vertical; border: 1px solid var(--line); border-radius: 9px; outline: 0; background: var(--surface); color: var(--text); font-size: 13px; line-height: 1.5; }
+.report-comment textarea:focus { border-color: var(--green); box-shadow: 0 0 0 3px rgb(35 77 49 / 10%); }
+.report-comment textarea::placeholder { color: #90968d; }
+.report-turnstile { display: flex; justify-content: center; }
+.report-security, .report-privacy, .report-error { margin: -5px 0 0; color: var(--muted); font-size: 11px; line-height: 1.45; }
+.report-error { color: var(--danger); }
+.report-submit { min-height: 44px; border: 0; border-radius: 9px; background: var(--green); color: #fff; font-weight: 700; cursor: pointer; }
+.report-submit:disabled { opacity: .55; cursor: progress; }
+.report-success { padding: 28px 8px 10px; display: grid; justify-items: center; text-align: center; }
+.report-success strong { font-size: 21px; }
+.report-success p { margin: 8px 0 20px; color: var(--muted); }
+.report-success button, .report-success a { min-height: 40px; padding: 0 18px; display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 9px; background: var(--surface); color: var(--green); font-weight: 600; cursor: pointer; }
 .product-card.is-sold-out { opacity: .58; }
 .stores-section { margin: 70px clamp(20px, 5vw, 72px) 0; padding: 32px 0; display: grid; grid-template-columns: minmax(220px, 1fr) 2fr; gap: 30px; align-items: center; border-top: 1px solid var(--line); }
 .store-list { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
@@ -180,6 +215,10 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .product-bottom { align-items: flex-end; }
   .product-bottom strong { font-size: 14px; }
   .product-actions { grid-template-columns: 1fr; }
+  .product-report { margin-top: 7px; }
+  .report-dialog { width: 100%; max-height: min(760px, calc(100dvh - 10px)); margin: auto 0 0; border-radius: 18px 18px 0 0; }
+  .report-sheet { padding: 19px 16px calc(18px + env(safe-area-inset-bottom)); }
+  .report-reasons { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stores-section { margin: 58px 14px 0; padding: 28px 0; grid-template-columns: 1fr; }
   .store-list { justify-content: flex-start; }
   .data-status { margin: 0 14px 24px; padding: 14px; align-items: flex-start; }

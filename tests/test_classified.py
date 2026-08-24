@@ -281,19 +281,23 @@ def test_beta_on_publishes_the_report_api(tmp_path):
 def test_report_page_is_inert_without_the_beta_block():
     """② /report 직접 접근이 막힌다. 링크를 숨기는 것만으로는 부족하다."""
     page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
-    assert "!beta?.report_api" in page
+    assert "reportConfigFromHome(homeData)" in page
+    assert "if (!reportConfig)" in page
     assert "아직 열리지 않았습니다" in page
     assert "index: false" in page, "접수 페이지가 색인되면 안 된다"
 
 
-def test_card_link_only_appears_when_reportable():
-    """③ 카드 링크가 베타에서만 붙는다."""
+def test_card_report_sheet_only_appears_with_complete_config():
+    """③ 카드의 조용한 링크와 같은 화면 신고창이 베타에서만 붙는다."""
     card = (ROOT / "app/components/product-card.tsx").read_text(encoding="utf-8")
-    assert "{reportable && (" in card
-    assert "/report?rid=" in card
-    for path in ("app/category/page.tsx", "app/search/page.tsx"):
+    assert "{reportConfig && (" in card
+    assert "정보가 잘못됐나요?" in card
+    assert "ProductReportDialog" in card
+    assert 'lazy(() => import("./product-report-dialog")' in card, "신고하지 않는 방문자에게 폼 코드를 미리 보내면 안 된다"
+    assert "/report?rid=" not in card, "상품을 보던 화면에서 이탈시키면 안 된다"
+    for path in ("app/page.tsx", "app/category/page.tsx", "app/search/page.tsx"):
         source = (ROOT / path).read_text(encoding="utf-8")
-        assert "beta?.report_api)}" in source, path
+        assert "reportConfig" in source, path
 
 
 def test_beta_home_uses_the_new_category_names(tmp_path):
@@ -347,7 +351,10 @@ def test_report_api_needs_both_the_endpoint_and_a_sitekey(tmp_path):
 
 def test_report_page_requires_a_sitekey_too():
     page = (ROOT / "app/report/page.tsx").read_text(encoding="utf-8")
-    assert "!beta?.report_api || !beta?.turnstile_sitekey" in page
+    helper = (ROOT / "app/lib/report.ts").read_text(encoding="utf-8")
+    assert "if (!reportConfig)" in page
+    assert 'typeof beta.report_api !== "string" || !beta.report_api' in helper
+    assert 'typeof beta.turnstile_sitekey !== "string" || !beta.turnstile_sitekey' in helper
 
 
 def test_form_renders_a_real_turnstile_widget():
@@ -357,6 +364,14 @@ def test_form_renders_a_real_turnstile_widget():
     assert "api.render(widget.current" in form
     assert '|| "test"' not in form, "토큰을 지어내면 안 된다"
     assert 'widgetState === "failed"' in form, "실패를 사용자에게 알린다"
+    assert 'appearance: "interaction-only"' in form, "사람 확인을 평소에 노출하면 안 된다"
+
+
+def test_inline_form_offers_the_approved_six_reasons():
+    form = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+    for label in ("카테고리", "가격", "품절 여부", "상품명", "이미지", "기타"):
+        assert f'label: "{label}"' in form
+    assert "정보가 잘못됐나요?" in (ROOT / "app/components/product-card.tsx").read_text(encoding="utf-8")
 
 
 # --- Turnstile 연결 (소스 계약) --------------------------------------------
