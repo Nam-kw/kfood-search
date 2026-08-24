@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-23T11:12:17Z",
-    "product_count": 1004,
-    "discovered_count": 1004,
+    "fetched_at": "2026-08-24T01:58:00Z",
+    "product_count": 1002,
+    "discovered_count": 1002,
     "page_count": 51,
     "price_success_rate": 1.0,
-    "image_count": 1004,
+    "image_count": 1002,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 988/1004 from 29 categories"
+      "source_categories 986/1002 from 29 categories"
     ]
   },
   "products": [
@@ -5052,7 +5052,7 @@
       "name_clean": "LOTTE Sweet Biscuits – Binch 102 G",
       "price": 14.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-snack-0055-lotte-sweet-biscuits-binch-102-g-13199",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12752/image_1024/%5BGR-SNACK-0055%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Binch%20102%20G?unique=69aee6c",
       "source_categories": [
@@ -11572,28 +11572,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14503",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WANG Vegetable Dumplings 675G",
-      "name_clean": "WANG Vegetable Dumplings 675G",
-      "price": 20.4,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/fr-mandu-0016-wang-vegetable-dumplings-675g-14503",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14056/image_1024/%5BFR-MANDU-0016%5D%20WANG%20Vegetable%20Dumplings%20675G?unique=679a5a7",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14504",
       "source_variant_id": null,
       "variant_name": null,
@@ -11698,28 +11676,6 @@
       "category_ids": [
         "snacks",
         "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14511",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "GOOD SEOUL Vegetable Dumpling (420G)",
-      "name_clean": "GOOD SEOUL Vegetable Dumpling (420G)",
-      "price": 22.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-mandu-0024-good-seoul-vegetable-dumpling-420g-14511",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14064/image_1024/%5BFR-MANDU-0024%5D%20GOOD%20SEOUL%20Vegetable%20Dumpling%20(420G)?unique=dee1842",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -15797,7 +15753,7 @@
       "name_clean": "Frozen Smoked Fish Ham For Gimbap 500g",
       "price": 39.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/087703100015-frozen-smoked-fish-ham-for-gimbap-500g-17307",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/16842/image_1024/%5B087703100015%5D%20Frozen%20Smoked%20Fish%20Ham%20For%20Gimbap%20500g?unique=10f18ee",
       "source_categories": [
@@ -21970,7 +21926,7 @@
       "variant_name": null,
       "name_raw": "NONGSHIM Gamja Ramyun Multi Pack 585g (117g*5)",
       "name_clean": "NONGSHIM Gamja Ramyun Multi Pack 585g (117g*5)",
-      "price": 28.8,
+      "price": 36.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043020022-nongshim-gamja-ramyun-multi-pack-585g-117g5-18460",
