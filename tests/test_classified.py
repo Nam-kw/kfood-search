@@ -454,6 +454,19 @@ def test_ci_regeneration_writes_to_the_committed_public_dir():
     assert "git diff --exit-code -- public/data" in workflow
 
 
+def test_ci_regenerates_the_same_category_beta_as_the_daily_workflow():
+    """PR 검사는 일일 수집과 같은 스위치·신고 설정으로 공개 파일을 만들어야 한다."""
+    workflow = (ROOT / ".github/workflows/ci.yml").read_text(encoding="utf-8")
+    regenerate = [
+        line.strip() for line in workflow.splitlines()
+        if line.strip().startswith("run: python -m scraper.main") and "--check" in line
+    ]
+    assert len(regenerate) == 1, regenerate
+    assert "--beta-categories" in regenerate[0]
+    assert "REPORT_API_URL: https://feedback.korea-in-uae.com/reports" in workflow
+    assert "TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2" in workflow
+
+
 def test_daily_collection_keeps_the_category_beta_enabled():
     """오늘 공개한 베타가 다음 cron에서 옛 12종으로 되돌아가면 안 된다."""
     workflow = (ROOT / ".github/workflows/scrape.yml").read_text(encoding="utf-8")
