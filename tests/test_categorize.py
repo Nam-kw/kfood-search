@@ -151,9 +151,46 @@ def test_ambiguous_storage_label_stays_unknown():
     assert result.storage_review_reason == "ambiguous_label"
 
 
-def test_halal_unknown_without_store_evidence():
-    result = classify(product(source_categories=["정육"], name_clean="한돈 삼겹살"), "dkj", RULES)
-    assert result.halal_status == "unknown", "매장이 표시하지 않으면 판정하지 않는다"
+@pytest.mark.parametrize(
+    "name",
+    [
+        "돼지국밥 500g",
+        "돈육 불고기 700g",
+        "미니 돈까스 500g",
+        "고추장 삼겹살 530g",
+        "통 오겹살 1kg",
+        "Pork Belly Sliced",
+        "Porcine Oil",
+        "Pure Lard",
+    ],
+)
+def test_explicit_pork_name_is_non_halal(name):
+    result = classify(product(source_categories=["정육"], name_clean=name), "dkj", RULES)
+    assert result.halal_status == "non_halal"
+    assert result.halal_review_reason == "name_explicit_non_halal"
+
+
+@pytest.mark.parametrize(
+    "name,categories",
+    [
+        ("호주산 우삼겹 200g", ["정육"]),
+        ("호주산 우삼겹살 200g", ["정육"]),
+        ("돼지바 아이스크림 70ml", ["과자/빵/차/음료/아이스크림"]),
+        ("돈시몬 오렌지주스 1L", ["음료"]),
+        ("돈까스 소스 415g", ["장류/소스/양념/분말/기름"]),
+        ("돼지갈비 양념 290g", ["장류/소스/양념/분말/기름"]),
+        ("오이고추무침 - 삼겹살 구이와 찰떡 궁합", ["김치/반찬/국/전/튀김/김밥/죽"]),
+    ],
+)
+def test_pork_usage_words_do_not_auto_exclude_product(name, categories):
+    result = classify(product(source_categories=categories, name_clean=name), "dkj", RULES)
+    assert result.halal_status == "unknown"
+
+
+def test_bacon_without_store_statement_stays_review_only():
+    result = classify(product(source_categories=["정육"], name_clean="Turkey Bacon"), "dkj", RULES)
+    assert result.halal_status == "unknown"
+    assert result.halal_review_reason == "name_suggests_non_halal"
 
 
 def test_pork_in_name_does_not_touch_category_review():
@@ -161,7 +198,8 @@ def test_pork_in_name_does_not_touch_category_review():
     assert result.primary_category == "meat"
     assert result.confidence == "high"
     assert result.category_review_reason is None
-    assert result.halal_review_reason == "name_suggests_non_halal"
+    assert result.halal_status == "non_halal"
+    assert result.halal_review_reason == "name_explicit_non_halal"
 
 
 # --- 제외 신호 ------------------------------------------------------------

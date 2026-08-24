@@ -10,16 +10,17 @@ type CatalogBrowserProps = {
   products: Product[];
   shops: Shops;
   defaultSort?: "relevance" | "low" | "high";
+  defaultHalalView?: HalalView;
   /** 베타에서만 상품 카드에 신고 링크와 접수 설정을 전달한다. */
   reportConfig?: ReportConfig;
 };
 
-type HalalView = "exclude" | "all" | "only";
+export type HalalView = "exclude" | "all" | "only";
 
-export function CatalogBrowser({ products, shops, defaultSort = "relevance", reportConfig }: CatalogBrowserProps) {
+export function CatalogBrowser({ products, shops, defaultSort = "relevance", defaultHalalView = "exclude", reportConfig }: CatalogBrowserProps) {
   const [shop, setShop] = useState("all");
   const [inStockOnly, setInStockOnly] = useState(true);
-  const [halalView, setHalalView] = useState<HalalView>("exclude");
+  const [halalView, setHalalView] = useState<HalalView>(defaultHalalView);
   const [sort, setSort] = useState(defaultSort);
   const [limit, setLimit] = useState(36);
   // 서버가 활성 상태의 툴바를 먼저 그리고 핸들러는 하이드레이션 뒤에 붙는다.
@@ -60,7 +61,7 @@ export function CatalogBrowser({ products, shops, defaultSort = "relevance", rep
         <label className="filter-field halal-filter"><span className="sr-only">논할랄 상품 표시</span><select aria-label="논할랄 상품 표시" aria-describedby="halal-filter-note" value={halalView} disabled={!ready} onChange={(event) => { setHalalView(event.target.value as HalalView); setLimit(36); }}><option value="exclude">논할랄 제외</option><option value="all">전체 상품</option><option value="only">논할랄만</option></select></label>
         <label className="sort-field">정렬<select value={sort} disabled={!ready} onChange={(event) => setSort(event.target.value as typeof sort)}><option value="relevance">추천·관련도순</option><option value="low">표시가격 낮은순</option><option value="high">표시가격 높은순</option></select></label>
       </div>
-      <p className="halal-filter-note" id="halal-filter-note">매장이 명시한 논할랄 표시 기준이에요. 표시가 없다고 할랄 인증 상품이라는 뜻은 아니에요.</p>
+      <p className="halal-filter-note" id="halal-filter-note">매장 표시와 상품명의 명확한 돼지고기 표현을 기준으로 분류해요. 표시가 없다고 할랄 인증 상품이라는 뜻은 아니에요.</p>
       <p className="filtered-count">현재 조건에서 {filtered.length.toLocaleString("ko-KR")}개</p>
       <div className="product-grid results-grid">
         {filtered.slice(0, limit).map((product) => <ProductCard product={product} shopName={shops[product.s]?.name || product.s} reportConfig={reportConfig} key={product.rid} />)}

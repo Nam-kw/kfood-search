@@ -70,6 +70,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
             url={`/data/categories/${selected}.json`}
             eyebrow="카테고리"
             title={categoryLabel(selected)}
+            defaultHalalView={selected === "non-halal" ? "only" : "exclude"}
             emptyTitle="이 카테고리에 상품이 없어요"
             emptyBody="다른 카테고리를 둘러보세요."
           />

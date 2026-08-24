@@ -14,6 +14,7 @@ DEFAULT_GZIP_BUDGET_BYTES = 1_500_000
 
 # 상품 사진은 R2 에 있고 이 도메인으로 서비스한다. 시험용 r2.dev 는 껐다(401).
 IMAGE_BASE_URL = "https://images.korea-in-uae.com"
+NON_HALAL_CATEGORY = {"id": "non-halal", "ko": "논할랄 상품", "en": "Non-Halal Products"}
 
 
 def build_public_indexes(
@@ -86,6 +87,10 @@ def build_public_indexes(
     for item in items:
         for category in item.get("c", ["other"]):
             by_category[category].append(item)
+        # 논할랄은 주 카테고리를 대체하지 않는 교차 분류다. 예를 들어 논할랄
+        # 라면은 noodles 목록에도, non-halal 목록에도 함께 들어간다.
+        if item.get("h") == "non_halal":
+            by_category[NON_HALAL_CATEGORY["id"]].append(item)
 
     category_root = public_root / "categories"
     for category, category_items in by_category.items():
@@ -113,6 +118,8 @@ def build_public_indexes(
     # 어긋나면 화면에 이름 없는 ID 가 뜬다.
     definitions = _read_json(project_root / "config/category_rules.json", {}).get(
         "categories", []) if beta_categories else categories
+    if beta_categories:
+        definitions = [*definitions, NON_HALAL_CATEGORY]
     home: Dict[str, Any] = {
         "shops": shops,
         "category_definitions": [

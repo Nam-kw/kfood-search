@@ -18,10 +18,20 @@ SHOPIFY_SHOPS = frozenset({"asaks", "1004"})
 DERIVED_FIELD = "source_categories"
 SIGNAL_FIELDS = ("source_product_type", "source_categories", "source_tags", "source_collections")
 
-# 매장이 명시하지 않은 논할랄은 판정하지 않는다. 검토 사유로만 남긴다.
-NON_HALAL_NAME_RE = re.compile(
-    r"(?:\bpork\b|\bbacon\b|\bham\b|\blard\b|삼겹|목살|돼지|베이컨)", re.I
+# 매장 표기가 없더라도 이름 자체가 돼지고기를 명시하면 공개 필터에 반영한다.
+# 단일 글자 `돈`이나 `삼겹`은 쓰지 않는다. `우삼겹` 같은 소고기를 함께 잡기
+# 때문이다. bacon·ham·sausage·gelatin도 할랄 대체품이 있어 검토 신호로만 둔다.
+NON_HALAL_NAME_STRONG_RE = re.compile(
+    r"(?:\bpork\b|\bporcine\b|\blard\b|돼지고기|돼지|돈육|돈까스|돈가스|돈카츠|(?<![우소])삼겹살|오겹살)",
+    re.I,
 )
+NON_HALAL_NAME_REVIEW_RE = re.compile(
+    r"(?:\bbacon\b|\bham\b|\bsausage\b|\bgelatin\b|베이컨|햄|소시지|젤라틴|목살)",
+    re.I,
+)
+# 돼지고기 이름이 실제 성분이 아니라 용도 설명에만 등장하는 흔한 경우다.
+NON_HALAL_USE_CONTEXT_RE = re.compile(r"(?:어울|궁합|곁들)", re.I)
+NON_HALAL_NAME_EXCEPTION_RE = re.compile(r"(?:돼지바)", re.I)
 CJK_RE = re.compile(r"[㄰-㆏가-힯一-鿿]")
 
 
@@ -405,8 +415,17 @@ def _decide_storage(result: Result, storages: Set[str]) -> None:
 def _decide_halal(result: Result) -> None:
     if result.halal_status != "unknown":
         return
-    if NON_HALAL_NAME_RE.search(result.name_clean):
-        # 카테고리 판정은 건드리지 않는다. 검토 사유로만 남긴다.
+    strong = NON_HALAL_NAME_STRONG_RE.search(result.name_clean)
+    # '돈까스 소스', '돼지갈비 양념'은 고기 자체가 아닐 수 있다. 소스 카테고리와
+    # '삼겹살과 잘 어울림' 같은 용도 문구는 자동 제외하지 않고 검토 대상으로 둔다.
+    use_only = result.primary_category == "sauces-seasonings" or bool(
+        NON_HALAL_USE_CONTEXT_RE.search(result.name_clean)
+    ) or bool(NON_HALAL_NAME_EXCEPTION_RE.search(result.name_clean))
+    if strong and not use_only:
+        result.halal_status = "non_halal"
+        result.halal_review_reason = "name_explicit_non_halal"
+    elif strong or NON_HALAL_NAME_REVIEW_RE.search(result.name_clean):
+        # 카테고리 판정은 건드리지 않는다. 애매한 이름은 검토 사유로만 남긴다.
         result.halal_review_reason = "name_suggests_non_halal"
 
 

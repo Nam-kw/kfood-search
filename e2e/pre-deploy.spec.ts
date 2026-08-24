@@ -26,6 +26,13 @@ async function validPrices(page: Page): Promise<number[]> {
  * 그래서 HTTP 확인이 아니라 실제 클릭으로 검증합니다.
  */
 test.describe("배포 전 전체 검증", () => {
+  test("홈의 카테고리 펼치기 버튼은 하이드레이션 전 잠겨 있다", async ({ request }) => {
+    const response = await request.get("/");
+    expect(response.ok()).toBe(true);
+    const html = await response.text();
+    expect(html).toMatch(/<button[^>]*class="category-more-toggle"[^>]*disabled/);
+  });
+
   test("홈의 모든 내부 링크를 클릭해 이동한다", async ({ page }) => {
     const watch = watchForFailures(page);
     await page.goto("/");
@@ -42,7 +49,7 @@ test.describe("배포 전 전체 검증", () => {
     for (const href of hrefs) {
       await page.goto("/");
       const link = page.locator(`a[href="${href}"]`).first();
-      if (!(await link.isVisible())) await page.locator(".category-more summary").click();
+      if (!(await link.isVisible())) await page.locator(".category-more-toggle").click();
       await link.click();
       await page.waitForLoadState("domcontentloaded");
       const current = new URL(page.url());
@@ -64,7 +71,7 @@ test.describe("배포 전 전체 검증", () => {
     for (let index = 0; index < count; index += 1) {
       await page.goto("/");
       const link = page.locator(".category-grid a").nth(index);
-      if (!(await link.isVisible())) await page.locator(".category-more summary").click();
+      if (!(await link.isVisible())) await page.locator(".category-more-toggle").click();
       await link.click();
       await page.waitForURL(/\/category\?c=/);
       await expect(page.locator(".product-card").first()).toBeVisible();
@@ -80,11 +87,11 @@ test.describe("배포 전 전체 검증", () => {
     await expect(page.locator(".additional-categories a").first()).toBeHidden();
     const before = new URL(page.url()).pathname;
 
-    await page.locator(".category-more summary").click();
-    await expect(page.locator(".category-more")).toHaveAttribute("open", "");
+    await page.locator(".category-more-toggle").click();
+    await expect(page.locator(".category-more-toggle")).toHaveAttribute("aria-expanded", "true");
     await expect(page.locator(".additional-categories a").first()).toBeVisible();
     const lastCategory = await page.locator(".additional-categories a").last().boundingBox();
-    const collapseControl = await page.locator(".category-more summary").boundingBox();
+    const collapseControl = await page.locator(".category-more-toggle").boundingBox();
     expect(lastCategory, "마지막 추가 카테고리의 위치를 읽을 수 있어야 함").not.toBeNull();
     expect(collapseControl, "접기 버튼의 위치를 읽을 수 있어야 함").not.toBeNull();
     expect(
@@ -252,6 +259,19 @@ test.describe("배포 전 전체 검증", () => {
     await expect(page.locator(".halal-filter-note")).toContainText("할랄 인증 상품이라는 뜻은 아니에요");
 
     watch.assertClean("논할랄 필터와 배지");
+  });
+
+  test("논할랄 카테고리는 기존 카테고리를 유지한 상품을 함께 보여준다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await page.goto("/category?c=non-halal");
+    await waitForCatalog(page);
+
+    await expect(page.getByRole("combobox", { name: "논할랄 상품 표시" })).toHaveValue("only");
+    const cards = page.locator(".product-card");
+    await expect.poll(() => cards.count(), { message: "논할랄 카테고리 상품" }).toBeGreaterThan(0);
+    await expect(page.locator(".non-halal-badge")).toHaveCount(await cards.count());
+
+    watch.assertClean("논할랄 가상 카테고리");
   });
 
   test("모바일 헤더는 홈과 구매 목록만 간결하게 유지한다", async ({ page }) => {

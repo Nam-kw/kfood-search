@@ -15,7 +15,7 @@ from .categorize import Rules, classify
 
 SCHEMA_VERSION = 1
 # 분류 규칙이 바뀌면 올린다. 신고를 어느 판이 낸 결과인지 되짚는 근거다.
-CLASSIFIER_VERSION = "1.4"
+CLASSIFIER_VERSION = "1.5"
 
 # 화면에 적용할 신뢰도. low·review 는 other 로 간다.
 APPLIED_CONFIDENCE = ("high", "medium")
@@ -34,9 +34,9 @@ def build(shops: Dict[str, Iterable[Dict[str, Any]]], rules: Rules,
         for product in shops[shop]:
             outcome = classify(product, shop, rules)
             entry: Dict[str, Any] = {"c": outcome.primary_category, "cf": outcome.confidence}
-            # 매장이 명시한 논할랄만 공개 필터로 보낸다. 상품명만 보고 의심한
-            # `review`와 아무 표시가 없는 `unknown`은 할랄/논할랄 어느 쪽으로도
-            # 단정하지 않는다.
+            # 매장 명시 또는 상품명에 돼지고기가 명확한 경우만 공개 필터로 보낸다.
+            # bacon·ham처럼 대체품이 있는 `review`와 아무 표시가 없는 `unknown`은
+            # 할랄/논할랄 어느 쪽으로도 단정하지 않는다.
             if outcome.halal_status == "non_halal":
                 entry["h"] = "non_halal"
             reason = outcome.category_review_reason or outcome.resolution_reason

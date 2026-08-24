@@ -1,31 +1,16 @@
 import {
   ArrowRight,
-  Beef,
-  ChevronDown,
-  Cookie,
-  CupSoda,
-  Fish,
-  House,
-  Leaf,
-  Milk,
-  NotebookPen,
-  Package,
-  Salad,
   Search,
-  Sparkles,
-  Snowflake,
-  Soup,
-  Waves,
-  CookingPot
 } from "lucide-react";
 import homeJson from "@/public/data/home.json";
+import { HomeCategories, type HomeCategory } from "./components/home-categories";
 import { SiteFooter } from "./components/site-footer";
 import { SiteHeader } from "./components/site-header";
 import type { Shops } from "./lib/catalog";
 
 type HomeData = {
   shops: Shops;
-  category_definitions: Array<{ id: string; ko: string; en: string }>;
+  category_definitions: HomeCategory[];
   beta?: {
     classifier_version?: string;
     report_api?: string;
@@ -34,23 +19,6 @@ type HomeData = {
 };
 
 const home = homeJson as HomeData;
-const categoryIcons: Record<string, typeof Soup> = {
-  noodles: Soup,
-  "rice-grains-flour": Waves,
-  "sauces-seasonings": CookingPot,
-  "kimchi-sides": Leaf,
-  "ready-meals": Package,
-  "snacks-bakery-desserts": Cookie,
-  beverages: CupSoda,
-  produce: Salad,
-  "tofu-dairy-eggs": Milk,
-  meat: Beef,
-  "seafood-fishcake-dried": Fish,
-  seaweed: Snowflake,
-  "household-kitchen": House,
-  "beauty-personal-care": Sparkles,
-  "lifestyle-stationery": NotebookPen,
-};
 
 const formatCheckedAt = (value: string) =>
   new Intl.DateTimeFormat("ko-KR", {
@@ -62,21 +30,9 @@ const formatCheckedAt = (value: string) =>
   }).format(new Date(value));
 
 export default function HomePage() {
-  const featuredCategories = home.category_definitions.slice(0, 8);
-  const moreCategories = home.category_definitions.slice(8);
   const shops = Object.entries(home.shops);
   const allFresh = shops.every(([, shop]) => shop.st === "fresh");
   const lastChecked = shops[0]?.[1].t;
-
-  const categoryLink = (category: HomeData["category_definitions"][number]) => {
-    const Icon = categoryIcons[category.id] || Package;
-    return (
-      <a href={`/category?c=${category.id}`} key={category.id}>
-        <Icon size={21} aria-hidden="true" />
-        <span>{category.ko}</span>
-      </a>
-    );
-  };
 
   return (
     <div className="site-shell">
@@ -103,21 +59,7 @@ export default function HomePage() {
           <div className="section-heading">
             <h2>카테고리</h2>
           </div>
-          <div className="category-grid featured-categories">
-            {featuredCategories.map(categoryLink)}
-          </div>
-          {moreCategories.length > 0 && (
-            <details className="category-more">
-              <summary>
-                <span className="category-more-open">더 많은 카테고리 보기</span>
-                <span className="category-more-close">카테고리 접기</span>
-                <ChevronDown size={17} aria-hidden="true" />
-              </summary>
-              <div className="category-grid additional-categories">
-                {moreCategories.map(categoryLink)}
-              </div>
-            </details>
-          )}
+          <HomeCategories categories={home.category_definitions} />
         </section>
 
         <section className="content-section promotions-section">
