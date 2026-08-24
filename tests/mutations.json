@@ -430,8 +430,8 @@
     "label": "할랄 검토가 카테고리를 오염시키지 않는다",
     "file": "scraper/categorize.py",
     "tests": "tests/test_categorize.py",
-    "find": "    if NON_HALAL_NAME_RE.search(result.name_clean):",
-    "replace": "    if NON_HALAL_NAME_RE.search(result.name_clean) and not setattr(result, 'category_review_reason', 'pork'):"
+    "find": "    if strong and not use_only:",
+    "replace": "    if strong:"
   },
   {
     "label": "채널 신호를 프로모션으로 세지 않는다",
@@ -763,11 +763,18 @@
     "replace": "                if False:"
   },
   {
-    "label": "명시적 논할랄만 공개한다",
+    "label": "확정된 논할랄만 공개한다",
     "file": "scraper/classified.py",
     "tests": "tests/test_classified.py",
     "find": "            if outcome.halal_status == \"non_halal\":\n                entry[\"h\"] = \"non_halal\"",
     "replace": "            if False:\n                entry[\"h\"] = \"non_halal\""
+  },
+  {
+    "label": "논할랄은 주 카테고리와 겹쳐 보인다",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "        if item.get(\"h\") == \"non_halal\":\n            by_category[NON_HALAL_CATEGORY[\"id\"]].append(item)",
+    "replace": "        if False:\n            by_category[NON_HALAL_CATEGORY[\"id\"]].append(item)"
   },
   {
     "label": "variant 논할랄 표시는 보존한다",
@@ -836,8 +843,8 @@
     "label": "OFF 면 신고 API 를 내보내지 않는다",
     "file": "scraper/indexer.py",
     "tests": "tests/test_classified.py",
-    "find": "    if beta_categories:",
-    "replace": "    if True:"
+    "find": "    if beta_categories:\n        # 신고 창구는 접수 주소와 Turnstile sitekey 가 **둘 다** 있을 때만 연다.",
+    "replace": "    if True:\n        # 신고 창구는 접수 주소와 Turnstile sitekey 가 **둘 다** 있을 때만 연다."
   },
   {
     "label": "접수 주소와 sitekey 가 둘 다 필요",

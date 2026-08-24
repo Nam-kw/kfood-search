@@ -1,5 +1,5 @@
 {
-  "classifier_version": "1.4",
+  "classifier_version": "1.5",
   "generated_at": "2026-08-24T11:58:38Z",
   "results": {
     "1004": {
@@ -8867,6 +8867,7 @@
       "12404": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "12405": {
@@ -8931,6 +8932,7 @@
       "12424": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "12426": {
@@ -8974,7 +8976,8 @@
       },
       "12437": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "12438": {
         "c": "ready-meals",
@@ -9007,6 +9010,7 @@
       "12446": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "12448": {
@@ -9049,15 +9053,18 @@
       "12458": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "12460": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "12461": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "12462": {
         "c": null,
@@ -10039,7 +10046,8 @@
       },
       "13073": {
         "c": "kimchi-sides",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "13075": {
         "c": "kimchi-sides",
@@ -11015,6 +11023,7 @@
       "13696": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "13697": {
@@ -11088,6 +11097,7 @@
       "13796": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "13815": {
@@ -11342,6 +11352,7 @@
       "14328": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "14329": {
@@ -11363,7 +11374,8 @@
       },
       "14333": {
         "c": "kimchi-sides",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "14334": {
         "c": null,
@@ -11692,39 +11704,48 @@
       },
       "14508": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14509": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14510": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14511": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14512": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14513": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14514": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14516": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14519": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14522": {
         "c": "meat",
@@ -11732,35 +11753,43 @@
       },
       "14524": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14525": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14526": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14527": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14528": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14529": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14530": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14532": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14533": {
         "c": "meat",
@@ -11768,7 +11797,8 @@
       },
       "14534": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14536": {
         "c": "meat",
@@ -11963,7 +11993,8 @@
       },
       "14614": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14626": {
         "c": "tofu-dairy-eggs",
@@ -11988,7 +12019,8 @@
       },
       "14637": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14638": {
         "c": "ready-meals",
@@ -12038,7 +12070,8 @@
       },
       "14691": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "14694": {
         "c": "seafood-fishcake-dried",
@@ -12122,7 +12155,8 @@
       },
       "14731": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "14733": {
         "c": null,
@@ -12196,7 +12230,8 @@
       },
       "14822": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "14837": {
         "c": "produce",
@@ -12234,7 +12269,8 @@
       },
       "14847": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "14848": {
         "c": null,
@@ -12500,16 +12536,19 @@
       },
       "15016": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "15024": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "15026": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "15029": {
@@ -12719,6 +12758,7 @@
       "15211": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "15212": {
@@ -12732,11 +12772,13 @@
       },
       "15216": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "15217": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "15221": {
         "c": null,
@@ -12952,7 +12994,8 @@
       },
       "15428": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "15435": {
         "c": "meat",
@@ -12977,7 +13020,8 @@
       },
       "15444": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "15445": {
         "c": "meat",
@@ -13009,7 +13053,8 @@
       },
       "15453": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "15455": {
         "c": "meat",
@@ -13288,7 +13333,8 @@
       },
       "15546": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "15547": {
         "c": "household-kitchen",
@@ -14792,6 +14838,7 @@
       "1000": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "unresolved_broad"
       },
       "1002": {
@@ -14894,7 +14941,8 @@
       },
       "1110": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "1111": {
         "c": "meat",
@@ -15044,7 +15092,8 @@
       },
       "1377": {
         "c": "ready-meals",
-        "cf": "medium"
+        "cf": "medium",
+        "h": "non_halal"
       },
       "1388": {
         "c": null,
@@ -15097,7 +15146,8 @@
       },
       "1452": {
         "c": "ready-meals",
-        "cf": "low"
+        "cf": "low",
+        "h": "non_halal"
       },
       "1458": {
         "c": "ready-meals",
@@ -15105,7 +15155,8 @@
       },
       "1459": {
         "c": "meat",
-        "cf": "high"
+        "cf": "high",
+        "h": "non_halal"
       },
       "1460": {
         "c": "ready-meals",
@@ -15344,7 +15395,8 @@
       },
       "1637": {
         "c": "ready-meals",
-        "cf": "low"
+        "cf": "low",
+        "h": "non_halal"
       },
       "1651": {
         "c": "sauces-seasonings",
@@ -15436,11 +15488,13 @@
       },
       "1696": {
         "c": "ready-meals",
-        "cf": "low"
+        "cf": "low",
+        "h": "non_halal"
       },
       "1697": {
         "c": "ready-meals",
-        "cf": "low"
+        "cf": "low",
+        "h": "non_halal"
       },
       "1698": {
         "c": "ready-meals",
@@ -15485,6 +15539,7 @@
       "1708": {
         "c": null,
         "cf": "review",
+        "h": "non_halal",
         "r": "no_matching_rule"
       },
       "1711": {
@@ -21145,6 +21200,7 @@
       "18482": {
         "c": "ready-meals",
         "cf": "medium",
+        "h": "non_halal",
         "r": "broad_store_label_only"
       },
       "18483": {

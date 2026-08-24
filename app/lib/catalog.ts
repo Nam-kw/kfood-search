@@ -7,7 +7,7 @@ export type ProductBase = {
   promo?: string;
   exp?: string;
   c?: string[];
-  /** 매장이 명시적으로 논할랄이라고 표시한 상품에만 있다. */
+  /** 매장 명시 또는 상품명에 돼지고기가 명확한 상품에만 있다. */
   h?: "non_halal";
   u: string;
   /** 미러링된 상품 이미지 경로. 사진이 없는 상품에는 없다. */

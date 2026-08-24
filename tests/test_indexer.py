@@ -67,7 +67,7 @@ def test_explicit_zero_promotion_keeps_null_price_and_status() -> None:
     assert item["ps"] == "explicit_free_promotion"
 
 
-def test_public_product_only_exposes_explicit_non_halal_from_the_classifier() -> None:
+def test_public_product_exposes_only_classifier_approved_non_halal() -> None:
     product = {
         "source_product_id": "1888",
         "source_variant_id": None,
@@ -343,10 +343,14 @@ def test_promotion_index_contains_all_badged_products_without_a_preview_cap(tmp_
 
 def test_home_uses_a_light_promotion_link_and_inline_category_expansion() -> None:
     page = (Path(__file__).resolve().parents[1] / "app/page.tsx").read_text(encoding="utf-8")
+    categories = (Path(__file__).resolve().parents[1] / "app/components/home-categories.tsx").read_text(encoding="utf-8")
     assert 'href="/category?promo=1"' in page
     assert "ProductCard" not in page, "홈이 할인 상품 카드와 이미지를 다시 렌더하면 안 된다"
-    assert '<details className="category-more">' in page
-    assert "더 많은 카테고리 보기" in page
+    assert "<HomeCategories" in page
+    assert "<details" not in categories, "Safari에서 summary 순서가 달라지므로 쓰지 않는다"
+    assert 'className={`category-more-toggle' in categories
+    assert "더 많은 카테고리 보기" in categories
+    assert categories.index('className="additional-categories"') < categories.index("category-more-toggle")
 
 
 def test_no_source_file_reads_home_categories() -> None:

@@ -3,6 +3,7 @@
 import { ArrowRight, RefreshCw } from "lucide-react";
 import { useEffect, useState } from "react";
 import { CatalogBrowser } from "./catalog-browser";
+import type { HalalView } from "./catalog-browser";
 import type { Product, Shops } from "@/app/lib/catalog";
 import type { ReportConfig } from "@/app/lib/report";
 import { scoreProducts, type AliasGroup } from "@/app/lib/search";
@@ -32,6 +33,7 @@ type RemoteCatalogProps = {
   emptyTitle: string;
   emptyBody: string;
   defaultSort?: "relevance" | "low" | "high";
+  defaultHalalView?: HalalView;
   reportConfig?: ReportConfig;
 };
 
@@ -43,6 +45,7 @@ export function RemoteCatalog({
   emptyTitle,
   emptyBody,
   defaultSort = "relevance",
+  defaultHalalView = "exclude",
   reportConfig,
 }: RemoteCatalogProps) {
   const [state, setState] = useState<State>("loading");
@@ -114,7 +117,7 @@ export function RemoteCatalog({
       {state === "ready" && products.length > 0 && (
         <>
           <div className="result-note">상품의 용량과 묶음 수가 다를 수 있어요. 가격은 각 상품의 표시가격입니다.</div>
-          <CatalogBrowser products={products} shops={data!.shops} defaultSort={defaultSort} reportConfig={reportConfig} />
+          <CatalogBrowser products={products} shops={data!.shops} defaultSort={defaultSort} defaultHalalView={defaultHalalView} reportConfig={reportConfig} />
         </>
       )}
 

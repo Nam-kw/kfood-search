@@ -48,13 +48,15 @@ def test_variant_disagreement_is_not_resolved_arbitrarily():
     assert entry["r"] == "variant_disagreement"
 
 
-def test_only_explicit_non_halal_is_stored():
+def test_store_statement_and_explicit_pork_name_are_stored():
     explicit = product("1", source_categories=["Non-Halal"])
-    unknown = product("2", source_categories=["면류"])
-    payload = classified.build({"dkj": [explicit, unknown]}, RULES, "t")
+    named = product("2", "돼지국밥", source_categories=["간편식/통조림"])
+    unknown = product("3", "우삼겹", source_categories=["정육"])
+    payload = classified.build({"dkj": [explicit, named, unknown]}, RULES, "t")
 
     assert payload["results"]["dkj"]["1"]["h"] == "non_halal"
-    assert "h" not in payload["results"]["dkj"]["2"]
+    assert payload["results"]["dkj"]["2"]["h"] == "non_halal"
+    assert "h" not in payload["results"]["dkj"]["3"]
 
 
 def test_non_halal_variant_does_not_create_a_category_disagreement():
@@ -144,6 +146,27 @@ def test_beta_on_does_not_mix_old_and_new_categories(tmp_path):
               "meat-seafood", "rice-grains", "household"}
     assert not (new & legacy), sorted(new & legacy)
     assert {"seafood-fishcake-dried", "lifestyle-stationery", "other"} <= new
+
+
+def test_non_halal_is_a_virtual_category_without_replacing_primary_category(tmp_path):
+    build_public_indexes(ROOT / "data", tmp_path, True)
+    home = json.loads((tmp_path / "home.json").read_text(encoding="utf-8"))
+    assert {entry["id"] for entry in home["category_definitions"]} >= {"meat", "non-halal"}
+
+    virtual = json.loads(
+        (tmp_path / "categories" / "non-halal.json").read_text(encoding="utf-8")
+    )["items"]
+    assert virtual, "논할랄 목록에 실제 상품이 있어야 계약을 검증할 수 있다"
+    assert all(item.get("h") == "non_halal" for item in virtual)
+    assert all("non-halal" not in item["c"] for item in virtual), "주 카테고리를 덮으면 안 된다"
+
+    primary_ids = {
+        item["rid"]
+        for path in (tmp_path / "categories").glob("*.json")
+        if path.name != "non-halal.json"
+        for item in json.loads(path.read_text(encoding="utf-8"))["items"]
+    }
+    assert {item["rid"] for item in virtual} <= primary_ids
 
 
 def test_beta_on_sends_low_and_review_to_other(tmp_path):
@@ -349,7 +372,7 @@ def test_beta_home_uses_the_new_category_names(tmp_path):
     off = {entry["id"] for entry in _home(tmp_path / "off", False)["category_definitions"]}
     on = {entry["id"] for entry in _home(tmp_path / "on", True)["category_definitions"]}
     rules = json.loads((ROOT / "config/category_rules.json").read_text(encoding="utf-8"))
-    assert on == {entry["id"] for entry in rules["categories"]}
+    assert on == {entry["id"] for entry in rules["categories"]} | {"non-halal"}
     assert "frozen" in off and "frozen" not in on
 
 
