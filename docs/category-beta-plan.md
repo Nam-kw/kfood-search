@@ -81,7 +81,7 @@ PR 2  feedback Worker + D1 + 운영 명령  완료 (5a2d52e · 312d1d4)
 PR 3  override 적용 + 신고 화면 + E2E    완료 (PR #36)
 보안 보강 Turnstile 검증·토큰 재시도      완료 (PR #37)
 preview 실제 왕복·라벨 수정               완료 (PR #38)
-PR 4  production 베타 공개              대기 — 운영 Turnstile 준비가 선행 조건
+PR 4  production 베타 공개              진행 중 — 운영 Turnstile·비공개 신고 경로 검증 완료
 ```
 
 ## preview에서 검증 완료한 범위 — 정확히
@@ -106,16 +106,17 @@ PR 4  production 베타 공개              대기 — 운영 Turnstile 준비�
 ### production 구간 — 여기서부터 실제 키
 
 ```
-5  ⏳ production Turnstile 생성 · production secret 설정
+5  ✅ production Turnstile 생성 · production secret 설정
    preview 와 키·secret 을 섞지 않는다
-6  ⏳ production feedback Worker 배포. 신고 UI 는 아직 OFF
-7  ⏳ 실제 토큰으로 신고 1건 성공 · 같은 토큰 재사용이 거부되는지 확인
-8  ⏳ 성공한 뒤에만 베타 카테고리와 신고 링크를 켠다
+6  ✅ production feedback Worker 배포. 신고 UI 는 아직 OFF
+7  ✅ 실제 토큰으로 신고 1건 성공 · 같은 토큰 재사용 거부 · 시험 행 정리 확인
+8  🔄 성공한 뒤에만 베타 카테고리와 신고 링크를 켠다
 9  실패하면 스위치 OFF 로 즉시 복구
 ```
 
-현재 차단점은 코드가 아니다. Turnstile widget을 만들 권한의 운영 API token이 이 환경에
-없다. `Account.Turnstile:Edit` 범위 토큰을 로컬 파일에만 저장한 뒤 5번부터 재개한다.
+운영 Turnstile과 비공개 feedback Worker는 준비됐고, 실제 브라우저 토큰 신고 성공과
+같은 토큰 재사용 거부까지 확인했다. 이제 자동 수집의 생성·검사 명령 모두에 베타 스위치와
+공개 설정을 고정한 뒤 본 사이트를 공개한다.
 
 **8 번은 자동 테스트로 대체되지 않는다.** 진짜 Turnstile 토큰은 브라우저에서
 위젯이 렌더돼야 나온다. curl 로는 실패 경로만 확인할 수 있다.
