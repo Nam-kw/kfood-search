@@ -1,0 +1,53 @@
+{
+  "started_at": "2026-08-24T19:57:08Z",
+  "shops": [
+    {
+      "shop": "1004",
+      "ok": true,
+      "product_count": 1560,
+      "price_success_rate": 1.0,
+      "image_count": 1559,
+      "image_coverage_rate": 0.999359
+    },
+    {
+      "shop": "asaks",
+      "ok": true,
+      "product_count": 590,
+      "price_success_rate": 1.0,
+      "image_count": 590,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "shinsunmi",
+      "ok": true,
+      "product_count": 998,
+      "price_success_rate": 1.0,
+      "image_count": 998,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "onemart",
+      "ok": true,
+      "product_count": 469,
+      "price_success_rate": 1.0,
+      "image_count": 469,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "dkj",
+      "ok": false,
+      "error": "ValidationError: dkj: discovered zero products; parsed zero products; catalogue coverage regression: 0 product(s) < expected minimum 1; price parse rate 0.0% < 95% (0/0); pagination regression: 0 populated page(s) < expected 2; product count dropped 100.0%: 1195 -> 0"
+    },
+    {
+      "shop": "hmart",
+      "ok": false,
+      "error": "ValidationError: hmart: discovered zero products; parsed zero products; catalogue coverage regression: 0 product(s) < expected minimum 100; price parse rate 0.0% < 95% (0/0); pagination regression: 0 populated page(s) < expected 1; product count dropped 100.0%: 217 -> 0"
+    }
+  ],
+  "index": {
+    "item_count": 5029,
+    "gzip_bytes": 438352
+  },
+  "success_count": 4,
+  "failure_count": 2
+}

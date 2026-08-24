@@ -5,7 +5,7 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-08-24T15:12:48Z",
+    "fetched_at": "2026-08-24T19:57:08Z",
     "product_count": 1560,
     "discovered_count": 1560,
     "page_count": 7,
@@ -13,8 +13,8 @@
     "image_count": 1559,
     "image_coverage_rate": 0.999359,
     "warnings": [
-      "collections 95 indexed for 1542 products",
-      "source_collection_products 1542/1560 rows 1542/1560"
+      "collections 95 indexed for 1543 products",
+      "source_collection_products 1543/1560 rows 1543/1560"
     ]
   },
   "products": [
@@ -7298,16 +7298,23 @@
       "url": "https://1004gourmet.com/products/cheeza-cheddar-cheese-biscuit?variant=43914185736258",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d1a4bdb8c30ce3bd6f9f27cb49049849.webp?v=1782981999",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -8636,19 +8643,28 @@
       "variant_name": null,
       "name_raw": "Crisp Choco Snack",
       "name_clean": "Crisp Choco Snack",
-      "price": 10.0,
+      "price": 13.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/crisp-choco-snack?variant=43914490806338",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/750b29b2e56ad51e4238e0a2113b053a.jpg?v=1782982846",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -20371,19 +20387,22 @@
       "variant_name": null,
       "name_raw": "Otonano Furikake Bonito Flavor",
       "name_clean": "Otonano Furikake Bonito Flavor",
-      "price": 7.0,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/otonano-furikake-bonito-flavor?variant=43918783774786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8e8abc7735ce0b3e69e3fd089dd2e5db.jpg?v=1782993424",
       "source_categories": [
+        "Sauces & Seasonings & Oils",
         "Seasonings & Spices"
       ],
       "source_product_type": "Seasonings & Spices",
       "source_tags": [
+        "Sauces & Seasonings & Oils",
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
       "category_ids": [
@@ -28950,18 +28969,27 @@
       "url": "https://1004gourmet.com/products/yaki-edamame-snack-non-fry?variant=43919673557058",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9b46f0d3cd510fb985b27daf26409246.webp?v=1782999425",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Seaweed Snacks",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Seaweed Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Seaweed Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
+        "seaweed",
         "snacks"
       ],
       "expiry_date": null,
@@ -49583,7 +49611,7 @@
       "name_clean": "Big Dumpling",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/big-dumpling?variant=43920692478018",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/894caef54ea892f197749e7598e5d72c.webp?v=1783021212",
       "source_categories": [
