@@ -71,7 +71,12 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
             />
           ) : null}
           {(!product.im || imageFailed) && <Package size={32} aria-hidden="true" />}
-          {badge && <span>{badge}</span>}
+          {(badge || product.h === "non_halal") && (
+            <div className="product-badges">
+              {badge ? <span className="promotion-badge">{badge}</span> : null}
+              {product.h === "non_halal" ? <span className="non-halal-badge">논할랄</span> : null}
+            </div>
+          )}
         </div>
         <p>{shopName}{product.a === "out_of_stock" ? " · 품절" : ""}</p>
         <h3>{product.n}</h3>

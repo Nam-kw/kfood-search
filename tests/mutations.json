@@ -759,8 +759,22 @@
     "label": "variant 불일치는 확정하지 않는다",
     "file": "scraper/classified.py",
     "tests": "tests/test_classified.py",
-    "find": "            if previous and previous != entry:",
-    "replace": "            if False:"
+    "find": "                if previous.get(\"r\") == \"variant_disagreement\" or previous_category != entry_category:",
+    "replace": "                if False:"
+  },
+  {
+    "label": "명시적 논할랄만 공개한다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "            if outcome.halal_status == \"non_halal\":\n                entry[\"h\"] = \"non_halal\"",
+    "replace": "            if False:\n                entry[\"h\"] = \"non_halal\""
+  },
+  {
+    "label": "variant 논할랄 표시는 보존한다",
+    "file": "scraper/classified.py",
+    "tests": "tests/test_classified.py",
+    "find": "                non_halal = previous.get(\"h\") == \"non_halal\" or entry.get(\"h\") == \"non_halal\"",
+    "replace": "                non_halal = False"
   },
   {
     "label": "분류 결과는 최소 필드만",

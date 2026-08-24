@@ -48,11 +48,43 @@ def test_variant_disagreement_is_not_resolved_arbitrarily():
     assert entry["r"] == "variant_disagreement"
 
 
+def test_only_explicit_non_halal_is_stored():
+    explicit = product("1", source_categories=["Non-Halal"])
+    unknown = product("2", source_categories=["면류"])
+    payload = classified.build({"dkj": [explicit, unknown]}, RULES, "t")
+
+    assert payload["results"]["dkj"]["1"]["h"] == "non_halal"
+    assert "h" not in payload["results"]["dkj"]["2"]
+
+
+def test_non_halal_variant_does_not_create_a_category_disagreement():
+    payload = classified.build({"dkj": [
+        product("1", source_categories=["면류", "Non-Halal"]),
+        product("1", source_categories=["면류"]),
+    ]}, RULES, "t")
+
+    entry = payload["results"]["dkj"]["1"]
+    assert entry["c"] == "noodles" and entry["cf"] == "high"
+    assert entry["h"] == "non_halal"
+    assert entry.get("r") != "variant_disagreement"
+
+
+def test_category_disagreement_keeps_an_explicit_non_halal_variant():
+    payload = classified.build({"dkj": [
+        product("1", "농심 신라면", source_categories=["면류", "Non-Halal"]),
+        product("1", "종가집 김치", source_categories=["김치"]),
+    ]}, RULES, "t")
+
+    entry = payload["results"]["dkj"]["1"]
+    assert entry["c"] is None and entry["r"] == "variant_disagreement"
+    assert entry["h"] == "non_halal"
+
+
 # --- 최소 필드 (계약 10) ---------------------------------------------------
 
 def test_only_runtime_fields_are_stored():
     payload = classified.build({"dkj": [product("1", source_categories=["면류"])]}, RULES, "t")
-    assert set(payload["results"]["dkj"]["1"]) <= {"c", "cf", "r"}
+    assert set(payload["results"]["dkj"]["1"]) <= {"c", "cf", "r", "h"}
 
 
 def test_classifier_version_is_recorded():

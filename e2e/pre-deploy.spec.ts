@@ -172,18 +172,18 @@ test.describe("배포 전 전체 검증", () => {
    * 붙기 전에 누르면 아무 일도 일어나지 않습니다. 브라우저를 띄우지 않고
    * 원본 HTML 을 봅니다 — 하이드레이션 타이밍에 기대면 결정적이지 않습니다.
    */
-  test("서버 HTML 의 메뉴 버튼은 비활성으로 나온다", async ({ request }) => {
+  test("상단의 준비 중 메뉴는 화면에 노출하지 않는다", async ({ request }) => {
     // 툴바는 이제 서버 HTML 에 없다. 상품 데이터를 브라우저가 받은 뒤에 그려지므로
     // 나타나는 시점에 이미 하이드레이션이 끝나 있다. 아래 "이동 직후" 테스트가
     // 실제 조작으로 그것을 확인한다.
     //
-    // 헤더는 여전히 SSR 되므로 메뉴 버튼의 계약은 여기서 그대로 지킨다.
     const html = await (await request.get("/category?c=noodles")).text();
     expect(html).not.toContain("catalog-toolbar");
-
-    const menu = html.match(/<button[^>]*class="menu-button"[^>]*>/g) ?? [];
-    expect(menu.length, "메뉴 버튼이 있어야 함").toBe(1);
-    expect(menu.filter((button) => !button.includes("disabled")), "활성으로 나온 메뉴 버튼").toEqual([]);
+    const header = html.match(/<header class="site-header">.*?<\/header>/)?.[0] ?? "";
+    expect(header, "서버 HTML 에 헤더가 있어야 함").not.toBe("");
+    expect(header).not.toContain("생활물가");
+    expect(header).not.toContain("데이터 안내");
+    expect(header).not.toContain("menu-button");
   });
 
   test("이동 직후 바로 눌러도 필터·정렬·더 보기가 동작한다", async ({ page }) => {
@@ -195,6 +195,10 @@ test.describe("배포 전 전체 검증", () => {
     await waitForCatalog(page);
     // sleep 을 넣지 않습니다. Playwright 는 enabled 가 될 때까지 기다립니다.
 
+    const shopSelect = page.getByRole("combobox", { name: "매장" });
+    await expect(shopSelect).toHaveValue("all");
+    await expect(page.locator(".shop-filter svg")).toHaveCount(0);
+
     const cards = page.locator(".product-card");
     const before = await cards.count();
     expect(before, "더 보기가 나오려면 첫 화면이 가득 차야 함").toBe(36);
@@ -204,7 +208,7 @@ test.describe("배포 전 전체 검증", () => {
     await expect.poll(() => cards.count(), { message: "더 보기 후 카드 수" }).toBeGreaterThan(before);
 
     // 매장 필터 — 개수가 아니라 남은 카드가 전부 그 매장인지 봅니다.
-    await page.locator(".catalog-toolbar select").first().selectOption("hmart");
+    await shopSelect.selectOption("hmart");
     await expect(cards.first()).toContainText("Hanarum Mart");
     const shops = await page.locator(".product-card .product-main p").allInnerTexts();
     expect(shops.length, "필터 후 카드").toBeGreaterThan(0);
@@ -229,19 +233,37 @@ test.describe("배포 전 전체 검증", () => {
     watch.assertClean("툴바 즉시 조작");
   });
 
-  test("모바일에서 이동 직후 바로 눌러도 메뉴가 열린다", async ({ page }) => {
-    // 메뉴 버튼은 820px 이하에서만 보입니다(globals.css). 기본 뷰포트로는
-    // 아무것도 검증하지 못합니다.
+  test("명시적 논할랄 상품은 기본 제외되고 선택하면 배지가 보인다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await search(page, "pork");
+    await waitForCatalog(page);
+
+    const cards = page.locator(".product-card");
+    const halalSelect = page.getByRole("combobox", { name: "논할랄 상품 표시" });
+    await expect(halalSelect).toHaveValue("exclude");
+    await expect(page.locator(".non-halal-badge")).toHaveCount(0);
+
+    await halalSelect.selectOption("only");
+    await expect.poll(() => cards.count(), { message: "논할랄만 선택한 결과" }).toBeGreaterThan(0);
+    await expect(page.locator(".non-halal-badge")).toHaveCount(await cards.count());
+
+    await halalSelect.selectOption("all");
+    await expect.poll(() => cards.count(), { message: "전체 상품으로 되돌린 결과" }).toBeGreaterThan(0);
+    await expect(page.locator(".halal-filter-note")).toContainText("할랄 인증 상품이라는 뜻은 아니에요");
+
+    watch.assertClean("논할랄 필터와 배지");
+  });
+
+  test("모바일 헤더는 홈과 구매 목록만 간결하게 유지한다", async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     const watch = watchForFailures(page);
     await page.goto("/category?c=noodles");
 
-    await page.locator(".menu-button").click();
-    await expect(page.locator(".mobile-nav")).toBeVisible();
-    await page.locator(".menu-button").click();
-    await expect(page.locator(".mobile-nav")).toHaveCount(0);
+    await expect(page.locator(".brand")).toBeVisible();
+    await expect(page.locator(".list-link")).toBeVisible();
+    await expect(page.locator(".menu-button, .mobile-nav")).toHaveCount(0);
 
-    watch.assertClean("모바일 메뉴 즉시 조작");
+    watch.assertClean("간결한 모바일 헤더");
   });
 
   test("구매 목록 담기·빼기와 매장별 분리가 동작한다", async ({ page }) => {

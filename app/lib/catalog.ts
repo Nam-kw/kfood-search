@@ -7,6 +7,8 @@ export type ProductBase = {
   promo?: string;
   exp?: string;
   c?: string[];
+  /** 매장이 명시적으로 논할랄이라고 표시한 상품에만 있다. */
+  h?: "non_halal";
   u: string;
   /** 미러링된 상품 이미지 경로. 사진이 없는 상품에는 없다. */
   im?: string;
@@ -79,6 +81,7 @@ export function normalizeStoredProduct(value: unknown): Product | null {
     ...(promo ? { promo } : {}),
     ...(typeof value.exp === "string" ? { exp: value.exp } : {}),
     ...(Array.isArray(value.c) ? { c: value.c.filter((item): item is string => typeof item === "string") } : {}),
+    ...(value.h === "non_halal" ? { h: value.h } : {}),
   };
 
   return priceStatus === "valid"

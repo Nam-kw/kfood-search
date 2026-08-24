@@ -15,7 +15,7 @@ from .categorize import Rules, classify
 
 SCHEMA_VERSION = 1
 # 분류 규칙이 바뀌면 올린다. 신고를 어느 판이 낸 결과인지 되짚는 근거다.
-CLASSIFIER_VERSION = "1.3"
+CLASSIFIER_VERSION = "1.4"
 
 # 화면에 적용할 신뢰도. low·review 는 other 로 간다.
 APPLIED_CONFIDENCE = ("high", "medium")
@@ -34,13 +34,27 @@ def build(shops: Dict[str, Iterable[Dict[str, Any]]], rules: Rules,
         for product in shops[shop]:
             outcome = classify(product, shop, rules)
             entry: Dict[str, Any] = {"c": outcome.primary_category, "cf": outcome.confidence}
+            # 매장이 명시한 논할랄만 공개 필터로 보낸다. 상품명만 보고 의심한
+            # `review`와 아무 표시가 없는 `unknown`은 할랄/논할랄 어느 쪽으로도
+            # 단정하지 않는다.
+            if outcome.halal_status == "non_halal":
+                entry["h"] = "non_halal"
             reason = outcome.category_review_reason or outcome.resolution_reason
             if reason:
                 entry["r"] = reason
             previous = bucket.get(outcome.source_product_id)
-            if previous and previous != entry:
-                # variant 끼리 판정이 갈리면 확정하지 않는다.
-                entry = {"c": None, "cf": "review", "r": "variant_disagreement"}
+            if previous:
+                # 카테고리와 논할랄은 서로 다른 축이다. variant 카테고리가
+                # 일치해도 논할랄 표기만 다를 수 있고, 그 차이 때문에 카테고리를
+                # review 로 내리면 안 된다. 반대로 카테고리가 갈리더라도 한
+                # variant 의 명시적 논할랄 표시는 잃지 않는다.
+                non_halal = previous.get("h") == "non_halal" or entry.get("h") == "non_halal"
+                previous_category = {key: previous.get(key) for key in ("c", "cf", "r") if key in previous}
+                entry_category = {key: entry.get(key) for key in ("c", "cf", "r") if key in entry}
+                if previous.get("r") == "variant_disagreement" or previous_category != entry_category:
+                    entry = {"c": None, "cf": "review", "r": "variant_disagreement"}
+                if non_halal:
+                    entry["h"] = "non_halal"
             bucket[outcome.source_product_id] = entry
         results[shop] = dict(sorted(bucket.items()))
     return {
