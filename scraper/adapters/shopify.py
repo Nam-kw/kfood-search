@@ -73,6 +73,9 @@ def collect(
     max_pages: int = 100,
 ) -> CollectionResult:
     products: List[Product] = []
+    products_by_record_id: Dict[str, Product] = {}
+    ignored_duplicate_count = 0
+    ignored_duplicate_ids: Set[str] = set()
     page_count = 0
     warnings: List[str] = []
     collection_index, collections_complete = _collection_index(config, client, warnings)
@@ -117,29 +120,45 @@ def collect(
                 price = _positive_float(variant.get("price"))
                 compare_at = _positive_float(variant.get("compare_at_price"))
                 url = f"{config.base_url}/products/{source['handle']}?variant={variant['id']}"
-                products.append(
-                    Product(
-                        source_product_id=str(source["id"]),
-                        source_variant_id=str(variant["id"]),
-                        variant_name=variant_name,
-                        name_raw=display_name,
-                        name_clean=display_name,
-                        price=price,
-                        compare_at_price=compare_at,
-                        availability="in_stock" if variant.get("available") else "out_of_stock",
-                        url=url,
-                        source_image_url=_variant_image_url(source, variant),
-                        source_categories=source_categories,
-                        source_product_type=product_type,
-                        source_tags=tags,
-                        source_collections=collections,
-                        category_ids=classify_categories(
-                            search_name, source_categories, category_definitions, shop=config.id
-                        ),
-                        gtin_candidate=normalize_gtin(variant.get("barcode") or variant.get("sku")),
-                        price_status="valid" if price is not None else "missing",
-                    )
+                product = Product(
+                    source_product_id=str(source["id"]),
+                    source_variant_id=str(variant["id"]),
+                    variant_name=variant_name,
+                    name_raw=display_name,
+                    name_clean=display_name,
+                    price=price,
+                    compare_at_price=compare_at,
+                    availability="in_stock" if variant.get("available") else "out_of_stock",
+                    url=url,
+                    source_image_url=_variant_image_url(source, variant),
+                    source_categories=source_categories,
+                    source_product_type=product_type,
+                    source_tags=tags,
+                    source_collections=collections,
+                    category_ids=classify_categories(
+                        search_name, source_categories, category_definitions, shop=config.id
+                    ),
+                    gtin_candidate=normalize_gtin(variant.get("barcode") or variant.get("sku")),
+                    price_status="valid" if price is not None else "missing",
                 )
+                record_id = product.record_id(config.id)
+                existing = products_by_record_id.get(record_id)
+                if existing is not None and existing.to_dict() == product.to_dict():
+                    # Shopify의 숫자 page pagination은 수집 도중 상품이 추가·수정되면
+                    # 페이지 경계가 움직여 같은 상품을 다음 페이지에서 다시 줄 수 있다.
+                    # 완전히 같은 행만 무해한 반복으로 보고 한 번만 저장한다. 같은 ID인데
+                    # 가격·재고 등 내용이 다르면 아래 validation이 계속 실패하게 둔다.
+                    ignored_duplicate_count += 1
+                    ignored_duplicate_ids.add(record_id)
+                    continue
+                products_by_record_id.setdefault(record_id, product)
+                products.append(product)
+
+    if ignored_duplicate_count:
+        warnings.append(
+            f"ignored_exact_duplicate_rows={ignored_duplicate_count} "
+            f"record_ids={','.join(sorted(ignored_duplicate_ids)[:5])}"
+        )
 
     # 컬렉션에만 있고 products.json 에는 없는 상품. products.json 이 상품
     # 집합의 정본이므로 추가하지 않고 세기만 한다.

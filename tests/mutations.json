@@ -915,5 +915,19 @@
     "tests": "tests/test_indexer.py",
     "find": "{\"shops\": shops, \"items\": ordered_promotions}",
     "replace": "{\"shops\": shops, \"items\": ordered_promotions[:12]}"
+  },
+  {
+    "label": "Shopify 동일 중복 행은 한 번만 저장",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_shopify.py",
+    "find": "if existing is not None and existing.to_dict() == product.to_dict():",
+    "replace": "if False:"
+  },
+  {
+    "label": "Shopify 내용이 다른 중복은 숨기지 않음",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_shopify.py",
+    "find": "if existing is not None and existing.to_dict() == product.to_dict():",
+    "replace": "if existing is not None:"
   }
 ]

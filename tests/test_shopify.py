@@ -2,6 +2,7 @@ from types import SimpleNamespace
 
 from scraper.adapters.shopify import collect
 from scraper.shops import SHOPS
+from scraper.validation import ValidationError, validate_result
 
 
 class FakeClient:
@@ -116,6 +117,20 @@ class SignalClient:
         return SimpleNamespace(json=lambda: {"products": items})
 
 
+class ProductPageClient(SignalClient):
+    """숫자 pagination 도중 같은 Shopify 행이 다시 나타나는 상황."""
+
+    def __init__(self, pages):
+        super().__init__([])
+        self.pages = pages
+
+    def get(self, url: str):
+        if "/collections" in url:
+            return super().get(url)
+        page = int(url.split("page=")[1].split("&")[0])
+        return SimpleNamespace(json=lambda: {"products": self.pages.get(page, [])})
+
+
 def _source(product_id=100, product_type="Food", tags=None):
     return {
         "id": product_id,
@@ -140,6 +155,36 @@ def _source(product_id=100, product_type="Food", tags=None):
 
 def _run(client, definitions=None):
     return collect(SHOPS["asaks"], client, definitions or [], max_pages=2)
+
+
+def test_shopify_ignores_an_identical_row_repeated_across_pages() -> None:
+    """페이지 경계가 움직여 완전히 같은 상품이 재등장해도 매장 전체를 버리지 않는다."""
+    source = _source(product_id=100)
+    result = _run(ProductPageClient({1: [source], 2: [source]}))
+
+    assert len(result.products) == 1
+    assert result.discovered_count == 1
+    assert any(
+        "ignored_exact_duplicate_rows=1" in warning
+        and "asaks:100:101" in warning
+        for warning in result.warnings
+    ), result.warnings
+
+
+def test_shopify_does_not_hide_a_conflicting_repeated_row() -> None:
+    """같은 ID의 가격·재고가 다르면 임의로 하나를 고르지 않고 기존 검증이 막는다."""
+    first = _source(product_id=100)
+    changed = _source(product_id=100)
+    changed["variants"][0]["price"] = "11.00"
+    result = _run(ProductPageClient({1: [first], 2: [changed]}))
+
+    assert len(result.products) == 2
+    try:
+        validate_result(SHOPS["asaks"], result)
+    except ValidationError as error:
+        assert "duplicate record ids" in str(error)
+    else:
+        raise AssertionError("내용이 다른 중복 행을 검증이 거부해야 한다")
 
 
 def test_new_source_fields_default_to_unknown() -> None:
