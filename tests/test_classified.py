@@ -304,9 +304,12 @@ def test_card_report_sheet_only_appears_with_complete_config():
     assert "ProductReportDialog" in card
     assert 'lazy(() => import("./product-report-dialog")' in card, "신고하지 않는 방문자에게 폼 코드를 미리 보내면 안 된다"
     assert "/report?rid=" not in card, "상품을 보던 화면에서 이탈시키면 안 된다"
-    for path in ("app/page.tsx", "app/category/page.tsx", "app/search/page.tsx"):
+    # 홈은 가볍게 유지하려고 상품 카드를 렌더하지 않는다. 실제 카드가 있는 원격
+    # 카탈로그 경로만 신고 설정을 전달해야 한다.
+    for path in ("app/category/page.tsx", "app/search/page.tsx"):
         source = (ROOT / path).read_text(encoding="utf-8")
         assert "reportConfig" in source, path
+    assert "ProductCard" not in (ROOT / "app/page.tsx").read_text(encoding="utf-8")
 
 
 def test_beta_home_uses_the_new_category_names(tmp_path):

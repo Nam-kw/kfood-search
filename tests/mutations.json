@@ -880,5 +880,19 @@
     "tests": "tests/test_feedback_worker.py",
     "find": "### Turnstile 검증 계약",
     "replace": "### Turnstile 검증 계약\n\n### Turnstile 검증 계약"
+  },
+  {
+    "label": "프로모션 딱지 조건은 전체 목록과 같다",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_indexer.py",
+    "find": "        or item.get(\"ps\") == \"explicit_free_promotion\"",
+    "replace": "        or False"
+  },
+  {
+    "label": "프로모션 전체 목록은 12개로 잘리지 않는다",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_indexer.py",
+    "find": "{\"shops\": shops, \"items\": ordered_promotions}",
+    "replace": "{\"shops\": shops, \"items\": ordered_promotions[:12]}"
   }
 ]

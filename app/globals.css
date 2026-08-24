@@ -50,6 +50,21 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .category-grid a { min-height: 84px; padding: 17px; display: flex; align-items: center; gap: 13px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; transition: border-color .18s ease, transform .18s ease; }
 .category-grid a:hover { border-color: #aab4a7; transform: translateY(-2px); }
 .category-grid svg { color: var(--green); flex: 0 0 auto; }
+.category-more { margin-top: 14px; }
+.category-more summary { width: max-content; margin: 0 auto; padding: 9px 12px; display: flex; align-items: center; gap: 6px; border-radius: 8px; color: var(--green); font-size: 13px; font-weight: 600; cursor: pointer; list-style: none; }
+.category-more summary::-webkit-details-marker { display: none; }
+.category-more summary:hover { background: var(--soft); }
+.category-more summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.category-more summary svg { transition: transform .18s ease; }
+.category-more[open] summary svg { transform: rotate(180deg); }
+.category-more-close { display: none; }
+.category-more[open] .category-more-open { display: none; }
+.category-more[open] .category-more-close { display: inline; }
+.additional-categories { margin-top: 11px; }
+.promotion-link { min-height: 92px; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); transition: border-color .18s ease, transform .18s ease; }
+.promotion-link:hover { border-color: #aab4a7; transform: translateY(-2px); }
+.promotion-link h2 { margin: 0; font-size: clamp(20px, 2.4vw, 26px); letter-spacing: -.03em; }
+.promotion-link > svg { flex: 0 0 auto; color: var(--green); }
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 13px; }
 .product-card { min-width: 0; padding: 10px; background: var(--surface); border: 1px solid var(--line); border-radius: 13px; }
 .product-image { position: relative; aspect-ratio: 1.25; display: flex; align-items: center; justify-content: center; overflow: hidden; background: transparent; border: 1px solid var(--soft); border-radius: 9px; color: var(--muted); }
