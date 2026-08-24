@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-24T14:26:50Z",
-    "product_count": 1000,
-    "discovered_count": 1000,
+    "fetched_at": "2026-08-24T15:12:48Z",
+    "product_count": 998,
+    "discovered_count": 998,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 1000,
+    "image_count": 998,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 984/1000 from 29 categories"
+      "source_categories 982/998 from 29 categories"
     ]
   },
   "products": [
@@ -21221,30 +21221,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18416",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Beef Bone Broth Soup 500g",
-      "name_clean": "BIBIGO Beef Bone Broth Soup 500g",
-      "price": 7.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007526492-bibigo-beef-bone-broth-soup-500g-18416",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17951/image_1024/%5B8801007526492%5D%20BIBIGO%20Beef%20Bone%20Broth%20Soup%20500g?unique=c945b26",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007526492",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18418",
       "source_variant_id": null,
       "variant_name": null,
@@ -22352,30 +22328,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043032148",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18480",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Seafood Ansung Tangmyun Multi Pack 560g",
-      "name_clean": "NONGSHIM Seafood Ansung Tangmyun Multi Pack 560g",
-      "price": 20.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043043939-nongshim-seafood-ansung-tangmyun-multi-pack-560g-18480",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18015/image_1024/%5B8801043043939%5D%20NONGSHIM%20Seafood%20Ansung%20Tangmyun%20Multi%20Pack%20560g?unique=6082151",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Newly Arrived Products",
-        "Promotion"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043043939",
       "price_status": "valid"
     },
     {
