@@ -67,6 +67,29 @@ def test_explicit_zero_promotion_keeps_null_price_and_status() -> None:
     assert item["ps"] == "explicit_free_promotion"
 
 
+def test_public_product_only_exposes_explicit_non_halal_from_the_classifier() -> None:
+    product = {
+        "source_product_id": "1888",
+        "source_variant_id": None,
+        "name_clean": "논할랄 표시 상품",
+        "price": 10.0,
+        "price_status": "valid",
+        "availability": "in_stock",
+        "category_ids": ["other"],
+        "url": "https://example.com/product/1888",
+    }
+    marked = {"results": {"onemart": {"1888": {
+        "c": "meat", "cf": "high", "h": "non_halal",
+    }}}}
+    unmarked = {"results": {"onemart": {"1888": {
+        "c": "meat", "cf": "high",
+    }}}}
+
+    assert _compact_product("onemart", product, None, marked)["h"] == "non_halal"
+    assert "h" not in _compact_product("onemart", product, None, unmarked)
+    assert "h" not in _compact_product("onemart", product, None, None)
+
+
 @pytest.mark.parametrize(
     "item",
     [

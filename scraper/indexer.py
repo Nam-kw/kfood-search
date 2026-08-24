@@ -196,6 +196,15 @@ def _compact_product(
         ),
         "u": product.get("url"),
     }
+    if classified is not None:
+        halal = (
+            classified.get("results", {})
+            .get(shop, {})
+            .get(str(product["source_product_id"]), {})
+            .get("h")
+        )
+        if halal == "non_halal":
+            compact["h"] = "non_halal"
     if image_items:
         entry = image_items.get(compact["rid"])
         # `active` 만 내보낸다. pending·stale·disabled 는 화면에 나가지 않는다.
