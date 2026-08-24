@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
 import { ArrowLeft, ArrowRight, Search } from "lucide-react";
-import { ProductCard } from "@/app/components/product-card";
 import { RemoteCatalog } from "@/app/components/remote-catalog";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
-import type { Product, Shops } from "@/app/lib/catalog";
+import type { Shops } from "@/app/lib/catalog";
 import { reportConfigFromHome } from "@/app/lib/report";
 import homeData from "@/public/data/home.json";
 
@@ -15,10 +14,10 @@ import homeData from "@/public/data/home.json";
  * 정적 import 했다. 그 비용을 **모든 경로**가 냈고 무료 Worker 의 요청당 CPU
  * 10ms 를 넘겨 사이트 전체가 503 이 났다(2026-08-21).
  *
- * 여기 남는 것은 home.json(34 KB)뿐이다. 프로모션은 그 안에 이미 있어서 서버가
- * 그대로 그린다.
+ * 여기 남는 것은 작은 home.json뿐이다. 프로모션도 별도 정적 파일로 분리해
+ * 해당 화면을 연 브라우저만 받는다.
  */
-type HomeFile = { shops: Shops; promotions: Product[]; category_definitions: { id: string; ko: string }[] };
+type HomeFile = { shops: Shops; category_definitions: { id: string; ko: string }[] };
 const home = homeData as unknown as HomeFile;
 
 /**
@@ -55,18 +54,14 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
         </div>
 
         {isPromo && (
-          <>
-            <header className="result-header">
-              <p className="eyebrow">지금 둘러보기</p>
-              <h1>할인·프로모션</h1>
-              <p>6개 매장에서 상품 {home.promotions.length.toLocaleString("ko-KR")}개를 찾았어요.</p>
-            </header>
-            <div className="product-grid results-grid">
-              {home.promotions.map((product) => (
-                <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} reportConfig={reportConfig} key={product.rid} />
-              ))}
-            </div>
-          </>
+          <RemoteCatalog
+            reportConfig={reportConfig}
+            url="/data/promotions.json"
+            eyebrow="지금 둘러보기"
+            title="할인·프로모션"
+            emptyTitle="진행 중인 프로모션이 없어요"
+            emptyBody="새로운 할인 상품이 확인되면 이곳에 보여드릴게요."
+          />
         )}
 
         {!isPromo && selected && (

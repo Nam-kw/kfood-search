@@ -3,9 +3,9 @@ from __future__ import annotations
 import gzip
 import json
 import os
-from collections import defaultdict, deque
+from collections import defaultdict
 from pathlib import Path
-from typing import Any, Deque, Dict, Iterable, List
+from typing import Any, Dict, List
 
 from .classified import APPLIED_CONFIDENCE
 
@@ -63,6 +63,25 @@ def build_public_indexes(
     search_payload = {"shops": shops, "aliases": aliases, "items": items}
     _write_json(public_root / "search-index.json", search_payload, compact=True)
 
+    # 카드에 할인 딱지가 보이는 상품은 전부 같은 목록에 있어야 한다. 홈에 일부
+    # 상품을 넣으면 서버 번들이 무거워지고, "전체 보기"도 그 일부만 보여주는
+    # 문제가 생긴다. 별도 정적 파일로 전량 내보내고 브라우저가 필요할 때만 받는다.
+    promotions = [item for item in items if _has_promotion_badge(item)]
+    ordered_promotions = sorted(
+        promotions,
+        key=lambda item: (
+            item.get("a") != "in_stock",
+            item.get("p") is None,
+            item.get("p") or 0,
+            item["rid"],
+        ),
+    )
+    _write_json(
+        public_root / "promotions.json",
+        {"shops": shops, "items": ordered_promotions},
+        compact=True,
+    )
+
     by_category: Dict[str, List[Dict[str, Any]]] = defaultdict(list)
     for item in items:
         for category in item.get("c", ["other"]):
@@ -88,8 +107,8 @@ def build_public_indexes(
     # /data/categories/{c}.json 을 받아 그린다.
     #
     # home.json 은 홈·카테고리·구매목록 세 경로가 서버 번들에 정적 import 하는
-    # 유일한 데이터라, 여기 붙는 무게는 요청마다 CPU 로 돌아온다.
-    promotions = [item for item in items if item.get("promo") or item.get("cp")]
+    # 유일한 데이터라, 여기에는 상품을 넣지 않는다. 할인 상품은
+    # /data/promotions.json 을 방문한 브라우저만 받는다.
     # 베타면 카테고리 이름도 신규 15종이어야 한다. 이름 목록과 상품의 카테고리가
     # 어긋나면 화면에 이름 없는 ID 가 뜬다.
     definitions = _read_json(project_root / "config/category_rules.json", {}).get(
@@ -100,7 +119,6 @@ def build_public_indexes(
             {"id": entry["id"], "ko": entry["ko"], "en": entry["en"]}
             for entry in definitions
         ],
-        "promotions": _balanced_preview(promotions, 12),
     }
     if beta_categories:
         # 신고 창구는 접수 주소와 Turnstile sitekey 가 **둘 다** 있을 때만 연다.
@@ -192,22 +210,13 @@ def _compact_product(
     }
 
 
-def _balanced_preview(items: Iterable[Dict[str, Any]], limit: int) -> List[Dict[str, Any]]:
-    queues: Dict[str, Deque[Dict[str, Any]]] = defaultdict(deque)
-    for item in sorted(items, key=lambda candidate: candidate["rid"]):
-        if item.get("a") == "in_stock":
-            queues[item["s"]].append(item)
-    result: List[Dict[str, Any]] = []
-    shops = sorted(queues)
-    while shops and len(result) < limit:
-        next_round = []
-        for shop in shops:
-            if queues[shop] and len(result) < limit:
-                result.append(queues[shop].popleft())
-            if queues[shop]:
-                next_round.append(shop)
-        shops = next_round
-    return result
+def _has_promotion_badge(item: Dict[str, Any]) -> bool:
+    """상품 카드에 할인 딱지가 보이는 조건과 할인 목록 조건을 맞춘다."""
+    return bool(
+        item.get("promo")
+        or item.get("cp")
+        or item.get("ps") == "explicit_free_promotion"
+    )
 
 
 def _read_json(path: Path, default: Any) -> Any:

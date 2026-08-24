@@ -1,9 +1,12 @@
 import json
+from pathlib import Path
+
+import pytest
 
 from scraper.indexer import (
-    _balanced_preview,
     _compact_product,
     _compact_shop_meta,
+    _has_promotion_badge,
     build_public_indexes,
 )
 
@@ -64,29 +67,20 @@ def test_explicit_zero_promotion_keeps_null_price_and_status() -> None:
     assert item["ps"] == "explicit_free_promotion"
 
 
-def test_home_preview_rotates_shops() -> None:
-    items = [
-        {"rid": "a:1:_", "s": "a", "a": "in_stock"},
-        {"rid": "a:2:_", "s": "a", "a": "in_stock"},
-        {"rid": "b:1:_", "s": "b", "a": "in_stock"},
-    ]
-    preview = _balanced_preview(items, 3)
-    assert [item["s"] for item in preview] == ["a", "b", "a"]
+@pytest.mark.parametrize(
+    "item",
+    [
+        {"promo": "SALE"},
+        {"cp": 12.0},
+        {"ps": "explicit_free_promotion"},
+    ],
+)
+def test_every_visible_promotion_badge_enters_the_promotion_index(item) -> None:
+    assert _has_promotion_badge(item)
 
 
-def test_home_preview_is_independent_of_input_order() -> None:
-    items = [
-        {"rid": "b:2:_", "s": "b", "a": "in_stock"},
-        {"rid": "a:2:_", "s": "a", "a": "in_stock"},
-        {"rid": "a:1:_", "s": "a", "a": "in_stock"},
-        {"rid": "b:1:_", "s": "b", "a": "in_stock"},
-    ]
-
-    first = _balanced_preview(items, 4)
-    second = _balanced_preview(reversed(items), 4)
-
-    assert [item["rid"] for item in first] == ["a:1:_", "b:1:_", "a:2:_", "b:2:_"]
-    assert first == second
+def test_plain_product_does_not_enter_the_promotion_index() -> None:
+    assert not _has_promotion_badge({"ps": "valid"})
 
 
 def test_image_url_only_for_active_manifest_entries() -> None:
@@ -244,12 +238,92 @@ def test_home_has_no_category_previews(tmp_path) -> None:
 
     home = json.loads((public_root / "home.json").read_text(encoding="utf-8"))
     assert "categories" not in home, "홈이 쓰지 않는 미리보기를 내보내면 안 된다"
-    assert set(home) == {"shops", "category_definitions", "promotions"}
+    assert set(home) == {"shops", "category_definitions"}
+    assert "promotions" not in home, "상품을 홈 서버 번들에 다시 넣으면 안 된다"
 
     # 상품은 카테고리 파일에 그대로 있어야 한다. 미리보기를 없앤 것이지
     # 카테고리 데이터를 없앤 것이 아니다.
     noodles = json.loads((public_root / "categories" / "noodles.json").read_text(encoding="utf-8"))
     assert len(noodles["items"]) == 12
+
+
+def test_promotion_index_contains_all_badged_products_without_a_preview_cap(tmp_path) -> None:
+    """딱지가 붙은 상품은 품절 여부와 무관하게 전부 별도 파일에 들어간다."""
+    data_root = tmp_path / "data"
+    (data_root / "shops").mkdir(parents=True)
+    (data_root / "manifest.json").write_text(
+        json.dumps({"shops": {"hmart": {"name": "Hanarum Mart", "status": "fresh"}}}),
+        encoding="utf-8",
+    )
+    products = [
+        {
+            "source_product_id": str(index),
+            "source_variant_id": None,
+            "name_clean": f"할인 상품 {index}",
+            "price": 10.0,
+            "price_status": "valid",
+            "promotion_label": "SALE",
+            "availability": "out_of_stock" if index == 0 else "in_stock",
+            "category_ids": ["noodles"],
+            "url": f"https://example.com/product/{index}",
+        }
+        for index in range(15)
+    ]
+    products.extend(
+        [
+            {
+                "source_product_id": "compare",
+                "name_clean": "정가 비교 상품",
+                "price": 8.0,
+                "price_status": "valid",
+                "compare_at_price": 12.0,
+                "availability": "in_stock",
+                "category_ids": ["noodles"],
+                "url": "https://example.com/product/compare",
+            },
+            {
+                "source_product_id": "free",
+                "name_clean": "조건부 특가 상품",
+                "price": None,
+                "price_status": "explicit_free_promotion",
+                "availability": "in_stock",
+                "category_ids": ["noodles"],
+                "url": "https://example.com/product/free",
+            },
+            {
+                "source_product_id": "plain",
+                "name_clean": "일반 상품",
+                "price": 9.0,
+                "price_status": "valid",
+                "availability": "in_stock",
+                "category_ids": ["noodles"],
+                "url": "https://example.com/product/plain",
+            },
+        ]
+    )
+    (data_root / "shops" / "hmart.json").write_text(
+        json.dumps({"meta": {"shop": "hmart"}, "products": products}),
+        encoding="utf-8",
+    )
+
+    public_root = tmp_path / "public" / "data"
+    build_public_indexes(data_root, public_root)
+
+    promotion_items = json.loads(
+        (public_root / "promotions.json").read_text(encoding="utf-8")
+    )["items"]
+    ids = {item["rid"].split(":", 2)[1] for item in promotion_items}
+    assert len(promotion_items) == 17, "12개 미리보기로 다시 잘리면 안 된다"
+    assert {"0", "compare", "free"} <= ids
+    assert "plain" not in ids
+
+
+def test_home_uses_a_light_promotion_link_and_inline_category_expansion() -> None:
+    page = (Path(__file__).resolve().parents[1] / "app/page.tsx").read_text(encoding="utf-8")
+    assert 'href="/category?promo=1"' in page
+    assert "ProductCard" not in page, "홈이 할인 상품 카드와 이미지를 다시 렌더하면 안 된다"
+    assert '<details className="category-more">' in page
+    assert "더 많은 카테고리 보기" in page
 
 
 def test_no_source_file_reads_home_categories() -> None:

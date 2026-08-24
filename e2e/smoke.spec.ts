@@ -1,5 +1,5 @@
 import { expect, test } from "@playwright/test";
-import { resultCount, search, watchForFailures } from "./support";
+import { resultCount, search, waitForCatalog, watchForFailures } from "./support";
 
 /**
  * 배포 후 스모크 — 좁게.
@@ -46,21 +46,13 @@ test.describe("배포 후 스모크", () => {
     watch.assertClean("0건 검색");
   });
 
-  /**
-   * 하이드레이션 전에는 담기 버튼이 눌리면 안 됩니다.
-   *
-   * 예전에는 서버 HTML 이 버튼을 활성으로 내보내는데 onClick 은 번들이 붙은 뒤에야
-   * 연결돼서, 검색 결과로 이동한 직후 약 1초 동안 클릭이 조용히 사라졌습니다.
-   * 브라우저를 띄우지 않고 원본 HTML 을 그대로 봅니다 — 하이드레이션 타이밍에
-   * 기대지 않아야 결정적으로 검사됩니다.
-   */
-  test("서버 HTML 의 담기 버튼은 비활성으로 나온다", async ({ request }) => {
-    // 검색·카테고리 결과는 더 이상 SSR 되지 않는다(Worker CPU 한도).
-    // 서버가 상품 카드를 내는 곳은 홈의 프로모션이다.
-    const html = await (await request.get("/")).text();
-    const buttons = html.match(/<button[^>]*>(?:(?!<\/button>)[\s\S])*?구매 목록에 담기/g) ?? [];
-    expect(buttons.length, "검색 결과에 담기 버튼이 있어야 함").toBeGreaterThan(0);
-    expect(buttons.filter((button) => !button.includes("disabled")), "활성으로 나온 담기 버튼").toEqual([]);
+  test("할인·프로모션 전체 목록이 열린다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    const response = await page.goto("/category?promo=1");
+    expect(response?.status()).toBe(200);
+    await waitForCatalog(page);
+    await expect(page.locator('.remote-catalog[data-state="ready"]')).toBeVisible();
+    watch.assertClean("할인·프로모션");
   });
 
   test("구매 목록에 담긴다", async ({ page }) => {

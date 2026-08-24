@@ -41,7 +41,9 @@ test.describe("배포 전 전체 검증", () => {
 
     for (const href of hrefs) {
       await page.goto("/");
-      await page.locator(`a[href="${href}"]`).first().click();
+      const link = page.locator(`a[href="${href}"]`).first();
+      if (!(await link.isVisible())) await page.locator(".category-more summary").click();
+      await link.click();
       await page.waitForLoadState("domcontentloaded");
       const current = new URL(page.url());
       expect(
@@ -61,11 +63,29 @@ test.describe("배포 전 전체 검증", () => {
 
     for (let index = 0; index < count; index += 1) {
       await page.goto("/");
-      await page.locator(".category-grid a").nth(index).click();
+      const link = page.locator(".category-grid a").nth(index);
+      if (!(await link.isVisible())) await page.locator(".category-more summary").click();
+      await link.click();
       await page.waitForURL(/\/category\?c=/);
       await expect(page.locator(".product-card").first()).toBeVisible();
     }
     watch.assertClean("카테고리 이동");
+  });
+
+  test("홈에서 주요 카테고리만 보이고 나머지는 같은 자리에서 펼쳐진다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await page.goto("/");
+
+    await expect(page.locator(".featured-categories a")).toHaveCount(8);
+    await expect(page.locator(".additional-categories a").first()).toBeHidden();
+    const before = new URL(page.url()).pathname;
+
+    await page.locator(".category-more summary").click();
+    await expect(page.locator(".category-more")).toHaveAttribute("open", "");
+    await expect(page.locator(".additional-categories a").first()).toBeVisible();
+    expect(new URL(page.url()).pathname).toBe(before);
+
+    watch.assertClean("카테고리 펼치기");
   });
 
   test("검색 3종이 각각 올바른 화면을 낸다", async ({ page }) => {
