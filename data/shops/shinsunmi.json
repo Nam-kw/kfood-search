@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-24T01:58:00Z",
-    "product_count": 1002,
-    "discovered_count": 1002,
+    "fetched_at": "2026-08-24T07:33:26Z",
+    "product_count": 1001,
+    "discovered_count": 1001,
     "page_count": 51,
     "price_success_rate": 1.0,
-    "image_count": 1002,
+    "image_count": 1001,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 986/1002 from 29 categories"
+      "source_categories 985/1001 from 29 categories"
     ]
   },
   "products": [
@@ -8342,7 +8342,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gm-clean-0020-reusable-kitchen-towel-200-sheets-13830",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13383/image_1024/%5BGM-CLEAN-0020%5D%20Reusable%20Kitchen%20Towel%20200%20Sheets?unique=ffae19c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13383/image_1024/%5BGM-CLEAN-0020%5D%20Reusable%20Kitchen%20Towel%20200%20Sheets?unique=3254d2a",
       "source_categories": [
         "Kitchenware"
       ],
@@ -12492,29 +12492,6 @@
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14118/image_1024/%5BGR-RAMEN-0094%5D%20NONGSHIM%20Soon%20Veggie%20Noodle%20112G*5?unique=3ab123c",
       "source_categories": [
         "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14567",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Soon Veggie Cup Noodles 67G (Exp: 29-Oct-2026)",
-      "name_clean": "NONGSHIM Soon Veggie Cup Noodles 67G (Exp: 29-Oct-2026)",
-      "price": 4.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0096-nongshim-soon-veggie-cup-noodles-67g-exp-29-oct-2026-14567",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14120/image_1024/%5BGR-RAMEN-0096%5D%20NONGSHIM%20Soon%20Veggie%20Cup%20Noodles%2067G%20(Exp:%2029-Oct-2026)?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
       ],
       "category_ids": [
         "noodles"
