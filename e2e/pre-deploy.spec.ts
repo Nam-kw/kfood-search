@@ -83,6 +83,14 @@ test.describe("배포 전 전체 검증", () => {
     await page.locator(".category-more summary").click();
     await expect(page.locator(".category-more")).toHaveAttribute("open", "");
     await expect(page.locator(".additional-categories a").first()).toBeVisible();
+    const lastCategory = await page.locator(".additional-categories a").last().boundingBox();
+    const collapseControl = await page.locator(".category-more summary").boundingBox();
+    expect(lastCategory, "마지막 추가 카테고리의 위치를 읽을 수 있어야 함").not.toBeNull();
+    expect(collapseControl, "접기 버튼의 위치를 읽을 수 있어야 함").not.toBeNull();
+    expect(
+      collapseControl!.y,
+      "카테고리 접기는 펼쳐진 모든 카테고리 카드 아래에 있어야 함"
+    ).toBeGreaterThan(lastCategory!.y + lastCategory!.height);
     expect(new URL(page.url()).pathname).toBe(before);
 
     watch.assertClean("카테고리 펼치기");

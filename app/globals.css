@@ -57,10 +57,12 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .category-more summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 .category-more summary svg { transition: transform .18s ease; }
 .category-more[open] summary svg { transform: rotate(180deg); }
+.category-more[open] { display: flex; flex-direction: column; }
+.category-more[open] summary { order: 2; margin-top: 11px; }
 .category-more-close { display: none; }
 .category-more[open] .category-more-open { display: none; }
 .category-more[open] .category-more-close { display: inline; }
-.additional-categories { margin-top: 11px; }
+.additional-categories { order: 1; margin-top: 11px; }
 .promotion-link { min-height: 92px; padding: 22px 24px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); transition: border-color .18s ease, transform .18s ease; }
 .promotion-link:hover { border-color: #aab4a7; transform: translateY(-2px); }
 .promotion-link h2 { margin: 0; font-size: clamp(20px, 2.4vw, 26px); letter-spacing: -.03em; }
