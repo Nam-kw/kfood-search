@@ -1,7 +1,7 @@
 "use client";
 
 import { Check, ExternalLink, Package, Plus } from "lucide-react";
-import { useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState } from "react";
 import {
   LIST_EVENT,
   productPriceLabel,
@@ -9,12 +9,20 @@ import {
   writeStoredList,
   type Product,
 } from "@/app/lib/catalog";
+import type { ReportConfig } from "@/app/lib/report";
 
-type ProductCardProps = { product: Product; shopName: string; reportable?: boolean };
+type ProductCardProps = { product: Product; shopName: string; reportConfig?: ReportConfig };
 
-export function ProductCard({ product, shopName, reportable }: ProductCardProps) {
+// 신고하지 않는 대부분의 방문자에게 폼·Turnstile 코드를 미리 보내지 않는다.
+// 조용한 링크를 실제로 눌렀을 때만 별도 청크를 불러온다.
+const ProductReportDialog = lazy(() => import("./product-report-dialog").then((module) => ({
+  default: module.ProductReportDialog,
+})));
+
+export function ProductCard({ product, shopName, reportConfig }: ProductCardProps) {
   const [added, setAdded] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
+  const [reportOpen, setReportOpen] = useState(false);
   // 서버 HTML 의 버튼은 아직 onClick 이 붙어 있지 않다. 그대로 두면 하이드레이션
   // 전에 누른 클릭이 조용히 사라진다. 검색 결과로 이동한 직후 약 1초가 그 구간이다.
   const [ready, setReady] = useState(false);
@@ -80,11 +88,21 @@ export function ProductCard({ product, shopName, reportable }: ProductCardProps)
         </button>
         <a href={product.u} target="_blank" rel="noreferrer">매장에서 보기 <ExternalLink size={14} /></a>
       </div>
-      {/* 베타가 꺼져 있으면 링크 자체가 없다. /report 도 404 다. */}
-      {reportable && (
+      {/* 베타가 꺼져 있으면 링크와 신고 폼을 모두 렌더하지 않는다. */}
+      {reportConfig && (
         <p className="product-report">
-          <a href={`/report?rid=${encodeURIComponent(product.rid)}`}>정보 수정 제안</a>
+          <button type="button" onClick={() => setReportOpen(true)}>정보가 잘못됐나요?</button>
         </p>
+      )}
+      {reportConfig && reportOpen && (
+        <Suspense fallback={null}>
+          <ProductReportDialog
+            product={product}
+            shopName={shopName}
+            config={reportConfig}
+            onClose={() => setReportOpen(false)}
+          />
+        </Suspense>
       )}
     </article>
   );

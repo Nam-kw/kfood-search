@@ -4,6 +4,7 @@ import homeData from "@/public/data/home.json";
 import { RemoteCatalog } from "@/app/components/remote-catalog";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
+import { reportConfigFromHome } from "@/app/lib/report";
 
 /**
  * 검색 결과는 브라우저가 그린다.
@@ -24,6 +25,7 @@ export async function generateMetadata({ searchParams }: { searchParams: Promise
 
 export default async function SearchPage({ searchParams }: { searchParams: Promise<{ q?: string }> }) {
   const query = ((await searchParams).q || "").trim();
+  const reportConfig = reportConfigFromHome(homeData);
 
   return (
     <div className="site-shell">
@@ -35,7 +37,7 @@ export default async function SearchPage({ searchParams }: { searchParams: Promi
         </div>
         {query ? (
           <RemoteCatalog
-            reportable={Boolean((homeData as { beta?: { report_api?: string } }).beta?.report_api)}
+            reportConfig={reportConfig}
             url="/data/search-index.json"
             eyebrow="통합검색"
             title={`‘${query}’ 검색 결과`}

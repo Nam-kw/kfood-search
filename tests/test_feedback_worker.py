@@ -86,6 +86,16 @@ def test_non_halal_is_not_exposed_in_the_form_yet():
     assert "non_halal" not in types
 
 
+def test_product_report_reasons_are_structured_for_the_operator():
+    types = SOURCE[SOURCE.index("const ISSUE_TYPES"):]
+    types = types[:types.index("]);")]
+    for issue_type in (
+        "wrong_category", "wrong_price", "wrong_availability",
+        "wrong_name", "wrong_image", "other",
+    ):
+        assert f'"{issue_type}"' in types
+
+
 def test_suggested_category_is_whitelisted():
     assert "CATEGORIES.has(suggested)" in SOURCE
     block = SOURCE[SOURCE.index("const CATEGORIES"):SOURCE.index("const COMMENT_MAX")]

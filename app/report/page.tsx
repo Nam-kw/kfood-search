@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import homeData from "@/public/data/home.json";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
+import { reportConfigFromHome } from "@/app/lib/report";
 import { ReportForm } from "./report-form";
 
 export const metadata: Metadata = {
@@ -10,18 +11,16 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
-type Beta = { classifier_version?: string; report_api?: string; turnstile_sitekey?: string };
-
 export default async function ReportPage({
   searchParams,
 }: {
   searchParams: Promise<Record<string, string | string[] | undefined>>;
 }) {
-  const beta = (homeData as { beta?: Beta }).beta;
+  const reportConfig = reportConfigFromHome(homeData);
   // 베타가 꺼져 있으면 주소를 직접 쳐도 들어올 수 없다. 링크만 숨기는 것으로는
   // 부족하다 — 접수 창구가 없는데 폼이 열리면 신고가 조용히 사라진다.
   // 접수 주소나 sitekey 가 없으면 폼을 열지 않는다. 열어도 제출이 실패한다.
-  if (!beta?.report_api || !beta?.turnstile_sitekey) {
+  if (!reportConfig) {
     return (
       <>
         <SiteHeader />
@@ -46,10 +45,9 @@ export default async function ReportPage({
         <h1>정보 수정 제안</h1>
         <ReportForm
           rid={rid}
-          endpoint={beta.report_api}
-          sitekey={beta.turnstile_sitekey}
-          classifierVersion={beta.classifier_version || ""}
-          categories={homeData.category_definitions}
+          endpoint={reportConfig.endpoint}
+          sitekey={reportConfig.sitekey}
+          classifierVersion={reportConfig.classifierVersion}
         />
       </main>
       <SiteFooter />

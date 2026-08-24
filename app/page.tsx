@@ -15,11 +15,17 @@ import { ProductCard } from "./components/product-card";
 import { SiteFooter } from "./components/site-footer";
 import { SiteHeader } from "./components/site-header";
 import type { Product, Shops } from "./lib/catalog";
+import { reportConfigFromHome } from "./lib/report";
 
 type HomeData = {
   shops: Shops;
   category_definitions: Array<{ id: string; ko: string; en: string }>;
   promotions: Product[];
+  beta?: {
+    classifier_version?: string;
+    report_api?: string;
+    turnstile_sitekey?: string;
+  };
 };
 
 const home = homeJson as HomeData;
@@ -40,6 +46,7 @@ export default function HomePage() {
   const shops = Object.entries(home.shops);
   const allFresh = shops.every(([, shop]) => shop.st === "fresh");
   const lastChecked = shops[0]?.[1].t;
+  const reportConfig = reportConfigFromHome(home);
 
   return (
     <div className="site-shell">
@@ -87,7 +94,7 @@ export default function HomePage() {
               <a href="/category?promo=1">더 보기 <ArrowRight size={16} /></a>
             </div>
             <div className="product-grid">
-              {promotions.map((product) => <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} key={product.rid} />)}
+              {promotions.map((product) => <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} reportConfig={reportConfig} key={product.rid} />)}
             </div>
           </section>
         )}

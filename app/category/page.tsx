@@ -5,6 +5,7 @@ import { RemoteCatalog } from "@/app/components/remote-catalog";
 import { SiteFooter } from "@/app/components/site-footer";
 import { SiteHeader } from "@/app/components/site-header";
 import type { Product, Shops } from "@/app/lib/catalog";
+import { reportConfigFromHome } from "@/app/lib/report";
 import homeData from "@/public/data/home.json";
 
 /**
@@ -42,6 +43,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
   const params = await searchParams;
   const isPromo = params.promo === "1";
   const selected = resolveCategory(params.c);
+  const reportConfig = reportConfigFromHome(homeData);
 
   return (
     <div className="site-shell">
@@ -61,7 +63,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
             </header>
             <div className="product-grid results-grid">
               {home.promotions.map((product) => (
-                <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} key={product.rid} />
+                <ProductCard product={product} shopName={home.shops[product.s]?.name || product.s} reportConfig={reportConfig} key={product.rid} />
               ))}
             </div>
           </>
@@ -69,7 +71,7 @@ export default async function CategoryPage({ searchParams }: { searchParams: Pro
 
         {!isPromo && selected && (
           <RemoteCatalog
-            reportable={Boolean((homeData as { beta?: { report_api?: string } }).beta?.report_api)}
+            reportConfig={reportConfig}
             url={`/data/categories/${selected}.json`}
             eyebrow="카테고리"
             title={categoryLabel(selected)}

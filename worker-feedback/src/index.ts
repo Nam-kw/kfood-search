@@ -26,7 +26,11 @@ const ALLOWED_ORIGINS = new Set([
 
 // non_halal 은 category override 로 처리할 수 없다. 긴급 경로가 갖춰지기
 // 전까지 폼에 노출하지 않는다.
-const ISSUE_TYPES = new Set(["wrong_category", "missing_category", "other"]);
+const ISSUE_TYPES = new Set([
+  // missing_category 는 기존 신고와 운영 명령의 하위 호환을 위해 유지한다.
+  "wrong_category", "missing_category", "wrong_price", "wrong_availability",
+  "wrong_name", "wrong_image", "other",
+]);
 
 const CATEGORIES = new Set([
   "noodles", "rice-grains-flour", "sauces-seasonings", "kimchi-sides",
