@@ -24,12 +24,11 @@ const ALLOWED_ORIGINS = new Set([
   "https://www.korea-in-uae.com",
 ]);
 
-// non_halal 은 category override 로 처리할 수 없다. 긴급 경로가 갖춰지기
-// 전까지 폼에 노출하지 않는다.
+// 폼에서 뺀 값도 계속 받는다. 이미 저장된 신고와 운영 명령이 그 값을 쓰고,
+// 거부하면 열어둔 탭에서 보낸 제출이 400 으로 죽는다.
 const ISSUE_TYPES = new Set([
-  // missing_category 는 기존 신고와 운영 명령의 하위 호환을 위해 유지한다.
-  "wrong_category", "missing_category", "wrong_price", "wrong_availability",
-  "wrong_name", "wrong_image", "other",
+  "wrong_category", "non_halal", "wrong_image", "other",
+  "missing_category", "wrong_price", "wrong_availability", "wrong_name",
 ]);
 
 const CATEGORIES = new Set([

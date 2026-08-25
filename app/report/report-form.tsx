@@ -26,12 +26,13 @@ type ReportFormProps = {
 };
 
 // 논할랄은 처리·저장·긴급 알림 계약이 아직 없다. 열면 접수만 되고 처리가 안 된다.
+// 가격·품절·상품명은 매장 데이터를 그대로 옮긴 값이라 우리 쪽 오류가 거의
+// 없다. 늦을 뿐이다. 고를 것이 많으면 신고 자체를 안 하게 되므로 우리가
+// 실제로 고칠 수 있는 것만 남기고 나머지는 `기타` 로 받는다.
 const ISSUE_TYPES: Array<{ id: string; label: string }> = [
   { id: "wrong_category", label: "카테고리" },
-  { id: "wrong_price", label: "가격" },
-  { id: "wrong_availability", label: "품절 여부" },
-  { id: "wrong_name", label: "상품명" },
-  { id: "wrong_image", label: "이미지" },
+  { id: "non_halal", label: "할랄 표시" },
+  { id: "wrong_image", label: "사진" },
   { id: "other", label: "기타" },
 ];
 
