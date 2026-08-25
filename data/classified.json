@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-08-25T01:52:24Z",
+  "generated_at": "2026-08-25T05:44:53Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -641,6 +641,10 @@
       },
       "8290680995906": {
         "c": "rice-grains-flour",
+        "cf": "high"
+      },
+      "8290687320130": {
+        "c": "household-kitchen",
         "cf": "high"
       },
       "8290690334786": {
@@ -16439,11 +16443,6 @@
         "c": null,
         "cf": "review",
         "r": "no_matching_rule"
-      },
-      "1951": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_name"
       },
       "1952": {
         "c": null,

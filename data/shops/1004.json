@@ -5,16 +5,16 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-08-25T01:52:24Z",
-    "product_count": 1560,
-    "discovered_count": 1560,
+    "fetched_at": "2026-08-25T05:44:53Z",
+    "product_count": 1561,
+    "discovered_count": 1561,
     "page_count": 7,
     "price_success_rate": 1.0,
-    "image_count": 1559,
+    "image_count": 1560,
     "image_coverage_rate": 0.999359,
     "warnings": [
-      "collections 95 indexed for 1543 products",
-      "source_collection_products 1543/1560 rows 1543/1560"
+      "collections 95 indexed for 1560 products",
+      "source_collection_products 1560/1561 rows 1560/1561"
     ]
   },
   "products": [
@@ -309,9 +309,7 @@
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
-        "Pork (Non-Halal)",
-        "Sale",
-        "Weekend Promotion"
+        "Pork (Non-Halal)"
       ],
       "category_ids": [
         "meat-seafood"
@@ -1438,9 +1436,7 @@
       ],
       "source_collections": [
         "Beef",
-        "Meat & Seafood",
-        "Sale",
-        "Weekend Promotion"
+        "Meat & Seafood"
       ],
       "category_ids": [
         "meat-seafood"
@@ -1717,9 +1713,7 @@
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
-        "Pork (Non-Halal)",
-        "Sale",
-        "Weekend Promotion"
+        "Pork (Non-Halal)"
       ],
       "category_ids": [
         "meat-seafood"
@@ -2076,8 +2070,8 @@
       "variant_name": null,
       "name_raw": "2x Spicy Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "2x Spicy Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 33.6,
-      "compare_at_price": null,
+      "price": 31.0,
+      "compare_at_price": 33.6,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/2x-spicy-buldak-bokkeum-ramyun-multi-halal?variant=43913236906050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/16a8361b5fface9b97e0d454744586ac.webp?v=1782978841",
@@ -2093,7 +2087,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -2408,7 +2404,9 @@
         "Instant Food",
         "Noodle"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "noodles"
       ],
@@ -2507,7 +2505,9 @@
       "source_tags": [
         "Beverage"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -2528,15 +2528,23 @@
       "url": "https://1004gourmet.com/products/asahi-non-alcohol-beer-dry-zero?variant=43913394978882",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/603e59232691ac72197829d3553dbb29.jpg?v=1782979521",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_collections": [
         "Back in Stock",
+        "Beverages",
         "Clearance Sale",
+        "Munch & Sip",
+        "Ready-to-Drink",
         "Sale"
       ],
       "category_ids": [
@@ -2569,9 +2577,7 @@
       ],
       "source_collections": [
         "Fish Cake",
-        "Frozen",
-        "Sale",
-        "Weekend Promotion"
+        "Frozen"
       ],
       "category_ids": [
         "frozen",
@@ -3171,9 +3177,7 @@
       ],
       "source_collections": [
         "Beef",
-        "Meat & Seafood",
-        "Sale",
-        "Weekend Promotion"
+        "Meat & Seafood"
       ],
       "category_ids": [
         "meat-seafood"
@@ -4460,11 +4464,9 @@
       "source_collections": [
         "Munch & Sip",
         "Non-Halal",
-        "Sale",
         "Snacks",
         "Snacks & Sweets",
-        "Snacks & Sweets Non-Halal",
-        "Weekend Promotion"
+        "Snacks & Sweets Non-Halal"
       ],
       "category_ids": [
         "snacks"
@@ -5012,6 +5014,40 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8290687320130",
+      "source_variant_id": "43913774235714",
+      "variant_name": null,
+      "name_raw": "Brown Angled Miso Bowl (Wooden Finish)",
+      "name_clean": "Brown Angled Miso Bowl (Wooden Finish)",
+      "price": 40.01,
+      "compare_at_price": 55.0,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/brown-angled-miso-bowl-wooden-finish?variant=43913774235714",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/089fbc44cd2e462d1812f2bb25e83112.png?v=1782980925",
+      "source_categories": [
+        "Home & Living",
+        "Kitchenware"
+      ],
+      "source_product_type": "Kitchenware",
+      "source_tags": [
+        "Home & Living",
+        "Kitchenware"
+      ],
+      "source_collections": [
+        "Home & Living",
+        "Kitchenware",
+        "Sale",
+        "Special Promotion"
+      ],
+      "category_ids": [
+        "household"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8290690334786",
       "source_variant_id": "43913777283138",
       "variant_name": null,
@@ -5257,8 +5293,8 @@
       "variant_name": null,
       "name_raw": "Bunsik Jjambbong Bowl",
       "name_clean": "Bunsik Jjambbong Bowl",
-      "price": 15.0,
-      "compare_at_price": null,
+      "price": 10.0,
+      "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bunsik-jjambbong-bowl?variant=43913811492930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7cc0bd6b045fbfdafd370ca435784604.jpg?v=1782981027",
@@ -5273,7 +5309,9 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Kitchenware"
+        "Kitchenware",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "household"
@@ -6940,8 +6978,8 @@
       "variant_name": null,
       "name_raw": "Carbonara Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "Carbonara Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 36.0,
-      "compare_at_price": null,
+      "price": 32.0,
+      "compare_at_price": 36.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/carbonara-buldak-bokkeum-ramyun-multi-halal?variant=43914114334786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0738287483843998a423f36c6f28d9dc.webp?v=1782981813",
@@ -6957,7 +6995,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -7151,8 +7191,8 @@
       "variant_name": null,
       "name_raw": "Jjambbong Ramyun (Import)",
       "name_clean": "Jjambbong Ramyun (Import)",
-      "price": 7.5,
-      "compare_at_price": null,
+      "price": 6.0,
+      "compare_at_price": 7.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jjambbong-ramyun-import?variant=43914156113986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b49321ccd43e1865f39236a79c16e3f2.jpg?v=1782981924",
@@ -7168,7 +7208,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -7800,9 +7842,7 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream",
-        "Sale",
-        "Weekend Promotion"
+        "Ice Cream"
       ],
       "category_ids": [
         "frozen"
@@ -8524,7 +8564,9 @@
       "source_tags": [
         "Instant Food"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "other"
       ],
@@ -8661,6 +8703,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Back in Stock",
         "Confectionery",
         "Munch & Sip",
         "Snacks & Sweets"
@@ -9700,6 +9743,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -9732,6 +9776,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -12119,6 +12164,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Best Seller",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
@@ -12744,6 +12790,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Cooking Oil",
         "Sauces Seasonings & Oils"
       ],
@@ -13060,6 +13107,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -13259,7 +13307,9 @@
         "Instant Food",
         "Noodle"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "noodles"
       ],
@@ -13487,7 +13537,9 @@
       "source_tags": [
         "Pickle"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "kimchi-sides"
       ],
@@ -14269,7 +14321,9 @@
         "Instant Food",
         "Noodle"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "noodles"
       ],
@@ -14330,6 +14384,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Seasonings & Spices"
       ],
       "category_ids": [
@@ -15027,7 +15082,9 @@
       "source_tags": [
         "Beverage"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -15184,8 +15241,8 @@
       "variant_name": null,
       "name_raw": "Jjajang Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "Jjajang Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 35.7,
-      "compare_at_price": null,
+      "price": 32.0,
+      "compare_at_price": 35.7,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jjajang-buldak-bokkeum-ramyun-multi-halal?variant=43917485113410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b6badd69d8cf8a29fe45cd39b0230395.webp?v=1782990005",
@@ -15201,7 +15258,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -15312,9 +15371,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Weekend Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -15664,6 +15721,7 @@
         "Seaweed"
       ],
       "source_collections": [
+        "Back in Stock",
         "Seaweed"
       ],
       "category_ids": [
@@ -15855,7 +15913,9 @@
       "source_tags": [
         "Powder"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "other"
       ],
@@ -16328,6 +16388,7 @@
         "Vinegar"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Vinegar"
       ],
@@ -16611,6 +16672,7 @@
         "Frozen Processed"
       ],
       "source_collections": [
+        "Back in Stock",
         "Frozen",
         "Frozen Processed Foods"
       ],
@@ -17108,9 +17170,7 @@
       "source_collections": [
         "Beverages",
         "Munch & Sip",
-        "Ready-to-Drink",
-        "Sale",
-        "Weekend Promotion"
+        "Ready-to-Drink"
       ],
       "category_ids": [
         "drinks",
@@ -19560,8 +19620,8 @@
       "variant_name": null,
       "name_raw": "Shin Ramyun Small Cup (Halal) (Import)",
       "name_clean": "Shin Ramyun Small Cup (Halal) (Import)",
-      "price": 7.5,
-      "compare_at_price": null,
+      "price": 5.0,
+      "compare_at_price": 7.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-small-cup-halal-import?variant=43918599782466",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/243dd554639d1358c7d25a2dec0363af.jpg?v=1782993019",
@@ -19578,7 +19638,9 @@
       "source_collections": [
         "Best Seller",
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -19793,11 +19855,9 @@
       ],
       "source_collections": [
         "Non-Halal",
-        "Sale",
         "Sauces Seasonings & Oils",
         "Sauces Seasonings & Oils Non-Halal",
-        "Soy Sauce",
-        "Weekend Promotion"
+        "Soy Sauce"
       ],
       "category_ids": [
         "noodles",
@@ -19826,7 +19886,9 @@
       "source_tags": [
         "Snacks"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -19853,7 +19915,9 @@
       "source_tags": [
         "Snacks"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "sauces",
         "snacks"
@@ -19881,7 +19945,9 @@
       "source_tags": [
         "Snacks"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -20175,7 +20241,9 @@
       "source_tags": [
         "Beverage"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -20202,7 +20270,9 @@
       "source_tags": [
         "Beverage"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -20402,6 +20472,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -21652,9 +21723,7 @@
       "source_collections": [
         "Beverages",
         "Munch & Sip",
-        "Ready-to-Drink",
-        "Sale",
-        "Weekend Promotion"
+        "Ready-to-Drink"
       ],
       "category_ids": [
         "drinks"
@@ -21878,8 +21947,8 @@
       "variant_name": null,
       "name_raw": "Potato Noodle Soup Ramyun (Imported)",
       "name_clean": "Potato Noodle Soup Ramyun (Imported)",
-      "price": 7.5,
-      "compare_at_price": null,
+      "price": 5.0,
+      "compare_at_price": 7.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/potato-noodle-soup-ramyun-imported?variant=43919101526082",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/240175347737a334aebc1680b766e2c6.jpg?v=1782994361",
@@ -21897,7 +21966,7 @@
         "Instant & Ready Meals",
         "Ramyun & Instant Noodles",
         "Sale",
-        "Weekend Promotion"
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -22760,8 +22829,8 @@
       "variant_name": null,
       "name_raw": "Ramen Snack",
       "name_clean": "Ramen Snack",
-      "price": 16.0,
-      "compare_at_price": null,
+      "price": 14.0,
+      "compare_at_price": 16.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ramen-snack?variant=43919338537026",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0478f6d45e2942cae97a5344e6e0c2ec.png?v=1782995221",
@@ -22778,8 +22847,10 @@
       ],
       "source_collections": [
         "Munch & Sip",
+        "Sale",
         "Snacks",
-        "Snacks & Sweets"
+        "Snacks & Sweets",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -23043,6 +23114,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -23732,6 +23804,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Back in Stock",
         "Confectionery",
         "Munch & Sip",
         "Snacks & Sweets"
@@ -24294,8 +24367,8 @@
       "variant_name": null,
       "name_raw": "Samyang Ramyeon Cup Noodles (Import)",
       "name_clean": "Samyang Ramyeon Cup Noodles (Import)",
-      "price": 7.0,
-      "compare_at_price": null,
+      "price": 6.0,
+      "compare_at_price": 7.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/samyang-ramyeon-cup-noodles-import?variant=43919605694530",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/44ff630851a353511671c9f9f6922d75.png?v=1782996268",
@@ -24311,7 +24384,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -24454,6 +24529,7 @@
         "Ramyun & Instant Noodles"
       ],
       "source_collections": [
+        "Back in Stock",
         "Instant & Ready Meals",
         "Ramyun & Instant Noodles"
       ],
@@ -24562,6 +24638,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Back in Stock",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -24715,8 +24792,8 @@
       "variant_name": null,
       "name_raw": "Seafood Ramyun (Imported)",
       "name_clean": "Seafood Ramyun (Imported)",
-      "price": 7.5,
-      "compare_at_price": null,
+      "price": 6.0,
+      "compare_at_price": 7.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/seafood-ramyun-imported?variant=43919610609730",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cca19ed39da73c08f2f52282d256172e.jpg?v=1782996544",
@@ -24732,7 +24809,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -25632,6 +25711,7 @@
         "Chilled & Fresh"
       ],
       "source_collections": [
+        "Back in Stock",
         "Chilled & Fresh"
       ],
       "category_ids": [
@@ -26368,6 +26448,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -26404,6 +26485,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -26440,6 +26522,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -26476,6 +26559,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -27028,6 +27112,7 @@
         "Vinegar"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Vinegar"
       ],
@@ -27272,6 +27357,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Best Seller",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
@@ -27403,6 +27489,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -27953,6 +28040,7 @@
         "Ramyun & Instant Noodles"
       ],
       "source_collections": [
+        "Back in Stock",
         "Instant & Ready Meals",
         "Ramyun & Instant Noodles"
       ],
@@ -28340,6 +28428,7 @@
         "Ramyun & Instant Noodles"
       ],
       "source_collections": [
+        "Back in Stock",
         "Instant & Ready Meals",
         "Ramyun & Instant Noodles"
       ],
@@ -28374,6 +28463,7 @@
         "Ramyun & Instant Noodles"
       ],
       "source_collections": [
+        "Back in Stock",
         "Instant & Ready Meals",
         "Ramyun & Instant Noodles"
       ],
@@ -28439,6 +28529,7 @@
         "Instant & Ready Meals"
       ],
       "source_collections": [
+        "Back in Stock",
         "Curry",
         "Instant & Ready Meals"
       ],
@@ -28471,6 +28562,7 @@
         "Instant & Ready Meals"
       ],
       "source_collections": [
+        "Back in Stock",
         "Curry",
         "Instant & Ready Meals"
       ],
@@ -28842,6 +28934,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -29016,6 +29109,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -29526,6 +29620,7 @@
         "Pantry & Food Essentials"
       ],
       "source_collections": [
+        "Back in Stock",
         "Canned Goods",
         "Pantry & Food Essentials"
       ],
@@ -30976,6 +31071,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -31192,10 +31288,8 @@
       ],
       "source_collections": [
         "Munch & Sip",
-        "Sale",
         "Snacks",
-        "Snacks & Sweets",
-        "Weekend Promotion"
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -31401,9 +31495,7 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream",
-        "Sale",
-        "Weekend Promotion"
+        "Ice Cream"
       ],
       "category_ids": [
         "frozen"
@@ -31540,10 +31632,8 @@
       ],
       "source_collections": [
         "Munch & Sip",
-        "Sale",
         "Snacks",
-        "Snacks & Sweets",
-        "Weekend Promotion"
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks",
@@ -32219,8 +32309,8 @@
       "variant_name": null,
       "name_raw": "Chapagetti Ramyun Multi (Import)",
       "name_clean": "Chapagetti Ramyun Multi (Import)",
-      "price": 32.5,
-      "compare_at_price": null,
+      "price": 29.0,
+      "compare_at_price": 32.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chapagetti-ramyun-multi-import?variant=43919806693442",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/125ccc0617bcd4bf5ad9ab07278037d7.webp?v=1783002143",
@@ -32236,7 +32326,9 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -32367,9 +32459,7 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream",
-        "Sale",
-        "Weekend Promotion"
+        "Ice Cream"
       ],
       "category_ids": [
         "frozen",
@@ -33389,9 +33479,7 @@
       "source_collections": [
         "Beverages",
         "Munch & Sip",
-        "Ready-to-Drink",
-        "Sale",
-        "Weekend Promotion"
+        "Ready-to-Drink"
       ],
       "category_ids": [
         "snacks",
@@ -33637,6 +33725,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -35293,9 +35382,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Instant Meals",
-        "Sale",
-        "Weekend Promotion"
+        "Instant Meals"
       ],
       "category_ids": [
         "ready-meals"
@@ -35560,6 +35647,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -36956,6 +37044,7 @@
         "Miso"
       ],
       "source_collections": [
+        "Back in Stock",
         "Miso"
       ],
       "category_ids": [
@@ -36985,6 +37074,7 @@
         "Miso"
       ],
       "source_collections": [
+        "Back in Stock",
         "Miso"
       ],
       "category_ids": [
@@ -37014,6 +37104,7 @@
         "Miso"
       ],
       "source_collections": [
+        "Back in Stock",
         "Miso"
       ],
       "category_ids": [
@@ -37043,6 +37134,7 @@
         "Miso"
       ],
       "source_collections": [
+        "Back in Stock",
         "Miso"
       ],
       "category_ids": [
@@ -37105,6 +37197,7 @@
         "Miso"
       ],
       "source_collections": [
+        "Back in Stock",
         "Miso"
       ],
       "category_ids": [
@@ -37878,9 +37971,7 @@
       "source_collections": [
         "Best Seller",
         "Jams & Spreads",
-        "Pantry & Food Essentials",
-        "Sale",
-        "Weekend Promotion"
+        "Pantry & Food Essentials"
       ],
       "category_ids": [
         "other"
@@ -38048,6 +38139,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -38788,6 +38880,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -38820,6 +38913,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -41731,6 +41825,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -41767,6 +41862,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -41803,6 +41899,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -41937,6 +42034,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -42942,7 +43040,9 @@
       "source_tags": [
         "Powder"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "other"
       ],
@@ -43312,6 +43412,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -43348,6 +43449,7 @@
         "Ready-to-Drink"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Munch & Sip",
         "Ready-to-Drink"
@@ -43443,7 +43545,9 @@
       "source_tags": [
         "Flour"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "rice-grains"
       ],
@@ -43536,6 +43640,7 @@
         "Pantry & Food Essentials"
       ],
       "source_collections": [
+        "Back in Stock",
         "Flour & Baking",
         "Pantry & Food Essentials"
       ],
@@ -44258,6 +44363,7 @@
         "Rice & Grains"
       ],
       "source_collections": [
+        "Back in Stock",
         "Pantry & Food Essentials",
         "Rice & Grains"
       ],
@@ -44323,6 +44429,7 @@
         "Seaweed"
       ],
       "source_collections": [
+        "Back in Stock",
         "Kitchen Essentials",
         "Seaweed"
       ],
@@ -44607,6 +44714,7 @@
         "Kitchenware"
       ],
       "source_collections": [
+        "Back in Stock",
         "Home & Living",
         "Kitchenware"
       ],
@@ -44644,6 +44752,7 @@
         "Munch & Sip"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
@@ -44683,6 +44792,7 @@
         "Munch & Sip"
       ],
       "source_collections": [
+        "Back in Stock",
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
@@ -44718,6 +44828,7 @@
         "Fresh Fruits"
       ],
       "source_collections": [
+        "Back in Stock",
         "Chilled & Fresh",
         "Fresh Fruits",
         "Fruits & Vegetables"
@@ -44752,6 +44863,7 @@
         "Fresh Fruits"
       ],
       "source_collections": [
+        "Back in Stock",
         "Chilled & Fresh",
         "Fresh Fruits",
         "Fruits & Vegetables"
@@ -44959,6 +45071,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -44990,6 +45103,7 @@
         "Soy Sauce"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces Seasonings & Oils",
         "Soy Sauce"
       ],
@@ -46045,6 +46159,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -46690,9 +46805,7 @@
       "source_collections": [
         "Beverages",
         "Munch & Sip",
-        "Ready-to-Drink",
-        "Sale",
-        "Weekend Promotion"
+        "Ready-to-Drink"
       ],
       "category_ids": [
         "drinks"
@@ -47006,6 +47119,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -47065,7 +47179,9 @@
       "source_tags": [
         "Snacks"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Back in Stock"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -47124,6 +47240,7 @@
         "Sauces & Marinades"
       ],
       "source_collections": [
+        "Back in Stock",
         "Sauces & Marinades"
       ],
       "category_ids": [
@@ -49141,9 +49258,7 @@
       ],
       "source_collections": [
         "Dumplings",
-        "Frozen",
-        "Sale",
-        "Weekend Promotion"
+        "Frozen"
       ],
       "category_ids": [
         "frozen"
@@ -50814,9 +50929,7 @@
         "Instant & Ready Meals Non-Halal",
         "Instant Soups",
         "New Arrivals",
-        "Non-Halal",
-        "Sale",
-        "Weekend Promotion"
+        "Non-Halal"
       ],
       "category_ids": [
         "ready-meals"
