@@ -204,11 +204,12 @@ def _compact_product(
         "u": product.get("url"),
     }
     if classified is not None:
-        halal = (
-            classified.get("results", {})
-            .get(shop, {})
-            .get(str(product["source_product_id"]), {})
-            .get("h")
+        spid = str(product["source_product_id"])
+        # 매장이 표시를 빠뜨린 상품은 분류기가 잡지 못한다. 사람이 승인한
+        # override 가 이긴다. 카테고리와 같은 파일·같은 항목을 쓴다.
+        approved = (overrides or {}).get(shop, {}).get(spid) or {}
+        halal = approved.get("halal") or (
+            classified.get("results", {}).get(shop, {}).get(spid, {}).get("h")
         )
         if halal == "non_halal":
             compact["h"] = "non_halal"

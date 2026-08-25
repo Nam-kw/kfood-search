@@ -1,4 +1,10 @@
 {
   "schema_version": 1,
-  "overrides": {}
+  "overrides": {
+    "dkj": {
+      "15420": { "halal": "non_halal", "note": "항정살. 돼지 부위인데 매장 표시 없음. 신고 #4" },
+      "15438": { "halal": "non_halal", "note": "가브리살. 돼지 부위인데 매장 표시 없음. 신고 #5" },
+      "14522": { "halal": "non_halal", "note": "통목살(Brazil). 돼지 부위인데 매장 표시 없음. 신고 #6" }
+    }
+  }
 }
