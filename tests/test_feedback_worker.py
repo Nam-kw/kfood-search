@@ -383,3 +383,20 @@ def test_accepting_both_kinds_does_not_erase_the_earlier_one(tmp_path, monkeypat
     entry = json.loads(overrides.read_text(encoding="utf-8"))["overrides"]["dkj"]["15420"]
     assert entry["halal"] == "non_halal", "나중 승인이 앞의 것을 지우면 상품이 다시 노출된다"
     assert entry["category"] == "meat"
+
+
+def test_operator_commands_read_production_by_default():
+    """기본이 로컬이면 운영 신고가 조용히 0건으로 보인다.
+
+    실제로 5건이 하루 넘게 묻혔다. 운영 명령이 느린 것보다 틀린 답을
+    조용히 내는 것이 나쁘다.
+    """
+    assert 'parser.add_argument("--local", action="store_true", default=False,' in REPORTS
+    assert 'default=True' not in REPORTS.split("def main()")[1], "--local 이 다시 기본이 되면 안 된다"
+
+
+def test_operator_commands_say_which_database_they_read():
+    """기본값만 뒤집으면 부족하다. --local 을 붙인 것을 잊고 0건을 믿게 된다."""
+    assert "'로컬' if args.local else '운영'" in REPORTS
+    tail = REPORTS[REPORTS.index("args = parser.parse_args()"):]
+    assert tail.index("print(") < tail.index("return args.func"), "실행 전에 찍어야 한다"
