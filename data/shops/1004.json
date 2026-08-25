@@ -5,16 +5,16 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-08-25T05:44:53Z",
-    "product_count": 1561,
-    "discovered_count": 1561,
+    "fetched_at": "2026-08-25T15:00:38Z",
+    "product_count": 1564,
+    "discovered_count": 1564,
     "page_count": 7,
     "price_success_rate": 1.0,
-    "image_count": 1560,
-    "image_coverage_rate": 0.999359,
+    "image_count": 1563,
+    "image_coverage_rate": 0.999361,
     "warnings": [
-      "collections 95 indexed for 1560 products",
-      "source_collection_products 1560/1561 rows 1560/1561"
+      "collections 95 indexed for 1563 products",
+      "source_collection_products 1563/1564 rows 1563/1564"
     ]
   },
   "products": [
@@ -3022,7 +3022,7 @@
       "name_clean": "Barley Tea",
       "price": 12.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/barley-tea?variant=43913494593602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/201b8cf5fc516e8ea8975fab149a5dc1.png?v=1782980054",
       "source_categories": [
@@ -8750,6 +8750,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8291357556802",
+      "source_variant_id": "43914494672962",
+      "variant_name": null,
+      "name_raw": "Crispy Hot Dog",
+      "name_clean": "Crispy Hot Dog",
+      "price": 34.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/crispy-hot-dog?variant=43914494672962",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4ae2d66d25f169d94198c904857ecc32.jpg?v=1782982863",
+      "source_categories": [
+        "Frozen",
+        "Instant & Ready Meals",
+        "Instant Food",
+        "Instant Meals"
+      ],
+      "source_product_type": "Instant Food",
+      "source_tags": [
+        "Frozen",
+        "Instant & Ready Meals",
+        "Instant Meals"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Instant & Ready Meals",
+        "Instant Meals"
+      ],
+      "category_ids": [
+        "frozen",
+        "ready-meals"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8291358277698",
       "source_variant_id": "43914495393858",
       "variant_name": null,
@@ -9684,6 +9721,44 @@
       ],
       "category_ids": [
         "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8292415930434",
+      "source_variant_id": "43915651383362",
+      "variant_name": null,
+      "name_raw": "Deep Sea Water-Salted Shrimp",
+      "name_clean": "Deep Sea Water-Salted Shrimp",
+      "price": 31.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/deep-sea-water-salted-shrimp?variant=43915651383362",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/65d829b8f3e0b9d2ea15d343b4904608.png?v=1782986142",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sauces & Marinades",
+        "Seafood"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood",
+        "Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood",
+        "Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces",
+        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -11397,15 +11472,23 @@
       "url": "https://1004gourmet.com/products/french-pear-juice?variant=43915922964546",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/49d39065cc7e5d19b31389d807dc324b.jpg?v=1782987273",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_collections": [
         "Back in Stock",
+        "Beverages",
         "Clearance Sale",
+        "Munch & Sip",
+        "Ready-to-Drink",
         "Sale"
       ],
       "category_ids": [
@@ -13030,7 +13113,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/granulated-chicken-bouillon?variant=43916342984770",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/54337a6b0537b49a678279e108c6ec67.jpg?v=1782988257",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsApp_Image_2026-08-25_at_11.15.28_AM__1_-removebg-preview.png?v=1787642281",
       "source_categories": [
         "Sauces & Marinades",
         "Sauces & Seasonings & Oils"
@@ -25866,10 +25949,10 @@
       "source_product_id": "8295574437954",
       "source_variant_id": "43919618342978",
       "variant_name": null,
-      "name_raw": "Shrimp Flavored Cracker Hot & Spicy (Import) Exp.D. 29/10/2026",
-      "name_clean": "Shrimp Flavored Cracker Hot & Spicy (Import) Exp.D. 29/10/2026",
-      "price": 5.0,
-      "compare_at_price": 8.51,
+      "name_raw": "Shrimp Flavored Cracker Hot & Spicy (Import)",
+      "name_clean": "Shrimp Flavored Cracker Hot & Spicy (Import)",
+      "price": 8.51,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shrimp-flavored-cracker-hot-spicy-import?variant=43919618342978",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/91954bdc614eb6135f22ee882bdf4407.jpg?v=1782996978",
@@ -25885,9 +25968,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Clearance Sale",
         "Munch & Sip",
-        "Sale",
         "Snacks",
         "Snacks & Sweets"
       ],
@@ -37097,18 +37178,22 @@
       "url": "https://1004gourmet.com/products/miso-powder-umamiso-sesame?variant=43920126279746",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/984ab3cb86b10bcbf736c3e493dde414.jpg?v=1783009390",
       "source_categories": [
-        "Miso"
+        "Miso",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "source_product_type": "Miso",
       "source_tags": [
-        "Miso"
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "source_collections": [
         "Back in Stock",
-        "Miso"
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "category_ids": [
-        "other"
+        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -47167,20 +47252,27 @@
       "variant_name": null,
       "name_raw": "White Lollita Sticks",
       "name_clean": "White Lollita Sticks",
-      "price": 10.0,
+      "price": 11.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/white-lollita-sticks?variant=43920647290946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/30318255fe55e1908bb9fe4e6589d294.webp?v=1783019417",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
-        "Back in Stock"
+        "Back in Stock",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -47202,16 +47294,24 @@
       "url": "https://1004gourmet.com/products/hitokuchi-lemand-biscuits?variant=43920647356482",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b358d82cf4e1c89122fee9670d0aa9ee.webp?v=1783019427",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Confectionery",
+        "Munch & Sip",
+        "Sale",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -47299,16 +47399,24 @@
       "url": "https://1004gourmet.com/products/butter-cookies-1?variant=43920647946306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e6fee7bf9084c6f7550f67a76bbbfd51.webp?v=1783019453",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Confectionery",
+        "Munch & Sip",
+        "Sale",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -47369,16 +47477,24 @@
       "url": "https://1004gourmet.com/products/chocolate-chip-cookies-2?variant=43920648241218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e6cd067b53aed61bdd410495ba600fb9.webp?v=1783019479",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Confectionery",
+        "Munch & Sip",
+        "Sale",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -49245,7 +49361,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-gyoza-vegetable-dumpling-plant-based?variant=43920684023874",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/64a580bf5af9eac8f9046264de742e2f.webp?v=1783020914",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRFDM84185.jpg?v=1787650251",
       "source_categories": [
         "Dumpling",
         "Dumplings",
@@ -49344,17 +49460,23 @@
       "url": "https://1004gourmet.com/products/zero-milk-candy?variant=43920687497282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/338b3eb622ef2ae51f3cf7fd1d314d73.webp?v=1783020965",
       "source_categories": [
-        "Confectionery"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Confectionery",
       "source_tags": [
-        "Confectionery"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
         "Confectionery",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks",
@@ -53504,6 +53626,41 @@
       "category_ids": [
         "noodles",
         "frozen"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8337530585154",
+      "source_variant_id": "44680570470466",
+      "variant_name": null,
+      "name_raw": "Kimchi Gyoza Dumplings (Plant Based)",
+      "name_clean": "Kimchi Gyoza Dumplings (Plant Based)",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/korean-gyoza-vegetable-dumpling-plant-based-copy?variant=44680570470466",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/32ad922937401537ea387be99e1cc508.webp?v=1786107742",
+      "source_categories": [
+        "Dumpling",
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_product_type": "Dumpling",
+      "source_tags": [
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_collections": [
+        "Dumplings",
+        "Frozen",
+        "New Arrivals"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides"
       ],
       "expiry_date": null,
       "promotion_label": null,
