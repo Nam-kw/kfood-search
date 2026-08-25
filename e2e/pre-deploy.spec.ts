@@ -358,8 +358,13 @@ test.describe("배포 전 전체 검증", () => {
     await firstCard.getByRole("button", { name: "정보가 잘못됐나요?" }).click();
     const dialog = page.getByRole("dialog", { name: "어떤 정보가 잘못됐나요?" });
     await expect(dialog).toBeVisible();
-    for (const reason of ["카테고리", "가격", "품절 여부", "상품명", "이미지", "기타"]) {
+    // 실제로 고칠 수 있는 것만 내놓는다. 가격·품절·상품명은 매장 원본 값이라
+    // 신고를 받아도 우리가 고칠 것이 없어 뺐다.
+    for (const reason of ["카테고리", "할랄 표시", "사진", "기타"]) {
       await expect(dialog.getByText(reason, { exact: true })).toBeVisible();
+    }
+    for (const removed of ["가격", "품절 여부", "상품명"]) {
+      await expect(dialog.getByText(removed, { exact: true })).toHaveCount(0);
     }
     await dialog.getByRole("button", { name: "신고 창 닫기" }).click();
     await expect(dialog).toHaveCount(0);
