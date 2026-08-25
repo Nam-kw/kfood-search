@@ -571,3 +571,41 @@ def test_beta_off_keeps_stored_category_ids_even_when_rules_moved():
     compact = _compact_product(shop, item, None, None, None)
     assert compact["c"] == stored, f"OFF 인데 재계산됐다: {stored} → {compact['c']}"
     assert compact["c"] != fresh
+
+
+def test_halal_override_marks_products_the_shop_did_not_label():
+    """매장이 표시를 빠뜨린 돼지고기가 기본 화면에 새면 안 된다.
+
+    분류기는 매장이 명시한 것만 non_halal 로 본다. 표시가 없는 상품은
+    사람이 override 로 넣는 것 말고는 막을 방법이 없다.
+    """
+    from scraper.indexer import _compact_product
+    product = {"source_product_id": "15420", "name_clean": "[Canada] 항정살 200g", "url": "u"}
+    classified_payload = {"results": {"dkj": {"15420": {"c": "meat", "cf": "high"}}}}
+
+    without = _compact_product("dkj", product, None, classified_payload, {})
+    assert "h" not in without, "지금 상태를 고정한다. 매장 표시가 없으면 분류기는 못 잡는다"
+
+    with_override = _compact_product(
+        "dkj", product, None, classified_payload, {"dkj": {"15420": {"halal": "non_halal"}}}
+    )
+    assert with_override["h"] == "non_halal"
+
+
+def test_halal_override_does_not_hide_products_it_was_not_asked_to():
+    """반례. override 가 다른 상품이나 카테고리 승인까지 논할랄로 만들면 안 된다."""
+    from scraper.indexer import _compact_product
+    classified_payload = {"results": {"dkj": {"999": {"c": "meat", "cf": "high"}}}}
+    overrides = {"dkj": {"15420": {"halal": "non_halal"}}}
+
+    other = _compact_product(
+        "dkj", {"source_product_id": "999", "name_clean": "소등심", "url": "u"},
+        None, classified_payload, overrides,
+    )
+    assert "h" not in other, "다른 상품까지 숨기면 안 된다"
+
+    category_only = _compact_product(
+        "dkj", {"source_product_id": "999", "name_clean": "소등심", "url": "u"},
+        None, classified_payload, {"dkj": {"999": {"category": "meat"}}},
+    )
+    assert "h" not in category_only, "카테고리 승인이 논할랄 표시로 새면 안 된다"
