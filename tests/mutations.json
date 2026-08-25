@@ -957,5 +957,19 @@
     "tests": "tests/test_classified.py",
     "find": "        halal = approved.get(\"halal\") or (",
     "replace": "        halal = ("
+  },
+  {
+    "label": "운영 명령 기본이 운영 D1",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    parser.add_argument(\"--local\", action=\"store_true\", default=False,",
+    "replace": "    parser.add_argument(\"--local\", action=\"store_true\", default=True,"
+  },
+  {
+    "label": "운영 명령이 어느 DB 인지 밝힘",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    print(f\"[{'로컬' if args.local else '운영'} D1] {DB_NAME}\", file=sys.stderr)",
+    "replace": "    pass"
   }
 ]

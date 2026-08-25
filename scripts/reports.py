@@ -193,9 +193,13 @@ def cmd_mark_applied(args: argparse.Namespace) -> int:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument("--local", action="store_true", default=True,
-                        help="로컬 D1 (기본). 원격은 --remote")
-    parser.add_argument("--remote", dest="local", action="store_false")
+    # 기본을 원격으로 둔다. 기본이 로컬이면 프로덕션에 신고가 쌓여 있어도
+    # `list` 가 조용히 `0건` 을 보여준다. 실제로 5건을 하루 넘게 못 봤다.
+    # 운영 명령이 틀린 답을 조용히 내는 것보다 느린 편이 낫다.
+    parser.add_argument("--local", action="store_true", default=False,
+                        help="로컬 D1. 기본은 운영 D1 이다")
+    parser.add_argument("--remote", dest="local", action="store_false",
+                        help="운영 D1 (기본). 명시해도 된다")
     sub = parser.add_subparsers(dest="command", required=True)
 
     listing = sub.add_parser("list")
@@ -217,6 +221,9 @@ def main() -> int:
     sub.add_parser("mark-applied").set_defaults(func=cmd_mark_applied)
 
     args = parser.parse_args()
+    # 어느 DB 를 본 결과인지 화면에 남긴다. 기본값을 뒤집는 것만으로는
+    # 부족하다. `--local` 을 붙인 것을 잊고 0건을 믿는 일이 다시 생긴다.
+    print(f"[{'로컬' if args.local else '운영'} D1] {DB_NAME}", file=sys.stderr)
     return args.func(args)
 
 
