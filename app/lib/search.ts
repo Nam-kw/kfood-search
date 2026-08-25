@@ -6,6 +6,15 @@ export const normalize = (value: string) =>
   value.normalize("NFKC").toLocaleLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim();
 
 /**
+ * 띄어쓰기를 지운 비교용 형태.
+ *
+ * 매장마다 같은 상품을 `초코 하임` 과 `화이트하임` 으로 다르게 적는다.
+ * 사용자가 어느 쪽으로 치든 찾아야 한다. 정규화 결과에만 적용하므로
+ * 원본 상품명은 그대로 보여준다.
+ */
+const squash = (value: string) => value.replace(/ /gu, "");
+
+/**
  * 검색 채점. 서버에서 돌던 것을 그대로 옮겼다.
  *
  * 옮긴 이유는 성능이 아니라 **CPU 한도**다. 이 함수가 쓰는 전체 인덱스를
@@ -17,7 +26,8 @@ export function scoreProducts(items: Product[], aliases: AliasGroup[], query: st
   const normalized = normalize(query);
   if (!normalized) return [];
   const tokens = normalized.split(" ").filter(Boolean);
-  const alias = aliases.find((group) => group.syn.some((term) => normalize(term) === normalized));
+  const squashed = squash(normalized);
+  const alias = aliases.find((group) => group.syn.some((term) => squash(normalize(term)) === squashed));
   const synonyms = alias?.syn.map(normalize) || [];
 
   return items
@@ -27,6 +37,9 @@ export function scoreProducts(items: Product[], aliases: AliasGroup[], query: st
       if (name === normalized) score += 160;
       if (name.includes(normalized)) score += 100;
       if (tokens.every((token) => name.includes(token))) score += 70;
+      // 띄어쓰기만 다른 경우. 위 두 줄에 걸린 상품에도 똑같이 더해지므로
+      // 서로의 순위를 흔들지 않는다.
+      if (squash(name).includes(squashed)) score += 60;
       if (synonyms.some((term) => name.includes(term))) score += 55;
       if (alias?.categories?.some((category) => product.c?.includes(category))) score += 12;
       if (product.a === "out_of_stock") score -= 500;
