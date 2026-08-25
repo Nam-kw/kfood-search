@@ -6,7 +6,7 @@ import homeJson from "@/public/data/home.json";
 import { HomeCategories, type HomeCategory } from "./components/home-categories";
 import { SiteFooter } from "./components/site-footer";
 import { SiteHeader } from "./components/site-header";
-import type { Shops } from "./lib/catalog";
+import { formatCheckedAt, type Shops } from "./lib/catalog";
 
 type HomeData = {
   shops: Shops;
@@ -19,15 +19,6 @@ type HomeData = {
 };
 
 const home = homeJson as HomeData;
-
-const formatCheckedAt = (value: string) =>
-  new Intl.DateTimeFormat("ko-KR", {
-    timeZone: "Asia/Dubai",
-    month: "long",
-    day: "numeric",
-    hour: "numeric",
-    minute: "2-digit"
-  }).format(new Date(value));
 
 export default function HomePage() {
   const shops = Object.entries(home.shops);
@@ -43,9 +34,8 @@ export default function HomePage() {
       <main>
         <section className="home-intro">
           <div className="intro-copy">
-            <p className="eyebrow">오늘의 한인마트 둘러보기</p>
-            <h1>무엇을 장바구니에<br />담아볼까요?</h1>
-            <p>카테고리와 프로모션을 훑어보다 마음에 드는 상품을 발견해보세요.</p>
+            <p className="eyebrow">매장별 가격 한눈에</p>
+            <h1>한인마트 {shops.length}곳,<br />한 번에 둘러보기</h1>
           </div>
           <form className="compact-search" action="/search" role="search">
             <Search size={18} aria-hidden="true" />
@@ -70,7 +60,7 @@ export default function HomePage() {
         </section>
 
         <section className="stores-section">
-          <div><p className="eyebrow">연결된 매장</p><h2>6곳의 공개 상품을 확인해요</h2></div>
+          <div><p className="eyebrow">연결된 매장</p><h2>{shops.length}곳의 공개 상품을 확인해요</h2></div>
           <div className="store-list">{shops.map(([id, shop]) => <span key={id}>{shop.name}</span>)}</div>
         </section>
 
