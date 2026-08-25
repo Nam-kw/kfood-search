@@ -30,6 +30,7 @@ DB_NAME = "korea-in-uae-feedback"
 OVERRIDES = ROOT / "data/category-overrides.json"
 WRANGLER = ROOT / "node_modules/.bin/wrangler"
 CATEGORIES = ROOT / "config/category_rules.json"
+NON_HALAL = "non_halal"
 
 
 def query(sql: str, local: bool) -> List[Dict[str, Any]]:
@@ -125,8 +126,9 @@ def cmd_patterns(args: argparse.Namespace) -> int:
 
 
 def cmd_accept(args: argparse.Namespace) -> int:
+    # non_halal 은 카테고리가 아니라 속성이다. 같은 항목의 다른 열에 들어간다.
     allowed = valid_categories()
-    if args.category not in allowed:
+    if args.category != NON_HALAL and args.category not in allowed:
         raise SystemExit(f"없는 카테고리: {args.category}")
 
     rows = query(f"SELECT * FROM reports WHERE id = {int(args.id)}", args.local)
@@ -146,12 +148,15 @@ def cmd_accept(args: argparse.Namespace) -> int:
         if OVERRIDES.exists() else ({"schema_version": 1, "overrides": {}}, "")
     payload.setdefault("overrides", {})
     bucket = payload["overrides"].setdefault(product["shop"], {})
-    bucket[product["source_product_id"]] = {
-        "category": args.category,
+    # 덮어쓰지 않고 합친다. 한 상품이 카테고리와 논할랄 승인을 함께 가질 수 있다.
+    entry = bucket.setdefault(product["source_product_id"], {})
+    entry.update({
+        "halal": NON_HALAL} if args.category == NON_HALAL else {"category": args.category})
+    entry.update({
         "report_id": int(args.id),
         "approved_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "classifier_version": CLASSIFIER_VERSION,
-    }
+    })
     atomic_json.save_json(OVERRIDES, payload, token or None)
 
     query(f"UPDATE reports SET status = 'accepted_pending_apply', "

@@ -434,9 +434,14 @@ def test_form_renders_a_real_turnstile_widget():
     assert 'appearance: "interaction-only"' in form, "사람 확인을 평소에 노출하면 안 된다"
 
 
-def test_inline_form_offers_the_approved_six_reasons():
+def test_inline_form_labels_are_readable_korean():
+    """id 가 아니라 사람이 읽는 말이 화면에 나가야 한다.
+
+    어느 항목을 내놓을지는 test_the_form_only_offers_what_we_can_actually_fix
+    가 판정한다. 여기서는 라벨이 붙어 있는지만 본다.
+    """
     form = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
-    for label in ("카테고리", "가격", "품절 여부", "상품명", "이미지", "기타"):
+    for label in ("카테고리", "할랄 표시", "사진", "기타"):
         assert f'label: "{label}"' in form
     assert "정보가 잘못됐나요?" in (ROOT / "app/components/product-card.tsx").read_text(encoding="utf-8")
 

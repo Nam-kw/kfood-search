@@ -929,5 +929,33 @@
     "tests": "tests/test_shopify.py",
     "find": "if existing is not None and existing.to_dict() == product.to_dict():",
     "replace": "if existing is not None:"
+  },
+  {
+    "label": "논할랄 승인이 카테고리 승인을 지우지 않음",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    entry = bucket.setdefault(product[\"source_product_id\"], {})",
+    "replace": "    entry = {}\n    bucket[product[\"source_product_id\"]] = entry"
+  },
+  {
+    "label": "워커가 non_halal 신고를 받음",
+    "file": "worker-feedback/src/index.ts",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "\"wrong_category\", \"non_halal\", \"wrong_image\", \"other\",",
+    "replace": "\"wrong_category\", \"wrong_image\", \"other\","
+  },
+  {
+    "label": "폼이 매장 원본 값 항목을 다시 내놓지 않음",
+    "file": "app/report/report-form.tsx",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "  { id: \"non_halal\", label: \"할랄 표시\" },",
+    "replace": "  { id: \"non_halal\", label: \"할랄 표시\" },\n  { id: \"wrong_price\", label: \"가격\" },"
+  },
+  {
+    "label": "인덱서가 override 의 halal 을 읽음",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_classified.py",
+    "find": "        halal = approved.get(\"halal\") or (",
+    "replace": "        halal = ("
   }
 ]

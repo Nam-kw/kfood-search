@@ -79,11 +79,33 @@ def test_turnstile_is_verified_on_the_server():
     assert "outcome.success !== true" in SOURCE
 
 
-def test_non_halal_is_not_exposed_in_the_form_yet():
-    """처리·저장·긴급 알림 계약이 없다. 열면 접수만 되고 처리가 안 된다."""
+def test_non_halal_is_accepted_now_that_it_has_a_processing_path():
+    """처리 경로 없이 열면 접수만 되고 아무것도 안 고쳐진다.
+
+    승인이 override 의 `halal` 로 들어가고 인덱서가 그걸 읽는 것까지
+    이어져야 이 항목을 열 자격이 생긴다. 셋을 한 테스트에서 묶어 확인한다.
+    """
     types = SOURCE[SOURCE.index("const ISSUE_TYPES"):]
     types = types[:types.index("]);")]
-    assert "non_halal" not in types
+    assert '"non_halal"' in types, "워커가 받지 않으면 폼이 400 을 받는다"
+    assert '"halal": NON_HALAL' in REPORTS, "승인이 override 에 기록돼야 한다"
+    indexer = (ROOT / "scraper/indexer.py").read_text(encoding="utf-8")
+    assert 'approved.get("halal")' in indexer, "override 를 읽지 않으면 화면이 안 바뀐다"
+
+
+def test_the_form_only_offers_what_we_can_actually_fix():
+    """고를 것이 많으면 신고를 안 한다. 매장 원본 값은 우리가 못 고친다."""
+    form = (ROOT / "app/report/report-form.tsx").read_text(encoding="utf-8")
+    offered = form[form.index("const ISSUE_TYPES"):]
+    offered = offered[:offered.index("];")]
+    for shown in ("wrong_category", "non_halal", "wrong_image", "other"):
+        assert f'"{shown}"' in offered, shown
+    for hidden in ("wrong_price", "wrong_availability", "wrong_name"):
+        assert f'"{hidden}"' not in offered, f"{hidden} 는 매장 값이라 폼에서 뺀다"
+    types = SOURCE[SOURCE.index("const ISSUE_TYPES"):]
+    types = types[:types.index("]);")]
+    for hidden in ("wrong_price", "wrong_availability", "wrong_name"):
+        assert f'"{hidden}"' in types, "이미 저장된 신고가 있으므로 워커는 계속 받는다"
 
 
 def test_product_report_reasons_are_structured_for_the_operator():
@@ -138,7 +160,10 @@ def test_approval_refuses_a_rid_that_no_longer_exists():
 
 def test_override_uses_a_nested_key():
     assert 'payload["overrides"].setdefault(product["shop"], {})' in REPORTS
-    assert 'bucket[product["source_product_id"]]' in REPORTS
+    # setdefault 로 합친다. 덮어쓰면 같은 상품의 카테고리·할랄 승인 중
+    # 나중 것이 앞의 것을 지운다.
+    assert 'bucket.setdefault(product["source_product_id"], {})' in REPORTS
+    assert 'bucket[product["source_product_id"]] =' not in REPORTS
 
 
 def test_status_flow_has_a_pending_apply_step():
@@ -296,3 +321,65 @@ def test_failed_submission_resets_the_widget():
     assert "setToken(null)" in reset
     submit = FORM[FORM.index("const submit ="):]
     assert submit.count("resetWidget();") == 2, "HTTP 실패와 예외 양쪽에서 재설정한다"
+
+
+def _reports_module():
+    """운영 명령을 모듈로 불러온다. scripts/ 는 패키지가 아니라 경로로 연다."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("reports_cli", ROOT / "scripts/reports.py")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def test_accepting_a_non_halal_report_actually_closes_the_loop(tmp_path, monkeypatch):
+    """소스 문자열 검사로는 병합 로직의 실수를 못 잡는다. 한 번 돌려본다.
+
+    승인이 override 에 `halal` 로 들어가고, 인덱서가 그것을 읽어 화면에서
+    숨기는 것까지 한 테스트에서 이어 확인한다. 둘을 따로 보면 사이가 끊겨도
+    양쪽 다 통과한다.
+    """
+    from argparse import Namespace
+    from scraper.indexer import _compact_product
+
+    reports = _reports_module()
+    overrides = tmp_path / "category-overrides.json"
+    monkeypatch.setattr(reports, "OVERRIDES", overrides)
+    monkeypatch.setattr(reports, "ROOT", tmp_path)  # 마지막 안내 출력이 상대경로를 만든다
+    monkeypatch.setattr(reports, "query", lambda sql, local: (
+        [{"id": 4, "rid": "dkj:15420:_", "status": "new"}] if sql.lstrip().startswith("SELECT") else []
+    ))
+    monkeypatch.setattr(reports, "product_index",
+                        lambda: {"dkj:15420:_": {"shop": "dkj", "source_product_id": "15420"}})
+
+    assert reports.cmd_accept(Namespace(id="4", category="non_halal", local=True)) == 0
+
+    entry = json.loads(overrides.read_text(encoding="utf-8"))["overrides"]["dkj"]["15420"]
+    assert entry["halal"] == "non_halal"
+    assert "category" not in entry, "논할랄 승인이 카테고리를 지어내면 안 된다"
+
+    product = {"source_product_id": "15420", "name_clean": "[Canada] 항정살 200g", "url": "u"}
+    classified = {"results": {"dkj": {"15420": {"c": "meat", "cf": "high"}}}}
+    assert _compact_product("dkj", product, None, classified, {"dkj": {"15420": entry}})["h"] == "non_halal"
+
+
+def test_accepting_both_kinds_does_not_erase_the_earlier_one(tmp_path, monkeypatch):
+    """반례. 한 상품에 카테고리와 논할랄 승인이 함께 필요할 수 있다."""
+    from argparse import Namespace
+
+    reports = _reports_module()
+    overrides = tmp_path / "category-overrides.json"
+    monkeypatch.setattr(reports, "OVERRIDES", overrides)
+    monkeypatch.setattr(reports, "ROOT", tmp_path)  # 마지막 안내 출력이 상대경로를 만든다
+    monkeypatch.setattr(reports, "query", lambda sql, local: (
+        [{"id": 4, "rid": "dkj:15420:_", "status": "new"}] if sql.lstrip().startswith("SELECT") else []
+    ))
+    monkeypatch.setattr(reports, "product_index",
+                        lambda: {"dkj:15420:_": {"shop": "dkj", "source_product_id": "15420"}})
+
+    reports.cmd_accept(Namespace(id="4", category="non_halal", local=True))
+    reports.cmd_accept(Namespace(id="4", category="meat", local=True))
+
+    entry = json.loads(overrides.read_text(encoding="utf-8"))["overrides"]["dkj"]["15420"]
+    assert entry["halal"] == "non_halal", "나중 승인이 앞의 것을 지우면 상품이 다시 노출된다"
+    assert entry["category"] == "meat"
