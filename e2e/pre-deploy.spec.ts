@@ -120,6 +120,25 @@ test.describe("배포 전 전체 검증", () => {
     watch.assertClean("검색 3종");
   });
 
+  test("특정 상품 검색이 카테고리 전체를 데려오지 않는다", async ({ page }) => {
+    // 별칭의 카테고리 가산점만으로 결과에 들어오던 버그. `신라면` 이 재고 있는
+    // 면류 192개를 전부 데려왔다.
+    //
+    // 건수를 못 박지 않는다. 매장 재고에 따라 매일 바뀐다. 검사할 것은
+    // '나온 결과가 질의와 실제로 관계있다' 이다.
+    const watch = watchForFailures(page);
+
+    await search(page, "신라면");
+    expect(await resultCount(page), "신라면 결과").toBeGreaterThan(0);
+
+    const names = await page.locator(".product-card h3").allInnerTexts();
+    for (const name of names) {
+      expect(name.toLowerCase(), "신라면 검색 결과에 섞인 상품").toMatch(/신라면|shin/);
+    }
+
+    watch.assertClean("특정 상품 검색");
+  });
+
   test("띄어쓰기가 검색 결과를 바꾸지 않는다", async ({ page }) => {
     // 매장마다 같은 상품을 `초코 하임` 과 `화이트하임` 으로 다르게 적는다.
     // `초코하임` 이 0건이던 실제 제보에서 나온 계약이다.

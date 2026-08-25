@@ -41,7 +41,10 @@ export function scoreProducts(items: Product[], aliases: AliasGroup[], query: st
       // 서로의 순위를 흔들지 않는다.
       if (squash(name).includes(squashed)) score += 60;
       if (synonyms.some((term) => name.includes(term))) score += 55;
-      if (alias?.categories?.some((category) => product.c?.includes(category))) score += 12;
+      // 카테고리 가산점은 순위를 다듬는 용도다. 이것만으로 검색 결과가 되면
+      // `신라면` 이 재고 있는 면류 192개를 전부 데려온다. 이미 무언가에
+      // 걸린 상품에만 더한다.
+      if (score > 0 && alias?.categories?.some((category) => product.c?.includes(category))) score += 12;
       if (product.a === "out_of_stock") score -= 500;
       return { product, score };
     })
