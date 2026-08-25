@@ -122,3 +122,13 @@ export function productPriceLabel(product: Product) {
   if (product.ps === "explicit_free_promotion") return "매장 표기 AED 0";
   return "가격은 매장에서 확인";
 }
+
+// 매장 수집 시각. 홈과 데이터 안내가 같은 문구로 보여준다.
+export const formatCheckedAt = (value: string) =>
+  new Intl.DateTimeFormat("ko-KR", {
+    timeZone: "Asia/Dubai",
+    month: "long",
+    day: "numeric",
+    hour: "numeric",
+    minute: "2-digit"
+  }).format(new Date(value));
