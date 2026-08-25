@@ -120,6 +120,23 @@ test.describe("배포 전 전체 검증", () => {
     watch.assertClean("검색 3종");
   });
 
+  test("띄어쓰기가 검색 결과를 바꾸지 않는다", async ({ page }) => {
+    // 매장마다 같은 상품을 `초코 하임` 과 `화이트하임` 으로 다르게 적는다.
+    // `초코하임` 이 0건이던 실제 제보에서 나온 계약이다.
+    //
+    // 건수를 못 박지 않는다. 매장이 이 상품을 그만 팔면 양쪽 다 0 이 되고
+    // 테스트는 그대로 통과해야 한다. 검사할 것은 '두 형태가 같다' 이다.
+    const watch = watchForFailures(page);
+
+    await search(page, "초코 하임");
+    const spaced = await resultCount(page);
+
+    await search(page, "초코하임");
+    expect(await resultCount(page), "띄어쓰기만 다른 검색어").toBe(spaced);
+
+    watch.assertClean("띄어쓰기 검색");
+  });
+
   test("이미지 주소가 R2 규칙을 따른다", async ({ page }) => {
     // 네트워크에 기대지 않습니다. 실제 로드 확인은 image-health 가 합니다.
     const watch = watchForFailures(page);
