@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-25T15:59:02Z",
-    "product_count": 994,
-    "discovered_count": 994,
+    "fetched_at": "2026-08-26T01:58:39Z",
+    "product_count": 991,
+    "discovered_count": 991,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 994,
+    "image_count": 991,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 977/994 from 28 categories"
+      "source_categories 974/991 from 28 categories"
     ]
   },
   "products": [
@@ -3873,7 +3873,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0032-woori-black-rice-2kg-13110",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12663/image_1024/%5BGR-RICE-0032%5D%20WOORI%20Black%20Rice%202KG?unique=af85ac3",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12663/image_1024/%5BGR-RICE-0032%5D%20WOORI%20Black%20Rice%202KG?unique=e971254",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -12832,29 +12832,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14587",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Beksul Beef Bulgogi Marinade 500G",
-      "name_clean": "CJ Beksul Beef Bulgogi Marinade 500G",
-      "price": 16.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0061-cj-beksul-beef-bulgogi-marinade-500g-14587",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14140/image_1024/%5BGR-SAUCE-0061%5D%20CJ%20Beksul%20Beef%20Bulgogi%20Marinade%20500G?unique=b9fed10",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14589",
       "source_variant_id": null,
       "variant_name": null,
@@ -14954,29 +14931,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17263",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Bulgogi Sauce Mild & Sweet 500g",
-      "name_clean": "BIBIGO Bulgogi Sauce Mild & Sweet 500g",
-      "price": 16.5,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/8801392045820-bibigo-bulgogi-sauce-mild-sweet-500g-17263",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16798/image_1024/%5B8801392045820%5D%20BIBIGO%20Bulgogi%20Sauce%20Mild%20%26%20Sweet%20500g?unique=f0da1c7",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces",
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801392045820",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17264",
       "source_variant_id": null,
       "variant_name": null,
@@ -14997,30 +14951,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801052435015",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17265",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Bulgogi Sauce Mild & Sweet 840g (Exp: 11-Sep-2026)",
-      "name_clean": "BIBIGO Bulgogi Sauce Mild & Sweet 840g (Exp: 11-Sep-2026)",
-      "price": 16.73,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/807176171073-bibigo-bulgogi-sauce-mild-sweet-840g-exp-11-sep-2026-17265",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16800/image_1024/%5B807176171073%5D%20BIBIGO%20Bulgogi%20Sauce%20Mild%20%26%20Sweet%20840g%20(Exp:%2011-Sep-2026)?unique=0590178",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces",
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0807176171073",
       "price_status": "valid"
     },
     {
