@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-26T01:58:39Z",
-    "product_count": 991,
-    "discovered_count": 991,
+    "fetched_at": "2026-08-27T09:48:13Z",
+    "product_count": 985,
+    "discovered_count": 985,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 991,
+    "image_count": 985,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 974/991 from 28 categories"
+      "source_categories 968/985 from 28 categories"
     ]
   },
   "products": [
@@ -2522,28 +2522,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13025",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KWANDONG Soft Drink – Vita500 100ML",
-      "name_clean": "KWANDONG Soft Drink – Vita500 100ML",
-      "price": 3.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0118-kwandong-soft-drink-vita500-100ml-13025",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12578/image_1024/%5BGR-BEV-0118%5D%20KWANDONG%20Soft%20Drink%20%E2%80%93%20Vita500%20100ML?unique=02c4934",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13027",
       "source_variant_id": null,
       "variant_name": null,
@@ -2735,28 +2713,6 @@
       ],
       "category_ids": [
         "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13042",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "YOODONG Canned Whelk – Golbaengi 230G",
-      "name_clean": "YOODONG Canned Whelk – Golbaengi 230G",
-      "price": 32.0,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/yoodong-cannedwhelk-13042",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12595/image_1024/%5BGR-CANNED-0001%5D%20YOODONG%20Canned%20Whelk%20%E2%80%93%20Golbaengi%20230G?unique=b9ef3fc",
-      "source_categories": [
-        "Canned Seafood"
-      ],
-      "category_ids": [
-        "ready-meals"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -5065,28 +5021,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13199",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Sweet Biscuits – Binch 102 G",
-      "name_clean": "LOTTE Sweet Biscuits – Binch 102 G",
-      "price": 14.5,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0055-lotte-sweet-biscuits-binch-102-g-13199",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12752/image_1024/%5BGR-SNACK-0055%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Binch%20102%20G?unique=69aee6c",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13200",
       "source_variant_id": null,
       "variant_name": null,
@@ -7305,9 +7239,9 @@
       "name_clean": "DaeJoo Red pepper powder (Fine) 1kg",
       "price": 44.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0038-daejoo-red-pepper-powder-fine-1kg-13429",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12982/image_1024/%5BGR-SAUCE-0038%5D%20DaeJoo%20Red%20pepper%20powder%20(Fine)%201kg?unique=41fff3a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12982/image_1024/%5BGR-SAUCE-0038%5D%20DaeJoo%20Red%20pepper%20powder%20(Fine)%201kg?unique=b087521",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -14884,30 +14818,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17259",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BEKSUL Spicy Braised Chicken Sauce 490g (Exp:19-Sep-2026)",
-      "name_clean": "BEKSUL Spicy Braised Chicken Sauce 490g (Exp:19-Sep-2026)",
-      "price": 11.55,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007185811-beksul-spicy-braised-chicken-sauce-490g-exp19-sep-2026-17259",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16794/image_1024/%5B8801007185811%5D%20BEKSUL%20Spicy%20Braised%20Chicken%20Sauce%20490g%20(Exp:19-Sep-2026)?unique=15cfee5",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007185811",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17261",
       "source_variant_id": null,
       "variant_name": null,
@@ -17779,30 +17689,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18028",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
-      "name_clean": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011004-brazilian-samgyeopsal-skinless-700g-non-halal-18028",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17563/image_1024/%5B2011004%5D%20Brazilian%20Samgyeopsal%20Skinless%20700G%20(Non-Halal)?unique=c01caaa",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18029",
       "source_variant_id": null,
       "variant_name": null,
@@ -17961,29 +17847,6 @@
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011011-brazilian-beef-ribeye-slices-for-bulgogi-700g-18035",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/17570/image_1024/%5B2011011%5D%20Brazilian%20Beef%20Ribeye%20Slices%20for%20Bulgogi%20700g?unique=c200243",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18036",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Beef Slices (Shabu-Shabu) 700g",
-      "name_clean": "Brazilian Beef Slices (Shabu-Shabu) 700g",
-      "price": 38.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011012-brazilian-beef-slices-shabu-shabu-700g-18036",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17571/image_1024/%5B2011012%5D%20Brazilian%20Beef%20Slices%20(Shabu-Shabu)%20700g?unique=c01caaa",
       "source_categories": [
         "Frozen Food",
         "Newly Arrived Products"
@@ -21375,7 +21238,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007818955-cj-hetbahn-cooked-glutinous-multi-grain-rice-210g-18435",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17970/image_1024/%5B8801007818955%5D%20CJ%20HETBAHN%20Cooked%20Glutinous%20Multi-Grain%20Rice%20210g%20?unique=0713682",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17970/image_1024/%5B8801007818955%5D%20CJ%20HETBAHN%20Cooked%20Glutinous%20Multi-Grain%20Rice%20210g%20?unique=b6d60f4",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -22000,9 +21863,9 @@
       "name_clean": "NONGSHIM Shin Ramyun Multi Pack 600g (Domestic Pack)",
       "price": 26.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801043014830-nongshim-shin-ramyun-multi-pack-600g-domestic-pack-18474",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18009/image_1024/%5B8801043014830%5D%20NONGSHIM%20Shin%20Ramyun%20Multi%20Pack%20600g%20(Domestic%20Pack)?unique=0713682",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18009/image_1024/%5B8801043014830%5D%20NONGSHIM%20Shin%20Ramyun%20Multi%20Pack%20600g%20(Domestic%20Pack)?unique=c68e163",
       "source_categories": [
         "Instant & Ready Meals"
       ],

@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-08-26T01:58:39Z",
+  "generated_at": "2026-08-27T09:48:13Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -2055,6 +2055,18 @@
         "cf": "high"
       },
       "8293705384002": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "8293716230210": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "8293717475394": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "8293718687810": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -4695,6 +4707,10 @@
         "cf": "medium",
         "r": "noisy_collection_ignored"
       },
+      "8295738736706": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
       "8295739326530": {
         "c": "snacks-bakery-desserts",
         "cf": "high",
@@ -6358,10 +6374,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "8295974633538": {
-        "c": "produce",
-        "cf": "high"
-      },
       "8295974699074": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -6758,6 +6770,10 @@
       },
       "8360248148034": {
         "c": "kimchi-sides",
+        "cf": "high"
+      },
+      "8366219624514": {
+        "c": "produce",
         "cf": "high"
       }
     },
@@ -10254,15 +10270,7 @@
         "c": "seafood-fishcake-dried",
         "cf": "medium"
       },
-      "12948": {
-        "c": "seafood-fishcake-dried",
-        "cf": "medium"
-      },
       "12949": {
-        "c": "seafood-fishcake-dried",
-        "cf": "medium"
-      },
-      "12950": {
         "c": "seafood-fishcake-dried",
         "cf": "medium"
       },
@@ -10796,10 +10804,6 @@
         "c": "ready-meals",
         "cf": "medium"
       },
-      "13340": {
-        "c": "ready-meals",
-        "cf": "medium"
-      },
       "13342": {
         "c": null,
         "cf": "review",
@@ -10996,10 +11000,6 @@
         "c": "household-kitchen",
         "cf": "high"
       },
-      "13450": {
-        "c": "household-kitchen",
-        "cf": "high"
-      },
       "13452": {
         "c": "household-kitchen",
         "cf": "high"
@@ -11131,10 +11131,6 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
-      },
-      "13537": {
-        "c": "snacks-bakery-desserts",
-        "cf": "medium"
       },
       "13539": {
         "c": null,
@@ -12439,11 +12435,6 @@
       "14677": {
         "c": "meat",
         "cf": "high"
-      },
-      "14679": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "14683": {
         "c": "sauces-seasonings",
@@ -14160,14 +14151,14 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "15781": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15789": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "15790": {
+        "c": "sauces-seasonings",
+        "cf": "high"
       },
       "15793": {
         "c": "sauces-seasonings",
@@ -15371,6 +15362,11 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "1179": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "118": {
         "c": null,
         "cf": "review",
@@ -15407,6 +15403,10 @@
       },
       "125": {
         "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
+      "1264": {
+        "c": "ready-meals",
         "cf": "low"
       },
       "1268": {
@@ -15705,6 +15705,11 @@
         "c": "ready-meals",
         "cf": "medium"
       },
+      "1597": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_name"
+      },
       "1612": {
         "c": "ready-meals",
         "cf": "low"
@@ -15907,10 +15912,6 @@
         "c": "seafood-fishcake-dried",
         "cf": "low"
       },
-      "1730": {
-        "c": "ready-meals",
-        "cf": "low"
-      },
       "1735": {
         "c": "kimchi-sides",
         "cf": "low"
@@ -15985,10 +15986,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "1801": {
-        "c": "tofu-dairy-eggs",
-        "cf": "low"
-      },
       "1802": {
         "c": null,
         "cf": "review",
@@ -16014,6 +16011,11 @@
       "1841": {
         "c": "ready-meals",
         "cf": "medium"
+      },
+      "1855": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1860": {
         "c": "beverages",
@@ -16450,6 +16452,11 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "1970": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "204": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -16525,10 +16532,6 @@
       },
       "314": {
         "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "315": {
-        "c": "noodles",
         "cf": "high"
       },
       "319": {
@@ -16853,6 +16856,10 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "540": {
+        "c": "rice-grains-flour",
+        "cf": "low"
+      },
       "542": {
         "c": "noodles",
         "cf": "high"
@@ -16913,6 +16920,10 @@
       "65": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "651": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
       },
       "658": {
         "c": "sauces-seasonings",
@@ -17688,10 +17699,6 @@
         "c": "beverages",
         "cf": "high"
       },
-      "13025": {
-        "c": "beverages",
-        "cf": "high"
-      },
       "13027": {
         "c": "beverages",
         "cf": "high"
@@ -17726,10 +17733,6 @@
       },
       "13041": {
         "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "13042": {
-        "c": "seafood-fishcake-dried",
         "cf": "high"
       },
       "13043": {
@@ -18161,10 +18164,6 @@
         "cf": "high"
       },
       "13198": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13199": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -20054,10 +20053,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "17259": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "17261": {
         "c": "sauces-seasonings",
         "cf": "high",
@@ -20612,12 +20607,6 @@
         "h": "non_halal",
         "r": "no_matching_rule"
       },
-      "18028": {
-        "c": null,
-        "cf": "review",
-        "h": "non_halal",
-        "r": "no_matching_rule"
-      },
       "18029": {
         "c": null,
         "cf": "review",
@@ -20654,10 +20643,6 @@
         "r": "no_matching_rule"
       },
       "18035": {
-        "c": "meat",
-        "cf": "low"
-      },
-      "18036": {
         "c": "meat",
         "cf": "low"
       },
