@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-28T11:23:22Z",
-    "product_count": 1047,
-    "discovered_count": 1047,
-    "page_count": 53,
+    "fetched_at": "2026-08-28T21:08:36Z",
+    "product_count": 1040,
+    "discovered_count": 1040,
+    "page_count": 52,
     "price_success_rate": 1.0,
-    "image_count": 1047,
+    "image_count": 1040,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 1030/1047 from 28 categories"
+      "source_categories 1023/1040 from 28 categories"
     ]
   },
   "products": [
@@ -4599,28 +4599,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13162",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Chip Potato Original 60g",
-      "name_clean": "NONGSHIM Chip Potato Original 60g",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0018-nongshim-chip-potato-original-60g-13162",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12715/image_1024/%5BGR-SNACK-0018%5D%20NONGSHIM%20Chip%20Potato%20Original%2060g?unique=68a11dc",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13164",
       "source_variant_id": null,
       "variant_name": null,
@@ -4636,28 +4614,6 @@
       ],
       "category_ids": [
         "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13165",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Rice Shrimp Crackers 80g",
-      "name_clean": "NONGSHIM Rice Shrimp Crackers 80g",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0021-nongshim-rice-shrimp-crackers-80g-13165",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12718/image_1024/%5BGR-SNACK-0021%5D%20NONGSHIM%20Rice%20Shrimp%20Crackers%2080g?unique=fa2f6d4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "rice-grains"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -4697,28 +4653,6 @@
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0023-nongshim-sweet-potato-snack-83g-domestic-13167",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12720/image_1024/%5BGR-SNACK-0023%5D%20NONGSHIM%20Sweet%20Potato%20Snack%2083G%20(Domestic)?unique=fdd70ce",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13168",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Potato Stick Snack 84g",
-      "name_clean": "NONGSHIM Potato Stick Snack 84g",
-      "price": 7.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0024-nongshim-potato-stick-snack-84g-13168",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12721/image_1024/%5BGR-SNACK-0024%5D%20NONGSHIM%20Potato%20Stick%20Snack%2084g?unique=b570739",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5982,28 +5916,6 @@
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0134-haitai-grape-drinkbongbong-238ml-13368",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12921/image_1024/%5BGR-BEV-0134%5D%20HAITAI%20Grape%20Drink(BongBong)%20238ml?unique=8bde86a",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13369",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Dongsuh Maxim Mocha Gold Coffee Mix 100T*12g",
-      "name_clean": "Dongsuh Maxim Mocha Gold Coffee Mix 100T*12g",
-      "price": 99.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0135-dongsuh-maxim-mocha-gold-coffee-mix-100t12g-13369",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12922/image_1024/%5BGR-BEV-0135%5D%20Dongsuh%20Maxim%20Mocha%20Gold%20Coffee%20Mix%20100T*12g?unique=a92c48a",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -17704,30 +17616,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18027",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "name_clean": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011003-brazilian-thin-sliced-samgyeopsal-skinless-700g-non-halal-18027",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17562/image_1024/%5B2011003%5D%20Brazilian%20Thin-Sliced%20Samgyeopsal%20Skinless%20700g%20(Non-Halal)%20?unique=6f3f4c6",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18029",
       "source_variant_id": null,
       "variant_name": null,
@@ -18620,28 +18508,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801117180409",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18265",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ORION Wang Goraebap Stir-Fried Seasoning Flavor 56g",
-      "name_clean": "ORION Wang Goraebap Stir-Fried Seasoning Flavor 56g",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801117268206-orion-wang-goraebap-stir-fried-seasoning-flavor-56g-18265",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17800/image_1024/%5B8801117268206%5D%20ORION%20Wang%20Goraebap%20Stir-Fried%20Seasoning%20Flavor%2056g?unique=d75a678",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801117268206",
       "price_status": "valid"
     },
     {
@@ -21445,28 +21311,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18449",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shrimp Crackers 90g",
-      "name_clean": "NONGSHIM Shrimp Crackers 90g",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043035989-nongshim-shrimp-crackers-90g-18449",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17984/image_1024/%5B8801043035989%5D%20NONGSHIM%20Shrimp%20Crackers%2090g?unique=c4eff9d",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043035989",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18450",
       "source_variant_id": null,
       "variant_name": null,
@@ -23230,8 +23074,8 @@
       "price": 16.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801408136030-ottogi-glutinous-rice-large-dumpling-wrappers-340g-18545",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18080/image_1024/%5B8801408136030%5D%20OTTOGI%20Glutinous%20Rice%20Large%20Dumpling%20Wrappers%20340g?unique=2169c33",
+      "url": "https://shinsunmi.ae/shop/8801045144146-ottogi-glutinous-rice-large-dumpling-wrappers-340g-18545",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18080/image_1024/%5B8801045144146%5D%20OTTOGI%20Glutinous%20Rice%20Large%20Dumpling%20Wrappers%20340g?unique=e994b05",
       "source_categories": [
         "Frozen Food"
       ],
@@ -23241,7 +23085,7 @@
       ],
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "8801408136030",
+      "gtin_candidate": "8801045144146",
       "price_status": "valid"
     },
     {
