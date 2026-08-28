@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-08-28T04:34:35Z",
+  "generated_at": "2026-08-28T11:23:22Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -6745,6 +6745,10 @@
         "c": "beverages",
         "cf": "high"
       },
+      "8357734678594": {
+        "c": "meat",
+        "cf": "high"
+      },
       "8360248148034": {
         "c": "kimchi-sides",
         "cf": "high"
@@ -13007,10 +13011,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "15147": {
-        "c": "ready-meals",
-        "cf": "medium"
-      },
       "15148": {
         "c": "ready-meals",
         "cf": "medium"
@@ -15688,10 +15688,6 @@
         "c": "ready-meals",
         "cf": "medium"
       },
-      "1630": {
-        "c": "ready-meals",
-        "cf": "low"
-      },
       "1637": {
         "c": "ready-meals",
         "cf": "low",
@@ -15753,10 +15749,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "1683": {
-        "c": "ready-meals",
-        "cf": "low"
-      },
       "1684": {
         "c": "ready-meals",
         "cf": "low"
@@ -15815,11 +15807,6 @@
       "1701": {
         "c": "ready-meals",
         "cf": "low"
-      },
-      "1702": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
       },
       "1703": {
         "c": null,
@@ -16103,6 +16090,10 @@
         "cf": "high"
       },
       "1897": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "1898": {
         "c": "noodles",
         "cf": "high"
       },
@@ -20383,10 +20374,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "17722": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "17725": {
         "c": "household-kitchen",
         "cf": "medium",
@@ -20564,6 +20551,12 @@
         "r": "no_matching_rule"
       },
       "18026": {
+        "c": null,
+        "cf": "review",
+        "h": "non_halal",
+        "r": "no_matching_rule"
+      },
+      "18027": {
         "c": null,
         "cf": "review",
         "h": "non_halal",
