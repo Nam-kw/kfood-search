@@ -5,16 +5,16 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-08-27T09:48:13Z",
-    "product_count": 985,
-    "discovered_count": 985,
-    "page_count": 50,
+    "fetched_at": "2026-08-28T04:34:35Z",
+    "product_count": 1047,
+    "discovered_count": 1047,
+    "page_count": 53,
     "price_success_rate": 1.0,
-    "image_count": 985,
+    "image_count": 1047,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 968/985 from 28 categories"
+      "source_categories 1030/1047 from 28 categories"
     ]
   },
   "products": [
@@ -1107,7 +1107,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0018-dongsuh-maxim-instant-mixed-coffee-original-118g100t-12925",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12478/image_1024/%5BGR-BEV-0018%5D%20DONGSUH%20Maxim%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20(11.8G*100T)?unique=a92c48a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12478/image_1024/%5BGR-BEV-0018%5D%20DONGSUH%20Maxim%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20(11.8G*100T)?unique=c2d8426",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1125,11 +1125,11 @@
       "variant_name": null,
       "name_raw": "DONGSUH Brown Rice Green Tea – Hyunmi Nokcha (1.5G*50T)",
       "name_clean": "DONGSUH Brown Rice Green Tea – Hyunmi Nokcha (1.5G*50T)",
-      "price": 16.5,
+      "price": 21.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0019-dongsuh-brown-rice-green-tea-hyunmi-nokcha-15g50t-12926",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12479/image_1024/%5BGR-BEV-0019%5D%20DONGSUH%20Brown%20Rice%20Green%20Tea%20%E2%80%93%20Hyunmi%20Nokcha%20(1.5G*50T)?unique=a92c48a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12479/image_1024/%5BGR-BEV-0019%5D%20DONGSUH%20Brown%20Rice%20Green%20Tea%20%E2%80%93%20Hyunmi%20Nokcha%20(1.5G*50T)?unique=98a5d2f",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1194,11 +1194,11 @@
       "variant_name": null,
       "name_raw": "DONGSUH Instant Coffee – Kanu Dark (1.6G*10T)",
       "name_clean": "DONGSUH Instant Coffee – Kanu Dark (1.6G*10T)",
-      "price": 18.0,
+      "price": 25.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0022-dongsuh-instant-coffee-kanu-dark-16g10t-12929",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12482/image_1024/%5BGR-BEV-0022%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Dark%20(1.6G*10T)%20?unique=a92c48a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12482/image_1024/%5BGR-BEV-0022%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Dark%20(1.6G*10T)%20?unique=2c0961b",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1236,18 +1236,18 @@
       "source_product_id": "12931",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "DONGSUH Instant Coffee – Kanu Dark 90G",
-      "name_clean": "DONGSUH Instant Coffee – Kanu Dark 90G",
-      "price": 120.0,
+      "name_raw": "MAXIM KANU Dark Roast Americano Mini 90g (0.9G*100T)",
+      "name_clean": "MAXIM KANU Dark Roast Americano Mini 90g (0.9G*100T)",
+      "price": 150.0,
       "compare_at_price": null,
       "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0024-dongsuh-instant-coffee-kanu-dark-90g-12931",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12484/image_1024/%5BGR-BEV-0024%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Dark%2090G?unique=a92c48a",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0024-maxim-kanu-dark-roast-americano-mini-90g-09g100t-12931",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12484/image_1024/%5BGR-BEV-0024%5D%20MAXIM%20KANU%20Dark%20Roast%20Americano%20Mini%2090g%20(0.9G*100T)?unique=dd78acf",
       "source_categories": [
         "Drinks & Beverages"
       ],
       "category_ids": [
-        "drinks"
+        "other"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -4062,6 +4062,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13127",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Wheat Udon Noodles  1KG",
+      "name_clean": "SHINSUNMI Wheat Udon Noodles  1KG",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0049-shinsunmi-wheat-udon-noodles-1kg-13127",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12680/image_1024/%5BGR-RICE-0049%5D%20SHINSUNMI%20Wheat%20Udon%20Noodles%20%201KG?unique=d939616",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13129",
       "source_variant_id": null,
       "variant_name": null,
@@ -4646,18 +4668,18 @@
       "source_product_id": "13166",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Snack – Hot Shrimp (90G*20EA)",
-      "name_clean": "NONGSHIM Snack – Hot Shrimp (90G*20EA)",
-      "price": 6.5,
+      "name_raw": "NONGSHIM Spicy Shrimp Crackers 90g",
+      "name_clean": "NONGSHIM Spicy Shrimp Crackers 90g",
+      "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0022-nongshim-snack-hot-shrimp-90g20ea-13166",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12719/image_1024/%5BGR-SNACK-0022%5D%20NONGSHIM%20Snack%20%E2%80%93%20Hot%20Shrimp%20(90G*20EA)?unique=69aee6c",
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0022-nongshim-spicy-shrimp-crackers-90g-13166",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12719/image_1024/%5BGR-SNACK-0022%5D%20NONGSHIM%20Spicy%20Shrimp%20Crackers%2090g?unique=8208cd7",
       "source_categories": [
         "Snacks & Sweets"
       ],
       "category_ids": [
-        "snacks"
+        "other"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -12743,29 +12765,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14586",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Ssamjang Soybean Paste 500G",
-      "name_clean": "CJ Ssamjang Soybean Paste 500G",
-      "price": 13.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0060-cj-ssamjang-soybean-paste-500g-14586",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14139/image_1024/%5BGR-SAUCE-0060%5D%20CJ%20Ssamjang%20Soybean%20Paste%20500G?unique=8ac79cb",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14589",
       "source_variant_id": null,
       "variant_name": null,
@@ -14192,6 +14191,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17224",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Mochi Ice-cream (vanilla) 80ml",
+      "name_clean": "LOTTE Mochi Ice-cream (vanilla) 80ml",
+      "price": 7.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801062890767-lotte-mochi-ice-cream-vanilla-80ml-17224",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16759/image_1024/%5B8801062890767%5D%20LOTTE%20Mochi%20Ice-cream%20(vanilla)%2080ml?unique=8784f80",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801062890767",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17225",
       "source_variant_id": null,
       "variant_name": null,
@@ -14201,10 +14222,9 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801062881079-lotte-mochi-ice-cream-strawberry-80ml-17225",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16760/image_1024/%5B8801062881079%5D%20LOTTE%20Mochi%20Ice-cream%20(Strawberry)%2080ml?unique=b7b3341",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16760/image_1024/%5B8801062881079%5D%20LOTTE%20Mochi%20Ice-cream%20(Strawberry)%2080ml?unique=0358f88",
       "source_categories": [
-        "Frozen Food",
-        "Ice Cream & Dessert"
+        "Frozen Food"
       ],
       "category_ids": [
         "other"
@@ -14260,6 +14280,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17229",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "IK FOOD Pyeongyang Cold Noodles 1kg",
+      "name_clean": "IK FOOD Pyeongyang Cold Noodles 1kg",
+      "price": 28.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/pyeongyang-naengmyeon-cold-noodles-1kg-uae-17229",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16764/image_1024/%5B8809171362076%5D%20IK%20FOOD%20Pyeongyang%20Cold%20Noodles%201kg?unique=500e1ab",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17230",
       "source_variant_id": null,
       "variant_name": null,
@@ -14269,7 +14311,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801045966892-ottogi-chinese-style-noodles-1150g-17230",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16765/image_1024/%5B8801045966892%5D%20OTTOGI%20Chinese%20Style%20Noodles%201150g?unique=ea4442a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16765/image_1024/%5B8801045966892%5D%20OTTOGI%20Chinese%20Style%20Noodles%201150g?unique=610c9ee",
       "source_categories": [
         "B2B & Wholesale",
         "Frozen Food"
@@ -15422,6 +15464,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17303",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "HOT ISSUE Arrowroot Naengmyeon Noodles 1kg",
+      "name_clean": "HOT ISSUE Arrowroot Naengmyeon Noodles 1kg",
+      "price": 28.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809171362083-hot-issue-arrowroot-naengmyeon-noodles-1kg-17303",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16838/image_1024/%5B8809171362083%5D%20HOT%20ISSUE%20Arrowroot%20Naengmyeon%20Noodles%201kg?unique=6050ada",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809171362083",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17304",
       "source_variant_id": null,
       "variant_name": null,
@@ -16065,30 +16129,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17681",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAJO Sunchang Gung Hot Pepper Paste 500G",
-      "name_clean": "SAJO Sunchang Gung Hot Pepper Paste 500G",
-      "price": 12.4,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801075015591-sajo-sunchang-gung-hot-pepper-paste-500g-17681",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17216/image_1024/%5B8801075015591%5D%20SAJO%20Sunchang%20Gung%20Hot%20Pepper%20Paste%20500G?unique=ec635fe",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801075015591",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17684",
       "source_variant_id": null,
       "variant_name": null,
@@ -16591,6 +16631,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17711",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAJO Frozen Imitation Crab Stick 1kg",
+      "name_clean": "SAJO Frozen Imitation Crab Stick 1kg",
+      "price": 48.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801066500167-sajo-frozen-imitation-crab-stick-1kg-17711",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17246/image_1024/%5B8801066500167%5D%20SAJO%20Frozen%20Imitation%20Crab%20Stick%201kg?unique=35b72a7",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801066500167",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17712",
       "source_variant_id": null,
       "variant_name": null,
@@ -16600,10 +16662,9 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809171360027-hot-issue-rice-cake-tteokbokki-1kg-17712",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17247/image_1024/%5B8809171360027%5D%20HOT%20ISSUE%20Rice%20Cake%20Tteokbokki%201kg?unique=ff54053",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17247/image_1024/%5B8809171360027%5D%20HOT%20ISSUE%20Rice%20Cake%20Tteokbokki%201kg?unique=50d3c43",
       "source_categories": [
         "Frozen Food",
-        "Instant & Ready Meals",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -17486,11 +17547,11 @@
       "variant_name": null,
       "name_raw": "CJ Fish Cake (Square) 1kg",
       "name_clean": "CJ Fish Cake (Square) 1kg",
-      "price": 38.0,
+      "price": 35.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801242651188-cj-fish-cake-square-1kg-18013",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=0713682",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=654bc5a",
       "source_categories": [
         "Frozen Food"
       ],
@@ -17665,30 +17726,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18027",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "name_clean": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011003-brazilian-thin-sliced-samgyeopsal-skinless-700g-non-halal-18027",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17562/image_1024/%5B2011003%5D%20Brazilian%20Thin-Sliced%20Samgyeopsal%20Skinless%20700g%20(Non-Halal)%20?unique=c01caaa",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18029",
       "source_variant_id": null,
       "variant_name": null,
@@ -17782,30 +17819,6 @@
       ],
       "category_ids": [
         "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18033",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Samgyeopsal Cubes for Stew 500g (Non-Halal)",
-      "name_clean": "Brazilian Samgyeopsal Cubes for Stew 500g (Non-Halal)",
-      "price": 27.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011009-brazilian-samgyeopsal-cubes-for-stew-500g-non-halal-18033",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17568/image_1024/%5B2011009%5D%20Brazilian%20Samgyeopsal%20Cubes%20for%20Stew%20500g%20(Non-Halal)?unique=e2b4124",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -22080,6 +22093,1377 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18495",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Kimchi Bowl Noodle Soup 86g",
+      "name_clean": "NONGSHIM Kimchi Bowl Noodle Soup 86g",
+      "price": 5.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015639-nongshim-kimchi-bowl-noodle-soup-86g-18495",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18030/image_1024/%5B8801043015639%5D%20NONGSHIM%20Kimchi%20Bowl%20Noodle%20Soup%2086g?unique=fe33282",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015639",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18496",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Kimchi Bowl Noodle Soup 86g*6EA",
+      "name_clean": "NONGSHIM Kimchi Bowl Noodle Soup 86g*6EA",
+      "price": 31.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043021128-nongshim-kimchi-bowl-noodle-soup-86g6ea-18496",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18031/image_1024/%5B8801043021128%5D%20NONGSHIM%20Kimchi%20Bowl%20Noodle%20Soup%2086g*6EA?unique=85aac43",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043021128",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18497",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g",
+      "name_clean": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g",
+      "price": 6.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015776-nongshim-shrimp-tang-cup-noodle-soup-67g-18497",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18032/image_1024/%5B8801043015776%5D%20NONGSHIM%20Shrimp%20Tang%20Cup%20Noodle%20Soup%2067g?unique=aace6ef",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015776",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18498",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g*6EA",
+      "name_clean": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g*6EA",
+      "price": 37.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015806-nongshim-shrimp-tang-cup-noodle-soup-67g6ea-18498",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18033/image_1024/%5B8801043015806%5D%20NONGSHIM%20Shrimp%20Tang%20Cup%20Noodle%20Soup%2067g*6EA?unique=cf022e8",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015806",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18499",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Saengsaeng Udon Bowl 276g",
+      "name_clean": "NONGSHIM Saengsaeng Udon Bowl 276g",
+      "price": 13.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015523-nongshim-saengsaeng-udon-bowl-276g-18499",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18034/image_1024/%5B8801043015523%5D%20NONGSHIM%20Saengsaeng%20Udon%20Bowl%20276g?unique=9e89baa",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015523",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18500",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g (Non-Halal)",
+      "name_clean": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g (Non-Halal)",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015653-nongshim-yukgaejang-bowl-noodle-soup-86g-non-halal-18500",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18035/image_1024/%5B8801043015653%5D%20NONGSHIM%20Yukgaejang%20Bowl%20Noodle%20Soup%2086g%20(Non-Halal)?unique=b5dc2f0",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015653",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18501",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g*6EA",
+      "name_clean": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g*6EA",
+      "price": 34.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015684-nongshim-yukgaejang-bowl-noodle-soup-86g6ea-18501",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18036/image_1024/%5B8801043015684%5D%20NONGSHIM%20Yukgaejang%20Bowl%20Noodle%20Soup%2086g*6EA?unique=2e4db2f",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015684",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18502",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Tempura Udon Cup Noodle Soup 62g",
+      "name_clean": "NONGSHIM Tempura Udon Cup Noodle Soup 62g",
+      "price": 5.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015813-nongshim-tempura-udon-cup-noodle-soup-62g-18502",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18037/image_1024/%5B8801043015813%5D%20NONGSHIM%20Tempura%20Udon%20Cup%20Noodle%20Soup%2062g?unique=5779fb5",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015813",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18503",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Tempura Udon Cup Noodle Soup 62g*6EA",
+      "name_clean": "NONGSHIM Tempura Udon Cup Noodle Soup 62g*6EA",
+      "price": 37.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043812160-nongshim-tempura-udon-cup-noodle-soup-62g6ea-18503",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18038/image_1024/%5B8801043812160%5D%20NONGSHIM%20Tempura%20Udon%20Cup%20Noodle%20Soup%2062g*6EA?unique=8c630bb",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043812160",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18504",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Vegetable Fried Dumplings 600g (24*25g)",
+      "name_clean": "SHINSUNMI Vegetable Fried Dumplings 600g (24*25g)",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152839627-shinsunmi-vegetable-fried-dumplings-600g-2425g-18504",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18039/image_1024/%5B8809152839627%5D%20SHINSUNMI%20Vegetable%20Fried%20Dumplings%20600g%20(24*25g)?unique=55abd85",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152839627",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18505",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chapagetti Jjajang Mini Cup Noodles 70g (Non-Halal)",
+      "name_clean": "NONGSHIM Chapagetti Jjajang Mini Cup Noodles 70g (Non-Halal)",
+      "price": 5.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015608-nongshim-chapagetti-jjajang-mini-cup-noodles-70g-non-halal-18505",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18040/image_1024/%5B8801043015608%5D%20NONGSHIM%20Chapagetti%20Jjajang%20Mini%20Cup%20Noodles%2070g%20(Non-Halal)?unique=d91d475",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015608",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18506",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chapagetti Jjajang Mini Cup Noodles 70g*6EA (Non-Halal)",
+      "name_clean": "NONGSHIM Chapagetti Jjajang Mini Cup Noodles 70g*6EA (Non-Halal)",
+      "price": 31.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015622-nongshim-chapagetti-jjajang-mini-cup-noodles-70g6ea-non-halal-18506",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18041/image_1024/%5B8801043015622%5D%20NONGSHIM%20Chapagetti%20Jjajang%20Mini%20Cup%20Noodles%2070g*6EA%20(Non-Halal)?unique=14d572e",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015622",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18507",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Neoguri Big Bowl Noodle Soup 111g (NON-HALAL)",
+      "name_clean": "NONGSHIM Neoguri Big Bowl Noodle Soup 111g (NON-HALAL)",
+      "price": 9.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043017602-nongshim-neoguri-big-bowl-noodle-soup-111g-non-halal-18507",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18042/image_1024/%5B8801043017602%5D%20NONGSHIM%20Neoguri%20Big%20Bowl%20Noodle%20Soup%20111g%20(NON-HALAL)?unique=19cd894",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043017602",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18508",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Mupama Big Bowl Noodle Soup 112g (NON-HALAL)",
+      "name_clean": "NONGSHIM Mupama Big Bowl Noodle Soup 112g (NON-HALAL)",
+      "price": 9.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043016094-nongshim-mupama-big-bowl-noodle-soup-112g-non-halal-18508",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18043/image_1024/%5B8801043016094%5D%20NONGSHIM%20Mupama%20Big%20Bowl%20Noodle%20Soup%20112g%20(NON-HALAL)?unique=ead7b67",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043016094",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18509",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Beef Bone Broth Big Bowl Noodles 111g (NON-HALAL)",
+      "name_clean": "NONGSHIM Beef Bone Broth Big Bowl Noodles 111g (NON-HALAL)",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015943-nongshim-beef-bone-broth-big-bowl-noodles-111g-non-halal-18509",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18044/image_1024/%5B8801043015943%5D%20NONGSHIM%20Beef%20Bone%20Broth%20Big%20Bowl%20Noodles%20111g%20(NON-HALAL)?unique=6956e91",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015943",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18510",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Spicy Jjajang Big Bowl Noodles 115g (NON-HALAL)",
+      "name_clean": "NONGSHIM Spicy Jjajang Big Bowl Noodles 115g (NON-HALAL)",
+      "price": 9.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043020237-nongshim-spicy-jjajang-big-bowl-noodles-115g-non-halal-18510",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18045/image_1024/%5B8801043020237%5D%20NONGSHIM%20Spicy%20Jjajang%20Big%20Bowl%20Noodles%20115g%20(NON-HALAL)?unique=28ba9b3",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043020237",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18511",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Big Bowl Noodles 115g",
+      "name_clean": "NONGSHIM Shrimp Big Bowl Noodles 115g",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015967-nongshim-shrimp-big-bowl-noodles-115g-18511",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18046/image_1024/%5B8801043015967%5D%20NONGSHIM%20Shrimp%20Big%20Bowl%20Noodles%20115g?unique=c45557f",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015967",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18512",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Spicy Squid Seafood Big Bowl Noodles 115g (NON-HALAL)",
+      "name_clean": "NONGSHIM Spicy Squid Seafood Big Bowl Noodles 115g (NON-HALAL)",
+      "price": 9.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043016117-nongshim-spicy-squid-seafood-big-bowl-noodles-115g-non-halal-18512",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18047/image_1024/%5B8801043016117%5D%20NONGSHIM%20Spicy%20Squid%20Seafood%20Big%20Bowl%20Noodles%20115g%20(NON-HALAL)?unique=5649fa8",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043016117",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18513",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Tempura Udon Big Bowl Noodles 115g",
+      "name_clean": "NONGSHIM Tempura Udon Big Bowl Noodles 115g",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043016070-nongshim-tempura-udon-big-bowl-noodles-115g-18513",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18048/image_1024/%5B8801043016070%5D%20NONGSHIM%20Tempura%20Udon%20Big%20Bowl%20Noodles%20115g?unique=d74b0c6",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043016070",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18514",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Apple Tea 1kg",
+      "name_clean": "KKOH SHAEM Honey Apple Tea 1kg",
+      "price": 45.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217012086-kkoh-shaem-honey-apple-tea-1kg-18514",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18049/image_1024/%5B8803217012086%5D%20KKOH%20SHAEM%20Honey%20Apple%20Tea%201kg?unique=1404ab7",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217012086",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18515",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Pomegranate Tea 1kg",
+      "name_clean": "KKOH SHAEM Honey Pomegranate Tea 1kg",
+      "price": 45.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217001752-kkoh-shaem-honey-pomegranate-tea-1kg-18515",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18050/image_1024/%5B8803217001752%5D%20KKOH%20SHAEM%20Honey%20Pomegranate%20Tea%201kg?unique=25ae696",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217001752",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18516",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Hallabong Tea 1kg",
+      "name_clean": "KKOH SHAEM Honey Hallabong Tea 1kg",
+      "price": 42.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217001776-kkoh-shaem-honey-hallabong-tea-1kg-18516",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18051/image_1024/%5B8803217001776%5D%20KKOH%20SHAEM%20Honey%20Hallabong%20Tea%201kg?unique=7eff59e",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217001776",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18517",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Jujube Tea Portions 450g",
+      "name_clean": "KKOH SHAEM Honey Jujube Tea Portions 450g",
+      "price": 42.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217011256-kkoh-shaem-honey-jujube-tea-portions-450g-18517",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18052/image_1024/%5B8803217011256%5D%20KKOH%20SHAEM%20Honey%20Jujube%20Tea%20Portions%20450g?unique=f5520ae",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217011256",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18518",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Ginger Tea Portions 450g",
+      "name_clean": "KKOH SHAEM Honey Ginger Tea Portions 450g",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217011249-kkoh-shaem-honey-ginger-tea-portions-450g-18518",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18053/image_1024/%5B8803217011249%5D%20KKOH%20SHAEM%20Honey%20Ginger%20Tea%20Portions%20450g?unique=f038de3",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217011249",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18519",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KKOH SHAEM Honey Citron Tea Portions 450g",
+      "name_clean": "KKOH SHAEM Honey Citron Tea Portions 450g",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8803217011232-kkoh-shaem-honey-citron-tea-portions-450g-18519",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18054/image_1024/%5B8803217011232%5D%20KKOH%20SHAEM%20Honey%20Citron%20Tea%20Portions%20450g?unique=b8e578a",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8803217011232",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18520",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "MAXIM KANU Iced Latte 135g",
+      "name_clean": "MAXIM KANU Iced Latte 135g",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801037068016-maxim-kanu-iced-latte-135g-18520",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18055/image_1024/%5B8801037068016%5D%20MAXIM%20KANU%20Iced%20Latte%20135g?unique=2c67c96",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801037068016",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18521",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGSUH Buckwheat Tea 375g",
+      "name_clean": "DONGSUH Buckwheat Tea 375g",
+      "price": 10.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801037088724-dongsuh-buckwheat-tea-375g-18521",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18056/image_1024/%5B8801037088724%5D%20DONGSUH%20Buckwheat%20Tea%20375g?unique=5d6781e",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801037088724",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18522",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGSUH Brown Rice Green Tea Pack (1.3g*100T)",
+      "name_clean": "DONGSUH Brown Rice Green Tea Pack (1.3g*100T)",
+      "price": 40.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801037085327-dongsuh-brown-rice-green-tea-pack-13g100t-18522",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18057/image_1024/%5B8801037085327%5D%20DONGSUH%20Brown%20Rice%20Green%20Tea%20Pack%20(1.3g*100T)?unique=143fe7e",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks",
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801037085327",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18523",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Ansung Tangmyun Multi Pack 625g (Domestic Pack)",
+      "name_clean": "NONGSHIM Ansung Tangmyun Multi Pack 625g (Domestic Pack)",
+      "price": 24.0,
+      "compare_at_price": null,
+      "availability": "unknown",
+      "url": "https://shinsunmi.ae/shop/8801043014786-nongshim-ansung-tangmyun-multi-pack-625g-domestic-pack-18523",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18058/image_1024/%5B8801043014786%5D%20NONGSHIM%20Ansung%20Tangmyun%20Multi%20Pack%20625g%20(Domestic%20Pack)?unique=eae7e6e",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043014786",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18524",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Carbo Buldak Hot Chicken Flavor Sauce 200g",
+      "name_clean": "SAMYANG Carbo Buldak Hot Chicken Flavor Sauce 200g",
+      "price": 23.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801073910263-samyang-carbo-buldak-hot-chicken-flavor-sauce-200g-18524",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18059/image_1024/%5B8801073910263%5D%20SAMYANG%20Carbo%20Buldak%20Hot%20Chicken%20Flavor%20Sauce%20200g?unique=4610108",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073910263",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18525",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Buldak Hot Chicken Flavor Sauce 200g",
+      "name_clean": "SAMYANG Buldak Hot Chicken Flavor Sauce 200g",
+      "price": 23.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801073411425-samyang-buldak-hot-chicken-flavor-sauce-200g-18525",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18060/image_1024/%5B8801073411425%5D%20SAMYANG%20Buldak%20Hot%20Chicken%20Flavor%20Sauce%20200g?unique=37eddf3",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073411425",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18526",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Extremely Spicy Buldak Hot Chicken Flavor Sauce 200g",
+      "name_clean": "SAMYANG Extremely Spicy Buldak Hot Chicken Flavor Sauce 200g",
+      "price": 23.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801073411418-samyang-extremely-spicy-buldak-hot-chicken-flavor-sauce-200g-18526",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18061/image_1024/%5B8801073411418%5D%20SAMYANG%20Extremely%20Spicy%20Buldak%20Hot%20Chicken%20Flavor%20Sauce%20200g?unique=41f9c1b",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073411418",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18527",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Beef Ramyun Multi Pack 600g (120g*5)",
+      "name_clean": "SAMYANG Beef Ramyun Multi Pack 600g (120g*5)",
+      "price": 22.0,
+      "compare_at_price": null,
+      "availability": "unknown",
+      "url": "https://shinsunmi.ae/shop/8801073103740-samyang-beef-ramyun-multi-pack-600g-120g5-18527",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18062/image_1024/%5B8801073103740%5D%20SAMYANG%20Beef%20Ramyun%20Multi%20Pack%20600g%20(120g*5)?unique=ec9e799",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073103740",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18528",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Spicy Seafood Stir-Fried Noodles Big Cup 105g",
+      "name_clean": "SAMYANG Spicy Seafood Stir-Fried Noodles Big Cup 105g",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801073210233-samyang-spicy-seafood-stir-fried-noodles-big-cup-105g-18528",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18063/image_1024/%5B8801073210233%5D%20SAMYANG%20Spicy%20Seafood%20Stir-Fried%20Noodles%20Big%20Cup%20105g?unique=b55f565",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073210233",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18529",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Bibim Sauce Signature 310g",
+      "name_clean": "PALDO Bibim Sauce Signature 310g",
+      "price": 34.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809695257476-paldo-bibim-sauce-signature-310g-18529",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18064/image_1024/%5B8809695257476%5D%20PALDO%20Bibim%20Sauce%20Signature%20310g?unique=95dab6f",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809695257476",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18530",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Bibim Noodles Big Cup 115g",
+      "name_clean": "PALDO Bibim Noodles Big Cup 115g",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801128503594-paldo-bibim-noodles-big-cup-115g-18530",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18065/image_1024/%5B8801128503594%5D%20PALDO%20Bibim%20Noodles%20Big%20Cup%20115g?unique=7e4e58a",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801128503594",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18531",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO King Cup Noodles 110g (NON-HALAL)",
+      "name_clean": "PALDO King Cup Noodles 110g (NON-HALAL)",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801128503488-paldo-king-cup-noodles-110g-non-halal-18531",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18066/image_1024/%5B8801128503488%5D%20PALDO%20King%20Cup%20Noodles%20110g%20(NON-HALAL)?unique=7ac932c",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801128503488",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18532",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Spicy Seafood Jjamppong King Cup Noodles 110g (NON-Halal)",
+      "name_clean": "PALDO Spicy Seafood Jjamppong King Cup Noodles 110g (NON-Halal)",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801128503211-paldo-spicy-seafood-jjamppong-king-cup-noodles-110g-non-halal-18532",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18067/image_1024/%5B8801128503211%5D%20PALDO%20Spicy%20Seafood%20Jjamppong%20King%20Cup%20Noodles%20110g%20(NON-Halal)?unique=3617e93",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801128503211",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18533",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SFC Watermelon Soda 350ml",
+      "name_clean": "SFC Watermelon Soda 350ml",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809005029823-sfc-watermelon-soda-350ml-18533",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18068/image_1024/%5B8809005029823%5D%20SFC%20Watermelon%20Soda%20350ml?unique=37fa86e",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809005029823",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18534",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "IK FOOD Jjolmyeon Chewy Noodles 1kg",
+      "name_clean": "IK FOOD Jjolmyeon Chewy Noodles 1kg",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809171362090-ik-food-jjolmyeon-chewy-noodles-1kg-18534",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18069/image_1024/%5B8809171362090%5D%20IK%20FOOD%20Jjolmyeon%20Chewy%20Noodles%201kg?unique=9194b44",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809171362090",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18535",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Original Cold Udon 988g",
+      "name_clean": "LF FOOD HAKOYA Original Cold Udon 988g",
+      "price": 45.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621373546-lf-food-hakoya-original-cold-udon-988g-18535",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18070/image_1024/%5B8809621373546%5D%20LF%20FOOD%20HAKOYA%20Original%20Cold%20Udon%20988g?unique=594d204",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621373546",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18536",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HANI Kalguksu Spicy Pollock Roe & Milt Noodle Soup 523g",
+      "name_clean": "LF FOOD HANI Kalguksu Spicy Pollock Roe & Milt Noodle Soup 523g",
+      "price": 45.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621373065-lf-food-hani-kalguksu-spicy-pollock-roe-milt-noodle-soup-523g-18536",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18071/image_1024/%5B8809621373065%5D%20LF%20FOOD%20HANI%20Kalguksu%20Spicy%20Pollock%20Roe%20%26%20Milt%20Noodle%20Soup%20523g?unique=8e04cfc",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621373065",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18537",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Fish Cake Soup Kit 705g",
+      "name_clean": "LF FOOD HAKOYA Fish Cake Soup Kit 705g",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621371269-lf-food-hakoya-fish-cake-soup-kit-705g-18537",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18072/image_1024/%5B8809621371269%5D%20LF%20FOOD%20HAKOYA%20Fish%20Cake%20Soup%20Kit%20705g?unique=08e8d01",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621371269",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18538",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Frozen Skewered Fish Cakes 710g",
+      "name_clean": "LF FOOD HAKOYA Frozen Skewered Fish Cakes 710g",
+      "price": 50.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621371542-lf-food-hakoya-frozen-skewered-fish-cakes-710g-18538",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18073/image_1024/%5B8809621371542%5D%20LF%20FOOD%20HAKOYA%20Frozen%20Skewered%20Fish%20Cakes%20710g?unique=62371cc",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621371542",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18539",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Fish Cake & Rice Cake Skewers 555g",
+      "name_clean": "LF FOOD HAKOYA Fish Cake & Rice Cake Skewers 555g",
+      "price": 45.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621371740-lf-food-hakoya-fish-cake-rice-cake-skewers-555g-18539",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18074/image_1024/%5B8809621371740%5D%20LF%20FOOD%20HAKOYA%20Fish%20Cake%20%26%20Rice%20Cake%20Skewers%20555g?unique=78521ed",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "rice-grains",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621371740",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18540",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Akita-Style Yakisoba 441g",
+      "name_clean": "LF FOOD HAKOYA Akita-Style Yakisoba 441g",
+      "price": 35.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/4901726011034-lf-food-hakoya-akita-style-yakisoba-441g-18540",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18075/image_1024/%5B4901726011034%5D%20LF%20FOOD%20HAKOYA%20Akita-Style%20Yakisoba%20441g?unique=6a745f8",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "4901726011034",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18541",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD MONO KITCHEN Shanghai-Style Seafood Soup with Scorched Rice 450g",
+      "name_clean": "LF FOOD MONO KITCHEN Shanghai-Style Seafood Soup with Scorched Rice 450g",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809629020442-lf-food-mono-kitchen-shanghai-style-seafood-soup-with-scorched-rice-450g-18541",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18076/image_1024/%5B8809629020442%5D%20LF%20FOOD%20MONO%20KITCHEN%20Shanghai-Style%20Seafood%20Soup%20with%20Scorched%20Rice%20450g?unique=0696456",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "rice-grains",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809629020442",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18542",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Seolleim Cookies & Cream Ice Cream 160ml",
+      "name_clean": "LOTTE Seolleim Cookies & Cream Ice Cream 160ml",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801062454709-lotte-seolleim-cookies-cream-ice-cream-160ml-18542",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18077/image_1024/%5B8801062454709%5D%20LOTTE%20Seolleim%20Cookies%20%26%20Cream%20Ice%20Cream%20160ml?unique=82f2e37",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801062454709",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18543",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Seolleim Milkshake Ice Cream 160ml",
+      "name_clean": "LOTTE Seolleim Milkshake Ice Cream 160ml",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/845502071017-lotte-seolleim-milkshake-ice-cream-160ml-18543",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18078/image_1024/%5B845502071017%5D%20LOTTE%20Seolleim%20Milkshake%20Ice%20Cream%20160ml?unique=1fe7652",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0845502071017",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18544",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Papico Chocolate Ice Cream 130ml",
+      "name_clean": "LOTTE Papico Chocolate Ice Cream 130ml",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801118251122-lotte-papico-chocolate-ice-cream-130ml-18544",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18079/image_1024/%5B8801118251122%5D%20LOTTE%20Papico%20Chocolate%20Ice%20Cream%20130ml?unique=2334403",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801118251122",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18545",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "OTTOGI Glutinous Rice Large Dumpling Wrappers 340g",
+      "name_clean": "OTTOGI Glutinous Rice Large Dumpling Wrappers 340g",
+      "price": 16.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801408136030-ottogi-glutinous-rice-large-dumpling-wrappers-340g-18545",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18080/image_1024/%5B8801408136030%5D%20OTTOGI%20Glutinous%20Rice%20Large%20Dumpling%20Wrappers%20340g?unique=2169c33",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801408136030",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18546",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAJO DAERIM Thin Square Fish Cakes 1kg",
+      "name_clean": "SAJO DAERIM Thin Square Fish Cakes 1kg",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801066151055-sajo-daerim-thin-square-fish-cakes-1kg-18546",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18081/image_1024/%5B8801066151055%5D%20SAJO%20DAERIM%20Thin%20Square%20Fish%20Cakes%201kg?unique=fc2cc93",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801066151055",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18547",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAJO OYANG Fried Seaweed Rolls 1kg",
+      "name_clean": "SAJO OYANG Fried Seaweed Rolls 1kg",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/880106651409-sajo-oyang-fried-seaweed-rolls-1kg-18547",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18082/image_1024/%5B880106651409%5D%20SAJO%20OYANG%20Fried%20Seaweed%20Rolls%201kg?unique=28295d8",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18548",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BAEK MEE Frozen Pan-Fried Dumplings 1.4kg",
+      "name_clean": "BAEK MEE Frozen Pan-Fried Dumplings 1.4kg",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8802149551519-baek-mee-frozen-pan-fried-dumplings-14kg-18548",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18083/image_1024/%5B8802149551519%5D%20BAEK%20MEE%20Frozen%20Pan-Fried%20Dumplings%201.4kg?unique=a7797ef",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8802149551519",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18549",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "MATCHANTEUL Hamheung Naengmyeon Noodles 2kg",
+      "name_clean": "MATCHANTEUL Hamheung Naengmyeon Noodles 2kg",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8802149551298-matchanteul-hamheung-naengmyeon-noodles-2kg-18549",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18084/image_1024/%5B8802149551298%5D%20MATCHANTEUL%20Hamheung%20Naengmyeon%20Noodles%202kg?unique=54f0e83",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8802149551298",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18550",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Vegetable Pan-Fried Dumplings 1.4kg",
+      "name_clean": "SHINSUNMI Vegetable Pan-Fried Dumplings 1.4kg",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152838354-shinsunmi-vegetable-pan-fried-dumplings-14kg-18550",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18085/image_1024/%5B8809152838354%5D%20SHINSUNMI%20Vegetable%20Pan-Fried%20Dumplings%201.4kg?unique=220d825",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152838354",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18551",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Kimchi Dumplings 600g (24*25g)",
+      "name_clean": "SHINSUNMI Kimchi Dumplings 600g (24*25g)",
+      "price": 26.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152839603-shinsunmi-kimchi-dumplings-600g-2425g-18551",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18086/image_1024/%5B8809152839603%5D%20SHINSUNMI%20Kimchi%20Dumplings%20600g%20(24*25g)?unique=9bcf4a4",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152839603",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18552",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Seafood Dumplings 600g (24*25g)",
+      "name_clean": "SHINSUNMI Seafood Dumplings 600g (24*25g)",
+      "price": 28.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152839597-shinsunmi-seafood-dumplings-600g-2425g-18552",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18087/image_1024/%5B8809152839597%5D%20SHINSUNMI%20Seafood%20Dumplings%20600g%20(24*25g)?unique=8e07cc9",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152839597",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18553",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Fresh Kalguksu Noodles 1kg",
+      "name_clean": "SHINSUNMI Fresh Kalguksu Noodles 1kg",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152838170-shinsunmi-fresh-kalguksu-noodles-1kg-18553",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18088/image_1024/%5B8809152838170%5D%20SHINSUNMI%20Fresh%20Kalguksu%20Noodles%201kg?unique=e85e34c",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152838170",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18554",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
+      "name_clean": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809152838194-shinsunmi-fresh-buckwheat-noodles-1kg-18554",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18089/image_1024/%5B8809152838194%5D%20SHINSUNMI%20Fresh%20Buckwheat%20Noodles%201kg?unique=9ae3502",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809152838194",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18555",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NANGMAN Cheese Rice Cakes 600g",
+      "name_clean": "NANGMAN Cheese Rice Cakes 600g",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809418080640-nangman-cheese-rice-cakes-600g-18555",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18090/image_1024/%5B8809418080640%5D%20NANGMAN%20Cheese%20Rice%20Cakes%20600g?unique=02ee967",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809418080640",
       "price_status": "valid"
     }
   ]

@@ -5,16 +5,16 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-08-27T09:48:13Z",
-    "product_count": 1568,
-    "discovered_count": 1568,
+    "fetched_at": "2026-08-28T04:34:35Z",
+    "product_count": 1562,
+    "discovered_count": 1562,
     "page_count": 7,
     "price_success_rate": 1.0,
-    "image_count": 1567,
-    "image_coverage_rate": 0.999362,
+    "image_count": 1561,
+    "image_coverage_rate": 0.99936,
     "warnings": [
-      "collections 95 indexed for 1567 products",
-      "source_collection_products 1567/1568 rows 1567/1568"
+      "collections 95 indexed for 1561 products",
+      "source_collection_products 1561/1562 rows 1561/1562"
     ]
   },
   "products": [
@@ -58,8 +58,8 @@
       "variant_name": null,
       "name_raw": "Brazil Beef Bulgogi Sliced",
       "name_clean": "Brazil Beef Bulgogi Sliced",
-      "price": 75.0,
-      "compare_at_price": null,
+      "price": 66.0,
+      "compare_at_price": 75.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-bulgogi-sliced?variant=43912364195906",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0dd3ed82bb971c750bd896fdbccbf6c4.png?v=1782976414",
@@ -75,7 +75,9 @@
       "source_collections": [
         "Beef",
         "Best Seller",
-        "Meat & Seafood"
+        "Meat & Seafood",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -91,8 +93,8 @@
       "variant_name": null,
       "name_raw": "Brazil Beef Shabu Shabu Thin Sliced",
       "name_clean": "Brazil Beef Shabu Shabu Thin Sliced",
-      "price": 75.0,
-      "compare_at_price": null,
+      "price": 66.0,
+      "compare_at_price": 75.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-shabu-shabu-thin-sliced?variant=43912365047874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/be82d2c65486a3da56937cf702935121.webp?v=1785925250",
@@ -108,7 +110,9 @@
       "source_collections": [
         "Beef",
         "Best Seller",
-        "Meat & Seafood"
+        "Meat & Seafood",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -220,8 +224,8 @@
       "variant_name": null,
       "name_raw": "Brazil Beef Bone Marrow Sliced",
       "name_clean": "Brazil Beef Bone Marrow Sliced",
-      "price": 45.26,
-      "compare_at_price": null,
+      "price": 32.0,
+      "compare_at_price": 45.26,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-bone-marrow-sliced?variant=43912368947266",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0a22862e4dab9f24fb2571b72d5e1674.webp?v=1782976437",
@@ -236,7 +240,9 @@
       ],
       "source_collections": [
         "Beef",
-        "Meat & Seafood"
+        "Meat & Seafood",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -2070,8 +2076,8 @@
       "variant_name": null,
       "name_raw": "2x Spicy Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "2x Spicy Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 31.0,
-      "compare_at_price": 33.6,
+      "price": 33.6,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/2x-spicy-buldak-bokkeum-ramyun-multi-halal?variant=43913236906050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/16a8361b5fface9b97e0d454744586ac.webp?v=1782978841",
@@ -2087,9 +2093,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -3270,7 +3274,7 @@
       "name_clean": "Beksul Dweji Bulgogi BBQ Sauce Spicy",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/beksul-dweji-bulgogi-bbq-sauce-spicy?variant=43913534570562",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6086fc694e4615537959dc87f16020ba.jpg?v=1782980198",
       "source_categories": [
@@ -3602,8 +3606,8 @@
       "variant_name": null,
       "name_raw": "Beksul Stuffed Pancake Mix",
       "name_clean": "Beksul Stuffed Pancake Mix",
-      "price": 16.0,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 16.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/beksul-stuffed-pancake-mix?variant=43913561768002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4c51ec6e4bce6db25c9fb1e00ec40e39.jpg?v=1782980297",
@@ -3619,7 +3623,9 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Pantry & Food Essentials"
+        "Pantry & Food Essentials",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "other"
@@ -3960,7 +3966,7 @@
       "name_clean": "Bibigo Snack Gim, Seasoned Seaweed (Bulgogi BBQ)",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bibigo-snack-gim-seasoned-seaweed-bulgogi-bbq?variant=43913625993282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8d8cc63e5971abb368885e11a10c127b.jpg?v=1782980485",
       "source_categories": [
@@ -4894,19 +4900,25 @@
       "name_clean": "Bourbon Butter Cookies (Cebuerre)",
       "price": 4.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bourbon-butter-cookies-cebuerre?variant=43913760833602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ab0d0ad6af8897f2dbb997f4d1e244e6.jpg?v=1782980889",
       "source_categories": [
-        "Confectionery"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Confectionery",
       "source_tags": [
-        "Confectionery"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
-        "Confectionery"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -4954,8 +4966,8 @@
       "variant_name": null,
       "name_raw": "Bravo Vanilla",
       "name_clean": "Bravo Vanilla",
-      "price": 8.51,
-      "compare_at_price": null,
+      "price": 6.0,
+      "compare_at_price": 8.51,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bravo-vanilla?variant=43913766600770",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/560918fbe7c91c1d922c041e664e0334.jpg?v=1782980904",
@@ -4970,7 +4982,9 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream"
+        "Ice Cream",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen"
@@ -5019,8 +5033,8 @@
       "variant_name": null,
       "name_raw": "Brown Angled Miso Bowl (Wooden Finish)",
       "name_clean": "Brown Angled Miso Bowl (Wooden Finish)",
-      "price": 40.01,
-      "compare_at_price": 55.0,
+      "price": 55.0,
+      "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brown-angled-miso-bowl-wooden-finish?variant=43913774235714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/089fbc44cd2e462d1812f2bb25e83112.png?v=1782980925",
@@ -5035,9 +5049,7 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Kitchenware",
-        "Sale",
-        "Special Promotion"
+        "Kitchenware"
       ],
       "category_ids": [
         "household"
@@ -5293,8 +5305,8 @@
       "variant_name": null,
       "name_raw": "Bunsik Jjambbong Bowl",
       "name_clean": "Bunsik Jjambbong Bowl",
-      "price": 10.0,
-      "compare_at_price": 15.0,
+      "price": 15.0,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bunsik-jjambbong-bowl?variant=43913811492930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7cc0bd6b045fbfdafd370ca435784604.jpg?v=1782981027",
@@ -5309,9 +5321,7 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Kitchenware",
-        "Sale",
-        "Special Promotion"
+        "Kitchenware"
       ],
       "category_ids": [
         "household"
@@ -5602,8 +5612,8 @@
       "variant_name": null,
       "name_raw": "CJ Cupbahn Chicken Hot Mayo with Rice",
       "name_clean": "CJ Cupbahn Chicken Hot Mayo with Rice",
-      "price": 21.5,
-      "compare_at_price": null,
+      "price": 17.0,
+      "compare_at_price": 21.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-cupbahn-chicken-hot-mayo-with-rice?variant=43913862840386",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1c594abb99867d7450b80faea4e51cfe.jpg?v=1782981164",
@@ -5623,7 +5633,9 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Non-Halal"
+        "Non-Halal",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "rice-grains",
@@ -6495,35 +6507,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8290965946434",
-      "source_variant_id": "43914054303810",
-      "variant_name": null,
-      "name_raw": "Calpis Water",
-      "name_clean": "Calpis Water",
-      "price": 5.0,
-      "compare_at_price": 9.0,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/calpis-water?variant=43914054303810",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7d61dfa40760df823aed332a281b70a1.jpg?v=1782981667",
-      "source_categories": [
-        "Beverage"
-      ],
-      "source_product_type": "Beverage",
-      "source_tags": [
-        "Beverage"
-      ],
-      "source_collections": [
-        "Back in Stock"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8290968600642",
       "source_variant_id": "43914056990786",
       "variant_name": null,
@@ -6535,16 +6518,23 @@
       "url": "https://1004gourmet.com/products/cheeza-camembert-cheese-biscuit?variant=43914056990786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8735dd8e01197e09b0b7a930c55548ed.webp?v=1782981674",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -6976,8 +6966,8 @@
       "variant_name": null,
       "name_raw": "Carbonara Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "Carbonara Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 32.0,
-      "compare_at_price": 36.0,
+      "price": 36.0,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/carbonara-buldak-bokkeum-ramyun-multi-halal?variant=43914114334786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0738287483843998a423f36c6f28d9dc.webp?v=1782981813",
@@ -6993,9 +6983,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -7189,9 +7177,9 @@
       "variant_name": null,
       "name_raw": "Jjambbong Ramyun (Import)",
       "name_clean": "Jjambbong Ramyun (Import)",
-      "price": 6.0,
-      "compare_at_price": 7.5,
-      "availability": "in_stock",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/jjambbong-ramyun-import?variant=43914156113986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b49321ccd43e1865f39236a79c16e3f2.jpg?v=1782981924",
       "source_categories": [
@@ -7206,9 +7194,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -7682,7 +7668,7 @@
       "name_clean": "Chinese Five Spices Blend",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/chinese-five-spices-blend?variant=43914243440706",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9f02c6deee7178c92f16959ffb23aedf.jpg?v=1782982171",
       "source_categories": [
@@ -11144,8 +11130,8 @@
       "variant_name": null,
       "name_raw": "Fish Cake Bar - Original",
       "name_clean": "Fish Cake Bar - Original",
-      "price": 6.5,
-      "compare_at_price": null,
+      "price": 5.0,
+      "compare_at_price": 6.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fish-cake-bar-original?variant=43915891605570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/891ab859660ce40bfe4c2c0c77305397.jpg?v=1782987174",
@@ -11160,7 +11146,9 @@
       ],
       "source_collections": [
         "Fish Cake",
-        "Frozen"
+        "Frozen",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -12410,8 +12398,8 @@
       "variant_name": null,
       "name_raw": "Ginger Extract",
       "name_clean": "Ginger Extract",
-      "price": 35.0,
-      "compare_at_price": null,
+      "price": 20.0,
+      "compare_at_price": 35.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ginger-extract?variant=43916142018626",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/59c21ec836873b7d3bfc15b90c386a5b.jpg?v=1782987799",
@@ -12425,8 +12413,10 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Sale",
         "Sauces & Marinades",
-        "Sauces Seasonings & Oils"
+        "Sauces Seasonings & Oils",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "sauces"
@@ -14597,8 +14587,8 @@
       "variant_name": null,
       "name_raw": "Hongcho Vitalplus Blue Berry",
       "name_clean": "Hongcho Vitalplus Blue Berry",
-      "price": 37.0,
-      "compare_at_price": null,
+      "price": 25.0,
+      "compare_at_price": 37.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/hongcho-vitalplus-blue-berry?variant=43916693635138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8b0d30823c6bd77b86abd415282c3f1c.jpg?v=1782989062",
@@ -14612,8 +14602,10 @@
         "Vinegar"
       ],
       "source_collections": [
+        "Sale",
         "Sauces Seasonings & Oils",
-        "Vinegar"
+        "Vinegar",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "sauces"
@@ -15334,8 +15326,8 @@
       "variant_name": null,
       "name_raw": "Jjajang Buldak Bokkeum Ramyun Multi (Halal)",
       "name_clean": "Jjajang Buldak Bokkeum Ramyun Multi (Halal)",
-      "price": 32.0,
-      "compare_at_price": 35.7,
+      "price": 35.7,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jjajang-buldak-bokkeum-ramyun-multi-halal?variant=43917485113410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b6badd69d8cf8a29fe45cd39b0230395.webp?v=1782990005",
@@ -15351,9 +15343,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -15691,7 +15681,7 @@
       "name_clean": "KANU Mild Roast Sweet Americano",
       "price": 19.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kanu-mild-roast-sweet-americano?variant=43917540950082",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/293a992dc1d18229618390771de474bd.png?v=1782990144",
       "source_categories": [
@@ -18398,8 +18388,8 @@
       "variant_name": null,
       "name_raw": "Melona Ice Cream Coconut (Import)",
       "name_clean": "Melona Ice Cream Coconut (Import)",
-      "price": 5.0,
-      "compare_at_price": null,
+      "price": 3.5,
+      "compare_at_price": 5.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/melona-ice-cream-coconut-import?variant=43918266400834",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c6ec3e441d31dcef2fe3cb273244904e.jpg?v=1782992055",
@@ -18414,7 +18404,9 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream"
+        "Ice Cream",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen"
@@ -18723,8 +18715,8 @@
       "variant_name": null,
       "name_raw": "Mixed Grains",
       "name_clean": "Mixed Grains",
-      "price": 100.0,
-      "compare_at_price": null,
+      "price": 80.0,
+      "compare_at_price": 100.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mixed-grains?variant=43918332297282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/eed0336c2a37ff350a268a8ae26dc371.jpg?v=1782992260",
@@ -18740,7 +18732,9 @@
       ],
       "source_collections": [
         "Pantry & Food Essentials",
-        "Rice & Grains"
+        "Rice & Grains",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "rice-grains"
@@ -19810,8 +19804,8 @@
       "variant_name": null,
       "name_raw": "Shin Ramyun Small Cup (Halal) (Import)",
       "name_clean": "Shin Ramyun Small Cup (Halal) (Import)",
-      "price": 5.0,
-      "compare_at_price": 7.5,
+      "price": 7.5,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-small-cup-halal-import?variant=43918599782466",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/243dd554639d1358c7d25a2dec0363af.jpg?v=1782993019",
@@ -19828,9 +19822,7 @@
       "source_collections": [
         "Best Seller",
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -20412,35 +20404,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8294702874690",
-      "source_variant_id": "43918709588034",
-      "variant_name": null,
-      "name_raw": "Oolong Tea Pet",
-      "name_clean": "Oolong Tea Pet",
-      "price": 16.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/oolong-tea-pet-1?variant=43918709588034",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6c100f4a762c7d097bd1a0e9783f1434.jpg?v=1782993246",
-      "source_categories": [
-        "Beverage"
-      ],
-      "source_product_type": "Beverage",
-      "source_tags": [
-        "Beverage"
-      ],
-      "source_collections": [
-        "Back in Stock"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8294724829250",
       "source_variant_id": "43918733672514",
       "variant_name": null,
@@ -20750,7 +20713,7 @@
       "name_clean": "Oyatsu Babystar Dodekai Ramen Chicken",
       "price": 3.5,
       "compare_at_price": 8.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/oyatsu-babystar-dodekai-ramen-chicken?variant=43918815035458",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb8aea9691dacea9863ad13e1f4f45b9.jpg?v=1782993503",
       "source_categories": [
@@ -21510,7 +21473,7 @@
       "name_clean": "Peanuts Coconut Cream Flavor Coated",
       "price": 3.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/peanuts-coconut-cream-flavor-coated?variant=43918924251202",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f5ee0335bb17075ba8068995a272cf4d.jpg?v=1782993853",
       "source_categories": [
@@ -22133,8 +22096,8 @@
       "variant_name": null,
       "name_raw": "Potato Noodle Soup Ramyun (Imported)",
       "name_clean": "Potato Noodle Soup Ramyun (Imported)",
-      "price": 5.0,
-      "compare_at_price": 7.5,
+      "price": 7.5,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/potato-noodle-soup-ramyun-imported?variant=43919101526082",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/240175347737a334aebc1680b766e2c6.jpg?v=1782994361",
@@ -22150,9 +22113,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -22568,8 +22529,8 @@
       "variant_name": null,
       "name_raw": "Brazil Pork Belly Samgyupsal Sliced",
       "name_clean": "Brazil Pork Belly Samgyupsal Sliced",
-      "price": 55.0,
-      "compare_at_price": null,
+      "price": 42.0,
+      "compare_at_price": 55.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-pork-belly-samgyupsal-sliced?variant=43919150055490",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8944d7f85c63558f6af66adaaa678669.jpg?v=1782994554",
@@ -22589,7 +22550,9 @@
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
-        "Pork (Non-Halal)"
+        "Pork (Non-Halal)",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -22916,8 +22879,8 @@
       "variant_name": null,
       "name_raw": "Purple Sweet Potato Chip",
       "name_clean": "Purple Sweet Potato Chip",
-      "price": 16.0,
-      "compare_at_price": null,
+      "price": 11.0,
+      "compare_at_price": 16.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/purple-sweet-potato-chip?variant=43919271002178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d1f01347b4d0d1b8a1c59e155f99086b.jpg?v=1782994975",
@@ -22934,8 +22897,10 @@
       ],
       "source_collections": [
         "Munch & Sip",
+        "Sale",
         "Snacks",
-        "Snacks & Sweets"
+        "Snacks & Sweets",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "snacks"
@@ -23015,8 +22980,8 @@
       "variant_name": null,
       "name_raw": "Ramen Snack",
       "name_clean": "Ramen Snack",
-      "price": 14.0,
-      "compare_at_price": 16.0,
+      "price": 16.0,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ramen-snack?variant=43919338537026",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0478f6d45e2942cae97a5344e6e0c2ec.png?v=1782995221",
@@ -23033,10 +22998,8 @@
       ],
       "source_collections": [
         "Munch & Sip",
-        "Sale",
         "Snacks",
-        "Snacks & Sweets",
-        "Special Promotion"
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "noodles",
@@ -23761,8 +23724,8 @@
       "variant_name": null,
       "name_raw": "Richam Original",
       "name_clean": "Richam Original",
-      "price": 18.0,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 18.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/richam-original?variant=43919473737794",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2fda92baf9d678ad738c0a42f3a78cae.jpg?v=1782995681",
@@ -23782,7 +23745,9 @@
         "Canned Goods",
         "Non-Halal",
         "Pantry & Food Essentials",
-        "Pantry & Food Essentials Non-Halal"
+        "Pantry & Food Essentials Non-Halal",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "ready-meals"
@@ -24553,8 +24518,8 @@
       "variant_name": null,
       "name_raw": "Samyang Ramyeon Cup Noodles (Import)",
       "name_clean": "Samyang Ramyeon Cup Noodles (Import)",
-      "price": 6.0,
-      "compare_at_price": 7.0,
+      "price": 7.0,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/samyang-ramyeon-cup-noodles-import?variant=43919605694530",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/44ff630851a353511671c9f9f6922d75.png?v=1782996268",
@@ -24570,9 +24535,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -24980,8 +24943,8 @@
       "variant_name": null,
       "name_raw": "Seafood Ramyun (Imported)",
       "name_clean": "Seafood Ramyun (Imported)",
-      "price": 6.0,
-      "compare_at_price": 7.5,
+      "price": 7.5,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/seafood-ramyun-imported?variant=43919610609730",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cca19ed39da73c08f2f52282d256172e.jpg?v=1782996544",
@@ -24997,9 +24960,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -25625,7 +25586,7 @@
       "name_clean": "Shin Ramyun Black Multi",
       "price": 51.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-black-multi?variant=43919616081986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4ffd8e04b9b33846ccf531b52eb10ecd.webp?v=1782996869",
       "source_categories": [
@@ -29625,8 +29586,8 @@
       "variant_name": null,
       "name_raw": "Yomamtte Plain Ice Cream Corn",
       "name_clean": "Yomamtte Plain Ice Cream Corn",
-      "price": 7.5,
-      "compare_at_price": null,
+      "price": 5.5,
+      "compare_at_price": 7.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yomamtte-plain-ice-cream-corn?variant=43919675523138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1e51e109a9fab11714ff88e1431dd402.png?v=1782999559",
@@ -29641,7 +29602,9 @@
       ],
       "source_collections": [
         "Frozen",
-        "Ice Cream"
+        "Ice Cream",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen"
@@ -30524,8 +30487,8 @@
       "variant_name": null,
       "name_raw": "Brazil Pork Neck Sliced",
       "name_clean": "Brazil Pork Neck Sliced",
-      "price": 50.0,
-      "compare_at_price": null,
+      "price": 40.01,
+      "compare_at_price": 50.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-pork-neck-sliced?variant=43919679848514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/54930846d0d2b9df4f65a5e926b39164_85d94413-8654-4a72-b146-646d77740ed9.jpg?v=1782999871",
@@ -30544,7 +30507,9 @@
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
-        "Pork (Non-Halal)"
+        "Pork (Non-Halal)",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -31459,8 +31424,8 @@
       "variant_name": null,
       "name_raw": "Haitai Snack Baked Potato Stick (M)",
       "name_clean": "Haitai Snack Baked Potato Stick (M)",
-      "price": 5.5,
-      "compare_at_price": null,
+      "price": 4.0,
+      "compare_at_price": 5.5,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/haitai-snack-baked-potato-stick-m?variant=43919737421890",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7907bcb0d95fe242c4d388f0ab58f82c.jpg?v=1783001397",
@@ -31477,8 +31442,10 @@
       ],
       "source_collections": [
         "Munch & Sip",
+        "Sale",
         "Snacks",
-        "Snacks & Sweets"
+        "Snacks & Sweets",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "snacks"
@@ -31909,8 +31876,8 @@
       "variant_name": null,
       "name_raw": "Spoon and Fork Set for Kid - Lemon",
       "name_clean": "Spoon and Fork Set for Kid - Lemon",
-      "price": 135.0,
-      "compare_at_price": null,
+      "price": 40.01,
+      "compare_at_price": 135.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/spoon-and-fork-set-for-kid-lemon?variant=43919796076610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2456558bd4d795b62cea83b2105a626c.png?v=1783001929",
@@ -31925,7 +31892,9 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Kitchenware"
+        "Kitchenware",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "household"
@@ -32498,8 +32467,8 @@
       "variant_name": null,
       "name_raw": "Chapagetti Ramyun Multi (Import)",
       "name_clean": "Chapagetti Ramyun Multi (Import)",
-      "price": 29.0,
-      "compare_at_price": 32.5,
+      "price": 32.5,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chapagetti-ramyun-multi-import?variant=43919806693442",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/125ccc0617bcd4bf5ad9ab07278037d7.webp?v=1783002143",
@@ -32515,9 +32484,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Ramyun & Instant Noodles",
-        "Sale",
-        "Special Promotion"
+        "Ramyun & Instant Noodles"
       ],
       "category_ids": [
         "noodles",
@@ -32797,8 +32764,8 @@
       "variant_name": null,
       "name_raw": "Container - Purple",
       "name_clean": "Container - Purple",
-      "price": 155.0,
-      "compare_at_price": null,
+      "price": 50.0,
+      "compare_at_price": 155.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/container-purple?variant=43919864987714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/075b421fa34d8f72617d0bbef83ba02a.webp?v=1783002772",
@@ -32813,7 +32780,9 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Kitchenware"
+        "Kitchenware",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "household"
@@ -33865,8 +33834,8 @@
       "variant_name": null,
       "name_raw": "Kiwi Ade",
       "name_clean": "Kiwi Ade",
-      "price": 5.5,
-      "compare_at_price": null,
+      "price": 4.0,
+      "compare_at_price": 5.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kiwi-ade?variant=43919948873794",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a539ea94f671d583f45e2112a2dccbae.jpg?v=1783004648",
@@ -33885,7 +33854,9 @@
       "source_collections": [
         "Beverages",
         "Munch & Sip",
-        "Ready-to-Drink"
+        "Ready-to-Drink",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "drinks"
@@ -33956,41 +33927,6 @@
       ],
       "category_ids": [
         "seaweed"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8295677460546",
-      "source_variant_id": "43919949987906",
-      "variant_name": null,
-      "name_raw": "Yuzu Ponzu Exp.D. 14/10/2026",
-      "name_clean": "Yuzu Ponzu Exp.D. 14/10/2026",
-      "price": 50.0,
-      "compare_at_price": 82.0,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/yuzu-ponzu-1?variant=43919949987906",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0338b2bf2a65fce858e23ecc59d3f12b.jpg?v=1783004679",
-      "source_categories": [
-        "Sauces & Seasonings & Oils",
-        "Soy Sauce"
-      ],
-      "source_product_type": "Soy Sauce",
-      "source_tags": [
-        "Sauces & Seasonings & Oils",
-        "Soy Sauce"
-      ],
-      "source_collections": [
-        "Back in Stock",
-        "Clearance Sale",
-        "Sale",
-        "Sauces Seasonings & Oils",
-        "Soy Sauce"
-      ],
-      "category_ids": [
-        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -35993,20 +35929,26 @@
       "url": "https://1004gourmet.com/products/menraku-cup-ramen-soy-sauce?variant=43920081092674",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/10172fed7355fa9d081d1e7f99b8477b.jpg?v=1783008405",
       "source_categories": [
-        "Instant Ramyun"
+        "Instant & Ready Meals",
+        "Instant Ramyun",
+        "Ramyun & Instant Noodles"
       ],
       "source_product_type": "Instant Ramyun",
       "source_tags": [
-        "Instant Ramyun"
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
       ],
       "source_collections": [
         "Back in Stock",
         "Clearance Sale",
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles",
         "Sale"
       ],
       "category_ids": [
         "noodles",
-        "sauces"
+        "sauces",
+        "ready-meals"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -36357,8 +36299,8 @@
       "variant_name": null,
       "name_raw": "Jeju Pork Neck Sliced",
       "name_clean": "Jeju Pork Neck Sliced",
-      "price": 147.0,
-      "compare_at_price": null,
+      "price": 110.0,
+      "compare_at_price": 147.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jeju-pork-neck-sliced?variant=43920104587330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/70f8be417bc6872f1dd91cd339b8e426_afe03b51-0e9b-415a-9786-8123e1248540.jpg?v=1783008774",
@@ -36377,7 +36319,9 @@
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
-        "Pork (Non-Halal)"
+        "Pork (Non-Halal)",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -37523,8 +37467,8 @@
       "variant_name": null,
       "name_raw": "Bibigo Vegan Original Dumpling",
       "name_clean": "Bibigo Vegan Original Dumpling",
-      "price": 27.5,
-      "compare_at_price": null,
+      "price": 21.5,
+      "compare_at_price": 27.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-vegan-original-dumpling?variant=43920129163330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6c97bad2f8999104875fe39ec8e77f50.webp?v=1786534098",
@@ -37540,7 +37484,9 @@
       ],
       "source_collections": [
         "Dumplings",
-        "Frozen"
+        "Frozen",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen"
@@ -41981,7 +41927,7 @@
       "name_clean": "Koco Sliced Kimchi",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/koco-sliced-kimchi-1?variant=43920445308994",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/87c691270a1f98de541b68316130a2d3_512b8fcf-a099-4377-a2e0-002247ef908d.webp?v=1783014101",
       "source_categories": [
@@ -42053,43 +41999,6 @@
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ramune-strawberry-flavor?variant=43920447504450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8c04a96d1723ed4ebd185746d4d2a8d7.png?v=1783014173",
-      "source_categories": [
-        "Beverage",
-        "Beverages",
-        "Munch & Sip",
-        "Ready-to-Drink"
-      ],
-      "source_product_type": "Beverage",
-      "source_tags": [
-        "Beverages",
-        "Munch & Sip",
-        "Ready-to-Drink"
-      ],
-      "source_collections": [
-        "Back in Stock",
-        "Beverages",
-        "Munch & Sip",
-        "Ready-to-Drink"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8295837466690",
-      "source_variant_id": "43920447602754",
-      "variant_name": null,
-      "name_raw": "Ramune Melon Flavor",
-      "name_clean": "Ramune Melon Flavor",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/ramune-melon-flavor?variant=43920447602754",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/697647121888c91873cb3ccc9a66efae.png?v=1783014178",
       "source_categories": [
         "Beverage",
         "Beverages",
@@ -42243,40 +42152,6 @@
         "Back in Stock",
         "Clearance Sale",
         "Sale",
-        "Seasonings & Spices"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8295838384194",
-      "source_variant_id": "43920448520258",
-      "variant_name": null,
-      "name_raw": "Taberu Layu",
-      "name_clean": "Taberu Layu",
-      "price": 130.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/taberu-layu?variant=43920448520258",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/95cf16994d8e112d8973eed68fddd490.jpg?v=1783014214",
-      "source_categories": [
-        "Sauces & Marinades",
-        "Sauces & Seasonings & Oils",
-        "Seasonings & Spices"
-      ],
-      "source_product_type": "Sauces & Marinades",
-      "source_tags": [
-        "Sauces & Seasonings & Oils",
-        "Seasonings & Spices"
-      ],
-      "source_collections": [
-        "Back in Stock",
-        "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
       "category_ids": [
@@ -46395,39 +46270,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8295920173122",
-      "source_variant_id": "43920613507138",
-      "variant_name": null,
-      "name_raw": "Tomato Ketchup",
-      "name_clean": "Tomato Ketchup",
-      "price": 21.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/tomato-ketchup?variant=43920613507138",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ac00f93364283ca9fb6b3dc98ad61f40.webp?v=1783018466",
-      "source_categories": [
-        "Sauces & Marinades",
-        "Sauces & Seasonings & Oils"
-      ],
-      "source_product_type": "Sauces & Marinades",
-      "source_tags": [
-        "Sauces & Marinades",
-        "Sauces & Seasonings & Oils"
-      ],
-      "source_collections": [
-        "Back in Stock",
-        "Sauces & Marinades",
-        "Sauces Seasonings & Oils"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8295920238658",
       "source_variant_id": "43920613670978",
       "variant_name": null,
@@ -49426,8 +49268,8 @@
       "variant_name": null,
       "name_raw": "Mongshil Cream Bun (Vanilla)",
       "name_clean": "Mongshil Cream Bun (Vanilla)",
-      "price": 15.0,
-      "compare_at_price": null,
+      "price": 11.0,
+      "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mongshil-cream-bun-vanilla?variant=43920683925570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9693908869835a33923c93067e44928a.webp?v=1783020903",
@@ -49443,7 +49285,9 @@
       ],
       "source_collections": [
         "Bakery (Frozen)",
-        "Frozen"
+        "Frozen",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -53771,8 +53615,8 @@
       "variant_name": null,
       "name_raw": "Kimchi Gyoza Dumplings (Plant Based)",
       "name_clean": "Kimchi Gyoza Dumplings (Plant Based)",
-      "price": 30.0,
-      "compare_at_price": null,
+      "price": 23.0,
+      "compare_at_price": 30.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-gyoza-vegetable-dumpling-plant-based-copy?variant=44680570470466",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/32ad922937401537ea387be99e1cc508.webp?v=1786107742",
@@ -53789,7 +53633,9 @@
       "source_collections": [
         "Dumplings",
         "Frozen",
-        "New Arrivals"
+        "New Arrivals",
+        "Sale",
+        "Weekend Promotion"
       ],
       "category_ids": [
         "frozen",
