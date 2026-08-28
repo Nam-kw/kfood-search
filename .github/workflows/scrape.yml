@@ -53,6 +53,36 @@ jobs:
           node-version: "22"
           cache: npm
 
+      # R2 업로드 도구가 저장소에 고정된 wrangler를 직접 사용합니다. 검증 action도
+      # 같은 node_modules를 재사용해 npm ci를 두 번 하지 않습니다.
+      - name: Install Node dependencies
+        run: npm ci
+
+      # 이번 수집에 성공한 매장만 대상으로, image-manifest에 없는 새 상품과
+      # 정규화한 원본 주소가 실제로 달라진 상품만 받습니다. 사진 한 장이 실패해도
+      # 가격 데이터와 사이트 배포는 계속하고, 기존 공개 사진은 그대로 유지합니다.
+      - name: Sync new and changed product images (non-blocking)
+        id: image_sync
+        continue-on-error: true
+        env:
+          KFOOD_BOT_CONTACT: https://korea-in-uae.com/
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python scripts/sync_images.py
+
+      - name: Warn when product image sync is incomplete
+        if: steps.image_sync.outcome == 'failure'
+        run: |
+          echo "::warning title=신규 상품 사진 일부 실패::실패한 사진은 기존 사진을 유지하거나 이미지 없이 공개합니다. 가격 데이터와 나머지 사진은 계속 반영합니다."
+
+      # 이미지 manifest가 바뀌었으므로 브라우저 검증 전에 공개 인덱스를 다시 만듭니다.
+      # --check는 분류 결과까지 현재 상품과 일치하는지도 함께 검증합니다.
+      - name: Regenerate public indexes after image sync
+        env:
+          REPORT_API_URL: https://feedback.korea-in-uae.com/reports
+          TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
+
       # 새로 수집한 데이터로 사이트를 실제로 띄워 클릭해 봅니다.
       #
       # 지난 /search?q=라면 500 사고의 원인은 코드가 아니라 데이터였습니다.
@@ -65,6 +95,8 @@ jobs:
       # 여기서는 매장을 골라내지 않고 전부 보류합니다.
       - name: Verify site in a real browser
         uses: ./.github/actions/verify-site
+        with:
+          install-dependencies: "false"
 
       - name: Upload Playwright report
         uses: actions/upload-artifact@v4

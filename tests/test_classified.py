@@ -537,7 +537,7 @@ def test_daily_collection_keeps_the_category_beta_enabled():
         line.strip() for line in workflow.splitlines()
         if line.strip().startswith("run: python -m scraper.main")
     ]
-    assert len(commands) == 2, commands
+    assert commands, "일일 수집의 공개 인덱스 생성 단계가 없다"
     assert all("--beta-categories" in command for command in commands), commands
     assert all("--public-output public/data" in command for command in commands), commands
 
@@ -545,8 +545,17 @@ def test_daily_collection_keeps_the_category_beta_enabled():
 def test_daily_collection_publishes_the_complete_report_configuration():
     """신고 주소와 sitekey 중 하나만 빠져도 카드의 신고 링크가 조용히 사라진다."""
     workflow = (ROOT / ".github/workflows/scrape.yml").read_text(encoding="utf-8")
-    assert workflow.count("REPORT_API_URL: https://feedback.korea-in-uae.com/reports") == 2
-    assert workflow.count("TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2") == 2
+    index_commands = [
+        line for line in workflow.splitlines()
+        if line.strip().startswith("run: python -m scraper.main")
+    ]
+    assert index_commands
+    assert workflow.count(
+        "REPORT_API_URL: https://feedback.korea-in-uae.com/reports"
+    ) == len(index_commands)
+    assert workflow.count(
+        "TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2"
+    ) == len(index_commands)
 
 
 def test_beta_off_keeps_stored_category_ids_even_when_rules_moved():
