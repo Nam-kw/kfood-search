@@ -26,6 +26,25 @@ async function validPrices(page: Page): Promise<number[]> {
  * 그래서 HTTP 확인이 아니라 실제 클릭으로 검증합니다.
  */
 test.describe("배포 전 전체 검증", () => {
+  test("링크 미리보기 문구와 이미지는 채팅앱 규격으로 제공된다", async ({ request }) => {
+    const response = await request.get("/");
+    expect(response.ok()).toBe(true);
+    const html = await response.text();
+    expect(html).toContain('<meta property="og:title" content="UAE 한인마트, 한 번에 둘러보기"');
+    expect(html).toContain('<meta property="og:description" content="매장별 가격을 한눈에. 6곳 통합 검색."');
+    expect(html).toContain('<meta property="og:image" content="https://korea-in-uae.com/og.png"');
+    expect(html).toContain('<meta property="og:image:width" content="1200"');
+    expect(html).toContain('<meta property="og:image:height" content="630"');
+
+    const imageResponse = await request.get("/og.png");
+    expect(imageResponse.ok()).toBe(true);
+    expect(imageResponse.headers()["content-type"]).toContain("image/png");
+    const image = await imageResponse.body();
+    expect(image.byteLength, "채팅앱이 내려받기 쉬운 크기여야 함").toBeLessThan(300_000);
+    expect(image.readUInt32BE(16), "PNG 너비").toBe(1200);
+    expect(image.readUInt32BE(20), "PNG 높이").toBe(630);
+  });
+
   test("홈의 카테고리 펼치기 버튼은 하이드레이션 전 잠겨 있다", async ({ request }) => {
     const response = await request.get("/");
     expect(response.ok()).toBe(true);

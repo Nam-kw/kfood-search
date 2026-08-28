@@ -247,6 +247,17 @@ def test_a_second_run_uploads_nothing(tmp_path) -> None:
     assert outcome.uploaded == 0
 
 
+def test_publish_can_be_limited_to_the_just_fetched_rid(tmp_path) -> None:
+    path = seeded(tmp_path, RID, OTHER)
+    store = FakeStore()
+
+    image_runner.publish_shop(path, "hmart", store, body_for, rids=[OTHER])
+
+    manifest, _ = im.load(path)
+    assert manifest["items"][RID]["publication_status"] == im.PENDING
+    assert manifest["items"][OTHER]["publication_status"] == im.ACTIVE
+
+
 def test_an_item_activated_by_someone_else_is_skipped(tmp_path) -> None:
     """처리 목록을 만든 뒤 남이 먼저 켤 수 있다. 그때 다시 올리면 안 된다."""
     path = seeded(tmp_path, RID, OTHER, content_hash="abc")
@@ -303,6 +314,87 @@ def test_a_result_for_a_superseded_key_is_discarded(tmp_path) -> None:
     assert manifest["items"][RID]["object_key"] == "images/hmart/def.webp"
     assert store.deletes == []
     assert outcome.superseded == 1
+
+
+# ---- 공개 중인 사진 교체 ------------------------------------------------
+
+
+def active(tmp_path):
+    path = seeded(tmp_path)
+    manifest, token = im.load(path)
+    im.mark_active(manifest, RID, KEY)
+    im.save(path, manifest, expected=token)
+    return path
+
+
+def replace(path, store, content_hash="new"):
+    return image_runner.replace_active(
+        path,
+        RID,
+        shop="hmart",
+        source_key="https://hmart-uae.com/new.jpg",
+        content_hash=content_hash,
+        width=560,
+        height=420,
+        body=b"new body",
+        etag='"new"',
+        last_modified=None,
+        store=store,
+    )
+
+
+def test_replacement_is_published_only_after_put_and_head(tmp_path) -> None:
+    path = active(tmp_path)
+    store = FakeStore()
+
+    outcome = replace(path, store)
+
+    new_key = "images/hmart/new.webp"
+    assert store.puts == [new_key]
+    assert store.heads == [new_key]
+    manifest, _ = im.load(path)
+    assert manifest["items"][RID]["object_key"] == new_key
+    assert manifest["items"][RID]["publication_status"] == im.ACTIVE
+    assert manifest["retired_objects"][KEY]["reason"] == "image_replaced"
+    assert outcome.replaced == 1
+
+
+def test_failed_replacement_head_keeps_the_old_photo(tmp_path) -> None:
+    path = active(tmp_path)
+    store = FakeStore(head_ok=False)
+
+    outcome = replace(path, store)
+
+    manifest, _ = im.load(path)
+    assert manifest["items"][RID]["object_key"] == KEY
+    assert manifest["items"][RID]["source_key"].endswith("/a.jpg")
+    assert outcome.head_failed == 1
+
+
+def test_same_content_updates_the_source_without_upload(tmp_path) -> None:
+    path = active(tmp_path)
+    store = FakeStore()
+
+    outcome = replace(path, store, content_hash="abc")
+
+    assert store.puts == [] and store.heads == []
+    manifest, _ = im.load(path)
+    assert manifest["items"][RID]["source_key"].endswith("/new.jpg")
+    assert manifest["items"][RID]["object_key"] == KEY
+    assert outcome.unchanged == 1
+
+
+def test_disabled_item_cannot_be_replaced(tmp_path) -> None:
+    path = active(tmp_path)
+    manifest, token = im.load(path)
+    im.disable(manifest, RID, "operator")
+    im.save(path, manifest, expected=token)
+    store = FakeStore()
+
+    outcome = replace(path, store)
+
+    assert store.puts == [] and store.heads == []
+    assert outcome.skipped_disabled == 1
 
 
 # ---- 매장 격리 ----------------------------------------------------------

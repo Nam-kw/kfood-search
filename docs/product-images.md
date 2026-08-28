@@ -87,8 +87,8 @@
 
 ### 나중에 갖춰도 되는 것
 4. 이미지 실패가 가격 수집과 카탈로그 배포를 막지 않는 독립 파이프라인
-   — 가격 배포와 이미지 상태 점검의 실패 경로는 분리했습니다. 다만 신규·변경 이미지의
-   주기적 수집은 아직 수동이며 자동화가 남아 있습니다
+   — 가격 배포와 이미지 상태 점검의 실패 경로를 분리했고, 신규·변경 사진 동기화도
+   비차단 단계로 일일 workflow에 연결했습니다. 사진 한 장이 실패해도 가격 배포는 계속됩니다
 5. 새 이미지 경로가 라이브 사이트에 전달되는 배포 경로
    — 2026-08-21 자동 배포로 충족됩니다. 일일 workflow 가 `korea-in-uae.com` 에
    최신 `main` 을 배포하고, 배포 후 스모크가 실패하면 rollback 합니다
@@ -162,7 +162,8 @@
 ## 지금 어디에 있나
 
 **기반 설계와 6개 매장 공개는 완료됐다.** 이 절의 canary 설명은 구현 경위를 보존한
-과거 기록이며, 현재 작업은 신규·변경분 자동 감지와 30일 GC다.
+과거 기록이며, 신규·변경분 자동 감지는 2026-08-28 구현했습니다. 다음 작업은
+주간 조건부 전수 점검과 30일 GC입니다.
 
 ```
 Phase 0   Git 이력 정리 · 문서 정정                        ✅ main 병합 (PR #8)
@@ -170,6 +171,7 @@ Phase 1   R2 버킷 · 도메인 · 캐시 · 카드 렌더 검증           ✅
 2a~2c     image_fetch.py (안전 다운로더) + robots.py 추출    ✅ main 병합 (PR #8)
 2d        image_manifest.py (상태·차단·CAS)                ✅ PR #9 병합
 2e~2g     실행기 연결 · bootstrap · 인덱서 · canary 공개     ✅ 공식 도메인 확인
+2h        manifest 기준 신규·변경 자동 동기화                 🔄 PR·운영 실행 검증 대기
 ```
 
 **PR #9 는 병합됐다.** 병합 커밋 `7cf236b`. (현재 `main` 의 SHA 는 적지 않는다 —
@@ -242,7 +244,7 @@ prune_expired_pending()      30일 넘게 없던 pending 행 제거
 30일 GC                      retired_objects 소비 + LastModified 대조
 orphan 자동 삭제              R2 목록 ↔ manifest 참조 대조
 주간 전수 점검 자동화           조건부 요청 sweep
-이미지 파이프라인 자동화        신규·변경분 감지 워크플로
+이미지 파이프라인 자동화        ✅ manifest 기준 일일 비차단 단계 구현
 ```
 
 R2 에 고아 객체가 잠시 남는 것은 현재 규모에서 공개를 막는 문제가 아니다.
@@ -268,6 +270,8 @@ scraper/image_manifest.py    상태·차단·CAS+flock
 scraper/image_runner.py      업로드 전 차단 검사 → put → HEAD → active → CAS 저장
 scraper/image_bootstrap.py   로컬 이미지 → manifest 초안 (네트워크 0회)
 scripts/publish_images.py    매장 하나를 R2 에 올리는 수동 도구
+scraper/image_sync.py        이번 수집 성공 매장의 신규·주소변경 사진만 안전하게 동기화
+scripts/sync_images.py       일일 자동 동기화 진입점 (`--dry-run` 지원)
 scraper/indexer.py           image-manifest 의 active 만 im 으로 내보낸다
 ```
 
@@ -287,7 +291,7 @@ prune_expired_pending  30일 넘게 없던 pending 행 제거. 미구현
 30일 GC               retired_objects 소비 + R2 목록 대조. 미구현
 orphan 자동 삭제       위와 함께. 미구현
 주간 전수 점검          조건부 요청 sweep 자동화. 미구현
-이미지 파이프라인 자동화  신규·변경분 감지 워크플로. 미구현
+이미지 파이프라인 자동화  구현 완료. PR·첫 운영 실행 검증 대기
 ```
 
 ## 6개 매장 공개 완료 (2026-08-22)
@@ -311,13 +315,17 @@ hmart        218 /   218
 ## 다음에 가장 먼저 할 일
 
 ```
-1  신규·변경분 자동 감지    지금은 사람이 매장별로 publish_images.py 를 돌린다.
-                        상품이 새로 들어오면 사진 없이 공개된다
-2  GC                   prune_expired_pending → retired_objects 소비 →
+1  자동 동기화 운영 검증     첫 일일 실행에서 신규·주소변경 대상·R2 HEAD·공개 인덱스를 확인
+2  주간 조건부 전수 점검     주소가 그대로인 원본 내용 변경도 ETag/Last-Modified로 확인
+3  GC                   prune_expired_pending → retired_objects 소비 →
                         초기 시험 업로드로 남은 고아 객체 11개 정리
 ```
 
-**새 상품에 사진을 붙이는 절차**(자동화 전까지 수동):
+자동 경로는 `data/image-manifest.json`을 기준으로 고릅니다. 로컬 이미지 폴더는
+gitignore라 CI에 없으므로 선택 근거로 쓰지 않습니다. 2026-08-28 dry-run에서
+신규 87개·정규화 후 실제 주소 변경 13개를 골랐고, 날짜성 쿼리만 바뀐 수천 건은 제외했습니다.
+
+장애 때만 쓰는 **수동 복구 절차**:
 
 ```bash
 .venv/bin/python scripts/fetch_missing_images.py --shop {shop}   # 빠진 것만

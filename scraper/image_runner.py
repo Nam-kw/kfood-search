@@ -58,6 +58,8 @@ class ObjectStore(Protocol):
 @dataclass
 class PublishResult:
     uploaded: int = 0
+    replaced: int = 0
+    unchanged: int = 0
     already_active: int = 0
     skipped_blocked: int = 0
     skipped_disabled: int = 0
@@ -84,6 +86,7 @@ def publish_shop(
     read_bytes: Callable[[str], bytes],
     result: Optional[PublishResult] = None,
     limit: Optional[int] = None,
+    rids: Optional[List[str]] = None,
 ) -> PublishResult:
     """한 매장의 `pending` 항목을 올리고 `active` 로 바꾼다.
 
@@ -99,16 +102,171 @@ def publish_shop(
     outcome = result or PublishResult()
     current, token = manifest_module.load(path)
 
-    rids = _pending_rids(current, shop)
+    pending = _pending_rids(current, shop)
+    if rids is not None:
+        requested = set(rids)
+        pending = [rid for rid in pending if rid in requested]
     if limit is not None:
-        rids = rids[:limit]
+        pending = pending[:limit]
 
-    for rid in rids:
+    for rid in pending:
         token = _publish_one(path, current, token, rid, store, read_bytes, outcome)
         # 각 항목마다 최신 상태를 다시 읽는다. 남이 그 사이에 차단했을 수 있다.
         current, token = manifest_module.load(path)
 
     return outcome
+
+
+def replace_active(
+    path: Path,
+    rid: str,
+    *,
+    shop: str,
+    source_key: str,
+    content_hash: str,
+    width: int,
+    height: int,
+    body: bytes,
+    etag: Optional[str],
+    last_modified: Optional[str],
+    store: ObjectStore,
+    result: Optional[PublishResult] = None,
+) -> PublishResult:
+    """새 객체를 확인한 뒤에만 공개 중인 사진을 교체한다.
+
+    신규 사진의 pending 경로와 같은 안전 순서를 지키되, 교체 중 실패하면
+    기존 active 객체를 계속 공개한다. 저장 직전에 차단이 들어온 경우에는
+    CAS가 경합을 드러내고 `_recover_replacement`가 최신 상태로 다시 판단한다.
+    """
+    outcome = result or PublishResult()
+    current, token = manifest_module.load(path)
+    item = current["items"].get(rid)
+    if item is None:
+        return outcome
+
+    status = item.get("publication_status")
+    if status == DISABLED:
+        outcome.skipped_disabled += 1
+        return outcome
+    if status != ACTIVE:
+        return outcome
+
+    previous_key = item.get("object_key")
+    new_key = manifest_module.object_key_for(shop, content_hash)
+    if manifest_module.is_blocked(current, new_key):
+        outcome.skipped_blocked += 1
+        return outcome
+
+    if item.get("content_hash") == content_hash:
+        manifest_module.record_unchanged(
+            current,
+            rid,
+            source_key=source_key,
+            width=width,
+            height=height,
+            etag=etag,
+            last_modified=last_modified,
+        )
+        try:
+            manifest_module.save(path, current, expected=token)
+            outcome.unchanged += 1
+        except ConcurrentUpdate:
+            outcome.conflicts += 1
+        return outcome
+
+    store.put(new_key, body)
+    if not store.head(new_key):
+        outcome.head_failed += 1
+        outcome.notes.append(f"{rid}: 교체 객체 HEAD 실패 ({new_key})")
+        return outcome
+
+    manifest_module.record_replacement(
+        current,
+        rid,
+        shop=shop,
+        source_key=source_key,
+        content_hash=content_hash,
+        width=width,
+        height=height,
+        etag=etag,
+        last_modified=last_modified,
+    )
+    try:
+        manifest_module.save(path, current, expected=token)
+        outcome.replaced += 1
+    except ConcurrentUpdate:
+        outcome.conflicts += 1
+        _recover_replacement(
+            path,
+            rid,
+            shop,
+            previous_key,
+            new_key,
+            source_key,
+            content_hash,
+            width,
+            height,
+            etag,
+            last_modified,
+            store,
+            outcome,
+        )
+    return outcome
+
+
+def _recover_replacement(
+    path: Path,
+    rid: str,
+    shop: str,
+    previous_key: Optional[str],
+    uploaded_key: str,
+    source_key: str,
+    content_hash: str,
+    width: int,
+    height: int,
+    etag: Optional[str],
+    last_modified: Optional[str],
+    store: ObjectStore,
+    outcome: PublishResult,
+) -> None:
+    latest, token = manifest_module.load(path)
+    if manifest_module.is_blocked(latest, uploaded_key):
+        store.delete(uploaded_key)
+        outcome.deleted_after_block += 1
+        return
+
+    item = latest["items"].get(rid)
+    if item is None:
+        return
+    status = item.get("publication_status")
+    current_key = item.get("object_key")
+    if status == DISABLED:
+        outcome.skipped_disabled += 1
+        return
+    if status == ACTIVE and current_key == uploaded_key:
+        outcome.already_active += 1
+        return
+    if status != ACTIVE or current_key != previous_key:
+        outcome.superseded += 1
+        return
+
+    manifest_module.record_replacement(
+        latest,
+        rid,
+        shop=shop,
+        source_key=source_key,
+        content_hash=content_hash,
+        width=width,
+        height=height,
+        etag=etag,
+        last_modified=last_modified,
+    )
+    try:
+        manifest_module.save(path, latest, expected=token)
+        outcome.replaced += 1
+    except ConcurrentUpdate:
+        outcome.conflicts += 1
+        outcome.notes.append(f"{rid}: 교체 복구 중 또 경합. 다음 실행으로 넘긴다")
 
 
 def _publish_one(

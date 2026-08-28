@@ -6,10 +6,17 @@ description: >
 
   호출하는 쪽에서 actions/setup-node 를 먼저 실행해야 합니다.
 
+inputs:
+  install-dependencies:
+    description: 호출자가 이미 npm ci를 실행했으면 false
+    required: false
+    default: "true"
+
 runs:
   using: composite
   steps:
     - name: Install Node dependencies
+      if: inputs.install-dependencies == 'true'
       shell: bash
       run: npm ci
 

@@ -654,6 +654,64 @@ def test_shop_error_keeps_the_last_success_time() -> None:
     assert manifest["shops"]["asaks"]["last_error"] == "http_error"
 
 
+def test_unchanged_content_updates_the_source_observation_only() -> None:
+    manifest = im.empty()
+    im.record_pending(
+        manifest,
+        RID,
+        shop="hmart",
+        source_key="https://hmart-uae.com/old.jpg",
+        content_hash="abc",
+        width=100,
+        height=100,
+    )
+    im.mark_active(manifest, RID, "images/hmart/abc.webp")
+
+    im.record_unchanged(
+        manifest,
+        RID,
+        source_key="https://hmart-uae.com/new.jpg",
+        width=560,
+        height=420,
+        etag='"new"',
+        last_modified="Thu, 28 Aug 2026 00:00:00 GMT",
+    )
+
+    item = manifest["items"][RID]
+    assert item["source_key"].endswith("/new.jpg")
+    assert item["content_hash"] == "abc"
+    assert item["object_key"] == "images/hmart/abc.webp"
+    assert item["publication_status"] == im.ACTIVE
+    assert item["etag"] == '"new"'
+
+
+def test_unchanged_content_never_revives_a_disabled_item() -> None:
+    manifest = im.empty()
+    im.record_pending(
+        manifest,
+        RID,
+        shop="hmart",
+        source_key="https://hmart-uae.com/old.jpg",
+        content_hash="abc",
+        width=100,
+        height=100,
+    )
+    im.disable(manifest, RID, "operator")
+
+    im.record_unchanged(
+        manifest,
+        RID,
+        source_key="https://hmart-uae.com/new.jpg",
+        width=560,
+        height=420,
+        etag=None,
+        last_modified=None,
+    )
+
+    assert manifest["items"][RID]["source_key"].endswith("/old.jpg")
+    assert manifest["items"][RID]["publication_status"] == im.DISABLED
+
+
 # ---- 저장 -------------------------------------------------------------
 
 

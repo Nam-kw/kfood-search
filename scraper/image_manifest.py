@@ -424,6 +424,41 @@ def record_fetch_success(manifest: Dict[str, Any], rid: str) -> None:
     item["last_error"] = None
 
 
+def record_unchanged(
+    manifest: Dict[str, Any],
+    rid: str,
+    *,
+    source_key: str,
+    width: int,
+    height: int,
+    etag: Optional[str],
+    last_modified: Optional[str],
+) -> None:
+    """새 주소를 받았지만 변환 결과는 기존 사진과 같았다.
+
+    주소만 바뀐 경우 `source_key`를 갱신하지 않으면 다음 일일 실행도 같은
+    사진을 다시 받는다. 객체와 공개 상태는 그대로 두고, 다음 변경 감지에
+    필요한 원본 관측값만 최신으로 맞춘다.
+
+    이 함수는 실제 200 응답과 내용 해시 대조 뒤에만 호출한다. 304 확인은
+    매장 단위 성공 시각만으로 충분하므로 `record_fetch_success`를 쓴다.
+    """
+    item = manifest["items"].get(rid)
+    if item is None or item.get("publication_status") == DISABLED:
+        return
+    item.update(
+        {
+            "source_key": source_key,
+            "width": width,
+            "height": height,
+            "etag": etag,
+            "last_modified": last_modified,
+            "last_fetch_status": FETCH_SUCCESS,
+            "last_error": None,
+        }
+    )
+
+
 def disable(manifest: Dict[str, Any], rid: str, reason: str) -> None:
     """사람이 내린다. 수집기는 이것을 되돌리지 못한다.
 
