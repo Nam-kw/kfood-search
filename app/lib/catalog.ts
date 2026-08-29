@@ -96,6 +96,7 @@ export function normalizeStoredProduct(value: unknown): Product | null {
     return null;
   }
 
+  const localized = localizedNames(value.ln);
   const productBase: ProductBase = {
     rid: rid as string,
     s: s as string,
@@ -107,7 +108,7 @@ export function normalizeStoredProduct(value: unknown): Product | null {
     ...(typeof value.exp === "string" ? { exp: value.exp } : {}),
     ...(Array.isArray(value.c) ? { c: value.c.filter((item): item is string => typeof item === "string") } : {}),
     ...(value.h === "non_halal" ? { h: value.h } : {}),
-    ...(localizedNames(value.ln) ? { ln: localizedNames(value.ln) as Record<string, string> } : {}),
+    ...(localized ? { ln: localized } : {}),
   };
 
   return priceStatus === "valid"

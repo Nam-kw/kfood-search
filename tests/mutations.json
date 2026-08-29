@@ -1025,8 +1025,8 @@
     "label": "번역 수집 실패 시 이전 이름 보존",
     "file": "scraper/localized.py",
     "tests": "tests/test_localized.py",
-    "find": "    names = {} if fatal else fetch.names",
-    "replace": "    names = fetch.names"
+    "find": "    applied = {} if fatal else incoming",
+    "replace": "    applied = incoming"
   },
   {
     "label": "0건 수신을 번역 없음으로 읽지 않음",
@@ -1034,20 +1034,6 @@
     "tests": "tests/test_localized.py",
     "find": "    if not fetch.names:\n        problems.append(\"localized_names_empty\")",
     "replace": "    if False:\n        problems.append(\"localized_names_empty\")"
-  },
-  {
-    "label": "급감을 실패로 판정",
-    "file": "scraper/localized.py",
-    "tests": "tests/test_localized.py",
-    "find": "        if ratio < SUSPICIOUS_DROP_RATIO:",
-    "replace": "        if False:"
-  },
-  {
-    "label": "ID 재사용 시 옛 이름을 물려주지 않음",
-    "file": "scraper/localized.py",
-    "tests": "tests/test_localized.py",
-    "find": "    if entry.get(\"__url__\") not in (None, url):\n        return None",
-    "replace": "    pass"
   },
   {
     "label": "기준과 같은 이름은 인덱스에 싣지 않음",
@@ -1064,10 +1050,52 @@
     "replace": "        score += nameScore(localized);"
   },
   {
+    "label": "급감을 고유 상품 기준으로 비교",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "        ratio = observed_in_canonical / previous.applied_products",
+    "replace": "        ratio = observed_in_canonical / previous.applied_rows"
+  },
+  {
+    "label": "다중 variant 의 이전 URL 을 집합으로 보관",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "            urls.setdefault(pid, set()).add(url)",
+    "replace": "            urls[pid] = {url}"
+  },
+  {
+    "label": "ID 재사용 시 옛 이름을 물려주지 않음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    if known and product.url not in known:\n        return None",
+    "replace": "    pass"
+  },
+  {
+    "label": "complete 은 문제가 없을 때만",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    if problems:\n        return PARTIAL",
+    "replace": "    if False:\n        return PARTIAL"
+  },
+  {
+    "label": "last_success_at 은 complete 일 때만 갱신",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    status.last_success_at = attempted if status.status == COMPLETE else previous_success",
+    "replace": "    status.last_success_at = attempted"
+  },
+  {
+    "label": "빈 이름은 적용하지 않음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    if not text:\n        return None",
+    "replace": "    if False:\n        return None"
+  },
+  {
     "label": "새 선택 필드가 None 일 때 JSON 에서 빠짐",
     "file": "scraper/models.py",
     "tests": "tests/test_localized.py",
-    "find": "        \"localized_names\", \"localized_variant_names\",",
-    "replace": ""
+    "find": "        \"localized_names\",\n    )",
+    "replace": "    )"
   }
 ]

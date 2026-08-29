@@ -10,30 +10,61 @@
 
 성공처럼 보이는 실패도 잡는다. HTTP 200 과 0건만 보면 첫 페이지가 반복되거나
 로그인 화면을 상품으로 파싱한 경우를 통과시킨다.
+
+**고유 상품과 서비스 행을 절대 섞지 않는다.** 매장 응답은 상품 단위인데
+저장은 variant 를 펼친 행 단위다. 한쪽으로 다른 쪽을 나누면 variant 가 많은
+매장에서 정상 수집이 급감으로 오판된다(asaks 590행 / 575상품).
 """
 from __future__ import annotations
 
+import re
+import unicodedata
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
-from typing import Dict, Iterable, List, Optional, Sequence
+from typing import Dict, Iterable, List, Optional, Sequence, Set, Tuple
 
 from scraper.models import Product
 
-#: 이전 확보량 대비 이 비율 아래로 떨어지면 부분 실패로 본다. 매장이 실제로
-#: 상품을 줄인 날과 구분되지 않지만, 잘못 지키는 쪽이 잘못 지우는 쪽보다 싸다.
+#: 이전 확보량 대비 이 비율 아래로 떨어지면 실패로 본다. 매장이 실제로 상품을
+#: 줄인 날과 구분되지 않지만, 잘못 지키는 쪽이 잘못 지우는 쪽보다 싸다.
 SUSPICIOUS_DROP_RATIO = 0.5
+
+#: 상품명 상한. 매장이 설명문을 이름 칸에 넣는 경우가 있다.
+MAX_NAME_LENGTH = 300
+
+#: 받아들이는 언어 코드. 오타나 쓰레기 키가 공개 인덱스에 실리면 안 된다.
+ALLOWED_LOCALES = frozenset({"ko", "en"})
+
+_CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
 
 COMPLETE = "complete"
 PARTIAL = "partial"
 FAILED = "failed"
 
 
+def clean_name(value: object) -> Optional[str]:
+    """공개될 이름을 다듬는다.
+
+    공백만 있는 문자열이 그대로 화면 이름이 되면 상품이 이름 없이 보인다.
+    제어문자는 JSON 을 깨지 않지만 화면과 검색을 조용히 망가뜨린다.
+    """
+    if not isinstance(value, str):
+        return None
+    text = unicodedata.normalize("NFKC", value)
+    text = _CONTROL.sub("", text).strip()
+    if not text:
+        return None
+    return text[:MAX_NAME_LENGTH]
+
+
 @dataclass
 class LocalizedFetch:
-    """한 언어의 수집 결과. 어댑터가 돌려주는 형태다."""
+    """한 언어의 수집 결과. 어댑터가 돌려주는 형태다.
+
+    `names` 는 **고유 상품 ID** 기준이다. 매장 응답이 그 단위이기 때문이다.
+    """
 
     names: Dict[str, str] = field(default_factory=dict)
-    variant_names: Dict[str, str] = field(default_factory=dict)
     #: 어댑터가 스스로 감지한 이상. 비어 있어야 정상이다.
     failures: List[str] = field(default_factory=list)
     pages: int = 0
@@ -45,14 +76,26 @@ class LocaleStatus:
 
     이미지 manifest 의 어휘를 재사용하지 않는다. 이미지와 상품명은 수명주기도
     실패의 의미도 다르다. 같은 필드명을 쓰면 한쪽 기준으로 다른 쪽을 읽는다.
+
+    **모든 수량을 상품 기준과 행 기준 두 벌로 둔다.** 하나만 두면 다음 사람이
+    어느 기준인지 모른 채 나눗셈을 한다.
     """
 
     status: str
-    canonical_count: int = 0
-    matched_count: int = 0
-    retained_count: int = 0
-    missing_count: int = 0
-    localized_only_count: int = 0
+    canonical_products: int = 0
+    canonical_rows: int = 0
+    #: 매장이 실제로 준 고유 이름 수. 캐논에 없는 것도 포함한다.
+    observed_products: int = 0
+    #: 그중 캐논 상품에 실제로 붙은 수.
+    applied_products: int = 0
+    applied_rows: int = 0
+    #: 이번에 못 받아 이전 값을 지킨 수.
+    retained_products: int = 0
+    retained_rows: int = 0
+    missing_products: int = 0
+    missing_rows: int = 0
+    localized_only_products: int = 0
+    #: 캐논에 붙은 이름 중 한글이 든 비율. 관측 지표이지 통과 조건이 아니다.
     hangul_ratio: Optional[float] = None
     last_attempt_at: Optional[str] = None
     last_success_at: Optional[str] = None
@@ -61,11 +104,16 @@ class LocaleStatus:
     def to_dict(self) -> Dict[str, object]:
         return {
             "status": self.status,
-            "canonical_count": self.canonical_count,
-            "matched_count": self.matched_count,
-            "retained_count": self.retained_count,
-            "missing_count": self.missing_count,
-            "localized_only_count": self.localized_only_count,
+            "canonical_products": self.canonical_products,
+            "canonical_rows": self.canonical_rows,
+            "observed_products": self.observed_products,
+            "applied_products": self.applied_products,
+            "applied_rows": self.applied_rows,
+            "retained_products": self.retained_products,
+            "retained_rows": self.retained_rows,
+            "missing_products": self.missing_products,
+            "missing_rows": self.missing_rows,
+            "localized_only_products": self.localized_only_products,
             "hangul_ratio": self.hangul_ratio,
             "last_attempt_at": self.last_attempt_at,
             "last_success_at": self.last_success_at,
@@ -78,24 +126,30 @@ def _now() -> str:
 
 
 def detect_failures(
-    fetch: LocalizedFetch, previous: Optional[LocaleStatus], max_pages: int
+    fetch: LocalizedFetch,
+    previous: Optional[LocaleStatus],
+    max_pages: int,
+    observed_in_canonical: int,
 ) -> List[str]:
     """성공처럼 보이는 실패를 찾는다.
 
     한국어 응답이 영어와 같다는 것은 실패가 아니다. 브랜드명처럼 매장이
     번역하지 않은 상품이 실제로 있다. 한글 포함 여부를 통과 조건으로 쓰면
     정상적인 미번역 상품 때문에 매일 실패로 뜬다.
+
+    급감은 **고유 상품 기준끼리** 비교한다. 캐논에 없는 localized-only ID 는
+    확보율에서 뺀다 — 매장이 안 파는 상품을 세면 확보율이 부풀려진다.
     """
     problems = list(fetch.failures)
     if not fetch.names:
         problems.append("localized_names_empty")
     if max_pages and fetch.pages >= max_pages:
         problems.append("localized_max_pages_reached")
-    if previous is not None and previous.matched_count:
-        ratio = len(fetch.names) / previous.matched_count
+    if previous is not None and previous.applied_products:
+        ratio = observed_in_canonical / previous.applied_products
         if ratio < SUSPICIOUS_DROP_RATIO:
             problems.append(
-                f"localized_count_dropped {len(fetch.names)} < {previous.matched_count}"
+                f"localized_count_dropped {observed_in_canonical} < {previous.applied_products}"
             )
     return problems
 
@@ -112,84 +166,105 @@ def merge_localized(
     products: Sequence[Product],
     locale: str,
     fetch: Optional[LocalizedFetch],
-    previous_by_id: Dict[str, Dict[str, str]],
-    previous_variant_by_id: Dict[str, Dict[str, str]],
+    previous_urls: Dict[str, Set[str]],
+    previous_names: Dict[str, Dict[str, str]],
     previous_status: Optional[LocaleStatus] = None,
     max_pages: int = 0,
     error: Optional[str] = None,
-) -> tuple[List[Product], LocaleStatus]:
+) -> Tuple[List[Product], LocaleStatus]:
     """현지화 이름을 상품에 붙이고 상태를 만든다.
 
     `products` 가 정본이다. 여기에 없는 ID 는 상품으로 추가하지 않는다.
     캐논에서 사라진 상품의 번역은 함께 사라진다 — 이전 값을 키로 들고 다니지
     않으므로 자연히 그렇게 된다.
     """
+    if locale not in ALLOWED_LOCALES:
+        raise ValueError(f"허용하지 않는 언어 코드: {locale!r}")
+
     attempted = _now()
-    canonical = len(products)
+    canonical_ids = {p.source_product_id for p in products}
+    rows_by_id: Dict[str, int] = {}
+    for p in products:
+        rows_by_id[p.source_product_id] = rows_by_id.get(p.source_product_id, 0) + 1
+
+    raw = {} if fetch is None else fetch.names
+    incoming = {
+        pid: name for pid, name in ((k, clean_name(v)) for k, v in raw.items()) if name
+    }
+    observed_in_canonical = len(set(incoming) & canonical_ids)
 
     if fetch is None:
-        status = LocaleStatus(
-            status=FAILED,
-            canonical_count=canonical,
-            last_attempt_at=attempted,
-            last_success_at=previous_status.last_success_at if previous_status else None,
-            last_error=error or "localized_fetch_missing",
+        problems = [error or "localized_fetch_missing"]
+        fatal = True
+    else:
+        problems = detect_failures(fetch, previous_status, max_pages, observed_in_canonical)
+        fatal = not incoming or any(
+            p.startswith(("localized_names_empty", "localized_count_dropped")) for p in problems
         )
-        merged = _apply(products, locale, {}, {}, previous_by_id, previous_variant_by_id)
-        status.retained_count = _count_with_locale(merged, locale)
-        return merged, status
 
-    problems = detect_failures(fetch, previous_status, max_pages)
-    fatal = not fetch.names or any(
-        p.startswith(("localized_names_empty", "localized_count_dropped")) for p in problems
-    )
+    applied = {} if fatal else incoming
+    merged = _apply(products, locale, applied, previous_urls, previous_names)
 
-    names = {} if fatal else fetch.names
-    variant_names = {} if fatal else fetch.variant_names
-    merged = _apply(products, locale, names, variant_names, previous_by_id, previous_variant_by_id)
+    applied_ids = {p for p in applied if p in canonical_ids}
+    retained_ids = {
+        p.source_product_id
+        for p in merged
+        if (p.localized_names or {}).get(locale) and p.source_product_id not in applied_ids
+    }
+    missing_ids = canonical_ids - applied_ids - retained_ids
 
-    canonical_ids = {p.source_product_id for p in products}
-    matched = sum(1 for p in products if p.source_product_id in names)
-    retained = _count_with_locale(merged, locale) - matched
     status = LocaleStatus(
-        status=FAILED if fatal else (COMPLETE if matched == canonical else PARTIAL),
-        canonical_count=canonical,
-        matched_count=matched,
-        retained_count=max(retained, 0),
-        missing_count=canonical - matched,
-        localized_only_count=len(set(fetch.names) - canonical_ids),
-        hangul_ratio=_hangul_ratio(fetch.names.values()),
+        status=_status_of(fatal, problems, applied_ids, canonical_ids),
+        canonical_products=len(canonical_ids),
+        canonical_rows=len(products),
+        observed_products=len(incoming),
+        applied_products=len(applied_ids),
+        applied_rows=sum(rows_by_id[p] for p in applied_ids),
+        retained_products=len(retained_ids),
+        retained_rows=sum(rows_by_id[p] for p in retained_ids),
+        missing_products=len(missing_ids),
+        missing_rows=sum(rows_by_id[p] for p in missing_ids),
+        localized_only_products=len(set(incoming) - canonical_ids),
+        hangul_ratio=_hangul_ratio([applied[p] for p in applied_ids]),
         last_attempt_at=attempted,
-        last_success_at=(
-            attempted if not fatal else (previous_status.last_success_at if previous_status else None)
-        ),
+        last_success_at=None,  # 아래에서 채운다
         last_error="; ".join(problems) or None,
     )
+    # `last_success_at` 은 **완전 수집 성공** 시각이다. partial 이나 failed 가
+    # 갱신하면 "마지막으로 온전했던 때" 를 영영 알 수 없게 된다.
+    previous_success = previous_status.last_success_at if previous_status else None
+    status.last_success_at = attempted if status.status == COMPLETE else previous_success
     return merged, status
+
+
+def _status_of(
+    fatal: bool, problems: Sequence[str], applied_ids: Set[str], canonical_ids: Set[str]
+) -> str:
+    """`complete` 은 문제가 하나도 없을 때만 준다.
+
+    오류를 적어두고 `complete` 이라고 하면 운영자가 상태만 보고 넘어간다.
+    """
+    if fatal:
+        return FAILED
+    if problems:
+        return PARTIAL
+    return COMPLETE if applied_ids >= canonical_ids else PARTIAL
 
 
 def _apply(
     products: Sequence[Product],
     locale: str,
     names: Dict[str, str],
-    variant_names: Dict[str, str],
-    previous_by_id: Dict[str, Dict[str, str]],
-    previous_variant_by_id: Dict[str, Dict[str, str]],
+    previous_urls: Dict[str, Set[str]],
+    previous_names: Dict[str, Dict[str, str]],
 ) -> List[Product]:
     out: List[Product] = []
     for product in products:
         name = names.get(product.source_product_id)
         if name is None:
             # 이번에 못 받았다. 이전 값이 있으면 지킨다. 다만 같은 ID 가
-            # 다른 상품에 재사용됐을 수 있으므로 URL 이 그대로일 때만이다.
-            name = _retained(previous_by_id, product.source_product_id, locale, product.url)
-        variant = None
-        if product.source_variant_id:
-            variant = variant_names.get(product.source_variant_id)
-            if variant is None:
-                variant = _retained(
-                    previous_variant_by_id, product.source_variant_id, locale, product.url
-                )
+            # 다른 상품에 재사용됐을 수 있으므로 URL 을 대조한다.
+            name = _retained(product, locale, previous_urls, previous_names)
 
         localized = dict(product.localized_names or {})
         if name and name != product.name_clean:
@@ -197,59 +272,54 @@ def _apply(
         else:
             localized.pop(locale, None)
 
-        localized_variant = dict(product.localized_variant_names or {})
-        if variant and variant != (product.variant_name or ""):
-            localized_variant[locale] = variant
-        else:
-            localized_variant.pop(locale, None)
-
-        out.append(replace(
-            product,
-            localized_names=localized or None,
-            localized_variant_names=localized_variant or None,
-        ))
+        out.append(replace(product, localized_names=localized or None))
     return out
 
 
 def _retained(
-    store: Dict[str, Dict[str, str]], key: str, locale: str, url: str
+    product: Product,
+    locale: str,
+    previous_urls: Dict[str, Set[str]],
+    previous_names: Dict[str, Dict[str, str]],
 ) -> Optional[str]:
-    """이전 이름을 물려줄지 판단한다. URL 이 바뀌었으면 물려주지 않는다."""
-    entry = store.get(key)
+    """이전 이름을 물려줄지 판단한다.
+
+    URL 을 **집합**으로 본다. 한 상품에 variant 가 여러 개면 행마다 URL 이
+    다르므로(`?variant=...`), 하나만 저장하면 마지막 행이 앞의 것을 덮어쓰고
+    나머지 variant 가 이전 이름을 잃는다. asaks 에 실제로 그런 상품이 4개 있다.
+    """
+    entry = previous_names.get(product.source_product_id)
     if not entry:
         return None
-    if entry.get("__url__") not in (None, url):
+    known = previous_urls.get(product.source_product_id)
+    if known and product.url not in known:
         return None
     return entry.get(locale)
 
 
-def _count_with_locale(products: Sequence[Product], locale: str) -> int:
-    return sum(1 for p in products if (p.localized_names or {}).get(locale))
-
-
-def previous_maps(stored_products: Iterable[Dict[str, object]]) -> tuple[
-    Dict[str, Dict[str, str]], Dict[str, Dict[str, str]]
-]:
-    """저장된 JSON 에서 이전 현지화 이름을 뽑는다.
+def previous_maps(
+    stored_products: Iterable[Dict[str, object]]
+) -> Tuple[Dict[str, Set[str]], Dict[str, Dict[str, str]]]:
+    """저장된 JSON 에서 이전 현지화 이름과 URL 집합을 뽑는다.
 
     같은 상품 ID 가 다른 상품에 재사용되는 경우를 대비해 URL 도 함께 본다.
-    URL 이 바뀌었으면 이전 이름을 물려주지 않는다.
+    variant 행마다 URL 이 다르므로 집합으로 모은다.
     """
-    by_id: Dict[str, Dict[str, str]] = {}
-    by_variant: Dict[str, Dict[str, str]] = {}
+    urls: Dict[str, Set[str]] = {}
+    names: Dict[str, Dict[str, str]] = {}
     for row in stored_products:
+        pid = str(row.get("source_product_id"))
         url = row.get("url")
-        names = row.get("localized_names")
-        if isinstance(names, dict) and names:
-            entry = {str(k): str(v) for k, v in names.items()}
-            if isinstance(url, str):
-                entry["__url__"] = url
-            by_id[str(row.get("source_product_id"))] = entry
-        variant_names = row.get("localized_variant_names")
-        variant_id = row.get("source_variant_id")
-        if isinstance(variant_names, dict) and variant_names and variant_id:
-            entry = {str(k): str(v) for k, v in variant_names.items()}
-            if isinstance(url, str):
-                entry["__url__"] = url
-            by_variant[str(variant_id)] = entry
-    return by_id, by_variant
+        if isinstance(url, str) and url:
+            urls.setdefault(pid, set()).add(url)
+        stored = row.get("localized_names")
+        if isinstance(stored, dict) and stored:
+            cleaned = {
+                str(k): clean_name(v)
+                for k, v in stored.items()
+                if str(k) in ALLOWED_LOCALES
+            }
+            cleaned = {k: v for k, v in cleaned.items() if v}
+            if cleaned:
+                names.setdefault(pid, {}).update(cleaned)
+    return urls, names

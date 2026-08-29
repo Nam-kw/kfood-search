@@ -7,20 +7,25 @@
 from __future__ import annotations
 
 import json
+from pathlib import Path
 
 from scraper.localized import (
     COMPLETE,
     FAILED,
+    MAX_NAME_LENGTH,
     PARTIAL,
     LocaleStatus,
     LocalizedFetch,
+    clean_name,
     merge_localized,
     previous_maps,
 )
 from scraper.models import Product
 
+ROOT = Path(__file__).resolve().parents[1]
 
-def product(pid: str, name: str, *, variant: str | None = None, url: str | None = None) -> Product:
+
+def product(pid, name, *, variant=None, url=None) -> Product:
     return Product(
         source_product_id=pid,
         source_variant_id=variant,
@@ -34,11 +39,19 @@ def product(pid: str, name: str, *, variant: str | None = None, url: str | None 
     )
 
 
+def stored_row(pid, ko, *, variant=None, url=None):
+    return {
+        "source_product_id": pid,
+        "source_variant_id": variant,
+        "url": url or f"https://shop.example/{pid}",
+        "localized_names": {"ko": ko},
+    }
+
+
 def merge(products, fetch, previous=None, previous_status=None, **kwargs):
-    by_id, by_variant = previous_maps(previous or [])
+    urls, names = previous_maps(previous or [])
     return merge_localized(
-        products, "ko", fetch, by_id, by_variant,
-        previous_status=previous_status, **kwargs
+        products, "ko", fetch, urls, names, previous_status=previous_status, **kwargs
     )
 
 
@@ -50,7 +63,7 @@ def test_matching_ids_get_the_localized_name() -> None:
 
     assert [p.localized_names["ko"] for p in merged] == ["간장", "고추장"]
     assert status.status == COMPLETE
-    assert (status.matched_count, status.missing_count) == (2, 0)
+    assert (status.applied_products, status.missing_products) == (2, 0)
 
 
 def test_localized_only_ids_do_not_become_products() -> None:
@@ -59,7 +72,8 @@ def test_localized_only_ids_do_not_become_products() -> None:
     merged, status = merge(items, LocalizedFetch(names={"1": "간장", "999": "없는상품"}, pages=1))
 
     assert len(merged) == 1
-    assert status.localized_only_count == 1
+    assert status.localized_only_products == 1
+    assert status.applied_products == 1, "캐논에 없는 것을 확보량에 세면 안 된다"
 
 
 def test_name_equal_to_canonical_is_not_stored() -> None:
@@ -76,31 +90,60 @@ def test_untranslated_products_are_not_a_failure() -> None:
     _, status = merge(items, LocalizedFetch(names={"1": "Pocari Sweat", "2": "간장"}, pages=1))
 
     assert status.status == COMPLETE, "미번역 상품이 있어도 실패가 아니다"
-    assert status.hangul_ratio == 0.5, "관측 지표로만 남긴다"
+    # 매장이 캐논 상품에 대해 돌려준 이름 기준이다. 기준 이름과 같아 저장되지
+    # 않은 것도 "매장이 번역하지 않았다" 는 관측이므로 분모에 남는다.
+    assert status.hangul_ratio == 0.5
+
+
+def test_hangul_ratio_ignores_localized_only_products() -> None:
+    """매장이 안 파는 상품까지 세면 지표가 부풀려진다."""
+    items = [product("1", "Soy Sauce")]
+    _, status = merge(items, LocalizedFetch(names={"1": "간장", "999": "Only English"}, pages=1))
+
+    assert status.hangul_ratio == 1.0
 
 
 # --- fail-soft ----------------------------------------------------------------
 
 def test_total_failure_keeps_yesterdays_names() -> None:
     items = [product("1", "Soy Sauce"), product("2", "Hot Pepper Paste")]
-    stored = [
-        {"source_product_id": "1", "url": "https://shop.example/1", "localized_names": {"ko": "간장"}},
-        {"source_product_id": "2", "url": "https://shop.example/2", "localized_names": {"ko": "고추장"}},
-    ]
+    stored = [stored_row("1", "간장"), stored_row("2", "고추장")]
 
     merged, status = merge(items, None, previous=stored, error="timeout")
 
     assert [p.localized_names["ko"] for p in merged] == ["간장", "고추장"]
     assert status.status == FAILED
-    assert status.retained_count == 2
+    assert status.retained_products == 2
+    assert status.missing_products == 0, "지킨 것을 잃은 것으로 세면 안 된다"
     assert status.last_error == "timeout"
+
+
+def test_multi_variant_product_keeps_every_row_on_failure() -> None:
+    """회귀 — variant 행마다 URL 이 다르다.
+
+    URL 을 상품당 하나만 저장하면 마지막 행이 앞의 것을 덮어써서 v1 이
+    이전 이름을 잃었다. asaks 에 실제로 이런 상품이 4개 있다.
+    """
+    items = [
+        product("100", "Item", variant="v1", url="https://shop.example/100?variant=v1"),
+        product("100", "Item", variant="v2", url="https://shop.example/100?variant=v2"),
+    ]
+    stored = [
+        stored_row("100", "상품", variant="v1", url="https://shop.example/100?variant=v1"),
+        stored_row("100", "상품", variant="v2", url="https://shop.example/100?variant=v2"),
+    ]
+
+    merged, status = merge(items, None, previous=stored, error="timeout")
+
+    assert [p.localized_names["ko"] for p in merged] == ["상품", "상품"]
+    assert status.retained_products == 1, "상품 기준"
+    assert status.retained_rows == 2, "행 기준"
 
 
 def test_zero_rows_is_treated_as_failure_not_as_no_translation() -> None:
     """HTTP 200 에 0건이 오는 것이 가장 위험하다. 성공으로 읽으면 전부 지운다."""
     items = [product("1", "Soy Sauce")]
-    stored = [{"source_product_id": "1", "url": "https://shop.example/1",
-               "localized_names": {"ko": "간장"}}]
+    stored = [stored_row("1", "간장")]
 
     merged, status = merge(items, LocalizedFetch(names={}, pages=3), previous=stored)
 
@@ -111,25 +154,45 @@ def test_zero_rows_is_treated_as_failure_not_as_no_translation() -> None:
 
 def test_partial_response_keeps_only_the_missing_ones() -> None:
     items = [product("1", "Soy Sauce"), product("2", "Hot Pepper Paste")]
-    stored = [
-        {"source_product_id": "1", "url": "https://shop.example/1", "localized_names": {"ko": "옛간장"}},
-        {"source_product_id": "2", "url": "https://shop.example/2", "localized_names": {"ko": "고추장"}},
-    ]
+    stored = [stored_row("1", "옛간장"), stored_row("2", "고추장")]
 
     merged, status = merge(items, LocalizedFetch(names={"1": "새간장"}, pages=2), previous=stored)
 
     assert merged[0].localized_names["ko"] == "새간장", "받은 것은 갱신"
     assert merged[1].localized_names["ko"] == "고추장", "못 받은 것은 보존"
     assert status.status == PARTIAL
-    assert (status.matched_count, status.retained_count, status.missing_count) == (1, 1, 1)
+    assert (status.applied_products, status.retained_products, status.missing_products) == (1, 1, 0)
 
 
-def test_suspicious_drop_is_treated_as_failure() -> None:
-    """절반 아래로 떨어지면 매장 사고일 가능성이 높다. 지우지 않는다."""
+def test_retained_count_is_not_confused_by_unchanged_names() -> None:
+    """새로 받은 이름이 영문과 같아 안 붙는 경우에도 보존 수가 맞아야 한다."""
+    items = [product("1", "Pocari Sweat"), product("2", "Soy Sauce")]
+    stored = [stored_row("2", "간장")]
+
+    _, status = merge(items, LocalizedFetch(names={"1": "Pocari Sweat"}, pages=1), previous=stored)
+
+    assert status.applied_products == 1
+    assert status.retained_products == 1, "2번은 이전 값으로 지켜졌다"
+
+
+def test_suspicious_drop_compares_products_not_rows() -> None:
+    """회귀 — 고유 상품 10개가 정상인데 행 30개와 비교해 급감으로 오판했다."""
+    rows = [product(str(i // 3), f"Item {i // 3}", variant=f"v{i}") for i in range(30)]
+    previous = LocaleStatus(status=COMPLETE, applied_products=10, applied_rows=30)
+    fetch = LocalizedFetch(names={str(i): f"상품{i}" for i in range(10)}, pages=1)
+
+    _, status = merge(rows, fetch, previous_status=previous)
+
+    assert status.status == COMPLETE, "정상 수집을 급감으로 읽으면 안 된다"
+    assert (status.canonical_products, status.canonical_rows) == (10, 30)
+    assert (status.applied_products, status.applied_rows) == (10, 30)
+
+
+def test_real_drop_is_still_caught() -> None:
+    """반례 — 위 수정이 급감 탐지 자체를 무력화하면 안 된다."""
     items = [product(str(i), f"Item {i}") for i in range(1, 11)]
-    stored = [{"source_product_id": str(i), "url": f"https://shop.example/{i}",
-               "localized_names": {"ko": f"상품{i}"}} for i in range(1, 11)]
-    previous = LocaleStatus(status=COMPLETE, matched_count=10)
+    stored = [stored_row(str(i), f"상품{i}") for i in range(1, 11)]
+    previous = LocaleStatus(status=COMPLETE, applied_products=10, applied_rows=10)
 
     merged, status = merge(
         items, LocalizedFetch(names={"1": "새이름"}, pages=1),
@@ -147,15 +210,40 @@ def test_max_pages_reached_is_recorded() -> None:
     _, status = merge(items, LocalizedFetch(names={"1": "간장"}, pages=200), max_pages=200)
 
     assert "localized_max_pages_reached" in status.last_error
+    assert status.status == PARTIAL, "오류가 있는데 complete 이면 운영자가 넘어간다"
+
+
+def test_complete_requires_no_problems() -> None:
+    """회귀 — 모든 ID 를 받아도 어댑터가 이상을 보고했으면 complete 이 아니다."""
+    items = [product("1", "Soy Sauce")]
+    _, status = merge(items, LocalizedFetch(names={"1": "간장"}, failures=["page 2 timeout"], pages=1))
+
+    assert status.status == PARTIAL
+    assert status.last_error == "page 2 timeout"
+
+
+def test_last_success_at_only_moves_on_complete() -> None:
+    """마지막으로 온전했던 때를 잃으면 언제부터 망가졌는지 알 수 없다."""
+    items = [product("1", "Soy Sauce"), product("2", "Hot Pepper Paste")]
+    previous = LocaleStatus(status=COMPLETE, applied_products=2, last_success_at="2026-08-01T00:00:00Z")
+
+    _, partial = merge(items, LocalizedFetch(names={"1": "간장"}, pages=1), previous_status=previous)
+    assert partial.status == PARTIAL
+    assert partial.last_success_at == "2026-08-01T00:00:00Z"
+
+    _, failed = merge(items, None, previous_status=previous)
+    assert failed.last_success_at == "2026-08-01T00:00:00Z"
+
+    _, ok = merge(items, LocalizedFetch(names={"1": "간장", "2": "고추장"}, pages=1),
+                  previous_status=previous)
+    assert ok.status == COMPLETE
+    assert ok.last_success_at != "2026-08-01T00:00:00Z"
 
 
 def test_deleted_product_loses_its_translation() -> None:
     """정본에서 사라진 상품의 번역이 남으면 유령 데이터가 된다."""
     items = [product("1", "Soy Sauce")]
-    stored = [
-        {"source_product_id": "1", "url": "https://shop.example/1", "localized_names": {"ko": "간장"}},
-        {"source_product_id": "2", "url": "https://shop.example/2", "localized_names": {"ko": "고추장"}},
-    ]
+    stored = [stored_row("1", "간장"), stored_row("2", "고추장")]
 
     merged, _ = merge(items, LocalizedFetch(names={"1": "간장"}, pages=1), previous=stored)
 
@@ -166,82 +254,65 @@ def test_deleted_product_loses_its_translation() -> None:
 def test_reused_id_on_a_different_url_does_not_inherit_the_name() -> None:
     """매장이 ID 를 재사용하면 엉뚱한 이름이 붙는다."""
     items = [product("1", "Completely Different Item", url="https://shop.example/new")]
-    stored = [{"source_product_id": "1", "url": "https://shop.example/old",
-               "localized_names": {"ko": "옛상품"}}]
+    stored = [stored_row("1", "옛상품", url="https://shop.example/old")]
 
     merged, _ = merge(items, LocalizedFetch(names={}, pages=1), previous=stored)
 
     assert merged[0].localized_names is None
 
 
-# --- variant ------------------------------------------------------------------
+# --- 값 정리 ------------------------------------------------------------------
 
-def test_variant_names_do_not_get_swapped() -> None:
-    """1004 에는 지금 다중 variant 가 없지만 ASAK 에는 4개짜리가 있다."""
-    items = [
-        product("7394004336826", "HARIBO Shoes", variant="42567730004154"),
-        product("7394004336826", "HARIBO Shoes", variant="42567730036922"),
-    ]
-    fetch = LocalizedFetch(
-        names={"7394004336826": "하리보 신발"},
-        variant_names={"42567730004154": "170", "42567730036922": "180"},
-        pages=1,
-    )
-
-    merged, _ = merge(items, fetch)
-
-    assert merged[0].localized_variant_names["ko"] == "170"
-    assert merged[1].localized_variant_names["ko"] == "180"
+def test_blank_and_control_characters_never_become_a_name() -> None:
+    """공백만 있는 이름이 화면에 나가면 상품이 이름 없이 보인다."""
+    assert clean_name("   ") is None
+    assert clean_name("\t\n") is None
+    assert clean_name(None) is None
+    assert clean_name(123) is None
+    assert clean_name("  간장\x00  ") == "간장"
+    assert len(clean_name("가" * 500)) == MAX_NAME_LENGTH
 
 
-def test_unknown_variant_id_is_not_guessed() -> None:
-    items = [product("1", "Item", variant="v-real")]
-    fetch = LocalizedFetch(names={"1": "상품"}, variant_names={"v-other": "옵션"}, pages=1)
+def test_blank_localized_name_is_not_applied() -> None:
+    items = [product("1", "Soy Sauce")]
+    merged, status = merge(items, LocalizedFetch(names={"1": "   "}, pages=1))
 
-    merged, _ = merge(items, fetch)
+    assert merged[0].localized_names is None
+    assert status.status == FAILED, "쓸 수 있는 이름이 하나도 없다"
 
-    assert merged[0].localized_variant_names is None
+
+def test_unknown_locale_key_is_rejected() -> None:
+    import pytest
+    with pytest.raises(ValueError):
+        merge_localized([product("1", "A")], "xx", LocalizedFetch(names={"1": "가"}), {}, {})
+
+
+def test_unknown_locale_in_stored_json_is_dropped() -> None:
+    stored = [{"source_product_id": "1", "url": "https://shop.example/1",
+               "localized_names": {"ko": "간장", "zz": "쓰레기"}}]
+    _, names = previous_maps(stored)
+
+    assert names["1"] == {"ko": "간장"}
 
 
 # --- 직렬화 --------------------------------------------------------------------
 
 def test_none_is_dropped_from_json() -> None:
     """지원하지 않는 매장 수천 행에 null 이 박히면 diff 가 의미를 잃는다."""
-    payload = product("1", "Soy Sauce").to_dict()
-
-    assert "localized_names" not in payload
-    assert "localized_variant_names" not in payload
+    assert "localized_names" not in product("1", "Soy Sauce").to_dict()
 
 
 def test_stored_json_round_trips() -> None:
     items = [product("1", "Soy Sauce")]
     merged, _ = merge(items, LocalizedFetch(names={"1": "간장"}, pages=1))
-    rows = [p.to_dict() for p in merged]
+    reloaded = json.loads(json.dumps([p.to_dict() for p in merged], ensure_ascii=False))
+    urls, names = previous_maps(reloaded)
 
-    reloaded = json.loads(json.dumps(rows, ensure_ascii=False))
-    by_id, _ = previous_maps(reloaded)
-
-    assert by_id["1"]["ko"] == "간장"
-
-
-def test_url_marker_never_reaches_the_product() -> None:
-    """보존 판정용 내부 키가 상품에 새어 나가면 안 된다."""
-    items = [product("1", "Soy Sauce")]
-    stored = [{"source_product_id": "1", "url": "https://shop.example/1",
-               "localized_names": {"ko": "간장"}}]
-
-    merged, _ = merge(items, LocalizedFetch(names={}, pages=1), previous=stored)
-
-    assert set(merged[0].localized_names) == {"ko"}
-    assert "__url__" not in json.dumps(merged[0].to_dict())
+    assert names["1"]["ko"] == "간장"
+    assert urls["1"] == {"https://shop.example/1"}
 
 
 # --- 공개 인덱스와 화면 계약 (소스 대조) ---------------------------------------
-
-from pathlib import Path  # noqa: E402
-
-ROOT = Path(__file__).resolve().parents[1]
-
 
 def test_indexer_only_emits_names_that_differ() -> None:
     """기준 이름과 같은 값을 실으면 브라우저가 받는 파일만 커진다."""
@@ -262,15 +333,13 @@ def test_indexer_only_emits_names_that_differ() -> None:
 
 def test_indexer_is_byte_identical_without_localized_names() -> None:
     """매장을 켜기 전에는 공개 파일이 한 바이트도 달라지면 안 된다."""
-    import json
     from scraper.indexer import _compact_product
 
     row = {"source_product_id": "1", "name_clean": "Soy Sauce", "url": "u"}
     assert "ln" not in _compact_product("1004", row, None, None, {})
     assert "ln" not in _compact_product("1004", {**row, "localized_names": {}}, None, None, {})
     assert "ln" not in _compact_product("1004", {**row, "localized_names": None}, None, None, {})
-    # 직렬화 결과까지 같은지 본다. 키 순서가 달라져도 diff 가 난다.
-    assert json.dumps(_compact_product("1004", row, None, None, {}), sort_keys=False) == \
+    assert json.dumps(_compact_product("1004", row, None, None, {})) == \
         json.dumps(_compact_product("1004", {**row, "localized_names": None}, None, None, {}))
 
 
@@ -289,8 +358,8 @@ def test_every_name_display_goes_through_one_function() -> None:
 def test_stored_list_keeps_localized_names() -> None:
     """구매 목록은 localStorage 에 상품을 통째로 담는다. ln 이 빠지면 영어로 돌아간다."""
     catalog = (ROOT / "app/lib/catalog.ts").read_text(encoding="utf-8")
-    assert "ln: localizedNames(value.ln)" in catalog
     assert "export function displayProductName" in catalog
+    assert "ln: localized" in catalog
 
 
 def test_search_takes_the_best_name_not_the_sum() -> None:
@@ -298,6 +367,16 @@ def test_search_takes_the_best_name_not_the_sum() -> None:
     search = (ROOT / "app/lib/search.ts").read_text(encoding="utf-8")
     assert "if (alt > score) score = alt;" in search
     assert "score += nameScore" not in search
-    # 가산점·감점은 이름 루프 밖에 한 번만 있어야 한다.
     assert search.count("score -= 500") == 1
     assert search.count("score += 12") == 1
+
+
+def test_variant_names_are_not_a_dead_field() -> None:
+    """저장만 되고 아무 데도 안 쓰이는 필드를 남기지 않는다.
+
+    다중 variant 가 있는 매장(asaks)과 다른 언어판이 있는 매장(1004·shinsunmi)
+    의 교집합이 없어 지금은 쓸 데가 없다. 필요해지면 공개 인덱스·검색까지
+    함께 연결한다.
+    """
+    models = (ROOT / "scraper/models.py").read_text(encoding="utf-8")
+    assert "localized_variant_names" not in models
