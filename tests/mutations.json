@@ -1057,20 +1057,6 @@
     "replace": "        ratio = observed_in_canonical / previous.applied_rows"
   },
   {
-    "label": "다중 variant 의 이전 URL 을 집합으로 보관",
-    "file": "scraper/localized.py",
-    "tests": "tests/test_localized.py",
-    "find": "            urls.setdefault(pid, set()).add(url)",
-    "replace": "            urls[pid] = {url}"
-  },
-  {
-    "label": "ID 재사용 시 옛 이름을 물려주지 않음",
-    "file": "scraper/localized.py",
-    "tests": "tests/test_localized.py",
-    "find": "    if known and product.url not in known:\n        return None",
-    "replace": "    pass"
-  },
-  {
     "label": "complete 은 문제가 없을 때만",
     "file": "scraper/localized.py",
     "tests": "tests/test_localized.py",
@@ -1097,5 +1083,40 @@
     "tests": "tests/test_localized.py",
     "find": "        \"localized_names\",\n    )",
     "replace": "    )"
+  },
+  {
+    "label": "같은 상품 판정을 행이 아니라 상품 단위로",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "        if not known or urls & known:",
+    "replace": "        if not known or urls <= known:"
+  },
+  {
+    "label": "URL 이 안 겹치면 옛 이름을 물려주지 않음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "            if product.source_product_id in same_product:",
+    "replace": "            if True:"
+  },
+  {
+    "label": "이전 URL 을 집합으로 모음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "            urls.setdefault(pid, set()).add(url)",
+    "replace": "            urls[pid] = {url}"
+  },
+  {
+    "label": "공백 변환을 제어문자 제거보다 먼저",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    text = \"\".join(\" \" if ch.isspace() else ch for ch in text)\n    text = \"\".join(ch for ch in text if not unicodedata.category(ch).startswith(\"C\"))",
+    "replace": "    text = \"\".join(\" \" if ch.isspace() else ch for ch in text if not unicodedata.category(ch).startswith(\"C\"))"
+  },
+  {
+    "label": "유니코드 C* 전체를 제거",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    text = \"\".join(ch for ch in text if not unicodedata.category(ch).startswith(\"C\"))",
+    "replace": "    text = \"\".join(ch for ch in text if unicodedata.category(ch) != \"Cc\")"
   }
 ]

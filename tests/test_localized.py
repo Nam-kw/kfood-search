@@ -140,6 +140,69 @@ def test_multi_variant_product_keeps_every_row_on_failure() -> None:
     assert status.retained_rows == 2, "행 기준"
 
 
+def test_replaced_variant_still_inherits_the_product_name() -> None:
+    """회귀 — variant 는 오늘 바뀔 수 있다 (어제 v1·v2 → 오늘 v2·v3).
+
+    행마다 URL 이 정확히 있는지 보면 새로 생긴 v3 만 이름을 잃는다. 상품명은
+    variant 별 이름이 아니라 상품 단위 이름이므로 같은 상품이면 모든 행에
+    적용해야 한다.
+    """
+    today = [
+        product("100", "Item", variant="v2", url="https://shop.example/100?variant=v2"),
+        product("100", "Item", variant="v3", url="https://shop.example/100?variant=v3"),
+    ]
+    stored = [
+        stored_row("100", "상품", variant="v1", url="https://shop.example/100?variant=v1"),
+        stored_row("100", "상품", variant="v2", url="https://shop.example/100?variant=v2"),
+    ]
+
+    merged, status = merge(today, None, previous=stored, error="timeout")
+
+    assert [p.localized_names["ko"] for p in merged] == ["상품", "상품"]
+    assert status.retained_products == 1
+    assert status.retained_rows == 2, "실제로 지킨 행 수와 기록이 같아야 한다"
+
+
+def test_any_overlapping_variant_url_is_enough() -> None:
+    """이전 URL 을 상품당 하나만 들고 있으면, 그 하나가 오늘 목록에서 빠진
+    상품이 통째로 이름을 잃는다. 겹치는 것이 **하나라도** 있으면 같은 상품이다.
+
+    실제 상황 — v2 가 단종되고 v3 이 생겼는데 v1 은 그대로다.
+    """
+    today = [
+        product("100", "Item", variant="v1", url="https://shop.example/100?variant=v1"),
+        product("100", "Item", variant="v3", url="https://shop.example/100?variant=v3"),
+    ]
+    stored = [
+        stored_row("100", "상품", variant="v1", url="https://shop.example/100?variant=v1"),
+        stored_row("100", "상품", variant="v2", url="https://shop.example/100?variant=v2"),
+    ]
+
+    merged, _ = merge(today, None, previous=stored, error="timeout")
+
+    assert [p.localized_names["ko"] for p in merged] == ["상품", "상품"]
+
+
+def test_completely_new_variant_set_still_counts_as_the_same_product() -> None:
+    """URL 이 하나도 안 겹치면 다른 상품일 수 있다. 그때는 물려주지 않는다."""
+    today = [product("100", "Item", variant="v9", url="https://shop.example/100?variant=v9")]
+    stored = [stored_row("100", "상품", variant="v1", url="https://shop.example/100?variant=v1")]
+
+    merged, _ = merge(today, None, previous=stored, error="timeout")
+
+    assert merged[0].localized_names is None
+
+
+def test_old_json_without_urls_keeps_its_names() -> None:
+    """URL 이 기록되지 않은 예전 저장본은 대조할 근거가 없다. 지키는 쪽이 싸다."""
+    today = [product("1", "Soy Sauce")]
+    stored = [{"source_product_id": "1", "localized_names": {"ko": "간장"}}]
+
+    merged, _ = merge(today, None, previous=stored, error="timeout")
+
+    assert merged[0].localized_names["ko"] == "간장"
+
+
 def test_zero_rows_is_treated_as_failure_not_as_no_translation() -> None:
     """HTTP 200 에 0건이 오는 것이 가장 위험하다. 성공으로 읽으면 전부 지운다."""
     items = [product("1", "Soy Sauce")]
@@ -271,6 +334,15 @@ def test_blank_and_control_characters_never_become_a_name() -> None:
     assert clean_name(123) is None
     assert clean_name("  간장\x00  ") == "간장"
     assert len(clean_name("가" * 500)) == MAX_NAME_LENGTH
+
+
+def test_control_characters_inside_the_name_are_removed() -> None:
+    """회귀 — 범위를 손으로 나열하면 이름 중간의 것과 Cf 를 놓친다."""
+    assert clean_name("간\n장") == "간 장", "지우면 단어가 붙는다. 공백으로 합친다"
+    assert clean_name("간\t장") == "간 장"
+    assert clean_name("ABC\u202eDEF") == "ABCDEF", "방향 재정의는 글자 순서를 뒤집는다"
+    assert clean_name("간\u200b장") == "간장", "폭 없는 공백"
+    assert clean_name("간  장") == "간 장", "연속 공백은 하나로"
 
 
 def test_blank_localized_name_is_not_applied() -> None:

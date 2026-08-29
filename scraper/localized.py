@@ -17,7 +17,6 @@
 """
 from __future__ import annotations
 
-import re
 import unicodedata
 from dataclasses import dataclass, field, replace
 from datetime import datetime, timezone
@@ -35,8 +34,6 @@ MAX_NAME_LENGTH = 300
 #: 받아들이는 언어 코드. 오타나 쓰레기 키가 공개 인덱스에 실리면 안 된다.
 ALLOWED_LOCALES = frozenset({"ko", "en"})
 
-_CONTROL = re.compile(r"[\x00-\x08\x0b\x0c\x0e-\x1f\x7f]")
-
 COMPLETE = "complete"
 PARTIAL = "partial"
 FAILED = "failed"
@@ -47,11 +44,19 @@ def clean_name(value: object) -> Optional[str]:
 
     공백만 있는 문자열이 그대로 화면 이름이 되면 상품이 이름 없이 보인다.
     제어문자는 JSON 을 깨지 않지만 화면과 검색을 조용히 망가뜨린다.
+
+    유니코드 `C*` 범주를 전부 지운다. 범위를 손으로 나열하면 방향 재정의
+    문자(U+202E) 같은 `Cf` 를 놓친다. 그 문자는 화면에서 글자 순서를 뒤집는다.
+    줄바꿈·탭은 지우지 않고 **공백 하나로 합친다** — 지우면 단어가 붙는다.
     """
     if not isinstance(value, str):
         return None
     text = unicodedata.normalize("NFKC", value)
-    text = _CONTROL.sub("", text).strip()
+    # 순서가 중요하다. 줄바꿈·탭은 `Cc` 라, 먼저 C* 를 지우면 공백으로 바꿀
+    # 기회가 없어져 단어가 붙는다("간\n장" → "간장").
+    text = "".join(" " if ch.isspace() else ch for ch in text)
+    text = "".join(ch for ch in text if not unicodedata.category(ch).startswith("C"))
+    text = " ".join(text.split())
     if not text:
         return None
     return text[:MAX_NAME_LENGTH]
@@ -203,7 +208,8 @@ def merge_localized(
         )
 
     applied = {} if fatal else incoming
-    merged = _apply(products, locale, applied, previous_urls, previous_names)
+    same_product = _same_product_ids(products, previous_urls)
+    merged = _apply(products, locale, applied, same_product, previous_names)
 
     applied_ids = {p for p in applied if p in canonical_ids}
     retained_ids = {
@@ -251,11 +257,36 @@ def _status_of(
     return COMPLETE if applied_ids >= canonical_ids else PARTIAL
 
 
+def _same_product_ids(
+    products: Sequence[Product], previous_urls: Dict[str, Set[str]]
+) -> Set[str]:
+    """이전 저장본과 **같은 상품**으로 볼 ID 들.
+
+    판정을 행이 아니라 상품 단위로 한다. variant 는 오늘 바뀔 수 있다
+    (어제 v1·v2 → 오늘 v2·v3). 행마다 URL 이 정확히 있는지 보면 새로 생긴
+    variant 만 이전 이름을 잃는다. 상품명은 variant 별 이름이 아니라 상품
+    단위 이름이므로, 같은 상품임이 확인되면 모든 행에 적용해야 한다.
+
+    URL 이 하나도 기록되지 않은 예전 저장본은 대조할 근거가 없으므로 같은
+    상품으로 본다. 지키는 쪽이 지우는 쪽보다 싸다.
+    """
+    current: Dict[str, Set[str]] = {}
+    for product in products:
+        current.setdefault(product.source_product_id, set()).add(product.url)
+
+    same: Set[str] = set()
+    for pid, urls in current.items():
+        known = previous_urls.get(pid)
+        if not known or urls & known:
+            same.add(pid)
+    return same
+
+
 def _apply(
     products: Sequence[Product],
     locale: str,
     names: Dict[str, str],
-    previous_urls: Dict[str, Set[str]],
+    same_product: Set[str],
     previous_names: Dict[str, Dict[str, str]],
 ) -> List[Product]:
     out: List[Product] = []
@@ -263,8 +294,9 @@ def _apply(
         name = names.get(product.source_product_id)
         if name is None:
             # 이번에 못 받았다. 이전 값이 있으면 지킨다. 다만 같은 ID 가
-            # 다른 상품에 재사용됐을 수 있으므로 URL 을 대조한다.
-            name = _retained(product, locale, previous_urls, previous_names)
+            # 다른 상품에 재사용됐을 수 있으므로 URL 을 대조한 결과를 쓴다.
+            if product.source_product_id in same_product:
+                name = previous_names.get(product.source_product_id, {}).get(locale)
 
         localized = dict(product.localized_names or {})
         if name and name != product.name_clean:
@@ -274,27 +306,6 @@ def _apply(
 
         out.append(replace(product, localized_names=localized or None))
     return out
-
-
-def _retained(
-    product: Product,
-    locale: str,
-    previous_urls: Dict[str, Set[str]],
-    previous_names: Dict[str, Dict[str, str]],
-) -> Optional[str]:
-    """이전 이름을 물려줄지 판단한다.
-
-    URL 을 **집합**으로 본다. 한 상품에 variant 가 여러 개면 행마다 URL 이
-    다르므로(`?variant=...`), 하나만 저장하면 마지막 행이 앞의 것을 덮어쓰고
-    나머지 variant 가 이전 이름을 잃는다. asaks 에 실제로 그런 상품이 4개 있다.
-    """
-    entry = previous_names.get(product.source_product_id)
-    if not entry:
-        return None
-    known = previous_urls.get(product.source_product_id)
-    if known and product.url not in known:
-        return None
-    return entry.get(locale)
 
 
 def previous_maps(
