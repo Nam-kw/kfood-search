@@ -213,6 +213,16 @@ def _compact_product(
         )
         if halal == "non_halal":
             compact["h"] = "non_halal"
+    # 기준 이름과 실제로 다른 것만 싣는다. 같은 문자열을 두 번 실으면
+    # 브라우저가 받는 파일만 커지고 화면은 그대로다.
+    localized = {
+        locale: name
+        for locale, name in (product.get("localized_names") or {}).items()
+        if name and name != compact["n"]
+    }
+    if localized:
+        compact["ln"] = localized
+
     if image_items:
         entry = image_items.get(compact["rid"])
         # `active` 만 내보낸다. pending·stale·disabled 는 화면에 나가지 않는다.

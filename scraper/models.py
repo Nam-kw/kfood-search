@@ -31,6 +31,16 @@ class Product:
     source_tags: Optional[List[str]] = None
     source_collections: Optional[List[str]] = None
     category_ids: List[str] = field(default_factory=list)
+    # 매장이 다른 언어로도 제공하는 이름. **표시와 검색에만 쓴다.**
+    # 분류기·이미지·재고는 계속 name_clean 과 영문 경로의 값을 본다.
+    #
+    # 상품에는 실제 값만 적는다. "수집했는데 없었다" 는 매장 meta 의
+    # localized_names 상태로 기록한다. 수천 행에 빈 맵을 적지 않는다.
+    #
+    # variant 이름은 담지 않는다. 다중 variant 가 있는 매장(asaks 4개 상품)과
+    # 다른 언어판이 있는 매장(1004·shinsunmi·dkj)의 교집합이 없어서, 넣어도
+    # 쓸 데가 없다. 필요해지면 그때 공개 인덱스·검색까지 함께 연결한다.
+    localized_names: Optional[Dict[str, str]] = None
     expiry_date: Optional[str] = None
     promotion_label: Optional[str] = None
     gtin_candidate: Optional[str] = None
@@ -42,7 +52,13 @@ class Product:
 
     #: `None` 일 때 JSON 에서 통째로 빼는 필드. "미수집" 과 "확인했는데 없음" 을
     #: 구분하기 위해서다. 비-Shopify 매장 2,887개에 빈 값을 적지 않는다.
-    OPTIONAL_SOURCE_FIELDS = ("source_product_type", "source_tags", "source_collections")
+    #:
+    #: 새 필드를 여기 넣지 않으면 지원하지 않는 매장의 전 상품에 `null` 이
+    #: 박힌다. 파일이 커지고 diff 가 의미를 잃는다.
+    OPTIONAL_SOURCE_FIELDS = (
+        "source_product_type", "source_tags", "source_collections",
+        "localized_names",
+    )
 
     def to_dict(self) -> Dict[str, Any]:
         payload = asdict(self)

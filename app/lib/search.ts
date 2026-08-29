@@ -30,20 +30,32 @@ export function scoreProducts(items: Product[], aliases: AliasGroup[], query: st
   const alias = aliases.find((group) => group.syn.some((term) => squash(normalize(term)) === squashed));
   const synonyms = alias?.syn.map(normalize) || [];
 
+  /** 이름 하나에 대한 점수. 상품 단위 가산점·감점은 여기 넣지 않는다. */
+  const nameScore = (value: string) => {
+    const name = normalize(value);
+    let score = 0;
+    if (name === normalized) score += 160;
+    if (name.includes(normalized)) score += 100;
+    if (tokens.every((token) => name.includes(token))) score += 70;
+    // 띄어쓰기만 다른 경우. 위 두 줄에 걸린 상품에도 똑같이 더해지므로
+    // 서로의 순위를 흔들지 않는다.
+    if (squash(name).includes(squashed)) score += 60;
+    if (synonyms.some((term) => name.includes(term))) score += 55;
+    return score;
+  };
+
   return items
     .map((product) => {
-      const name = normalize(product.n);
-      let score = 0;
-      if (name === normalized) score += 160;
-      if (name.includes(normalized)) score += 100;
-      if (tokens.every((token) => name.includes(token))) score += 70;
-      // 띄어쓰기만 다른 경우. 위 두 줄에 걸린 상품에도 똑같이 더해지므로
-      // 서로의 순위를 흔들지 않는다.
-      if (squash(name).includes(squashed)) score += 60;
-      if (synonyms.some((term) => name.includes(term))) score += 55;
+      // 한 상품이 이름을 여러 개 가질 수 있다(기준 이름 + 현지화 이름).
+      // **합산하지 않는다.** 합치면 두 이름에 다 걸린 상품이 부당하게 위로 간다.
+      let score = nameScore(product.n);
+      for (const localized of Object.values(product.ln || {})) {
+        const alt = nameScore(localized);
+        if (alt > score) score = alt;
+      }
       // 카테고리 가산점은 순위를 다듬는 용도다. 이것만으로 검색 결과가 되면
       // `신라면` 이 재고 있는 면류 192개를 전부 데려온다. 이미 무언가에
-      // 걸린 상품에만 더한다.
+      // 걸린 상품에만, 상품당 한 번만 더한다.
       if (score > 0 && alias?.categories?.some((category) => product.c?.includes(category))) score += 12;
       if (product.a === "out_of_stock") score -= 500;
       return { product, score };

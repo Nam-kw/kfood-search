@@ -3,7 +3,7 @@
 import { X } from "lucide-react";
 import { useEffect, useId, useRef } from "react";
 import { createPortal } from "react-dom";
-import type { Product } from "@/app/lib/catalog";
+import { displayProductName, type Product } from "@/app/lib/catalog";
 import type { ReportConfig } from "@/app/lib/report";
 import { ReportForm } from "@/app/report/report-form";
 
@@ -49,7 +49,7 @@ export function ProductReportDialog({ product, shopName, config, onClose }: Prod
             <X size={19} aria-hidden="true" />
           </button>
         </header>
-        <p className="report-product"><span>{shopName}</span>{product.n}</p>
+        <p className="report-product"><span>{shopName}</span>{displayProductName(product)}</p>
         <ReportForm
           rid={product.rid}
           endpoint={config.endpoint}

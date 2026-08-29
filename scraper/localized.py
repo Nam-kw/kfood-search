@@ -1,0 +1,336 @@
+"""다국어 상품명 병합과 보존.
+
+**어댑터는 지금 매장에서 읽은 것만 돌려준다.** 이전 저장본을 읽어 합치는
+책임은 여기에 있다. 섞으면 수집기가 저장 형식을 알아야 하고, 실패했을 때
+무엇을 지켜야 하는지가 어댑터마다 갈린다.
+
+가장 중요한 계약은 **fail-soft** 다. 한국어 경로가 하루 흔들렸다고 어제까지
+보이던 이름 2,500개가 통째로 영어로 돌아가면 안 된다. 그래서 "0건 수신" 을
+"번역이 없다" 로 읽지 않는다.
+
+성공처럼 보이는 실패도 잡는다. HTTP 200 과 0건만 보면 첫 페이지가 반복되거나
+로그인 화면을 상품으로 파싱한 경우를 통과시킨다.
+
+**고유 상품과 서비스 행을 절대 섞지 않는다.** 매장 응답은 상품 단위인데
+저장은 variant 를 펼친 행 단위다. 한쪽으로 다른 쪽을 나누면 variant 가 많은
+매장에서 정상 수집이 급감으로 오판된다(asaks 590행 / 575상품).
+"""
+from __future__ import annotations
+
+import unicodedata
+from dataclasses import dataclass, field, replace
+from datetime import datetime, timezone
+from typing import Dict, Iterable, List, Optional, Sequence, Set, Tuple
+
+from scraper.models import Product
+
+#: 이전 확보량 대비 이 비율 아래로 떨어지면 실패로 본다. 매장이 실제로 상품을
+#: 줄인 날과 구분되지 않지만, 잘못 지키는 쪽이 잘못 지우는 쪽보다 싸다.
+SUSPICIOUS_DROP_RATIO = 0.5
+
+#: 상품명 상한. 매장이 설명문을 이름 칸에 넣는 경우가 있다.
+MAX_NAME_LENGTH = 300
+
+#: 받아들이는 언어 코드. 오타나 쓰레기 키가 공개 인덱스에 실리면 안 된다.
+ALLOWED_LOCALES = frozenset({"ko", "en"})
+
+COMPLETE = "complete"
+PARTIAL = "partial"
+FAILED = "failed"
+
+
+def clean_name(value: object) -> Optional[str]:
+    """공개될 이름을 다듬는다.
+
+    공백만 있는 문자열이 그대로 화면 이름이 되면 상품이 이름 없이 보인다.
+    제어문자는 JSON 을 깨지 않지만 화면과 검색을 조용히 망가뜨린다.
+
+    유니코드 `C*` 범주를 전부 지운다. 범위를 손으로 나열하면 방향 재정의
+    문자(U+202E) 같은 `Cf` 를 놓친다. 그 문자는 화면에서 글자 순서를 뒤집는다.
+    줄바꿈·탭은 지우지 않고 **공백 하나로 합친다** — 지우면 단어가 붙는다.
+    """
+    if not isinstance(value, str):
+        return None
+    text = unicodedata.normalize("NFKC", value)
+    # 순서가 중요하다. 줄바꿈·탭은 `Cc` 라, 먼저 C* 를 지우면 공백으로 바꿀
+    # 기회가 없어져 단어가 붙는다("간\n장" → "간장").
+    text = "".join(" " if ch.isspace() else ch for ch in text)
+    text = "".join(ch for ch in text if not unicodedata.category(ch).startswith("C"))
+    text = " ".join(text.split())
+    if not text:
+        return None
+    return text[:MAX_NAME_LENGTH]
+
+
+@dataclass
+class LocalizedFetch:
+    """한 언어의 수집 결과. 어댑터가 돌려주는 형태다.
+
+    `names` 는 **고유 상품 ID** 기준이다. 매장 응답이 그 단위이기 때문이다.
+    """
+
+    names: Dict[str, str] = field(default_factory=dict)
+    #: 어댑터가 스스로 감지한 이상. 비어 있어야 정상이다.
+    failures: List[str] = field(default_factory=list)
+    pages: int = 0
+
+
+@dataclass
+class LocaleStatus:
+    """매장 meta 에 기록할 언어별 상태.
+
+    이미지 manifest 의 어휘를 재사용하지 않는다. 이미지와 상품명은 수명주기도
+    실패의 의미도 다르다. 같은 필드명을 쓰면 한쪽 기준으로 다른 쪽을 읽는다.
+
+    **모든 수량을 상품 기준과 행 기준 두 벌로 둔다.** 하나만 두면 다음 사람이
+    어느 기준인지 모른 채 나눗셈을 한다.
+    """
+
+    status: str
+    canonical_products: int = 0
+    canonical_rows: int = 0
+    #: 매장이 실제로 준 고유 이름 수. 캐논에 없는 것도 포함한다.
+    observed_products: int = 0
+    #: 그중 캐논 상품에 실제로 붙은 수.
+    applied_products: int = 0
+    applied_rows: int = 0
+    #: 이번에 못 받아 이전 값을 지킨 수.
+    retained_products: int = 0
+    retained_rows: int = 0
+    missing_products: int = 0
+    missing_rows: int = 0
+    localized_only_products: int = 0
+    #: 캐논에 붙은 이름 중 한글이 든 비율. 관측 지표이지 통과 조건이 아니다.
+    hangul_ratio: Optional[float] = None
+    last_attempt_at: Optional[str] = None
+    last_success_at: Optional[str] = None
+    last_error: Optional[str] = None
+
+    def to_dict(self) -> Dict[str, object]:
+        return {
+            "status": self.status,
+            "canonical_products": self.canonical_products,
+            "canonical_rows": self.canonical_rows,
+            "observed_products": self.observed_products,
+            "applied_products": self.applied_products,
+            "applied_rows": self.applied_rows,
+            "retained_products": self.retained_products,
+            "retained_rows": self.retained_rows,
+            "missing_products": self.missing_products,
+            "missing_rows": self.missing_rows,
+            "localized_only_products": self.localized_only_products,
+            "hangul_ratio": self.hangul_ratio,
+            "last_attempt_at": self.last_attempt_at,
+            "last_success_at": self.last_success_at,
+            "last_error": self.last_error,
+        }
+
+
+def _now() -> str:
+    return datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def detect_failures(
+    fetch: LocalizedFetch,
+    previous: Optional[LocaleStatus],
+    max_pages: int,
+    observed_in_canonical: int,
+) -> List[str]:
+    """성공처럼 보이는 실패를 찾는다.
+
+    한국어 응답이 영어와 같다는 것은 실패가 아니다. 브랜드명처럼 매장이
+    번역하지 않은 상품이 실제로 있다. 한글 포함 여부를 통과 조건으로 쓰면
+    정상적인 미번역 상품 때문에 매일 실패로 뜬다.
+
+    급감은 **고유 상품 기준끼리** 비교한다. 캐논에 없는 localized-only ID 는
+    확보율에서 뺀다 — 매장이 안 파는 상품을 세면 확보율이 부풀려진다.
+    """
+    problems = list(fetch.failures)
+    if not fetch.names:
+        problems.append("localized_names_empty")
+    if max_pages and fetch.pages >= max_pages:
+        problems.append("localized_max_pages_reached")
+    if previous is not None and previous.applied_products:
+        ratio = observed_in_canonical / previous.applied_products
+        if ratio < SUSPICIOUS_DROP_RATIO:
+            problems.append(
+                f"localized_count_dropped {observed_in_canonical} < {previous.applied_products}"
+            )
+    return problems
+
+
+def _hangul_ratio(values: Iterable[str]) -> Optional[float]:
+    values = list(values)
+    if not values:
+        return None
+    hits = sum(1 for v in values if any("가" <= ch <= "힣" for ch in v))
+    return round(hits / len(values), 4)
+
+
+def merge_localized(
+    products: Sequence[Product],
+    locale: str,
+    fetch: Optional[LocalizedFetch],
+    previous_urls: Dict[str, Set[str]],
+    previous_names: Dict[str, Dict[str, str]],
+    previous_status: Optional[LocaleStatus] = None,
+    max_pages: int = 0,
+    error: Optional[str] = None,
+) -> Tuple[List[Product], LocaleStatus]:
+    """현지화 이름을 상품에 붙이고 상태를 만든다.
+
+    `products` 가 정본이다. 여기에 없는 ID 는 상품으로 추가하지 않는다.
+    캐논에서 사라진 상품의 번역은 함께 사라진다 — 이전 값을 키로 들고 다니지
+    않으므로 자연히 그렇게 된다.
+    """
+    if locale not in ALLOWED_LOCALES:
+        raise ValueError(f"허용하지 않는 언어 코드: {locale!r}")
+
+    attempted = _now()
+    canonical_ids = {p.source_product_id for p in products}
+    rows_by_id: Dict[str, int] = {}
+    for p in products:
+        rows_by_id[p.source_product_id] = rows_by_id.get(p.source_product_id, 0) + 1
+
+    raw = {} if fetch is None else fetch.names
+    incoming = {
+        pid: name for pid, name in ((k, clean_name(v)) for k, v in raw.items()) if name
+    }
+    observed_in_canonical = len(set(incoming) & canonical_ids)
+
+    if fetch is None:
+        problems = [error or "localized_fetch_missing"]
+        fatal = True
+    else:
+        problems = detect_failures(fetch, previous_status, max_pages, observed_in_canonical)
+        fatal = not incoming or any(
+            p.startswith(("localized_names_empty", "localized_count_dropped")) for p in problems
+        )
+
+    applied = {} if fatal else incoming
+    same_product = _same_product_ids(products, previous_urls)
+    merged = _apply(products, locale, applied, same_product, previous_names)
+
+    applied_ids = {p for p in applied if p in canonical_ids}
+    retained_ids = {
+        p.source_product_id
+        for p in merged
+        if (p.localized_names or {}).get(locale) and p.source_product_id not in applied_ids
+    }
+    missing_ids = canonical_ids - applied_ids - retained_ids
+
+    status = LocaleStatus(
+        status=_status_of(fatal, problems, applied_ids, canonical_ids),
+        canonical_products=len(canonical_ids),
+        canonical_rows=len(products),
+        observed_products=len(incoming),
+        applied_products=len(applied_ids),
+        applied_rows=sum(rows_by_id[p] for p in applied_ids),
+        retained_products=len(retained_ids),
+        retained_rows=sum(rows_by_id[p] for p in retained_ids),
+        missing_products=len(missing_ids),
+        missing_rows=sum(rows_by_id[p] for p in missing_ids),
+        localized_only_products=len(set(incoming) - canonical_ids),
+        hangul_ratio=_hangul_ratio([applied[p] for p in applied_ids]),
+        last_attempt_at=attempted,
+        last_success_at=None,  # 아래에서 채운다
+        last_error="; ".join(problems) or None,
+    )
+    # `last_success_at` 은 **완전 수집 성공** 시각이다. partial 이나 failed 가
+    # 갱신하면 "마지막으로 온전했던 때" 를 영영 알 수 없게 된다.
+    previous_success = previous_status.last_success_at if previous_status else None
+    status.last_success_at = attempted if status.status == COMPLETE else previous_success
+    return merged, status
+
+
+def _status_of(
+    fatal: bool, problems: Sequence[str], applied_ids: Set[str], canonical_ids: Set[str]
+) -> str:
+    """`complete` 은 문제가 하나도 없을 때만 준다.
+
+    오류를 적어두고 `complete` 이라고 하면 운영자가 상태만 보고 넘어간다.
+    """
+    if fatal:
+        return FAILED
+    if problems:
+        return PARTIAL
+    return COMPLETE if applied_ids >= canonical_ids else PARTIAL
+
+
+def _same_product_ids(
+    products: Sequence[Product], previous_urls: Dict[str, Set[str]]
+) -> Set[str]:
+    """이전 저장본과 **같은 상품**으로 볼 ID 들.
+
+    판정을 행이 아니라 상품 단위로 한다. variant 는 오늘 바뀔 수 있다
+    (어제 v1·v2 → 오늘 v2·v3). 행마다 URL 이 정확히 있는지 보면 새로 생긴
+    variant 만 이전 이름을 잃는다. 상품명은 variant 별 이름이 아니라 상품
+    단위 이름이므로, 같은 상품임이 확인되면 모든 행에 적용해야 한다.
+
+    URL 이 하나도 기록되지 않은 예전 저장본은 대조할 근거가 없으므로 같은
+    상품으로 본다. 지키는 쪽이 지우는 쪽보다 싸다.
+    """
+    current: Dict[str, Set[str]] = {}
+    for product in products:
+        current.setdefault(product.source_product_id, set()).add(product.url)
+
+    same: Set[str] = set()
+    for pid, urls in current.items():
+        known = previous_urls.get(pid)
+        if not known or urls & known:
+            same.add(pid)
+    return same
+
+
+def _apply(
+    products: Sequence[Product],
+    locale: str,
+    names: Dict[str, str],
+    same_product: Set[str],
+    previous_names: Dict[str, Dict[str, str]],
+) -> List[Product]:
+    out: List[Product] = []
+    for product in products:
+        name = names.get(product.source_product_id)
+        if name is None:
+            # 이번에 못 받았다. 이전 값이 있으면 지킨다. 다만 같은 ID 가
+            # 다른 상품에 재사용됐을 수 있으므로 URL 을 대조한 결과를 쓴다.
+            if product.source_product_id in same_product:
+                name = previous_names.get(product.source_product_id, {}).get(locale)
+
+        localized = dict(product.localized_names or {})
+        if name and name != product.name_clean:
+            localized[locale] = name
+        else:
+            localized.pop(locale, None)
+
+        out.append(replace(product, localized_names=localized or None))
+    return out
+
+
+def previous_maps(
+    stored_products: Iterable[Dict[str, object]]
+) -> Tuple[Dict[str, Set[str]], Dict[str, Dict[str, str]]]:
+    """저장된 JSON 에서 이전 현지화 이름과 URL 집합을 뽑는다.
+
+    같은 상품 ID 가 다른 상품에 재사용되는 경우를 대비해 URL 도 함께 본다.
+    variant 행마다 URL 이 다르므로 집합으로 모은다.
+    """
+    urls: Dict[str, Set[str]] = {}
+    names: Dict[str, Dict[str, str]] = {}
+    for row in stored_products:
+        pid = str(row.get("source_product_id"))
+        url = row.get("url")
+        if isinstance(url, str) and url:
+            urls.setdefault(pid, set()).add(url)
+        stored = row.get("localized_names")
+        if isinstance(stored, dict) and stored:
+            cleaned = {
+                str(k): clean_name(v)
+                for k, v in stored.items()
+                if str(k) in ALLOWED_LOCALES
+            }
+            cleaned = {k: v for k, v in cleaned.items() if v}
+            if cleaned:
+                names.setdefault(pid, {}).update(cleaned)
+    return urls, names

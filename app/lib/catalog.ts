@@ -12,6 +12,11 @@ export type ProductBase = {
   u: string;
   /** 미러링된 상품 이미지 경로. 사진이 없는 상품에는 없다. */
   im?: string;
+  /**
+   * 매장이 다른 언어로도 제공하는 이름. `n` 과 실제로 다를 때만 있다.
+   * 표시와 검색에만 쓴다. 분류·가격·재고는 계속 매장 원본을 따른다.
+   */
+  ln?: Record<string, string>;
 };
 
 export type Product = ProductBase & (
@@ -38,6 +43,26 @@ const isRecord = (value: unknown): value is Record<string, unknown> =>
 
 const isPositiveNumber = (value: unknown): value is number =>
   typeof value === "number" && Number.isFinite(value) && value > 0;
+
+/** 문자열 값만 남긴다. 저장된 목록에 뭐가 들어 있을지 모른다. */
+function localizedNames(value: unknown): Record<string, string> | null {
+  if (!isRecord(value)) return null;
+  const out: Record<string, string> = {};
+  for (const [locale, name] of Object.entries(value)) {
+    if (typeof name === "string" && name.length > 0) out[locale] = name;
+  }
+  return Object.keys(out).length ? out : null;
+}
+
+/**
+ * 화면에 보여줄 이름.
+ *
+ * **이름을 읽는 모든 자리가 이 함수를 쓴다.** 카드만 고치면 구매 목록과
+ * 신고 창에서 다시 영어로 보인다. 접근성 문구(alt·aria-label)도 같다.
+ */
+export function displayProductName(product: Pick<Product, "n" | "ln">, locale = "ko") {
+  return product.ln?.[locale] || product.n;
+}
 
 export function normalizeStoredProduct(value: unknown): Product | null {
   if (!isRecord(value)) return null;
@@ -71,6 +96,7 @@ export function normalizeStoredProduct(value: unknown): Product | null {
     return null;
   }
 
+  const localized = localizedNames(value.ln);
   const productBase: ProductBase = {
     rid: rid as string,
     s: s as string,
@@ -82,6 +108,7 @@ export function normalizeStoredProduct(value: unknown): Product | null {
     ...(typeof value.exp === "string" ? { exp: value.exp } : {}),
     ...(Array.isArray(value.c) ? { c: value.c.filter((item): item is string => typeof item === "string") } : {}),
     ...(value.h === "non_halal" ? { h: value.h } : {}),
+    ...(localized ? { ln: localized } : {}),
   };
 
   return priceStatus === "valid"
