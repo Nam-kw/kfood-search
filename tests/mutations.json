@@ -1020,5 +1020,54 @@
     "tests": "tests/test_feedback_worker.py",
     "find": "    print(f\"[{'로컬' if args.local else '운영'} D1] {DB_NAME}\", file=sys.stderr)",
     "replace": "    pass"
+  },
+  {
+    "label": "번역 수집 실패 시 이전 이름 보존",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    names = {} if fatal else fetch.names",
+    "replace": "    names = fetch.names"
+  },
+  {
+    "label": "0건 수신을 번역 없음으로 읽지 않음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    if not fetch.names:\n        problems.append(\"localized_names_empty\")",
+    "replace": "    if False:\n        problems.append(\"localized_names_empty\")"
+  },
+  {
+    "label": "급감을 실패로 판정",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "        if ratio < SUSPICIOUS_DROP_RATIO:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "ID 재사용 시 옛 이름을 물려주지 않음",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized.py",
+    "find": "    if entry.get(\"__url__\") not in (None, url):\n        return None",
+    "replace": "    pass"
+  },
+  {
+    "label": "기준과 같은 이름은 인덱스에 싣지 않음",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_localized.py",
+    "find": "        if name and name != compact[\"n\"]",
+    "replace": "        if name"
+  },
+  {
+    "label": "검색이 이름 점수를 합산하지 않음",
+    "file": "app/lib/search.ts",
+    "tests": "tests/test_localized.py",
+    "find": "        if (alt > score) score = alt;",
+    "replace": "        score += nameScore(localized);"
+  },
+  {
+    "label": "새 선택 필드가 None 일 때 JSON 에서 빠짐",
+    "file": "scraper/models.py",
+    "tests": "tests/test_localized.py",
+    "find": "        \"localized_names\", \"localized_variant_names\",",
+    "replace": ""
   }
 ]

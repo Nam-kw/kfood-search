@@ -4,6 +4,7 @@ import { Check, ExternalLink, Package, Plus } from "lucide-react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import {
   LIST_EVENT,
+  displayProductName,
   productPriceLabel,
   readStoredList,
   writeStoredList,
@@ -60,7 +61,7 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
           {product.im ? (
             <img
               src={product.im}
-              alt={product.n}
+              alt={displayProductName(product)}
               loading="lazy"
               decoding="async"
               onError={(event) => {
@@ -79,7 +80,7 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
           )}
         </div>
         <p>{shopName}{product.a === "out_of_stock" ? " · 품절" : ""}</p>
-        <h3>{product.n}</h3>
+        <h3>{displayProductName(product)}</h3>
       </div>
       <div className="product-bottom">
         <strong>{productPriceLabel(product)}</strong>
