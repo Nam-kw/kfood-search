@@ -109,6 +109,111 @@ PR B는 코드와 필요한 1004 데이터 변화만 포함한다. 사용자 승
 배포하지 않는다. 병합 후 일일 수집을 한 번 수동 실행해 실제 저장·공개 인덱스를 확인하고,
 그다음 공식 배포 여부를 묻는다.
 
+## PR B 실측 결과 — 2026-08-31
+
+### 확인한 한국어 경로
+
+```text
+기준     https://1004gourmet.com/products.json?limit=250&page=N
+한국어    https://1004gourmet.com/ko/products.json?limit=250&page=N
+```
+
+둘 다 JSON `products` 배열이고 페이지네이션 형태가 같다. 표본 5건에서 상품 ID
+교집합이 5/5 였고 제목이 5/5 달랐다(`Uni, Sea Urchin` → `성게알`).
+
+### 수집 결과
+
+```text
+status                   complete
+canonical_products       1,566        canonical_rows  1,566
+observed_products        1,566
+applied_products         1,566        applied_rows    1,566
+retained / missing       0 / 0
+localized_only_products  0
+hangul_ratio             0.9757       ← 관측 지표. 통과 조건이 아니다
+```
+
+저장된 한국어 이름은 1,528개다. 나머지 38개는 매장이 두 경로에서 같은 이름을
+쓰는 상품이라 중복 저장하지 않았다. 공개 인덱스의 `ln.ko` 도 1,528개이며 다른
+매장이나 다른 언어는 하나도 없다.
+
+`hangul_ratio` 를 통과 조건으로 쓰지 않는다. 브랜드명은 한국어 경로에서도
+영문 그대로인 것이 정상이다.
+
+### 캐논 불변식
+
+매 수집마다 `assert_canonical_unchanged()` 가 병합 직전 목록과 직후 목록을
+전수 대조한다. **같은 한 번의 수집 결과끼리 비교한다** — 저장된 어제 데이터와
+오늘 응답을 비교하면 실제 가격·재고 변동이 섞여 판정이 무의미해진다.
+
+실행 결과 캐논 19개 필드·행 수·행 순서가 모두 그대로였고, `localized_names`
+외의 필드가 늘거나 줄지 않았다. 현지화 전용 ID 0건이 상품으로 추가되지 않았다.
+
+가격 이력에는 96건이 쌓였는데 전부 실제 변동이었다(품절 93 · 삭제 3).
+`localized_names` 는 `history.STATE_FIELDS` 에 없어 이력을 만들 수 없다.
+
+### 공개 스위치와 즉시 복구
+
+`scraper/shops.py` 의 `ShopConfig.localized_catalogs` 에 있다.
+
+```python
+LocalizedCatalog("ko", "https://1004gourmet.com/ko", publish=True)
+```
+
+`publish=False` 로 바꾸면 저장 데이터를 그대로 둔 채 공개만 꺼진다. 기본값이
+`False` 라 설정을 추가하는 것만으로는 공개되지 않는다.
+
+같은 저장 데이터로 두 결과를 만들어 대조했다.
+
+```text
+A  한국어 이름 있음 + publish=False
+B  한국어 이름 제거 + publish=False
+→ public/data 20개 파일 전부 바이트 동일
+```
+
+### 용량
+
+```text
+search-index raw    1,878,905 → 1,941,139   (+62,234, +3.3%)
+search-index gzip     444,898 →   470,759   (+25,861, +5.8%)
+public/data 전체     5,308,705 → 5,444,278   (+135,573, +2.6%)
+gzip 예산 1,500,000 대비 31.4%
+dist/server         1.0M → 1.0M (변화 없음)
+```
+
+서버 번들에 `"ln"`·`"rid"`·`localized_names` 가 하나도 없다. 검색 인덱스는
+정적 자산으로 나가므로 이 증가는 브라우저 다운로드 비용이지 Worker CPU 와는
+무관하다.
+
+### 브라우저 검증
+
+`e2e/localized-names.spec.ts` 가 실제 1004 데이터로 조작한다. 상품명이나 개수를
+박지 않고, 공개 인덱스에서 조건에 맞는 표본을 `rid` 정렬로 결정적으로 고른다.
+표본이 없으면 skip 이 아니라 실패다.
+
+```text
+카드          한국어 이름 표시 · 이미지 alt 동일
+한국어 검색     해당 상품이 결과에 나옴
+기준 검색      같은 상품이 계속 검색됨
+구매 목록      담기 → 새로고침 → 한국어 유지 → 삭제
+신고창         같은 한국어 이름 표시
+공개 데이터     1004·ko 만 · 빈 이름 없음 · 기준과 같은 이름 없음
+```
+
+카테고리 화면은 `상품 더 보기` 로 나눠 실어 표본이 첫 묶음에 없을 수 있다.
+검색으로 접근한다.
+
+### 실데이터에서 해당 없음
+
+1004 는 상품당 variant 가 1개라 **다중 variant 계약은 실데이터로 확인할 수
+없었다**. `tests/test_localized.py` 의 fixture 테스트로 유지한다. 실제 다중
+variant 가 있는 매장은 asaks(4개 상품)인데 한국어 경로가 없다.
+
+### 아직 하지 않은 것
+
+공식 배포를 하지 않았고 PR 을 병합하지 않았다. Shin Sun Mi(PR C)는 시작하지
+않았다.
+
 ## PR C — Shin Sun Mi 확대
 
 PR B의 공식 사이트 검증과 최소 한 번의 정상 일일 수집이 끝난 뒤 시작한다. PR B와 같은
