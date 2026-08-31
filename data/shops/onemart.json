@@ -5,12 +5,12 @@
     "name": "Dubai One Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-08-30T05:24:14Z",
-    "product_count": 453,
-    "discovered_count": 453,
+    "fetched_at": "2026-08-31T05:34:20Z",
+    "product_count": 452,
+    "discovered_count": 452,
     "page_count": 54,
     "price_success_rate": 1.0,
-    "image_count": 453,
+    "image_count": 452,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -519,7 +519,7 @@
       "name_clean": "백설 요리당 700 GM",
       "price": 18.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/백설-요리당-700-gm유통기한-2027-04-10-8801007120225/1147/category/48/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250910/6e565cf143ab1c7f8e318c05e1bad6cd.jpg",
       "source_categories": [
@@ -2028,21 +2028,22 @@
       "source_product_id": "1508",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "심박] 오늘의 프로틴 쉐이크 복숭아 45g*7_유통기한 2026. 12. 05 [8809604883543]",
+      "name_raw": "Weekend Sale] 심박] 오늘의 프로틴 쉐이크 복숭아 45g*7_유통기한 2026. 12. 05 [8809604883543]",
       "name_clean": "심박] 오늘의 프로틴 쉐이크 복숭아 45g*7",
-      "price": 136.5,
-      "compare_at_price": null,
+      "price": 31.5,
+      "compare_at_price": 136.5,
       "availability": "in_stock",
-      "url": "https://dubaionemart.com/product/심박-오늘의-프로틴-쉐이크-복숭아-45g7유통기한-2026-12-05-8809604883543/1508/category/44/display/1/",
+      "url": "https://dubaionemart.com/product/weekend-sale-심박-오늘의-프로틴-쉐이크-복숭아-45g7유통기한-2026-12-05-8809604883543/1508/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/06b8a527918d4e4697a9a0e9fe233ca4.jpg",
       "source_categories": [
+        "★특가★",
         "간편식/통조림"
       ],
       "category_ids": [
         "ready-meals"
       ],
       "expiry_date": "2026-12-05",
-      "promotion_label": null,
+      "promotion_label": "Weekend Sale",
       "gtin_candidate": "8809604883543",
       "price_status": "valid"
     },
@@ -2123,7 +2124,7 @@
       "name_clean": "동방제유] 맛뜨락 고소한 참기름 300ml",
       "price": 31.5,
       "compare_at_price": 44.1,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/weekend-sale-동방제유-맛뜨락-고소한-참기름-300ml유통기한-2028-01-25-8808013006826/1520/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250908/9a91fcd5e4b13bc5e2f3e5ebc063a82a.png",
       "source_categories": [
@@ -6314,29 +6315,6 @@
       "expiry_date": "2027-03-19",
       "promotion_label": null,
       "gtin_candidate": "9421908176214",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "1961",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "대림선 숯불구이맛 비엔나 170gm x 3pk_유통기한 2027. 04. 27 [8801066019553]",
-      "name_clean": "대림선 숯불구이맛 비엔나 170gm x 3pk",
-      "price": 27.72,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dubaionemart.com/product/대림선-숯불구이맛-비엔나-170gm-x-3pk유통기한-2027-04-27-8801066019553/1961/category/49/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260714/51231620e40ab94a6aee8e5f0c23bc0e.jpg",
-      "source_categories": [
-        "냉장/냉동"
-      ],
-      "category_ids": [
-        "frozen",
-        "chilled"
-      ],
-      "expiry_date": "2027-04-27",
-      "promotion_label": null,
-      "gtin_candidate": "8801066019553",
       "price_status": "valid"
     },
     {

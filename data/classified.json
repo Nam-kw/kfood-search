@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-08-30T05:24:14Z",
+  "generated_at": "2026-08-31T05:34:20Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -9343,6 +9343,10 @@
         "c": "ready-meals",
         "cf": "medium"
       },
+      "12416": {
+        "c": "kimchi-sides",
+        "cf": "medium"
+      },
       "12421": {
         "c": null,
         "cf": "review",
@@ -10459,11 +10463,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "13073": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "h": "non_halal"
-      },
       "13075": {
         "c": "kimchi-sides",
         "cf": "medium"
@@ -10713,11 +10712,6 @@
       "13289": {
         "c": "household-kitchen",
         "cf": "high"
-      },
-      "13299": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
       },
       "13303": {
         "c": "household-kitchen",
@@ -13094,7 +13088,7 @@
         "c": "seafood-fishcake-dried",
         "cf": "medium"
       },
-      "15193": {
+      "15195": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -13291,10 +13285,6 @@
       "15389": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "15396": {
-        "c": "ready-meals",
-        "cf": "medium"
       },
       "15402": {
         "c": "household-kitchen",
@@ -14498,21 +14488,6 @@
         "cf": "high"
       },
       "2109": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "2120": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "2121": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "2122": {
         "c": "ready-meals",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -16384,10 +16359,6 @@
         "c": "ready-meals",
         "cf": "low"
       },
-      "1961": {
-        "c": "meat",
-        "cf": "low"
-      },
       "1964": {
         "c": "ready-meals",
         "cf": "medium"
@@ -17583,10 +17554,6 @@
         "c": "beverages",
         "cf": "high"
       },
-      "12995": {
-        "c": "beverages",
-        "cf": "high"
-      },
       "12996": {
         "c": "beverages",
         "cf": "high"
@@ -18160,10 +18127,6 @@
         "cf": "high"
       },
       "13238": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13240": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -19329,10 +19292,6 @@
         "c": "tofu-dairy-eggs",
         "cf": "high"
       },
-      "14495": {
-        "c": "kimchi-sides",
-        "cf": "high"
-      },
       "14496": {
         "c": "kimchi-sides",
         "cf": "high"
@@ -19503,11 +19462,6 @@
         "c": null,
         "cf": "review",
         "r": "conflicting_specific"
-      },
-      "14560": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "14561": {
         "c": "ready-meals",
