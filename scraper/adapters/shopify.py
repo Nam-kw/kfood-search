@@ -279,11 +279,17 @@ def collect_localized_names(
             title = clean_name(source.get("title"))
             if not product_id or not title:
                 continue
+            if product_id in conflicts:
+                # 한 번 충돌한 ID 는 뒤에 다시 나와도 받지 않는다. 받으면
+                # 마지막 페이지의 값이 조용히 이기는 것과 같아진다.
+                continue
             existing = names.get(product_id)
             if existing is not None and existing != title:
-                # 같은 ID 에 다른 이름이 오면 어느 쪽이 맞는지 알 수 없다.
-                # 조용히 덮어쓰지 않고 먼저 온 것을 남긴 뒤 드러낸다.
+                # 어느 쪽이 맞는지 알 수 없다. **임의로 하나를 고르지 않는다.**
+                # 먼저 온 것을 남기면 이전에 저장된 정상 이름을 덮어쓸 수 있다.
+                # 이 ID 를 통째로 빼면 병합이 이전 이름을 지킨다(fail-soft).
                 conflicts.add(product_id)
+                names.pop(product_id, None)
                 continue
             names[product_id] = title
 

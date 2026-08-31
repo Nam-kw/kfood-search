@@ -1162,13 +1162,6 @@
     "replace": "        if False:\n            pass"
   },
   {
-    "label": "같은 ID 의 다른 이름을 덮어쓰지 않는다",
-    "file": "scraper/adapters/shopify.py",
-    "tests": "tests/test_localized_shops.py",
-    "find": "            if existing is not None and existing != title:",
-    "replace": "            if False:"
-  },
-  {
     "label": "페이지 실패를 격리하고 기록한다",
     "file": "scraper/adapters/shopify.py",
     "tests": "tests/test_localized_shops.py",
@@ -1188,5 +1181,26 @@
     "tests": "tests/test_localized_shops.py",
     "find": "    if status not in (COMPLETE, PARTIAL, FAILED):\n        return None",
     "replace": "    pass"
+  },
+  {
+    "label": "충돌한 ID 를 임의로 고르지 않고 제외",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "                names.pop(product_id, None)",
+    "replace": "                pass"
+  },
+  {
+    "label": "충돌한 ID 는 다시 등장해도 안 받는다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "            if product_id in conflicts:\n                # 한 번 충돌한 ID 는 뒤에 다시 나와도 받지 않는다. 받으면\n                # 마지막 페이지의 값이 조용히 이기는 것과 같아진다.\n                continue",
+    "replace": "            if False:\n                continue"
+  },
+  {
+    "label": "OFF 일 때 전체 산출물이 바이트 동일",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "    allowed = published_locales(shop)",
+    "replace": "    allowed = published_locales(shop) or (\"ko\",)"
   }
 ]

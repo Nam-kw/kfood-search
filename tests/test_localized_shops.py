@@ -167,8 +167,12 @@ def test_same_id_same_title_is_not_a_conflict() -> None:
     assert fetch.failures == []
 
 
-def test_same_id_conflicting_title_is_reported_not_overwritten() -> None:
-    """어느 쪽이 맞는지 알 수 없다. 조용히 덮어쓰면 화면이 매일 흔들린다."""
+def test_conflicting_title_drops_the_id_instead_of_picking_one() -> None:
+    """어느 쪽이 맞는지 알 수 없다. **임의로 하나를 고르지 않는다.**
+
+    먼저 온 것을 남기면 이전에 저장된 정상 이름을 덮어쓴다. ID 를 통째로 빼면
+    병합이 이전 이름을 지킨다.
+    """
     client = FakeClient({
         1: {"products": [item(1, "간장")]},
         2: {"products": [item(1, "전혀 다른 이름"), item(2, "고추장")]},
@@ -177,8 +181,52 @@ def test_same_id_conflicting_title_is_reported_not_overwritten() -> None:
 
     fetch = collect_localized_names("https://x.example/ko", client)
 
-    assert fetch.names == {"1": "간장", "2": "고추장"}, "먼저 온 것을 남기고 나머지는 받는다"
+    assert fetch.names == {"2": "고추장"}, "충돌한 ID 는 아예 빠진다"
     assert any("localized_title_conflict" in f for f in fetch.failures)
+
+
+def test_conflicted_id_is_not_re_added_when_it_shows_up_again() -> None:
+    """한 번 충돌한 ID 를 뒤에서 다시 받으면 마지막 페이지가 조용히 이긴다."""
+    client = FakeClient({
+        1: {"products": [item(1, "간장")]},
+        2: {"products": [item(1, "다른 이름"), item(2, "고추장")]},
+        3: {"products": [item(1, "또 다른 이름"), item(3, "된장")]},
+        4: {"products": []},
+    })
+
+    fetch = collect_localized_names("https://x.example/ko", client)
+
+    assert fetch.names == {"2": "고추장", "3": "된장"}
+    assert "1" not in fetch.names
+
+
+def test_conflicted_id_keeps_the_previously_stored_name() -> None:
+    """수집기와 병합을 이어서 본다. 따로 보면 사이가 끊겨도 양쪽 다 통과한다."""
+    from scraper.localized import merge_localized, previous_maps
+
+    client = FakeClient({
+        1: {"products": [item(1, "간장")]},
+        # 2번 페이지의 상품 집합이 1번과 같으면 반복 페이지로 먼저 걸린다.
+        2: {"products": [item(1, "전혀 다른 이름"), item(9, "무관한 상품")]},
+        3: {"products": []},
+    })
+    fetch = collect_localized_names("https://x.example/ko", client)
+    assert "1" not in fetch.names, "전제: 충돌로 빠져 있어야 이 테스트가 성립한다"
+
+    product = Product(
+        source_product_id="1", source_variant_id=None, variant_name=None,
+        name_raw="Soy Sauce", name_clean="Soy Sauce", price=1.0, compare_at_price=None,
+        availability="in_stock", url="https://x.example/1",
+    )
+    urls, names = previous_maps([{
+        "source_product_id": "1", "url": "https://x.example/1",
+        "localized_names": {"ko": "저장된 정상 이름"},
+    }])
+
+    merged, status = merge_localized([product], "ko", fetch, urls, names)
+
+    assert merged[0].localized_names["ko"] == "저장된 정상 이름"
+    assert status.retained_products == 1
 
 
 def test_blank_and_dirty_titles_are_cleaned_or_dropped() -> None:
@@ -289,12 +337,82 @@ def test_unpublished_shop_emits_nothing_even_with_stored_names() -> None:
     assert "ln" not in compact
 
 
-def test_off_output_is_byte_identical_to_having_no_stored_names() -> None:
-    """같은 저장 데이터로 두 결과를 만들어 바이트로 비교한다."""
+def test_off_row_is_byte_identical_to_having_no_stored_names() -> None:
+    """한 행 수준. 전체 산출물은 아래 test_off_build_is_byte_identical 이 본다."""
     with_names = _compact_product("asaks", row(localized={"ko": "간장"}), None, None, {})
     without = _compact_product("asaks", row(), None, None, {})
 
     assert json.dumps(with_names, ensure_ascii=False) == json.dumps(without, ensure_ascii=False)
+
+
+def _seed_data_root(root, *, localized):
+    """공개 인덱스를 만들 수 있는 최소 데이터. 실제 매장 데이터를 쓰지 않는다."""
+    (root / "shops").mkdir(parents=True)
+    product = {
+        "source_product_id": "1", "source_variant_id": None, "variant_name": None,
+        "name_raw": "Soy Sauce", "name_clean": "Soy Sauce", "price": 10.0,
+        "compare_at_price": None, "availability": "in_stock",
+        "url": "https://1004gourmet.com/products/soy", "source_image_url": None,
+        "source_categories": [], "category_ids": ["sauces-seasonings"],
+        "expiry_date": None, "promotion_label": None, "gtin_candidate": None,
+        "price_status": "valid",
+    }
+    if localized:
+        product["localized_names"] = {"ko": "간장"}
+    (root / "shops/1004.json").write_text(json.dumps({
+        "schema_version": 1,
+        "meta": {"shop": "1004", "name": "1004 Gourmet", "platform": "shopify",
+                 "currency": "AED", "fetched_at": "2026-08-31T00:00:00Z"},
+        "products": [product],
+    }, ensure_ascii=False), encoding="utf-8")
+    (root / "manifest.json").write_text(json.dumps({"schema_version": 1, "shops": {
+        "1004": {"last_success_at": "2026-08-31T00:00:00Z", "status": "fresh"}}}), encoding="utf-8")
+
+
+def test_off_build_is_byte_identical_across_every_public_file(tmp_path, monkeypatch) -> None:
+    """전체 산출물로 즉시 복구를 고정한다.
+
+    한 행만 비교하면 다른 출력 경로(카테고리·프로모션·home)에서 `ln` 이 새도
+    잡지 못한다. 문서가 주장하는 것은 `public/data` **전부**의 바이트 동일이다.
+    """
+    from scraper import shops as shops_module
+    from scraper.indexer import build_public_indexes
+
+    original = shops_module.SHOPS["1004"]
+    monkeypatch.setitem(shops_module.SHOPS, "1004", ShopConfig(
+        **{**original.__dict__, "localized_catalogs": (
+            LocalizedCatalog("ko", "https://1004gourmet.com/ko", publish=False),)}))
+
+    outputs = {}
+    for label, localized in (("with", True), ("without", False)):
+        data_root = tmp_path / label / "data"
+        public_root = tmp_path / label / "public"
+        data_root.mkdir(parents=True)
+        _seed_data_root(data_root, localized=localized)
+        build_public_indexes(data_root, public_root)
+        outputs[label] = {
+            path.relative_to(public_root): path.read_bytes()
+            for path in sorted(public_root.rglob("*.json"))
+        }
+
+    assert outputs["with"], "산출물이 하나도 없으면 이 테스트는 아무것도 지키지 않는다"
+    assert set(outputs["with"]) == set(outputs["without"]), "파일 집합이 달라졌다"
+    differing = [name for name, data in outputs["with"].items() if data != outputs["without"][name]]
+    assert differing == [], f"publish=False 인데 달라진 파일: {differing}"
+
+
+def test_on_build_actually_emits_the_localized_name(tmp_path) -> None:
+    """반례 — 위 테스트가 '아무것도 안 나와서' 통과하는 것이 아님을 보인다."""
+    from scraper.indexer import build_public_indexes
+
+    data_root = tmp_path / "data"
+    data_root.mkdir(parents=True)
+    _seed_data_root(data_root, localized=True)
+    public_root = tmp_path / "public"
+    build_public_indexes(data_root, public_root)
+
+    index = json.loads((public_root / "search-index.json").read_text(encoding="utf-8"))
+    assert index["items"][0]["ln"] == {"ko": "간장"}
 
 
 def test_name_equal_to_canonical_is_not_published() -> None:
