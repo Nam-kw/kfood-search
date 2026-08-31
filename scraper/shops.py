@@ -1,7 +1,31 @@
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import Dict, List
+from typing import Dict, List, Tuple
+
+from scraper.localized import ALLOWED_LOCALES
+
+
+@dataclass(frozen=True)
+class LocalizedCatalog:
+    """매장이 다른 언어로도 제공하는 상품 목록의 위치.
+
+    **`publish` 는 수집과 별개다.** 설정을 추가했다는 이유로 공개되면,
+    문제가 생겼을 때 되돌리려고 수집까지 꺼야 한다. 기본은 꺼짐이다.
+
+    `base_url` 은 언어 경로까지 포함한 완전한 주소다. dkj 처럼 다른 언어가
+    별도 서브도메인에 있는 매장도 같은 필드로 수용된다.
+    """
+
+    locale: str
+    base_url: str
+    publish: bool = False
+
+    def __post_init__(self) -> None:
+        if self.locale not in ALLOWED_LOCALES:
+            raise ValueError(f"허용하지 않는 언어 코드: {self.locale!r}")
+        if not self.base_url.startswith("https://"):
+            raise ValueError(f"현지화 경로는 HTTPS 여야 한다: {self.base_url!r}")
 
 
 @dataclass(frozen=True)
@@ -14,10 +38,36 @@ class ShopConfig:
     request_delay_seconds: float = 1.0
     min_populated_pages: int = 1
     min_product_count: int = 1
+    #: 튜플이다. frozen 인데 안에 바뀌는 기본 목록을 두면 얼어 있지 않다.
+    localized_catalogs: Tuple[LocalizedCatalog, ...] = ()
+
+    def __post_init__(self) -> None:
+        seen = [c.locale for c in self.localized_catalogs]
+        if len(seen) != len(set(seen)):
+            raise ValueError(f"{self.id}: 언어가 중복됐다 {seen}")
+
+    def published_locales(self) -> Tuple[str, ...]:
+        """공개 인덱스에 내보낼 언어. 인덱서가 매장을 하드코딩하지 않게 한다."""
+        return tuple(c.locale for c in self.localized_catalogs if c.publish)
+
+
+def published_locales(shop_id: str) -> Tuple[str, ...]:
+    """설정에 없는 매장은 빈 값. 저장 데이터에 이름이 있어도 공개하지 않는다."""
+    config = SHOPS.get(shop_id)
+    return config.published_locales() if config else ()
 
 
 SHOPS: Dict[str, ShopConfig] = {
-    "1004": ShopConfig("1004", "1004 Gourmet", "shopify", "https://1004gourmet.com", min_populated_pages=2),
+    "1004": ShopConfig(
+        "1004",
+        "1004 Gourmet",
+        "shopify",
+        "https://1004gourmet.com",
+        min_populated_pages=2,
+        # 2026-08-30 확인: 같은 상품 ID 로 한국어 제목을 돌려준다.
+        #   Uni, Sea Urchin → 성게알 · Thai Hog Plum → 태국 호그 플럼
+        localized_catalogs=(LocalizedCatalog("ko", "https://1004gourmet.com/ko", publish=True),),
+    ),
     "asaks": ShopConfig("asaks", "ASAK Supermarket", "shopify", "https://asaksuae.com", min_populated_pages=2),
     "shinsunmi": ShopConfig("shinsunmi", "Shin Sun Mi Mart", "odoo", "https://shinsunmi.ae", min_populated_pages=2),
     "onemart": ShopConfig(

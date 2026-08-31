@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, Iterable, List
 
+from scraper import localized
 from scraper.adapters import cafe24, odoo, shopify
 from scraper.history import (
     append_history_events,
@@ -65,6 +66,55 @@ def regenerate_classified(data_root: Path, generated_at: str) -> Dict[str, Any]:
     return payload
 
 
+def collect_localized(
+    config, client, products, previous, max_pages: int
+) -> Dict[str, "localized.LocaleStatus"]:
+    """캐논 수집이 끝난 뒤 현지화 이름을 붙인다. `products` 를 제자리에서 고친다.
+
+    **현지화 실패가 캐논 수집을 막지 않는다.** 가격·재고·이미지·분류 갱신은
+    그대로 저장되고, 이전 한국어 이름은 fail-soft 로 보존된다. 매장의 `fresh`
+    상태도 이것 때문에 내려가지 않는다. 설정 오류와 캐논 침범만 예외로 올린다.
+    """
+    if not config.localized_catalogs:
+        return {}
+
+    stored = (previous or {}).get("products", []) or []
+    previous_urls, previous_names = localized.previous_maps(stored)
+    saved_status = ((previous or {}).get("meta", {}) or {}).get("localized_names", {}) or {}
+    before = list(products)
+    statuses: Dict[str, localized.LocaleStatus] = {}
+
+    for catalog in config.localized_catalogs:
+        fetch = None
+        error = None
+        try:
+            fetch = shopify.collect_localized_names(catalog.base_url, client, max_pages)
+        except Exception as exc:  # noqa: BLE001 - 부가 경로가 본 수집을 죽이지 않는다
+            error = f"{type(exc).__name__}: {exc}"
+            print(f"[{config.id}] localized {catalog.locale} 실패: {error}", flush=True)
+
+        merged, status = localized.merge_localized(
+            products,
+            catalog.locale,
+            fetch,
+            previous_urls,
+            previous_names,
+            previous_status=localized.status_from_dict(saved_status.get(catalog.locale)),
+            max_pages=max_pages,
+            error=error,
+        )
+        localized.assert_canonical_unchanged(before, merged)
+        products[:] = merged
+        statuses[catalog.locale] = status
+        print(
+            f"[{config.id}] localized {catalog.locale}: {status.status} "
+            f"적용 {status.applied_products}상품/{status.applied_rows}행 "
+            f"보존 {status.retained_products} 누락 {status.missing_products}",
+            flush=True,
+        )
+    return statuses
+
+
 def run_collection(args: argparse.Namespace) -> int:
     project_root = Path(__file__).resolve().parents[1]
     data_root = (project_root / args.output).resolve()
@@ -92,6 +142,9 @@ def run_collection(args: argparse.Namespace) -> int:
                 product.category_ids = list(dict.fromkeys(product.category_ids))
             result.products.sort(key=lambda product: product.record_id(shop_id))
             validate_result(config, result, previous)
+            locale_status = collect_localized(
+                config, client, result.products, previous, args.max_pages
+            )
             fetched_at = isoformat(now)
             payload = {
                 "schema_version": 1,
@@ -108,6 +161,9 @@ def run_collection(args: argparse.Namespace) -> int:
                     "image_count": result.image_count,
                     "image_coverage_rate": round(result.image_coverage_rate, 6),
                     "warnings": result.warnings,
+                    **({"localized_names": {
+                        locale: status.to_dict() for locale, status in locale_status.items()
+                    }} if locale_status else {}),
                 },
                 "products": [product.to_dict() for product in result.products],
             }

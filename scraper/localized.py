@@ -334,3 +334,55 @@ def previous_maps(
             if cleaned:
                 names.setdefault(pid, {}).update(cleaned)
     return urls, names
+
+
+#: 현지화 병합이 절대 건드리면 안 되는 필드. 하나라도 바뀌면 실패다.
+CANONICAL_FIELDS = (
+    "source_product_id", "source_variant_id", "variant_name", "name_raw", "name_clean",
+    "price", "compare_at_price", "availability", "url", "source_image_url",
+    "source_categories", "source_product_type", "source_tags", "source_collections",
+    "category_ids", "expiry_date", "promotion_label", "gtin_candidate", "price_status",
+)
+
+
+class CanonicalChanged(Exception):
+    """현지화 병합이 정본을 건드렸다. 숨기지 않고 수집을 실패시킨다."""
+
+
+def assert_canonical_unchanged(before: Sequence[Product], after: Sequence[Product]) -> None:
+    """병합 전후를 전수 대조한다.
+
+    **같은 한 번의 수집 결과끼리 비교해야 한다.** 저장된 어제 데이터와 오늘
+    네트워크 응답을 비교하면 실제 가격·재고 변동이 섞여 판정이 무의미해진다.
+    """
+    if len(before) != len(after):
+        raise CanonicalChanged(f"행 수가 바뀌었다 {len(before)} → {len(after)}")
+    for index, (old, new) in enumerate(zip(before, after)):
+        for name in CANONICAL_FIELDS:
+            if getattr(old, name) != getattr(new, name):
+                raise CanonicalChanged(
+                    f"{index}행 {old.source_product_id} 의 {name} 이 바뀌었다"
+                )
+
+
+def status_from_dict(raw: object) -> Optional[LocaleStatus]:
+    """저장된 상태를 복원한다.
+
+    `LocaleStatus(**raw)` 로 믿지 않는다. 옛 schema 나 손으로 넣은 필드가
+    있으면 그대로 터진다. 아는 필드만, 타입이 맞을 때만 받는다.
+    """
+    if not isinstance(raw, dict):
+        return None
+    status = raw.get("status")
+    if status not in (COMPLETE, PARTIAL, FAILED):
+        return None
+    restored = LocaleStatus(status=status)
+    for name, value in raw.items():
+        if not hasattr(restored, name) or name == "status":
+            continue
+        current = getattr(restored, name)
+        if isinstance(current, int) and isinstance(value, int) and not isinstance(value, bool):
+            setattr(restored, name, value)
+        elif current is None and isinstance(value, (str, float, int)) and not isinstance(value, bool):
+            setattr(restored, name, value)
+    return restored

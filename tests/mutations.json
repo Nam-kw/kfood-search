@@ -1118,5 +1118,75 @@
     "tests": "tests/test_localized.py",
     "find": "    text = \"\".join(ch for ch in text if not unicodedata.category(ch).startswith(\"C\"))",
     "replace": "    text = \"\".join(ch for ch in text if unicodedata.category(ch) != \"Cc\")"
+  },
+  {
+    "label": "공개는 매장 설정을 따른다",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "        if locale not in allowed:\n            continue",
+    "replace": "        if False:\n            continue"
+  },
+  {
+    "label": "인덱서가 저장된 이름도 정리한다",
+    "file": "scraper/indexer.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "        name = clean_name(raw_name)",
+    "replace": "        name = raw_name"
+  },
+  {
+    "label": "publish 기본은 꺼짐",
+    "file": "scraper/shops.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "    publish: bool = False",
+    "replace": "    publish: bool = True"
+  },
+  {
+    "label": "현지화 경로는 HTTPS",
+    "file": "scraper/shops.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "        if not self.base_url.startswith(\"https://\"):",
+    "replace": "        if False:"
+  },
+  {
+    "label": "언어 중복 거부",
+    "file": "scraper/shops.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "        if len(seen) != len(set(seen)):",
+    "replace": "        if False:"
+  },
+  {
+    "label": "반복 페이지에서 멈춘다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "        if fingerprint in seen_pages:\n            failures.append(f\"localized_page_repeated {url}\")\n            break",
+    "replace": "        if False:\n            pass"
+  },
+  {
+    "label": "같은 ID 의 다른 이름을 덮어쓰지 않는다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "            if existing is not None and existing != title:",
+    "replace": "            if False:"
+  },
+  {
+    "label": "페이지 실패를 격리하고 기록한다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "            failures.append(f\"localized_page_failed {url} {type(error).__name__}\")\n            continue",
+    "replace": "            continue"
+  },
+  {
+    "label": "캐논 불변식을 검사한다",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "            if getattr(old, name) != getattr(new, name):",
+    "replace": "            if False:"
+  },
+  {
+    "label": "저장 상태를 안전하게 복원한다",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "    if status not in (COMPLETE, PARTIAL, FAILED):\n        return None",
+    "replace": "    pass"
   }
 ]
