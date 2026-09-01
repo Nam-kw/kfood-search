@@ -315,11 +315,26 @@ Captcha Puzzle Toy
 그날 매장 이름이 통째로 사라진다. 그래서 판정을 두 층으로 나눈다.
 
 ```text
-구조     로그인 폼 · login/password 입력 · Cloudflare challenge · 포털 로그인
+구조     로그인 폼 · form 안의 login/password 입력 · Cloudflare challenge · 포털 로그인
         이 요소가 있으면 상품 목록이 아니다
 문구     access denied · forbidden · rate limit · too many requests
         페이지 제목과 알려진 오류 컨테이너에서만 인정한다
 ```
+
+**로그인 `링크` 는 표식이 아니다.** 정상 카탈로그의 헤더·푸터에도 있다.
+신선미 목록 페이지를 직접 열어보니 `/web/login` 링크가 2개 있었다.
+
+```text
+/web/login 링크        2개  ['로그인', '로그인']
+로그인 form            0개
+form 안 login/password  0개
+상품 카드               20개
+```
+
+링크를 표식으로 쓰면 **이 매장은 매일 전체 수집이 실패한다.** 실제 로그인
+`폼` 과 그 안의 입력란만 본다. 입력란도 form 문맥에서만 본다 — 검색창이나
+구독란이 `login` 이라는 이름을 쓸 수 있고 그것은 로그인 화면이 아니다.
+상품 카드 자체가 `<form>` 이므로 그것은 제외한다.
 
 양쪽 방향을 테스트로 고정했다 — 상품명에 그 단어가 있어도 수집되고, 카드가
 남아 있어도 진짜 차단이면 거부된다.

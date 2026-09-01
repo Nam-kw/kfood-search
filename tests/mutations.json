@@ -1328,5 +1328,19 @@
     "tests": "tests/test_localized_odoo.py",
     "find": "            if phrase in lowered:\n                return phrase",
     "replace": "            if False:\n                return phrase"
+  },
+  {
+    "label": "단순 로그인 링크를 차단으로 보지 않는다",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    (\"login_form\", 'form[action*=\"/web/login\"]'),",
+    "replace": "    (\"login_form\", 'form[action*=\"/web/login\"], a[href*=\"/web/login\"]'),"
+  },
+  {
+    "label": "로그인 입력란은 form 문맥에서만",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    (\"login_input\", 'form:not(.oe_product_cart) input[name=\"password\"], '\n                    'form:not(.oe_product_cart) input[name=\"login\"]'),",
+    "replace": "    (\"login_input\", 'input[name=\"password\"], input[name=\"login\"]'),"
   }
 ]

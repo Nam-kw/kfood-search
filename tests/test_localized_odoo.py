@@ -456,3 +456,66 @@ def test_real_blocks_are_still_caught_even_with_cards(tag, extra, in_head) -> No
     assert fetch.names == {}, f"{tag} 를 통과시키면 안 된다"
     assert fetch.stop_reason == STOP_UNRECOGNIZED
     assert fetch.traversal_complete is False
+
+
+@pytest.mark.parametrize("tag,extra", [
+    ("simple_link", '<a href="/web/login">직원 로그인</a>'),
+    ("my_account", '<a href="/web/login">My Account</a>'),
+    ("header_and_footer", '<a href="/web/login">Sign in</a><a href="/web/login">My Account</a>'),
+])
+def test_a_plain_login_link_is_not_a_block(tag, extra) -> None:
+    """회귀 — 정상 카탈로그의 헤더·푸터에도 로그인 링크가 있다.
+
+    신선미가 실제로 `My Account` 를 노출한다. 링크 하나로 전체 수집이 막히면
+    그날 매장 이름이 통째로 사라진다.
+    """
+    html = page_html([("1", "간장")]).replace("</body>", extra + "</body>")
+    client = FakeClient({1: html, 2: page_html([])})
+
+    fetch = collect_localized_names("https://x.example/ko_KR", client)
+
+    assert fetch.names == {"1": "간장"}, f"{tag} 로 막히면 안 된다"
+    assert fetch.traversal_complete is True
+    assert fetch.failures == []
+
+
+@pytest.mark.parametrize("tag,extra", [
+    ("login_form_with_action",
+     '<form action="/web/login"><input name="login"/><input name="password"/></form>'),
+    ("login_form_without_action",
+     '<form><input name="login"/><input name="password"/></form>'),
+])
+def test_a_real_login_form_is_still_a_block(tag, extra) -> None:
+    """반례 — 링크를 뺀다고 진짜 로그인 화면까지 통과시키면 안 된다."""
+    html = page_html([("1", "간장")]).replace("</body>", extra + "</body>")
+
+    fetch = collect_localized_names("https://x.example/ko_KR", FakeClient({1: html}))
+
+    assert fetch.names == {}, f"{tag} 를 통과시키면 안 된다"
+    assert fetch.stop_reason == STOP_UNRECOGNIZED
+
+
+def test_the_product_card_form_itself_is_never_a_login_form() -> None:
+    """상품 카드가 `<form>` 이다. form 문맥만 보면 카드 자체가 걸릴 수 있다."""
+    fetch = collect_localized_names(
+        "https://x.example/ko_KR",
+        FakeClient({1: page_html([("1", "간장"), ("2", "고추장")]), 2: page_html([])}),
+    )
+
+    assert len(fetch.names) == 2
+    assert fetch.traversal_complete is True
+
+
+def test_a_bare_login_input_outside_a_form_is_not_a_block() -> None:
+    """form 문맥을 안 보면 떠도는 입력란 하나로 전체 수집이 막힌다.
+
+    검색창이나 뉴스레터 구독란이 `login` 이라는 이름을 쓸 수 있고, 그것은
+    로그인 화면이라는 뜻이 아니다.
+    """
+    stray = '<div><input name="login" placeholder="이메일 구독"/></div>'
+    html = page_html([("1", "간장")]).replace("</body>", stray + "</body>")
+
+    fetch = collect_localized_names("https://x.example/ko_KR", FakeClient({1: html, 2: page_html([])}))
+
+    assert fetch.names == {"1": "간장"}, "form 밖의 입력란으로 막으면 안 된다"
+    assert fetch.traversal_complete is True

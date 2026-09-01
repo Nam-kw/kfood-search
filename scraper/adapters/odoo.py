@@ -275,9 +275,15 @@ def _extract_image_url(config: ShopConfig, card: Tag) -> Optional[str]:
 
 
 #: 로그인·차단 화면의 **구조적** 표식. 이 요소가 있으면 상품 목록이 아니다.
+#:
+#: `a[href*="/web/login"]` 은 넣지 않는다. 정상 카탈로그의 헤더·푸터에도
+#: `My Account` 로그인 링크가 있다(신선미가 실제로 그렇다). 링크 하나로
+#: 전체 수집이 막히면 그날 매장 이름이 통째로 사라진다.
+#: 입력란도 form 문맥에서만 본다. 상품 카드 자체가 `<form>` 이므로 그것은 뺀다.
 BLOCKED_SELECTORS = (
-    ("login_form", 'form[action*="/web/login"], a[href*="/web/login"]'),
-    ("login_input", 'input[name="login"], input[name="password"]'),
+    ("login_form", 'form[action*="/web/login"]'),
+    ("login_input", 'form:not(.oe_product_cart) input[name="password"], '
+                    'form:not(.oe_product_cart) input[name="login"]'),
     ("cf_challenge", '[class*="cf-challenge"], [id*="cf-challenge"], '
                      '[class*="cf-browser-verification"], [id*="challenge-form"]'),
     ("portal_login", ".o_portal_login, .oe_login"),
