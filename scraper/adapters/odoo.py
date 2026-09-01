@@ -7,6 +7,15 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup, Tag
 
 from scraper.http import HttpClient
+from scraper.localized import (
+    END_EMPTY_PAGE,
+    END_NO_NEW_IDS,
+    STOP_MAX_PAGES,
+    STOP_PAGE_FAILED,
+    STOP_UNRECOGNIZED,
+    LocalizedFetch,
+    clean_name,
+)
 from scraper.models import CollectionResult, Product
 from scraper.normalize import classify_categories, extract_gtin, parse_price
 from scraper.shops import ShopConfig
@@ -31,7 +40,7 @@ def card_product_id(card: Tag) -> Optional[str]:
     value = template_input.get("value") if template_input else None
     if value:
         return str(value)
-    anchor = card.select_one("h2.o_wsale_products_item_title a")
+    anchor = card_anchor(card)
     href = (anchor.get("href") if anchor else "") or ""
     match = TRAILING_ID_RE.search(href.split("?")[0].rstrip("/"))
     return match.group(1) if match else None
@@ -184,15 +193,33 @@ def collect(
     return CollectionResult(config.id, products, len(discovered_ids), page_count, warnings)
 
 
+def card_anchor(card: Tag) -> Optional[Tag]:
+    """상품명과 링크가 걸린 앵커. **선택자는 여기 한 곳에만 둔다.**
+
+    캐논 파서와 현지화 수집기가 선택자를 각자 들고 있으면, 매장이 마크업을
+    바꾸는 날 한쪽만 고쳐진다. 그러면 한국어 이름이 조용히 사라지거나 엉뚱한
+    텍스트가 상품명이 된다.
+    """
+    return card.select_one("h2.o_wsale_products_item_title a")
+
+
+def card_name(card: Tag) -> str:
+    """카드에서 상품명을 뽑는다. 캐논과 현지화가 같은 규칙을 쓴다."""
+    anchor = card_anchor(card)
+    if anchor is None:
+        return ""
+    return anchor.get_text(" ", strip=True) or card.get("aria-label", "").strip()
+
+
 def parse_card(
     config: ShopConfig,
     card: Tag,
     category_definitions: list,
 ) -> Optional[Product]:
-    anchor = card.select_one("h2.o_wsale_products_item_title a")
+    anchor = card_anchor(card)
     if anchor is None:
         return None
-    name = anchor.get_text(" ", strip=True) or card.get("aria-label", "").strip()
+    name = card_name(card)
     href = anchor.get("href") or ""
     product_id = card_product_id(card)
     if not product_id or not name:
@@ -245,3 +272,162 @@ def _extract_image_url(config: ShopConfig, card: Tag) -> Optional[str]:
                     continue
                 return urljoin(f"{config.base_url}/", candidate)
     return None
+
+
+#: 로그인·차단 화면의 **구조적** 표식. 이 요소가 있으면 상품 목록이 아니다.
+#:
+#: `a[href*="/web/login"]` 은 넣지 않는다. 정상 카탈로그의 헤더·푸터에도
+#: `My Account` 로그인 링크가 있다(신선미가 실제로 그렇다). 링크 하나로
+#: 전체 수집이 막히면 그날 매장 이름이 통째로 사라진다.
+#: 입력란도 form 문맥에서만 본다. 상품 카드 자체가 `<form>` 이므로 그것은 뺀다.
+BLOCKED_SELECTORS = (
+    ("login_form", 'form[action*="/web/login"]'),
+    ("login_input", 'form:not(.oe_product_cart) input[name="password"], '
+                    'form:not(.oe_product_cart) input[name="login"]'),
+    ("cf_challenge", '[class*="cf-challenge"], [id*="cf-challenge"], '
+                     '[class*="cf-browser-verification"], [id*="challenge-form"]'),
+    ("portal_login", ".o_portal_login, .oe_login"),
+)
+
+#: 오류 문구. **본문 전체에서 찾지 않는다.** 상품명에 그 단어가 들어 있을 뿐인
+#: 정상 상품이 있다 — `Forbidden Black Rice`, `Captcha Puzzle Toy`.
+#: 제목과 알려진 오류 컨테이너에서만 인정한다.
+BLOCKED_PHRASES = ("access denied", "forbidden", "rate limit", "too many requests")
+
+#: 문구를 인정하는 자리.
+ERROR_CONTAINERS = ".o_error, .alert-danger, .error-page, #error, .o_wrap_error"
+
+
+def _blocked_marker(soup: BeautifulSoup) -> Optional[str]:
+    """로그인·차단 화면의 표식을 찾는다.
+
+    **카드가 0개일 때만 보면 안 된다.** 차단 페이지에 상품 카드 한 장이 남아
+    있으면 정상 목록으로 통과하고, 그 하나가 전체 이름을 대체할 수 있다.
+
+    반대로 **본문 문자열을 통째로 훑지도 않는다.** `Forbidden Black Rice 1kg`
+    같은 정상 상품이 차단으로 오인되면 그날 이름이 전부 사라진다. 구조를 먼저
+    보고, 문구는 제목·오류 컨테이너로 자리를 좁힌다.
+    """
+    for name, selector in BLOCKED_SELECTORS:
+        if soup.select_one(selector):
+            return name
+
+    places = []
+    if soup.title:
+        places.append(soup.title.get_text(" ", strip=True))
+    places += [node.get_text(" ", strip=True) for node in soup.select(ERROR_CONTAINERS)]
+    for text in places:
+        lowered = text.lower()
+        for phrase in BLOCKED_PHRASES:
+            if phrase in lowered:
+                return phrase
+    return None
+
+
+def _looks_like_a_catalog(html: str) -> bool:
+    """상품 목록의 골격이 있는지. 표식 검사는 `_blocked_marker` 가 따로 한다."""
+    lowered = html.lower()
+    return "oe_product_cart" in lowered or "o_wsale_products" in lowered
+
+
+def collect_localized_names(
+    catalog_base_url: str,
+    client: HttpClient,
+    max_pages: int = 200,
+) -> LocalizedFetch:
+    """현지화 상품명만 읽는다. **Odoo 전용 종료 규칙을 쓴다.**
+
+    이 매장은 마지막 페이지 뒤에 빈 페이지를 주지 않고 **마지막 페이지를 계속
+    반복한다**(실측: page 52 == 53 == 60). 그래서 Shopify 의 두 규칙이 모두
+    잘못 동작한다.
+
+      "빈 배열이면 종료"      빈 배열이 영원히 오지 않아 max_pages 까지 돈다
+      "같은 지문이면 이상"     Odoo 에서는 끝에 반드시 일어나는 정상 동작
+
+    캐논 Odoo 수집기가 이미 쓰는 규칙을 그대로 따른다 — **새 상품 ID 가 없으면
+    끝이다.** 같은 매장을 두 규칙으로 읽으면 언젠가 갈라진다.
+
+    중간 페이지가 실패하면 **거기서 멈춘다.** 뒤로 계속 가면 종료 판정이
+    "새 ID 가 있다" 로 흘러가면서, 놓친 구간을 모른 채 완전한 결과처럼 끝난다.
+    """
+    names: Dict[str, str] = {}
+    failures: List[str] = []
+    warnings: List[str] = []
+    conflicts: Set[str] = set()
+    discovered: Set[str] = set()
+    page_count = 0
+    stop_reason = ""
+
+    for page in range(1, max_pages + 1):
+        url = f"{catalog_base_url}/shop?page={page}"
+        try:
+            response = client.get(url)
+        except Exception as error:  # noqa: BLE001 - 종류를 경고에 남긴다
+            failures.append(f"localized_page_failed {url} {type(error).__name__}")
+            stop_reason = STOP_PAGE_FAILED
+            break
+
+        content_type = (response.headers.get("content-type") or "").lower()
+        if "html" not in content_type:
+            failures.append(f"localized_catalog_unrecognized {url} content-type={content_type}")
+            stop_reason = STOP_UNRECOGNIZED
+            break
+
+        soup = BeautifulSoup(response.text, "html.parser")
+        marker = _blocked_marker(soup)
+        if marker:
+            failures.append(f"localized_catalog_unrecognized {url} marker={marker}")
+            stop_reason = STOP_UNRECOGNIZED
+            break
+
+        cards = soup.select("form.oe_product_cart")
+        if not cards:
+            # 한 페이지도 못 읽었는데 카드가 없으면 목록이 아니다. 이미 정상
+            # 페이지를 읽은 뒤라면 진짜 빈 페이지일 수 있지만, 그때도 로그인·
+            # 차단 표식이 있으면 받아들이지 않는다.
+            if page_count == 0 or not _looks_like_a_catalog(response.text):
+                failures.append(f"localized_catalog_unrecognized {url}")
+                stop_reason = STOP_UNRECOGNIZED
+            else:
+                stop_reason = END_EMPTY_PAGE
+            break
+
+        page_ids: Set[str] = set()
+        for card in cards:
+            product_id = card_product_id(card)
+            if not product_id:
+                continue
+            page_ids.add(product_id)
+            if product_id in conflicts:
+                continue
+            title = clean_name(card_name(card))
+            if not title:
+                continue
+            existing = names.get(product_id)
+            if existing is not None and existing != title:
+                # 어느 쪽이 맞는지 알 수 없다. 임의로 고르면 이전에 저장된
+                # 정상 이름을 덮어쓴다. 빼면 병합이 이전 이름을 지킨다.
+                conflicts.add(product_id)
+                names.pop(product_id, None)
+                continue
+            names[product_id] = title
+
+        new_ids = page_ids - discovered
+        discovered |= page_ids
+        if not new_ids:
+            # 마지막 페이지의 반복이다. 이상이 아니라 정상 종료다.
+            stop_reason = END_NO_NEW_IDS
+            break
+        page_count += 1
+    else:
+        failures.append(f"localized_max_pages_reached {max_pages}")
+        stop_reason = STOP_MAX_PAGES
+
+    if conflicts:
+        # 순회 실패가 아니라 데이터 품질 경고다. 섞으면 이름 하나가 충돌했다고
+        # 최초 수집 전체가 막힌다.
+        warnings.append(f"localized_title_conflict {len(conflicts)}")
+    return LocalizedFetch(
+        names=names, failures=failures, warnings=warnings,
+        pages=page_count, stop_reason=stop_reason,
+    )

@@ -81,12 +81,59 @@ def test_publish_is_bound_to_a_collected_locale() -> None:
     assert "en" not in config.published_locales()
 
 
-def test_only_1004_is_switched_on_right_now() -> None:
+#: 지금 한국어를 공개하는 매장. 나머지는 매장에 언어판 자체가 없다.
+LOCALIZED_SHOPS = {"1004", "shinsunmi"}
+
+
+def test_only_the_intended_shops_are_switched_on() -> None:
     """다른 매장이 우연히 켜지면 안 된다. 매장별로 되돌릴 수 있어야 한다."""
-    assert published_locales("1004") == ("ko",)
     for shop_id in SHOPS:
-        if shop_id != "1004":
-            assert published_locales(shop_id) == (), shop_id
+        expected = ("ko",) if shop_id in LOCALIZED_SHOPS else ()
+        assert published_locales(shop_id) == expected, shop_id
+
+
+def test_every_localized_shop_has_a_collector() -> None:
+    """설정만 켜고 수집기를 안 붙이면 다른 플랫폼 수집기가 사이트를 때린다."""
+    from scraper.main import LOCALIZED_COLLECTORS
+    for shop_id in LOCALIZED_SHOPS:
+        assert SHOPS[shop_id].platform in LOCALIZED_COLLECTORS, shop_id
+
+
+def test_unsupported_platform_fails_instead_of_falling_back() -> None:
+    """cafe24 에 현지화 설정이 붙으면 Shopify 수집기가 엉뚱한 사이트를 읽는다.
+
+    fallback 은 조용히 잘못된 데이터를 만든다. 구성 오류로 실패해야 한다.
+    """
+    from scraper.main import collect_localized
+
+    config = ShopConfig(
+        "fake", "Fake", "cafe24", "https://fake.example",
+        localized_catalogs=(LocalizedCatalog("ko", "https://fake.example/ko", publish=True),),
+    )
+
+    with pytest.raises(RuntimeError, match="현지화 수집기가 없다"):
+        collect_localized(config, object(), [], None, 10)
+
+
+def test_each_platform_uses_its_own_collector() -> None:
+    from scraper.main import LOCALIZED_COLLECTORS
+    from scraper.adapters import odoo, shopify
+
+    assert LOCALIZED_COLLECTORS["shopify"] is shopify.collect_localized_names
+    assert LOCALIZED_COLLECTORS["odoo"] is odoo.collect_localized_names
+    assert LOCALIZED_COLLECTORS["shopify"] is not LOCALIZED_COLLECTORS["odoo"]
+
+
+def test_first_run_gate_is_set_where_it_matters() -> None:
+    """최초 수집에서 일부만 받은 결과가 공개되면 안 된다."""
+    for shop_id in LOCALIZED_SHOPS:
+        for catalog in SHOPS[shop_id].localized_catalogs:
+            assert catalog.min_initial_coverage > 0, shop_id
+
+
+def test_coverage_must_be_a_ratio() -> None:
+    with pytest.raises(ValueError):
+        LocalizedCatalog("ko", "https://x.example/ko", min_initial_coverage=1.5)
 
 
 def test_unknown_shop_publishes_nothing() -> None:
@@ -182,7 +229,9 @@ def test_conflicting_title_drops_the_id_instead_of_picking_one() -> None:
     fetch = collect_localized_names("https://x.example/ko", client)
 
     assert fetch.names == {"2": "고추장"}, "충돌한 ID 는 아예 빠진다"
-    assert any("localized_title_conflict" in f for f in fetch.failures)
+    assert any("localized_title_conflict" in w for w in fetch.warnings)
+    assert fetch.failures == [], "충돌은 순회 실패가 아니다"
+    assert fetch.traversal_complete is True
 
 
 def test_conflicted_id_is_not_re_added_when_it_shows_up_again() -> None:

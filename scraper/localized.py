@@ -34,6 +34,16 @@ MAX_NAME_LENGTH = 300
 #: 받아들이는 언어 코드. 오타나 쓰레기 키가 공개 인덱스에 실리면 안 된다.
 ALLOWED_LOCALES = frozenset({"ko", "en"})
 
+#: 끝까지 온전히 돈 것으로 인정하는 종료 사유.
+END_NO_NEW_IDS = "end_no_new_ids"      # Odoo. 마지막 페이지를 무한 반복한다
+END_EMPTY_PAGE = "end_empty_page"      # Shopify. 빈 배열이 온다
+NORMAL_STOP_REASONS = frozenset({END_NO_NEW_IDS, END_EMPTY_PAGE})
+
+STOP_MAX_PAGES = "max_pages"
+STOP_PAGE_FAILED = "page_failed"
+STOP_UNRECOGNIZED = "catalog_unrecognized"
+STOP_REPEATED_PAGE = "repeated_page"
+
 COMPLETE = "complete"
 PARTIAL = "partial"
 FAILED = "failed"
@@ -70,9 +80,27 @@ class LocalizedFetch:
     """
 
     names: Dict[str, str] = field(default_factory=dict)
-    #: 어댑터가 스스로 감지한 이상. 비어 있어야 정상이다.
+    #: **순회 실패.** 페이지 오류·차단·max_pages·반복 이상처럼 "무엇을 못
+    #: 읽었는지 모른다" 는 것들이다. 최초 관문이 이것만 본다.
     failures: List[str] = field(default_factory=list)
+    #: **데이터 품질 경고.** 끝까지 잘 읽었는데 일부 이름이 이상한 경우다.
+    #: 제목 충돌이 여기 온다. 상태를 `partial` 로 만들되 순회는 완료로 본다.
+    #: 섞으면 이름 하나가 충돌했다고 최초 수집 전체가 막힌다.
+    warnings: List[str] = field(default_factory=list)
     pages: int = 0
+    #: 왜 멈췄는지. `failures` 문자열로 정상 종료와 실패 종료를 추측하지 않는다.
+    #: 플랫폼마다 정상 종료의 모습이 다르다 — Shopify 는 빈 배열, Odoo 는
+    #: 새 ID 없음. 같은 "페이지 반복" 이 한쪽에서는 이상이고 한쪽에서는 정상이다.
+    stop_reason: str = ""
+
+    @property
+    def traversal_complete(self) -> bool:
+        """끝까지 온전히 순회했는가.
+
+        확보율이 아무리 높아도 순회가 중간에 끊겼으면 **무엇을 놓쳤는지 모른다.**
+        최초 수집에서 이 구분이 공개 여부를 가른다.
+        """
+        return self.stop_reason in NORMAL_STOP_REASONS and not self.failures
 
 
 @dataclass
@@ -145,7 +173,7 @@ def detect_failures(
     급감은 **고유 상품 기준끼리** 비교한다. 캐논에 없는 localized-only ID 는
     확보율에서 뺀다 — 매장이 안 파는 상품을 세면 확보율이 부풀려진다.
     """
-    problems = list(fetch.failures)
+    problems = list(fetch.failures) + list(fetch.warnings)
     if not fetch.names:
         problems.append("localized_names_empty")
     if max_pages and fetch.pages >= max_pages:
@@ -176,6 +204,7 @@ def merge_localized(
     previous_status: Optional[LocaleStatus] = None,
     max_pages: int = 0,
     error: Optional[str] = None,
+    min_initial_coverage: float = 0.0,
 ) -> Tuple[List[Product], LocaleStatus]:
     """현지화 이름을 상품에 붙이고 상태를 만든다.
 
@@ -206,6 +235,11 @@ def merge_localized(
         fatal = not incoming or any(
             p.startswith(("localized_names_empty", "localized_count_dropped")) for p in problems
         )
+        problems += _initial_gate(
+            fetch, previous_status, min_initial_coverage,
+            observed_in_canonical, len(canonical_ids),
+        )
+        fatal = fatal or any(p.startswith("localized_initial_") for p in problems)
 
     applied = {} if fatal else incoming
     same_product = _same_product_ids(products, previous_urls)
@@ -241,6 +275,41 @@ def merge_localized(
     previous_success = previous_status.last_success_at if previous_status else None
     status.last_success_at = attempted if status.status == COMPLETE else previous_success
     return merged, status
+
+
+def _initial_gate(
+    fetch: LocalizedFetch,
+    previous_status: Optional[LocaleStatus],
+    minimum: float,
+    observed_in_canonical: int,
+    canonical_products: int,
+) -> List[str]:
+    """최초 수집에서 일부만 받은 결과를 공개하지 않는다.
+
+    이미 정상 수집한 이력이 있으면 급감 방어와 이전 이름 보존이 지켜주므로
+    이 관문은 **한 번도 성공한 적이 없을 때만** 건다.
+
+    **관문은 "정상적으로 끝까지 순회한 경우의 최소 ID 확보율" 이다.**
+    페이지 실패·로그인 HTML·max_pages 도달처럼 순회가 불완전하면 확보율이
+    99% 여도 최초 실행에서는 하나도 적용하지 않는다. 무엇을 놓쳤는지 모르는
+    상태에서 "대부분 받았다" 는 근거가 되지 않는다.
+
+    반대로 끝까지 정상적으로 돌았는데 매장이 일부 상품의 이름을 주지 않은
+    것은 정상이다. 그때는 확보율만 본다.
+    """
+    if minimum <= 0:
+        return []
+    if previous_status is not None and previous_status.last_success_at:
+        return []  # 최초가 아니다
+
+    if not fetch.traversal_complete:
+        return [f"localized_initial_traversal_incomplete {fetch.stop_reason or 'unknown'}"]
+    if not canonical_products:
+        return []
+    coverage = observed_in_canonical / canonical_products
+    if coverage < minimum:
+        return [f"localized_initial_coverage_low {coverage:.3f} < {minimum}"]
+    return []
 
 
 def _status_of(

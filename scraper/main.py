@@ -66,6 +66,15 @@ def regenerate_classified(data_root: Path, generated_at: str) -> Dict[str, Any]:
     return payload
 
 
+#: 플랫폼별 현지화 이름 수집기. **fallback 을 두지 않는다.** 지원하지 않는
+#: 플랫폼에 설정이 붙으면 Shopify 수집기가 엉뚱한 사이트를 읽는 대신
+#: 구성 오류로 실패해야 한다.
+LOCALIZED_COLLECTORS = {
+    "shopify": shopify.collect_localized_names,
+    "odoo": odoo.collect_localized_names,
+}
+
+
 def collect_localized(
     config, client, products, previous, max_pages: int
 ) -> Dict[str, "localized.LocaleStatus"]:
@@ -77,6 +86,13 @@ def collect_localized(
     """
     if not config.localized_catalogs:
         return {}
+    collector = LOCALIZED_COLLECTORS.get(config.platform)
+    if collector is None:
+        # 설정 오류는 숨기지 않는다. 현지화 실패는 fail-soft 지만 이것은
+        # 사람이 잘못 적은 것이라 조용히 넘어가면 영영 모른다.
+        raise RuntimeError(
+            f"{config.id}: {config.platform} 플랫폼에는 현지화 수집기가 없다"
+        )
 
     stored = (previous or {}).get("products", []) or []
     previous_urls, previous_names = localized.previous_maps(stored)
@@ -88,7 +104,7 @@ def collect_localized(
         fetch = None
         error = None
         try:
-            fetch = shopify.collect_localized_names(catalog.base_url, client, max_pages)
+            fetch = collector(catalog.base_url, client, max_pages)
         except Exception as exc:  # noqa: BLE001 - 부가 경로가 본 수집을 죽이지 않는다
             error = f"{type(exc).__name__}: {exc}"
             print(f"[{config.id}] localized {catalog.locale} 실패: {error}", flush=True)
@@ -102,6 +118,7 @@ def collect_localized(
             previous_status=localized.status_from_dict(saved_status.get(catalog.locale)),
             max_pages=max_pages,
             error=error,
+            min_initial_coverage=catalog.min_initial_coverage,
         )
         localized.assert_canonical_unchanged(before, merged)
         products[:] = merged
