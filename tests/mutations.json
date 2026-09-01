@@ -1202,5 +1202,75 @@
     "tests": "tests/test_localized_shops.py",
     "find": "    allowed = published_locales(shop)",
     "replace": "    allowed = published_locales(shop) or (\"ko\",)"
+  },
+  {
+    "label": "Odoo 는 새 ID 없음으로 종료",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "        if not new_ids:\n            # 마지막 페이지의 반복이다. 이상이 아니라 정상 종료다.\n            stop_reason = END_NO_NEW_IDS\n            break",
+    "replace": "        if False:\n            stop_reason = END_NO_NEW_IDS\n            break"
+  },
+  {
+    "label": "중간 페이지 실패는 거기서 멈춘다",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "            failures.append(f\"localized_page_failed {url} {type(error).__name__}\")\n            stop_reason = STOP_PAGE_FAILED\n            break",
+    "replace": "            failures.append(f\"localized_page_failed {url} {type(error).__name__}\")\n            continue"
+  },
+  {
+    "label": "로그인·차단 HTML 을 목록으로 보지 않는다",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "            if page_count == 0 or not _looks_like_a_catalog(response.text):",
+    "replace": "            if False:"
+  },
+  {
+    "label": "HTML 아닌 응답을 거부한다",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "        if \"html\" not in content_type:",
+    "replace": "        if False:"
+  },
+  {
+    "label": "최초 순회가 불완전하면 적용하지 않는다",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    if not fetch.traversal_complete:\n        return [f\"localized_initial_traversal_incomplete {fetch.stop_reason or 'unknown'}\"]",
+    "replace": "    if False:\n        return []"
+  },
+  {
+    "label": "최초 확보율 문턱",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    if coverage < minimum:",
+    "replace": "    if False:"
+  },
+  {
+    "label": "관문은 최초 실행에만 건다",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    if previous_status is not None and previous_status.last_success_at:\n        return []  # 최초가 아니다",
+    "replace": "    pass"
+  },
+  {
+    "label": "정상 종료 사유만 순회 완료로 인정",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "        return self.stop_reason in NORMAL_STOP_REASONS and not self.failures",
+    "replace": "        return True"
+  },
+  {
+    "label": "플랫폼별 수집기를 고른다",
+    "file": "scraper/main.py",
+    "tests": "tests/test_localized_shops.py",
+    "find": "    collector = LOCALIZED_COLLECTORS.get(config.platform)",
+    "replace": "    collector = LOCALIZED_COLLECTORS.get(config.platform, shopify.collect_localized_names)"
+  },
+  {
+    "label": "Odoo 이름 선택자를 공용 함수로",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    anchor = card_anchor(card)\n    if anchor is None:\n        return \"\"",
+    "replace": "    anchor = card.select_one(\"h2.o_wsale_products_item_title a\")\n    if anchor is None:\n        return \"\""
   }
 ]

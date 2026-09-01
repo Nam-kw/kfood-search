@@ -20,12 +20,18 @@ class LocalizedCatalog:
     locale: str
     base_url: str
     publish: bool = False
+    #: 한 번도 성공한 적이 없을 때 요구하는 최소 ID 확보율.
+    #: **끝까지 정상적으로 순회한 경우에만 이 값을 본다.** 순회가 끊겼으면
+    #: 확보율이 99% 여도 최초 실행에서는 하나도 적용하지 않는다.
+    min_initial_coverage: float = 0.0
 
     def __post_init__(self) -> None:
         if self.locale not in ALLOWED_LOCALES:
             raise ValueError(f"허용하지 않는 언어 코드: {self.locale!r}")
         if not self.base_url.startswith("https://"):
             raise ValueError(f"현지화 경로는 HTTPS 여야 한다: {self.base_url!r}")
+        if not 0.0 <= self.min_initial_coverage <= 1.0:
+            raise ValueError(f"확보율은 0~1 이다: {self.min_initial_coverage!r}")
 
 
 @dataclass(frozen=True)
@@ -66,10 +72,21 @@ SHOPS: Dict[str, ShopConfig] = {
         min_populated_pages=2,
         # 2026-08-30 확인: 같은 상품 ID 로 한국어 제목을 돌려준다.
         #   Uni, Sea Urchin → 성게알 · Thai Hog Plum → 태국 호그 플럼
-        localized_catalogs=(LocalizedCatalog("ko", "https://1004gourmet.com/ko", publish=True),),
+        localized_catalogs=(LocalizedCatalog(
+            "ko", "https://1004gourmet.com/ko", publish=True, min_initial_coverage=0.80),),
     ),
     "asaks": ShopConfig("asaks", "ASAK Supermarket", "shopify", "https://asaksuae.com", min_populated_pages=2),
-    "shinsunmi": ShopConfig("shinsunmi", "Shin Sun Mi Mart", "odoo", "https://shinsunmi.ae", min_populated_pages=2),
+    "shinsunmi": ShopConfig(
+        "shinsunmi",
+        "Shin Sun Mi Mart",
+        "odoo",
+        "https://shinsunmi.ae",
+        min_populated_pages=2,
+        # 2026-09-01 확인: 같은 상품 ID 로 한국어 제목을 돌려준다. 1,025개 전수 일치.
+        #   SHINSUNMI Wheat Udon Noodles 1KG → 신선미 생우동짜장 1KG
+        localized_catalogs=(LocalizedCatalog(
+            "ko", "https://shinsunmi.ae/ko_KR", publish=True, min_initial_coverage=0.80),),
+    ),
     "onemart": ShopConfig(
         "onemart",
         "Dubai One Mart",
