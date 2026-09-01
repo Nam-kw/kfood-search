@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-01T10:56:54Z",
-    "product_count": 1025,
-    "discovered_count": 1025,
+    "fetched_at": "2026-09-01T17:19:47Z",
+    "product_count": 1022,
+    "discovered_count": 1022,
     "page_count": 52,
     "price_success_rate": 1.0,
-    "image_count": 1025,
+    "image_count": 1022,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 1008/1025 from 28 categories"
+      "source_categories 1005/1022 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1025,
-        "canonical_rows": 1025,
-        "observed_products": 1025,
-        "applied_products": 1025,
-        "applied_rows": 1025,
+        "canonical_products": 1022,
+        "canonical_rows": 1022,
+        "observed_products": 1022,
+        "applied_products": 1022,
+        "applied_rows": 1022,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9093,
-        "last_attempt_at": "2026-09-01T11:04:21Z",
-        "last_success_at": "2026-09-01T11:04:21Z",
+        "hangul_ratio": 0.909,
+        "last_attempt_at": "2026-09-01T17:34:17Z",
+        "last_success_at": "2026-09-01T17:34:17Z",
         "last_error": null
       }
     }
@@ -5312,32 +5312,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13191",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Goso 134G (Exp: 28-Sep-2026)",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Goso 134G (Exp: 28-Sep-2026)",
-      "price": 4.47,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0047-lotte-snack-kkokkalcorn-goso-134g-exp-28-sep-2026-13191",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12744/image_1024/%5BGR-SNACK-0047%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Goso%20134G%20(Exp:%2028-Sep-2026)?unique=47d4f9d",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 꼬깔콘(고소한맛) 134G (Exp: 28-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13192",
       "source_variant_id": null,
       "variant_name": null,
@@ -7198,9 +7172,9 @@
       "name_clean": "CJ Freshway Doenjang, Soybean Paste 14kg",
       "price": 155.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0010-cj-freshway-doenjang-soybean-paste-14kg-13401",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12954/image_1024/%5BGR-SAUCE-0010%5D%20CJ%20Freshway%20Doenjang,%20Soybean%20Paste%2014kg?unique=e0d847c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12954/image_1024/%5BGR-SAUCE-0010%5D%20CJ%20Freshway%20Doenjang,%20Soybean%20Paste%2014kg?unique=36f84d1",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -14924,32 +14898,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "15706",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JINKUI Honey Mustard Sauce 230G",
-      "name_clean": "JINKUI Honey Mustard Sauce 230G",
-      "price": 18.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0083-jinkui-honey-mustard-sauce-230g-15706",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15241/image_1024/%5BGR-SAUCE-0083%5D%20JINKUI%20Honey%20Mustard%20Sauce%20230G?unique=535b57a",
-      "source_categories": [
-        "Sauce",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "진쿠이 허니 머스타드 소스 230g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "15774",
       "source_variant_id": null,
       "variant_name": null,
@@ -16141,33 +16089,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17258",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HETBAHN Honey Rice 210g (Exp: 22-Sep-2026)",
-      "name_clean": "HETBAHN Honey Rice 210g (Exp: 22-Sep-2026)",
-      "price": 4.35,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007904092-hetbahn-honey-rice-210g-exp-22-sep-2026-17258",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16793/image_1024/%5B8801007904092%5D%20HETBAHN%20Honey%20Rice%20210g%20(Exp:%2022-Sep-2026)?unique=9c15f9e",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion",
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "햇반 꿀약밥 210g (Exp: 22-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007904092",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17261",
       "source_variant_id": null,
       "variant_name": null,
@@ -16584,7 +16505,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801045799476-ottogi-light-tuna-vegetable-135g-17288",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16823/image_1024/%5B8801045799476%5D%20OTTOGI%20Light%20Tuna%20Vegetable%20135G?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16823/image_1024/%5B8801045799476%5D%20OTTOGI%20Light%20Tuna%20Vegetable%20135G?unique=b98a1ea",
       "source_categories": [
         "Canned Seafood"
       ],
@@ -18891,7 +18812,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007649238-cj-corn-syrup-5kg-17752",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17287/image_1024/%5B8801007649238%5D%20CJ%20Corn%20Syrup%205kg?unique=a9e4d71",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17287/image_1024/%5B8801007649238%5D%20CJ%20Corn%20Syrup%205kg?unique=4c32929",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -25509,7 +25430,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/880106651409-sajo-oyang-fried-seaweed-rolls-1kg-18547",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18082/image_1024/%5B880106651409%5D%20SAJO%20OYANG%20Fried%20Seaweed%20Rolls%201kg?unique=be37b52",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18082/image_1024/%5B880106651409%5D%20SAJO%20OYANG%20Fried%20Seaweed%20Rolls%201kg?unique=0c36e21",
       "source_categories": [
         "Frozen Food"
       ],
@@ -25763,7 +25684,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052739045-chung-jung-one-sunchang-gochujang14kg-18563",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18098/image_1024/%5B8801052739045%5D%20CHUNG%20JUNG%20ONE%20Sunchang%20Gochujang14kg?unique=66e7025",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18098/image_1024/%5B8801052739045%5D%20CHUNG%20JUNG%20ONE%20Sunchang%20Gochujang14kg?unique=166eeba",
       "source_categories": [
         "B2B & Wholesale"
       ],
