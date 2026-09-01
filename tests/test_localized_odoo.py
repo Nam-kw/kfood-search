@@ -382,8 +382,9 @@ def test_a_title_conflict_does_not_block_the_whole_first_run() -> None:
     """
     from tests.test_localized_shops import FakeClient as ShopifyClient
 
+    # 캐논 100개를 모두 받고 그중 1개만 충돌한다. 99개가 남아야 한다.
     fetch = collect_shopify_names("https://x.example/ko", ShopifyClient({
-        1: {"products": [{"id": i, "title": f"이름{i}"} for i in range(1, 100)]},
+        1: {"products": [{"id": i, "title": f"이름{i}"} for i in range(1, 101)]},
         2: {"products": [{"id": 1, "title": "다른 이름"}, {"id": 200, "title": "추가"}]},
         3: {"products": []},
     }))
@@ -391,11 +392,13 @@ def test_a_title_conflict_does_not_block_the_whole_first_run() -> None:
     assert fetch.traversal_complete is True, "끝까지 읽었다"
     assert fetch.failures == []
     assert any("localized_title_conflict" in w for w in fetch.warnings)
+    assert len(fetch.names) == 100, "캐논 100개 중 1개가 빠지고 캐논 밖 1개가 들어온다"
 
     _, status = gate(fetch)
 
     assert status.status == PARTIAL, "완전하지는 않지만 실패도 아니다"
-    assert status.applied_products == 98, "충돌한 1개만 빠진다"
+    assert status.applied_products == 99, "충돌한 1개만 빠진다"
+    assert status.localized_only_products == 1, "id 200 은 캐논에 없다"
     # 경고가 상태에 남지 않으면 운영자가 무엇이 이상했는지 알 수 없다.
     assert "localized_title_conflict" in (status.last_error or ""), (
         "품질 경고를 status 에 싣지 않으면 조용히 묻힌다"
@@ -414,3 +417,42 @@ def test_traversal_failure_still_blocks_even_with_high_coverage() -> None:
 
     assert status.status == FAILED
     assert status.applied_products == 0
+
+
+def test_product_names_containing_error_words_are_not_treated_as_blocks() -> None:
+    """회귀 — 본문 전체에서 문구를 찾아 정상 상품이 차단으로 오인됐다.
+
+    그날 매장 이름이 전부 사라진다. 구조를 먼저 보고, 문구는 제목·오류
+    컨테이너로 자리를 좁힌다.
+    """
+    innocent = ["Forbidden Black Rice 1kg", "Rate Limit Coffee",
+                "Captcha Puzzle Toy", "Access Denied Hot Sauce"]
+    client = FakeClient({
+        1: page_html([(str(i), name) for i, name in enumerate(innocent, start=1)]),
+        2: page_html([]),
+    })
+
+    fetch = collect_localized_names("https://x.example/ko_KR", client)
+
+    assert len(fetch.names) == len(innocent)
+    assert fetch.traversal_complete is True
+    assert fetch.failures == []
+
+
+@pytest.mark.parametrize("tag,extra,in_head", [
+    ("cf_challenge", '<div class="cf-challenge">확인 중</div>', False),
+    ("login_form", '<form action="/web/login"><input name="login"/></form>', False),
+    ("error_container", '<div class="alert-danger">Access denied</div>', False),
+    ("title", "<title>403 Forbidden</title>", True),
+])
+def test_real_blocks_are_still_caught_even_with_cards(tag, extra, in_head) -> None:
+    """반례 — 오탐을 없앤다고 진짜 차단까지 통과시키면 안 된다."""
+    html = page_html([("1", "간장")])
+    html = (html.replace("<html>", f"<html><head>{extra}</head>") if in_head
+            else html.replace("</body>", extra + "</body>"))
+
+    fetch = collect_localized_names("https://x.example/ko_KR", FakeClient({1: html}))
+
+    assert fetch.names == {}, f"{tag} 를 통과시키면 안 된다"
+    assert fetch.stop_reason == STOP_UNRECOGNIZED
+    assert fetch.traversal_complete is False

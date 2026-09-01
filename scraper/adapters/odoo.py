@@ -274,25 +274,47 @@ def _extract_image_url(config: ShopConfig, card: Tag) -> Optional[str]:
     return None
 
 
-#: 로그인·차단 화면의 표식. HTTP 200 이어도 상품 목록이 아니다.
-BLOCKED_MARKERS = (
-    "/web/login", "oe_login", 'name="login"', "o_portal_login",
-    "cf-challenge", "cf-browser-verification", "captcha",
-    "access denied", "forbidden", "rate limit",
+#: 로그인·차단 화면의 **구조적** 표식. 이 요소가 있으면 상품 목록이 아니다.
+BLOCKED_SELECTORS = (
+    ("login_form", 'form[action*="/web/login"], a[href*="/web/login"]'),
+    ("login_input", 'input[name="login"], input[name="password"]'),
+    ("cf_challenge", '[class*="cf-challenge"], [id*="cf-challenge"], '
+                     '[class*="cf-browser-verification"], [id*="challenge-form"]'),
+    ("portal_login", ".o_portal_login, .oe_login"),
 )
 
+#: 오류 문구. **본문 전체에서 찾지 않는다.** 상품명에 그 단어가 들어 있을 뿐인
+#: 정상 상품이 있다 — `Forbidden Black Rice`, `Captcha Puzzle Toy`.
+#: 제목과 알려진 오류 컨테이너에서만 인정한다.
+BLOCKED_PHRASES = ("access denied", "forbidden", "rate limit", "too many requests")
 
-def _blocked_marker(html: str) -> Optional[str]:
+#: 문구를 인정하는 자리.
+ERROR_CONTAINERS = ".o_error, .alert-danger, .error-page, #error, .o_wrap_error"
+
+
+def _blocked_marker(soup: BeautifulSoup) -> Optional[str]:
     """로그인·차단 화면의 표식을 찾는다.
 
     **카드가 0개일 때만 보면 안 된다.** 차단 페이지에 상품 카드 한 장이 남아
     있으면 정상 목록으로 통과하고, 그 하나가 전체 이름을 대체할 수 있다.
-    매 응답에서 파싱 전에 본다.
+
+    반대로 **본문 문자열을 통째로 훑지도 않는다.** `Forbidden Black Rice 1kg`
+    같은 정상 상품이 차단으로 오인되면 그날 이름이 전부 사라진다. 구조를 먼저
+    보고, 문구는 제목·오류 컨테이너로 자리를 좁힌다.
     """
-    lowered = html.lower()
-    for marker in BLOCKED_MARKERS:
-        if marker in lowered:
-            return marker
+    for name, selector in BLOCKED_SELECTORS:
+        if soup.select_one(selector):
+            return name
+
+    places = []
+    if soup.title:
+        places.append(soup.title.get_text(" ", strip=True))
+    places += [node.get_text(" ", strip=True) for node in soup.select(ERROR_CONTAINERS)]
+    for text in places:
+        lowered = text.lower()
+        for phrase in BLOCKED_PHRASES:
+            if phrase in lowered:
+                return phrase
     return None
 
 
@@ -345,13 +367,13 @@ def collect_localized_names(
             stop_reason = STOP_UNRECOGNIZED
             break
 
-        marker = _blocked_marker(response.text)
+        soup = BeautifulSoup(response.text, "html.parser")
+        marker = _blocked_marker(soup)
         if marker:
             failures.append(f"localized_catalog_unrecognized {url} marker={marker}")
             stop_reason = STOP_UNRECOGNIZED
             break
 
-        soup = BeautifulSoup(response.text, "html.parser")
         cards = soup.select("form.oe_product_cart")
         if not cards:
             # 한 페이지도 못 읽었는데 카드가 없으면 목록이 아니다. 이미 정상
