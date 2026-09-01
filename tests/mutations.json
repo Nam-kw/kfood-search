@@ -1158,7 +1158,7 @@
     "label": "반복 페이지에서 멈춘다",
     "file": "scraper/adapters/shopify.py",
     "tests": "tests/test_localized_shops.py",
-    "find": "        if fingerprint in seen_pages:\n            failures.append(f\"localized_page_repeated {url}\")\n            break",
+    "find": "        if fingerprint in seen_pages:\n            failures.append(f\"localized_page_repeated {url}\")\n            stop_reason = STOP_REPEATED_PAGE\n            break",
     "replace": "        if False:\n            pass"
   },
   {
@@ -1272,5 +1272,40 @@
     "tests": "tests/test_localized_odoo.py",
     "find": "    anchor = card_anchor(card)\n    if anchor is None:\n        return \"\"",
     "replace": "    anchor = card.select_one(\"h2.o_wsale_products_item_title a\")\n    if anchor is None:\n        return \"\""
+  },
+  {
+    "label": "Shopify 도 정상 종료 사유를 남긴다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "            stop_reason = END_EMPTY_PAGE\n            break",
+    "replace": "            break"
+  },
+  {
+    "label": "Shopify 반복 페이지 종료 사유",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "            stop_reason = STOP_REPEATED_PAGE\n            break",
+    "replace": "            break"
+  },
+  {
+    "label": "차단 표식을 카드 파싱 전에 본다",
+    "file": "scraper/adapters/odoo.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "        marker = _blocked_marker(response.text)\n        if marker:",
+    "replace": "        marker = None\n        if marker:"
+  },
+  {
+    "label": "제목 충돌은 순회 실패가 아니다",
+    "file": "scraper/adapters/shopify.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "        warnings.append(f\"localized_title_conflict {len(conflicts)}\")",
+    "replace": "        failures.append(f\"localized_title_conflict {len(conflicts)}\")"
+  },
+  {
+    "label": "품질 경고도 상태에 반영된다",
+    "file": "scraper/localized.py",
+    "tests": "tests/test_localized_odoo.py",
+    "find": "    problems = list(fetch.failures) + list(fetch.warnings)",
+    "replace": "    problems = list(fetch.failures)"
   }
 ]

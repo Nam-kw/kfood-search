@@ -4,7 +4,13 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 from urllib.parse import urlencode
 
 from scraper.http import HttpClient
-from scraper.localized import LocalizedFetch, clean_name
+from scraper.localized import (
+    END_EMPTY_PAGE,
+    STOP_MAX_PAGES,
+    STOP_REPEATED_PAGE,
+    LocalizedFetch,
+    clean_name,
+)
 from scraper.models import CollectionResult, Product
 from scraper.normalize import classify_categories, normalize_gtin
 from scraper.shops import ShopConfig
@@ -248,9 +254,11 @@ def collect_localized_names(
     """
     names: Dict[str, str] = {}
     failures: List[str] = []
+    warnings: List[str] = []
     conflicts: Set[str] = set()
     page_count = 0
     seen_pages: Set[frozenset] = set()
+    stop_reason = ""
 
     for page in range(1, max_pages + 1):
         query = urlencode({"limit": 250, "page": page})
@@ -263,6 +271,7 @@ def collect_localized_names(
 
         source_products = payload.get("products", [])
         if not isinstance(source_products, list) or not source_products:
+            stop_reason = END_EMPTY_PAGE
             break
         # 같은 상품 집합이 다시 오면 페이지 파라미터가 무시되는 것이다.
         # 그대로 두면 max_pages 까지 돌면서 성공처럼 끝난다. 이 페이지는
@@ -270,6 +279,7 @@ def collect_localized_names(
         fingerprint = frozenset(str(item.get("id")) for item in source_products)
         if fingerprint in seen_pages:
             failures.append(f"localized_page_repeated {url}")
+            stop_reason = STOP_REPEATED_PAGE
             break
         seen_pages.add(fingerprint)
         page_count += 1
@@ -293,6 +303,15 @@ def collect_localized_names(
                 continue
             names[product_id] = title
 
+    else:
+        failures.append(f"localized_max_pages_reached {max_pages}")
+        stop_reason = STOP_MAX_PAGES
+
     if conflicts:
-        failures.append(f"localized_title_conflict {len(conflicts)}")
-    return LocalizedFetch(names=names, failures=failures, pages=page_count)
+        # 순회는 끝났고 이름 몇 개가 이상할 뿐이다. `failures` 에 넣으면
+        # 충돌 하나로 최초 수집 전체가 막힌다.
+        warnings.append(f"localized_title_conflict {len(conflicts)}")
+    return LocalizedFetch(
+        names=names, failures=failures, warnings=warnings,
+        pages=page_count, stop_reason=stop_reason,
+    )

@@ -80,8 +80,13 @@ class LocalizedFetch:
     """
 
     names: Dict[str, str] = field(default_factory=dict)
-    #: 어댑터가 스스로 감지한 이상. 비어 있어야 정상이다.
+    #: **순회 실패.** 페이지 오류·차단·max_pages·반복 이상처럼 "무엇을 못
+    #: 읽었는지 모른다" 는 것들이다. 최초 관문이 이것만 본다.
     failures: List[str] = field(default_factory=list)
+    #: **데이터 품질 경고.** 끝까지 잘 읽었는데 일부 이름이 이상한 경우다.
+    #: 제목 충돌이 여기 온다. 상태를 `partial` 로 만들되 순회는 완료로 본다.
+    #: 섞으면 이름 하나가 충돌했다고 최초 수집 전체가 막힌다.
+    warnings: List[str] = field(default_factory=list)
     pages: int = 0
     #: 왜 멈췄는지. `failures` 문자열로 정상 종료와 실패 종료를 추측하지 않는다.
     #: 플랫폼마다 정상 종료의 모습이 다르다 — Shopify 는 빈 배열, Odoo 는
@@ -168,7 +173,7 @@ def detect_failures(
     급감은 **고유 상품 기준끼리** 비교한다. 캐논에 없는 localized-only ID 는
     확보율에서 뺀다 — 매장이 안 파는 상품을 세면 확보율이 부풀려진다.
     """
-    problems = list(fetch.failures)
+    problems = list(fetch.failures) + list(fetch.warnings)
     if not fetch.names:
         problems.append("localized_names_empty")
     if max_pages and fetch.pages >= max_pages:

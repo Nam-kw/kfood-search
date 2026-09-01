@@ -282,16 +282,23 @@ BLOCKED_MARKERS = (
 )
 
 
-def _looks_like_a_catalog(html: str) -> bool:
-    """상품 목록 페이지의 모습인지 본다.
+def _blocked_marker(html: str) -> Optional[str]:
+    """로그인·차단 화면의 표식을 찾는다.
 
-    HTTP 200 만으로 성공이라고 하지 않는다. 로그인 화면도 차단 안내도 200 이다.
-    카드가 0개인 것과 로그인 HTML 이 온 것을 같은 "빈 페이지" 로 다루면,
-    매장이 우리를 막은 날 조용히 이름을 전부 잃는다.
+    **카드가 0개일 때만 보면 안 된다.** 차단 페이지에 상품 카드 한 장이 남아
+    있으면 정상 목록으로 통과하고, 그 하나가 전체 이름을 대체할 수 있다.
+    매 응답에서 파싱 전에 본다.
     """
     lowered = html.lower()
-    if any(marker in lowered for marker in BLOCKED_MARKERS):
-        return False
+    for marker in BLOCKED_MARKERS:
+        if marker in lowered:
+            return marker
+    return None
+
+
+def _looks_like_a_catalog(html: str) -> bool:
+    """상품 목록의 골격이 있는지. 표식 검사는 `_blocked_marker` 가 따로 한다."""
+    lowered = html.lower()
     return "oe_product_cart" in lowered or "o_wsale_products" in lowered
 
 
@@ -317,6 +324,7 @@ def collect_localized_names(
     """
     names: Dict[str, str] = {}
     failures: List[str] = []
+    warnings: List[str] = []
     conflicts: Set[str] = set()
     discovered: Set[str] = set()
     page_count = 0
@@ -334,6 +342,12 @@ def collect_localized_names(
         content_type = (response.headers.get("content-type") or "").lower()
         if "html" not in content_type:
             failures.append(f"localized_catalog_unrecognized {url} content-type={content_type}")
+            stop_reason = STOP_UNRECOGNIZED
+            break
+
+        marker = _blocked_marker(response.text)
+        if marker:
+            failures.append(f"localized_catalog_unrecognized {url} marker={marker}")
             stop_reason = STOP_UNRECOGNIZED
             break
 
@@ -382,7 +396,10 @@ def collect_localized_names(
         stop_reason = STOP_MAX_PAGES
 
     if conflicts:
-        failures.append(f"localized_title_conflict {len(conflicts)}")
+        # 순회 실패가 아니라 데이터 품질 경고다. 섞으면 이름 하나가 충돌했다고
+        # 최초 수집 전체가 막힌다.
+        warnings.append(f"localized_title_conflict {len(conflicts)}")
     return LocalizedFetch(
-        names=names, failures=failures, pages=page_count, stop_reason=stop_reason
+        names=names, failures=failures, warnings=warnings,
+        pages=page_count, stop_reason=stop_reason,
     )

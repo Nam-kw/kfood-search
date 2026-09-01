@@ -229,7 +229,9 @@ def test_conflicting_title_drops_the_id_instead_of_picking_one() -> None:
     fetch = collect_localized_names("https://x.example/ko", client)
 
     assert fetch.names == {"2": "고추장"}, "충돌한 ID 는 아예 빠진다"
-    assert any("localized_title_conflict" in f for f in fetch.failures)
+    assert any("localized_title_conflict" in w for w in fetch.warnings)
+    assert fetch.failures == [], "충돌은 순회 실패가 아니다"
+    assert fetch.traversal_complete is True
 
 
 def test_conflicted_id_is_not_re_added_when_it_shows_up_again() -> None:

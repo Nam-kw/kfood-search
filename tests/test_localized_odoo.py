@@ -14,8 +14,10 @@ from __future__ import annotations
 import pytest
 
 from scraper.adapters.odoo import collect_localized_names
+from scraper.adapters.shopify import collect_localized_names as collect_shopify_names
 from scraper.localized import (
     COMPLETE,
+    PARTIAL,
     END_NO_NEW_IDS,
     FAILED,
     STOP_MAX_PAGES,
@@ -207,7 +209,9 @@ def test_conflicting_name_drops_the_id() -> None:
 
     assert "1" not in fetch.names
     assert fetch.names == {"2": "고추장"}
-    assert any("localized_title_conflict" in f for f in fetch.failures)
+    assert any("localized_title_conflict" in w for w in fetch.warnings)
+    assert fetch.failures == [], "충돌은 순회 실패가 아니다"
+    assert fetch.traversal_complete is True
 
 
 def test_names_go_through_clean_name() -> None:
@@ -306,3 +310,107 @@ def test_gate_is_off_when_not_configured() -> None:
     _, status = gate(fetch, minimum=0.0)
 
     assert status.applied_products == 1
+
+
+# --- 검토에서 재현된 세 결함의 회귀 ---------------------------------------------
+
+def test_shopify_records_a_stop_reason_so_the_first_run_can_pass() -> None:
+    """회귀 — Shopify 가 stop_reason 을 안 남겨 최초 관문이 항상 실패했다.
+
+    깨끗한 저장소에서 1004 를 처음 수집하면 100% 를 받아도 `failed · applied 0`
+    이 됐다. 지금은 안 드러나지만 데이터를 복구하면 다시 켤 수 없다.
+    """
+    from tests.test_localized_shops import FakeClient as ShopifyClient
+
+    fetch = collect_shopify_names("https://x.example/ko", ShopifyClient({
+        1: {"products": [{"id": i, "title": f"이름{i}"} for i in range(1, 101)]},
+        2: {"products": []},
+    }))
+
+    assert fetch.stop_reason == "end_empty_page"
+    assert fetch.traversal_complete is True
+
+    _, status = gate(fetch)
+
+    assert status.status == COMPLETE
+    assert status.applied_products == 100
+
+
+@pytest.mark.parametrize("reason,pages", [
+    ("repeated_page", {page: {"products": [{"id": 1, "title": "간장"}]} for page in range(1, 5)}),
+])
+def test_shopify_marks_abnormal_stops_too(reason, pages) -> None:
+    from tests.test_localized_shops import FakeClient as ShopifyClient
+
+    fetch = collect_shopify_names("https://x.example/ko", ShopifyClient(pages))
+
+    assert fetch.stop_reason == reason
+    assert fetch.traversal_complete is False
+
+
+def test_shopify_max_pages_is_recorded() -> None:
+    from tests.test_localized_shops import FakeClient as ShopifyClient
+
+    fetch = collect_shopify_names("https://x.example/ko", ShopifyClient({
+        page: {"products": [{"id": page, "title": f"이름{page}"}]} for page in range(1, 10)
+    }), max_pages=3)
+
+    assert fetch.stop_reason == STOP_MAX_PAGES
+    assert fetch.traversal_complete is False
+
+
+def test_blocked_markers_are_checked_even_when_cards_exist() -> None:
+    """회귀 — 카드가 0개일 때만 봐서, 차단 페이지에 상품 한 장이 남아 있으면
+    정상 목록으로 통과했다. 그 하나가 전체 이름을 대체할 수 있다.
+    """
+    poisoned = page_html([("1", "간장")]).replace(
+        "</body>", '<div class="cf-challenge">Access denied</div></body>')
+
+    fetch = collect_localized_names("https://x.example/ko_KR", FakeClient({1: poisoned}))
+
+    assert fetch.names == {}, "차단 페이지의 카드를 받아들이면 안 된다"
+    assert fetch.stop_reason == STOP_UNRECOGNIZED
+    assert fetch.traversal_complete is False
+    assert any("marker=" in f for f in fetch.failures)
+
+
+def test_a_title_conflict_does_not_block_the_whole_first_run() -> None:
+    """회귀 — 이름 하나가 충돌했다고 최초 수집 전체가 0건이 됐다.
+
+    80% 관문은 일부 이름 누락을 허용하려는 설계다. 순회 실패와 데이터 품질
+    경고를 섞으면 그 설계와 모순된다.
+    """
+    from tests.test_localized_shops import FakeClient as ShopifyClient
+
+    fetch = collect_shopify_names("https://x.example/ko", ShopifyClient({
+        1: {"products": [{"id": i, "title": f"이름{i}"} for i in range(1, 100)]},
+        2: {"products": [{"id": 1, "title": "다른 이름"}, {"id": 200, "title": "추가"}]},
+        3: {"products": []},
+    }))
+
+    assert fetch.traversal_complete is True, "끝까지 읽었다"
+    assert fetch.failures == []
+    assert any("localized_title_conflict" in w for w in fetch.warnings)
+
+    _, status = gate(fetch)
+
+    assert status.status == PARTIAL, "완전하지는 않지만 실패도 아니다"
+    assert status.applied_products == 98, "충돌한 1개만 빠진다"
+    # 경고가 상태에 남지 않으면 운영자가 무엇이 이상했는지 알 수 없다.
+    assert "localized_title_conflict" in (status.last_error or ""), (
+        "품질 경고를 status 에 싣지 않으면 조용히 묻힌다"
+    )
+
+
+def test_traversal_failure_still_blocks_even_with_high_coverage() -> None:
+    """반례 — 위 수정이 순회 실패까지 통과시키면 안 된다."""
+    fetch = LocalizedFetch(
+        names={str(i): f"이름{i}" for i in range(1, 100)},
+        failures=["localized_page_failed https://x/shop?page=50 TimeoutError"],
+        warnings=["localized_title_conflict 1"],
+        pages=49, stop_reason=STOP_PAGE_FAILED)
+
+    _, status = gate(fetch)
+
+    assert status.status == FAILED
+    assert status.applied_products == 0
