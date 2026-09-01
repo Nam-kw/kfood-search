@@ -4,6 +4,7 @@ from typing import Any, Dict, List, Optional, Set, Tuple
 from urllib.parse import urlencode
 
 from scraper.http import HttpClient
+from scraper.localized import LocalizedFetch, clean_name
 from scraper.models import CollectionResult, Product
 from scraper.normalize import classify_categories, normalize_gtin
 from scraper.shops import ShopConfig
@@ -226,3 +227,72 @@ def _positive_float(value: object) -> Optional[float]:
     except (TypeError, ValueError):
         return None
     return result if result > 0 else None
+
+
+def collect_localized_names(
+    catalog_base_url: str,
+    client: HttpClient,
+    max_pages: int = 200,
+) -> LocalizedFetch:
+    """현지화 상품명만 읽는다.
+
+    **캐논 수집기(`collect`)를 다른 base_url 로 다시 돌리지 않는다.** 여기서
+    필요한 것은 상품 ID 와 제목뿐이다. 가격·재고·variant·이미지·collections 를
+    다시 읽으면 어느 쪽이 정본인지 흐려지고, 요청량도 두 배가 된다.
+
+    variant 제목은 저장하지 않는다. 다중 variant 가 있는 매장(asaks)과 다른
+    언어판이 있는 매장의 교집합이 없어 쓸 데가 없다.
+
+    실패는 한 페이지 단위로 격리한다. 3페이지가 죽어도 1·2페이지의 이름은
+    쓸 수 있다. 다만 그때 상태는 `partial` 이어야 하므로 경고를 남긴다.
+    """
+    names: Dict[str, str] = {}
+    failures: List[str] = []
+    conflicts: Set[str] = set()
+    page_count = 0
+    seen_pages: Set[frozenset] = set()
+
+    for page in range(1, max_pages + 1):
+        query = urlencode({"limit": 250, "page": page})
+        url = f"{catalog_base_url}/products.json?{query}"
+        try:
+            payload = client.get(url).json()
+        except Exception as error:  # noqa: BLE001 - 종류를 경고에 남긴다
+            failures.append(f"localized_page_failed {url} {type(error).__name__}")
+            continue
+
+        source_products = payload.get("products", [])
+        if not isinstance(source_products, list) or not source_products:
+            break
+        # 같은 상품 집합이 다시 오면 페이지 파라미터가 무시되는 것이다.
+        # 그대로 두면 max_pages 까지 돌면서 성공처럼 끝난다. 이 페이지는
+        # 새로 읽은 것이 아니므로 페이지 수에도 세지 않는다.
+        fingerprint = frozenset(str(item.get("id")) for item in source_products)
+        if fingerprint in seen_pages:
+            failures.append(f"localized_page_repeated {url}")
+            break
+        seen_pages.add(fingerprint)
+        page_count += 1
+
+        for source in source_products:
+            product_id = str(source.get("id") or "")
+            title = clean_name(source.get("title"))
+            if not product_id or not title:
+                continue
+            if product_id in conflicts:
+                # 한 번 충돌한 ID 는 뒤에 다시 나와도 받지 않는다. 받으면
+                # 마지막 페이지의 값이 조용히 이기는 것과 같아진다.
+                continue
+            existing = names.get(product_id)
+            if existing is not None and existing != title:
+                # 어느 쪽이 맞는지 알 수 없다. **임의로 하나를 고르지 않는다.**
+                # 먼저 온 것을 남기면 이전에 저장된 정상 이름을 덮어쓸 수 있다.
+                # 이 ID 를 통째로 빼면 병합이 이전 이름을 지킨다(fail-soft).
+                conflicts.add(product_id)
+                names.pop(product_id, None)
+                continue
+            names[product_id] = title
+
+    if conflicts:
+        failures.append(f"localized_title_conflict {len(conflicts)}")
+    return LocalizedFetch(names=names, failures=failures, pages=page_count)

@@ -8,6 +8,8 @@ from pathlib import Path
 from typing import Any, Dict, List
 
 from .classified import APPLIED_CONFIDENCE
+from .localized import clean_name
+from .shops import published_locales
 
 
 DEFAULT_GZIP_BUDGET_BYTES = 1_500_000
@@ -213,15 +215,23 @@ def _compact_product(
         )
         if halal == "non_halal":
             compact["h"] = "non_halal"
+    # 공개는 수집과 별개다. 저장 데이터에 이름이 있어도 매장 설정이 켜져
+    # 있지 않으면 내보내지 않는다. 이 한 줄이 즉시 복구 스위치다.
+    #
     # 기준 이름과 실제로 다른 것만 싣는다. 같은 문자열을 두 번 실으면
     # 브라우저가 받는 파일만 커지고 화면은 그대로다.
-    localized = {
-        locale: name
-        for locale, name in (product.get("localized_names") or {}).items()
-        if name and name != compact["n"]
-    }
+    allowed = published_locales(shop)
+    # 저장값을 그대로 믿지 않는다. 병합 경로는 항상 정리하지만, 손으로 고친
+    # 파일이나 옛 저장본이 공백·제어문자를 화면 이름으로 내보내면 안 된다.
+    localized = {}
+    for locale, raw_name in (product.get("localized_names") or {}).items():
+        if locale not in allowed:
+            continue
+        name = clean_name(raw_name)
+        if name and name != compact["n"]:
+            localized[locale] = name
     if localized:
-        compact["ln"] = localized
+        compact["ln"] = dict(sorted(localized.items()))
 
     if image_items:
         entry = image_items.get(compact["rid"])
