@@ -132,7 +132,16 @@ unknown
 
 ## 카테고리 분류
 
-현재 카테고리 정의는 `config/categories.json`에 있습니다.
+카테고리 정의는 베타 스위치에 따라 두 곳에서 옵니다.
+
+```
+베타 ON  (공식 사이트)   config/category_rules.json   새 15종 + 논할랄
+베타 OFF (복구 경로)     config/categories.json       기존 12종
+```
+
+`scraper.main --beta-categories` 가 이 스위치입니다. **두 파일 모두 살아 있어야
+합니다.** 베타를 끄는 것이 공식 복구 경로이므로 옛 정의를 지우면 되돌아갈 곳이
+없어집니다.
 
 분류 우선순위:
 
