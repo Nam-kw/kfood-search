@@ -42,6 +42,8 @@ review        0/20                              13.7%
                 --check 가 재현성을 검사한다. 어긋나면 비영 종료
  6  신고 상태    new → accepted_pending_apply → applied
                 main 병합·배포 전에는 applied 로 표시하지 않는다. 재실행 안전
+                override 가 필요 없는 종료는 new → resolved 로 따로 간다
+                (사진 보충·상품 삭제). 사유를 남기고, new 인 것만 바꾼다
  7  PR 4        임시 Worker 에서 전체 검증 후 삭제하고 나서 병합
                 공식 도메인과 시험 도메인이 같은 Worker 라 브랜치 배포가
                 공식 사이트를 바꾼 전례가 있다
