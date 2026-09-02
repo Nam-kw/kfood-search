@@ -45,9 +45,6 @@ python3 -m venv .venv
 # 가격 이력 기준선이 없을 때 현재 정상 데이터로 한 번만 생성
 .venv/bin/python -m scraper.main --bootstrap-history --output data
 
-# 대표 검색어 보고서 생성
-.venv/bin/python -m scraper.search_eval
-
 # 테스트
 .venv/bin/pytest
 ```
@@ -151,23 +148,23 @@ python -m scraper.main --shops hmart --verbose
 - 매장별 14회 중 최소 13회 수집 성공
 - 매장별 가격 파싱 성공률 95% 이상
 - 종료일 unavailable 매장 0개
-- 대표 검색어 30개 중 80% 이상이 아래 기준 충족
-  - 2개 이상 매장에서 관련 상품 발견
-  - 결과를 반환한 각 매장의 상위 `min(5, 결과 수)` 중 관련 상품 80% 이상
+- 대표 검색어 30개 기준은 **측정 중단**. 이 기준을 재던 평가기가 8월 18일 이후
+  갱신되지 않아 실제로 서비스되는 검색이 아닌 옛 구현을 채점하고 있었습니다.
+  후속 검색 품질 평가로 대체할 때까지 관문으로 쓰지 않습니다
 - 주요 카테고리 표본 관련성 검수
 
 ## 축소 기준
 
 - unavailable 매장이 생기면 `6곳` 카피 제거
 - 안정 유지 매장이 5곳 미만이면 매장 수를 줄여 재출발
-- 대표 검색어 절반 이상이 한 매장 결과만 내면 별칭과 검색 규칙 재검토
+- 대표 검색어 기준은 측정 중단 상태입니다(위 참조). 별칭·검색 규칙 재검토는
+  후속 검색 품질 평가를 세운 뒤 그 기준으로 판단합니다
 - 특정 카테고리 오분류가 심하면 공개 카테고리 수를 줄이고 규칙부터 보정
 
 ## 보고서 보존
 
 - 실행 결과: `data/runs/{timestamp}.json`
 - 현재 manifest: `data/manifest.json`
-- 검색 검수 후보: `data/search-evaluation.json`
 - 가격 이력 기준선: `data/history/shop-prices/baseline.jsonl`
 - 가격 변경·관측 이벤트: `data/history/shop-prices/events/{YYYY-MM}.jsonl`
 - 사람이 작성한 기준 보고서: `docs/reports/{date}-{name}.md`
