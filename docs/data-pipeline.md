@@ -227,7 +227,6 @@ data/
   manifest.json
   shops/{shop}.json
   runs/{timestamp}.json
-  search-evaluation.json
   history/shop-prices/baseline.jsonl
   history/shop-prices/events/{YYYY-MM}.jsonl
 

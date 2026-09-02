@@ -434,13 +434,17 @@ def test_stored_list_keeps_localized_names() -> None:
     assert "ln: localized" in catalog
 
 
-def test_search_takes_the_best_name_not_the_sum() -> None:
-    """합산하면 두 이름에 다 걸린 상품이 부당하게 위로 간다."""
-    search = (ROOT / "app/lib/search.ts").read_text(encoding="utf-8")
-    assert "if (alt > score) score = alt;" in search
-    assert "score += nameScore" not in search
-    assert search.count("score -= 500") == 1
-    assert search.count("score += 12") == 1
+def test_search_contract_lives_in_the_playwright_spec() -> None:
+    """검색 채점 계약은 실제 함수를 부르는 곳에서 지킨다.
+
+    예전에는 여기서 `app/lib/search.ts` 의 문자열을 검사했다. 줄이 그대로
+    있다는 것과 동작이 맞다는 것은 다르다. 지금은 `e2e/search-scoring.spec.ts`
+    가 `scoreProducts()` 를 직접 부른다. 이 검사는 그 파일이 사라지지 않았는지만
+    본다. 뮤테이션 검증은 pytest 만 돌리므로 이 계약을 대신 세지 않는다.
+    """
+    spec = ROOT / "e2e/search-scoring.spec.ts"
+    assert spec.exists(), "검색 채점 계약을 검사하는 유일한 곳이다"
+    assert "scoreProducts(" in spec.read_text(encoding="utf-8")
 
 
 def test_variant_names_are_not_a_dead_field() -> None:

@@ -1043,13 +1043,6 @@
     "replace": "        if name"
   },
   {
-    "label": "검색이 이름 점수를 합산하지 않음",
-    "file": "app/lib/search.ts",
-    "tests": "tests/test_localized.py",
-    "find": "        if (alt > score) score = alt;",
-    "replace": "        score += nameScore(localized);"
-  },
-  {
     "label": "급감을 고유 상품 기준으로 비교",
     "file": "scraper/localized.py",
     "tests": "tests/test_localized.py",

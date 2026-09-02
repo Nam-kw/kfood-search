@@ -45,9 +45,6 @@ python3 -m venv .venv
 # 가격 이력 기준선이 없을 때 현재 정상 데이터로 한 번만 생성
 .venv/bin/python -m scraper.main --bootstrap-history --output data
 
-# 대표 검색어 보고서 생성
-.venv/bin/python -m scraper.search_eval
-
 # 테스트
 .venv/bin/pytest
 ```
@@ -167,7 +164,6 @@ python -m scraper.main --shops hmart --verbose
 
 - 실행 결과: `data/runs/{timestamp}.json`
 - 현재 manifest: `data/manifest.json`
-- 검색 검수 후보: `data/search-evaluation.json`
 - 가격 이력 기준선: `data/history/shop-prices/baseline.jsonl`
 - 가격 변경·관측 이벤트: `data/history/shop-prices/events/{YYYY-MM}.jsonl`
 - 사람이 작성한 기준 보고서: `docs/reports/{date}-{name}.md`
