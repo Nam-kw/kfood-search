@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-01T17:19:47Z",
-    "product_count": 1565,
-    "discovered_count": 1565,
+    "fetched_at": "2026-09-02T04:33:27Z",
+    "product_count": 1566,
+    "discovered_count": 1566,
     "page_count": 7,
     "price_success_rate": 1.0,
-    "image_count": 1564,
+    "image_count": 1565,
     "image_coverage_rate": 0.999361,
     "warnings": [
-      "collections 95 indexed for 1564 products",
-      "source_collection_products 1564/1565 rows 1564/1565"
+      "collections 95 indexed for 1565 products",
+      "source_collection_products 1565/1566 rows 1565/1566"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1565,
-        "canonical_rows": 1565,
-        "observed_products": 1565,
-        "applied_products": 1565,
-        "applied_rows": 1565,
+        "canonical_products": 1566,
+        "canonical_rows": 1566,
+        "observed_products": 1566,
+        "applied_products": 1566,
+        "applied_rows": 1566,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.9757,
-        "last_attempt_at": "2026-09-01T17:23:57Z",
-        "last_success_at": "2026-09-01T17:23:57Z",
+        "last_attempt_at": "2026-09-02T04:37:29Z",
+        "last_success_at": "2026-09-02T04:37:29Z",
         "last_error": null
       }
     }
@@ -46435,6 +46435,42 @@
       ],
       "localized_names": {
         "ko": "해물파전"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295849394242",
+      "source_variant_id": "43920465657922",
+      "variant_name": null,
+      "name_raw": "Frozen Japanese Wagyu Burger Patty",
+      "name_clean": "Frozen Japanese Wagyu Burger Patty",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/frozen-japanese-wagyu-burger-patty?variant=43920465657922",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3c3e4288e8e7b4fcf226218090b3ff73.webp?v=1783014758",
+      "source_categories": [
+        "Beef",
+        "Meat & Seafood"
+      ],
+      "source_product_type": "Beef",
+      "source_tags": [
+        "Beef",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Beef",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "냉동 일본 와규 버거 패티"
       },
       "expiry_date": null,
       "promotion_label": null,
