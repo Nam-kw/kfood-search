@@ -1342,5 +1342,68 @@
     "tests": "tests/test_localized_odoo.py",
     "find": "    (\"login_input\", 'form:not(.oe_product_cart) input[name=\"password\"], '\n                    'form:not(.oe_product_cart) input[name=\"login\"]'),",
     "replace": "    (\"login_input\", 'input[name=\"password\"], input[name=\"login\"]'),"
+  },
+  {
+    "label": "resolve 는 new 만 바꾼다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "f\"WHERE id = {int(args.id)} AND status = 'new' RETURNING id\", args.local)",
+    "replace": "f\"WHERE id = {int(args.id)} RETURNING id\", args.local)"
+  },
+  {
+    "label": "resolve 는 사유를 저장한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "        f\"resolution_note = {sql_text(reason)} \"\n",
+    "replace": ""
+  },
+  {
+    "label": "resolve 는 빈 사유를 거부한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    if not reason:\n        raise SystemExit(\"--reason 이 비어 있다. 왜 닫는지 남겨라\")",
+    "replace": "    if False:\n        raise SystemExit(\"--reason 이 비어 있다. 왜 닫는지 남겨라\")"
+  },
+  {
+    "label": "resolve 는 사유 길이를 제한한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    if len(reason) > MAX_REASON:",
+    "replace": "    if False:"
+  },
+  {
+    "label": "resolve 는 없는 신고를 거부한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "        raise SystemExit(f\"신고 #{args.id} 가 없다\")\n    status = rows[0][\"status\"]",
+    "replace": "        rows = [{\"status\": \"new\"}]\n    status = rows[0][\"status\"]"
+  },
+  {
+    "label": "resolve 는 이미 처리된 신고를 거부한다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    if status != \"new\":\n        raise SystemExit(f\"#{args.id} 는 이미 {status} 다\")",
+    "replace": "    if False:\n        raise SystemExit(f\"#{args.id} 는 이미 {status} 다\")"
+  },
+  {
+    "label": "resolve 는 상품 존재를 요구하지 않는다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    status = rows[0][\"status\"]",
+    "replace": "    status = rows[0][\"status\"]\n    if rows[0][\"rid\"] not in product_index():\n        raise SystemExit(\"현재 데이터에 없다\")"
+  },
+  {
+    "label": "resolve 는 override 를 건드리지 않는다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "    print(f\"#{args.id} → resolved\")",
+    "replace": "    OVERRIDES.write_text(\"{}\", encoding=\"utf-8\")\n    print(f\"#{args.id} → resolved\")"
+  },
+  {
+    "label": "종료 사유를 화면에 보여준다",
+    "file": "scripts/reports.py",
+    "tests": "tests/test_feedback_worker.py",
+    "find": "        if row.get(\"resolution_note\"):\n            print(f\"        종료: {row['resolution_note'][:160]!r}\")\n",
+    "replace": ""
   }
 ]

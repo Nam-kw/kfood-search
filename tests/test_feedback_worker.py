@@ -400,3 +400,167 @@ def test_operator_commands_say_which_database_they_read():
     assert "'로컬' if args.local else '운영'" in REPORTS
     tail = REPORTS[REPORTS.index("args = parser.parse_args()"):]
     assert tail.index("print(") < tail.index("return args.func"), "실행 전에 찍어야 한다"
+
+
+# --- resolve: override 없이 닫는 경로 ----------------------------------------
+
+class FakeD1:
+    """작은 가짜 D1.
+
+    SQL 문자열만 검사하는 테스트로는 `AND status = 'new'` 가 빠진 것을 못 잡는다.
+    조건을 실제로 지키는 저장소를 흉내 내야 그 변형이 빨간불이 된다.
+    """
+
+    SET = re.compile(r"(\w+) = (?:'([^']*)'|CAST\(x'([0-9a-f]*)' AS TEXT\))")
+
+    def __init__(self, *rows):
+        self.rows = {row["id"]: dict(row) for row in rows}
+
+    def __call__(self, sql, local):
+        sql = sql.strip()
+        if sql.startswith("SELECT"):
+            by_status = re.search(r"WHERE status = '(\w+)'", sql)
+            if by_status:
+                return [dict(row) for row in self.rows.values()
+                        if row["status"] == by_status.group(1)]
+            found = self.rows.get(int(re.search(r"id = (\d+)", sql).group(1)))
+            return [dict(found)] if found else []
+
+        assert sql.startswith("UPDATE reports SET"), sql
+        row = self.rows.get(int(re.search(r"WHERE id = (\d+)", sql).group(1)))
+        guard = re.search(r"AND status = '(\w+)'", sql)
+        if row is None or (guard and row["status"] != guard.group(1)):
+            return []
+        for field, quoted, encoded in self.SET.findall(sql.split(" WHERE ")[0]):
+            row[field] = bytes.fromhex(encoded).decode("utf-8") if encoded else quoted
+        return [{"id": row["id"]}]
+
+
+def _resolve_setup(monkeypatch, tmp_path, *rows, products=None):
+    """resolve 를 실제로 돌릴 준비. overrides 파일은 손대지 않는 것이 계약이다."""
+    from argparse import Namespace
+
+    reports = _reports_module()
+    overrides = tmp_path / "category-overrides.json"
+    overrides.write_text('{"schema_version": 1, "overrides": {"dkj": {"15420": {}}}}',
+                         encoding="utf-8")
+    db = FakeD1(*rows)
+    monkeypatch.setattr(reports, "OVERRIDES", overrides)
+    monkeypatch.setattr(reports, "query", db)
+    monkeypatch.setattr(reports, "product_index", lambda: products or {})
+    return reports, db, overrides, Namespace
+
+
+NEW_REPORT = {"id": 7, "rid": "dkj:15420:_", "status": "new",
+              "issue_type": "photo", "resolution_note": None, "status_changed_at": None}
+
+
+def test_resolve_closes_a_new_report_with_its_reason(tmp_path, monkeypatch):
+    reports, db, overrides, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    before = overrides.read_bytes()
+
+    assert reports.cmd_resolve(Namespace(id="7", reason="사진 보충으로 해결됨", local=True)) == 0
+
+    row = db.rows[7]
+    assert row["status"] == "resolved"
+    assert row["resolution_note"] == "사진 보충으로 해결됨"
+    assert row["status_changed_at"], "언제 닫았는지 남지 않으면 나중에 되짚을 수 없다"
+    assert overrides.read_bytes() == before, "resolve 는 override 를 만들지 않는다"
+
+
+def test_resolve_works_when_the_product_is_gone(tmp_path, monkeypatch):
+    """이 명령을 만든 이유다. 사라진 상품의 신고를 닫을 수 없으면 쓸모가 없다."""
+    reports, db, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT, products={})
+    assert reports.cmd_resolve(Namespace(id="7", reason="매장에서 사라짐", local=True)) == 0
+    assert db.rows[7]["status"] == "resolved"
+
+
+def test_resolve_works_when_the_product_still_exists(tmp_path, monkeypatch):
+    reports, db, _, Namespace = _resolve_setup(
+        monkeypatch, tmp_path, NEW_REPORT,
+        products={"dkj:15420:_": {"shop": "dkj", "source_product_id": "15420", "name": "항정살"}})
+    assert reports.cmd_resolve(Namespace(id="7", reason="이미 반영됨", local=True)) == 0
+    assert db.rows[7]["status"] == "resolved"
+
+
+def test_resolve_refuses_an_unknown_report(tmp_path, monkeypatch):
+    reports, _, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    # 어떤 가드가 막았는지까지 본다. "무언가 막았다" 로는 앞의 검사를 지워도
+    # 뒤의 UPDATE 조건이 대신 막아 테스트가 통과한다.
+    with pytest.raises(SystemExit, match="가 없다"):
+        reports.cmd_resolve(Namespace(id="999", reason="없는 신고", local=True))
+
+
+@pytest.mark.parametrize("status", ["resolved", "accepted_pending_apply", "applied"])
+def test_resolve_refuses_anything_that_is_not_new(tmp_path, monkeypatch, status):
+    """재실행이 사유를 덮어쓰면 언제 왜 닫혔는지가 사라진다."""
+    reports, db, _, Namespace = _resolve_setup(
+        monkeypatch, tmp_path, dict(NEW_REPORT, status=status, resolution_note="처음 사유"))
+    with pytest.raises(SystemExit, match=f"이미 {status}"):
+        reports.cmd_resolve(Namespace(id="7", reason="두 번째 사유", local=True))
+    assert db.rows[7]["status"] == status
+    assert db.rows[7]["resolution_note"] == "처음 사유"
+
+
+@pytest.mark.parametrize("reason", ["", "   ", "\n\t "])
+def test_resolve_requires_a_real_reason(tmp_path, monkeypatch, reason):
+    reports, db, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    with pytest.raises(SystemExit):
+        reports.cmd_resolve(Namespace(id="7", reason=reason, local=True))
+    assert db.rows[7]["status"] == "new"
+
+
+def test_resolve_refuses_an_overlong_reason(tmp_path, monkeypatch):
+    reports, db, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    with pytest.raises(SystemExit):
+        reports.cmd_resolve(Namespace(id="7", reason="가" * 301, local=True))
+    assert db.rows[7]["status"] == "new"
+
+
+@pytest.mark.parametrize("reason", [
+    "사진이 'None' 으로 들어와 있었다",
+    "사진 자동 보충으로 해결됨 ✅ (2026-08-25)",
+])
+def test_resolve_stores_awkward_reasons_intact(tmp_path, monkeypatch, reason):
+    """따옴표·한글·이모지가 손실되거나 구문을 깨뜨리면 안 된다."""
+    reports, db, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    assert reports.cmd_resolve(Namespace(id="7", reason=reason, local=True)) == 0
+    assert db.rows[7]["resolution_note"] == reason
+
+
+def test_resolve_does_not_let_a_reason_touch_other_rows(tmp_path, monkeypatch):
+    reports, db, _, Namespace = _resolve_setup(
+        monkeypatch, tmp_path, NEW_REPORT, dict(NEW_REPORT, id=8))
+    attack = "x'; UPDATE reports SET status = 'applied'; --"
+
+    assert reports.cmd_resolve(Namespace(id="7", reason=attack, local=True)) == 0
+    assert db.rows[7]["resolution_note"] == attack
+    assert db.rows[8]["status"] == "new", "다른 신고가 함께 바뀌면 안 된다"
+
+
+def test_resolve_stops_when_someone_else_got_there_first(tmp_path, monkeypatch):
+    """조회와 갱신 사이에 상태가 바뀌면 조용히 덮어쓰지 않고 멈춘다."""
+    reports, db, _, Namespace = _resolve_setup(monkeypatch, tmp_path, NEW_REPORT)
+    real = db.__call__
+
+    def racing(sql, local):
+        if sql.lstrip().startswith("SELECT"):
+            found = real(sql, local)
+            db.rows[7]["status"] = "accepted_pending_apply"
+            return found
+        return real(sql, local)
+
+    monkeypatch.setattr(reports, "query", racing)
+    with pytest.raises(SystemExit, match="그 사이 바뀌었다"):
+        reports.cmd_resolve(Namespace(id="7", reason="사진 보충", local=True))
+    assert db.rows[7]["status"] == "accepted_pending_apply"
+
+
+def test_listing_resolved_reports_shows_why_they_were_closed(tmp_path, monkeypatch, capsys):
+    """사유를 저장만 하고 보여주지 않으면 나중에 되짚을 수 없다."""
+    reports, _, _, Namespace = _resolve_setup(
+        monkeypatch, tmp_path,
+        dict(NEW_REPORT, status="resolved", resolution_note="사진 보충으로 해결됨"))
+
+    assert reports.cmd_list(Namespace(status="resolved", limit=50, local=True)) == 0
+    assert "사진 보충으로 해결됨" in capsys.readouterr().out

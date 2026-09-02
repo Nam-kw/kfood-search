@@ -6,9 +6,14 @@
   reports.py patterns [--min 3]            반복되는 오류를 규칙 후보로
   reports.py accept <id> <category>        rid 재조회 → override 기록
   reports.py mark-applied                  배포가 끝난 뒤에만
+  reports.py resolve <id> --reason "..."   적용할 변경 없이 닫는다
 
 상태는 new → accepted_pending_apply → applied 다. override 가 main 에 병합되고
 실제로 배포된 뒤에만 applied 로 바꾼다. 승인 직후 PR 이나 배포가 실패할 수 있다.
+
+override 가 필요 없는 종료는 new → resolved 로 따로 간다. 사진을 다른 작업에서
+이미 채웠거나, 상품이 매장에서 사라져 더 적용할 것이 없는 경우다. `resolved` 는
+"신고가 틀렸다" 가 아니라 "더 적용할 변경이 없다" 는 뜻이다.
 """
 from __future__ import annotations
 
@@ -31,6 +36,17 @@ OVERRIDES = ROOT / "data/category-overrides.json"
 WRANGLER = ROOT / "node_modules/.bin/wrangler"
 CATEGORIES = ROOT / "config/category_rules.json"
 NON_HALAL = "non_halal"
+MAX_REASON = 300
+
+
+def sql_text(value: str) -> str:
+    """값을 SQL 구문에서 떼어 놓는다.
+
+    wrangler d1 execute 는 --command 로 문자열 하나만 받아 바인딩 자리가 없다.
+    따옴표를 이스케이프하는 대신 UTF-8 바이트를 hex literal 로 넘긴다. 작은따옴표
+    · 한글 · 이모지 · SQL 처럼 보이는 문자열이 섞여도 구문에 닿지 않는다.
+    """
+    return f"CAST(x'{value.encode('utf-8').hex()}' AS TEXT)"
 
 
 def query(sql: str, local: bool) -> List[Dict[str, Any]]:
@@ -84,6 +100,8 @@ def show(rows: List[Dict[str, Any]], index: Dict[str, Dict[str, str]]) -> None:
         print(f"        rid={row['rid']}")
         if row.get("suggested_category"):
             print(f"        제안: {row['suggested_category']}")
+        if row.get("resolution_note"):
+            print(f"        종료: {row['resolution_note'][:160]!r}")
         if row.get("comment"):
             # 자유 입력은 텍스트로만 다룬다. 링크로 만들지 않는다.
             print(f"        설명: {row['comment'][:160]!r}")
@@ -168,6 +186,38 @@ def cmd_accept(args: argparse.Namespace) -> int:
     return 0
 
 
+def cmd_resolve(args: argparse.Namespace) -> int:
+    """override 없이 닫는다. 사진 보충·상품 삭제처럼 적용할 변경이 없을 때다."""
+    reason = (args.reason or "").strip()
+    if not reason:
+        raise SystemExit("--reason 이 비어 있다. 왜 닫는지 남겨라")
+    if len(reason) > MAX_REASON:
+        raise SystemExit(f"--reason 이 너무 길다: {len(reason)}자 > {MAX_REASON}")
+
+    rows = query(f"SELECT * FROM reports WHERE id = {int(args.id)}", args.local)
+    if not rows:
+        raise SystemExit(f"신고 #{args.id} 가 없다")
+    status = rows[0]["status"]
+    if status != "new":
+        raise SystemExit(f"#{args.id} 는 이미 {status} 다")
+
+    # 사라진 상품의 신고를 닫으려고 만든 명령이다. accept 와 달리
+    # product_index() 로 존재를 요구하면 정작 필요한 경우를 막는다.
+    # 조회와 갱신 사이에 다른 운영자가 먼저 처리했을 수 있다. WHERE 에
+    # status='new' 를 남기고 RETURNING 으로 한 건이 실제로 바뀐 것을 확인한다.
+    changed = query(
+        f"UPDATE reports SET status = 'resolved', "
+        f"status_changed_at = {sql_text(datetime.now(timezone.utc).isoformat(timespec='seconds'))}, "
+        f"resolution_note = {sql_text(reason)} "
+        f"WHERE id = {int(args.id)} AND status = 'new' RETURNING id", args.local)
+    if not changed:
+        raise SystemExit(f"#{args.id} 의 상태가 그 사이 바뀌었다. 다시 확인해라")
+
+    print(f"#{args.id} → resolved")
+    print(f"  사유: {reason}")
+    return 0
+
+
 def cmd_mark_applied(args: argparse.Namespace) -> int:
     """override 가 실제로 배포된 뒤에만 부른다. 재실행해도 중복되지 않는다."""
     if not OVERRIDES.exists():
@@ -217,6 +267,11 @@ def main() -> int:
     accept.add_argument("id")
     accept.add_argument("category")
     accept.set_defaults(func=cmd_accept)
+
+    resolve = sub.add_parser("resolve")
+    resolve.add_argument("id")
+    resolve.add_argument("--reason", required=True)
+    resolve.set_defaults(func=cmd_resolve)
 
     sub.add_parser("mark-applied").set_defaults(func=cmd_mark_applied)
 
