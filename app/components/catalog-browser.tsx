@@ -3,20 +3,19 @@
 import { Check } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { ProductCard } from "./product-card";
-import type { Product, Shops } from "@/app/lib/catalog";
+import { compareForDisplay, type Product, type Shops, type SortMode } from "@/app/lib/catalog";
 import type { ReportConfig } from "@/app/lib/report";
 
 type CatalogBrowserProps = {
   products: Product[];
   shops: Shops;
-  defaultSort?: "relevance" | "low" | "high";
+  defaultSort?: SortMode;
   defaultHalalView?: HalalView;
   /** 베타에서만 상품 카드에 신고 링크와 접수 설정을 전달한다. */
   reportConfig?: ReportConfig;
 };
 
 export type HalalView = "exclude" | "all" | "only";
-
 export function CatalogBrowser({ products, shops, defaultSort = "relevance", defaultHalalView = "exclude", reportConfig }: CatalogBrowserProps) {
   const [shop, setShop] = useState("all");
   const [inStockOnly, setInStockOnly] = useState(true);
@@ -40,16 +39,7 @@ export function CatalogBrowser({ products, shops, defaultSort = "relevance", def
         && (!inStockOnly || product.a !== "out_of_stock")
         && matchesHalalView;
     });
-    const priceGroup = (product: Product) => product.ps === "valid" ? 0 : product.ps === "explicit_free_promotion" ? 1 : 2;
-    if (sort === "low" || sort === "high") next.sort((a, b) => {
-      const groupDifference = priceGroup(a) - priceGroup(b);
-      if (groupDifference !== 0) return groupDifference;
-      if (a.ps === "valid" && b.ps === "valid") {
-        const priceDifference = sort === "low" ? a.p - b.p : b.p - a.p;
-        if (priceDifference !== 0) return priceDifference;
-      }
-      return a.rid.localeCompare(b.rid);
-    });
+    next.sort(compareForDisplay(sort));
     return next;
   }, [products, shop, inStockOnly, halalView, sort]);
 

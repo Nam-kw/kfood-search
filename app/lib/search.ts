@@ -57,7 +57,10 @@ export function scoreProducts(items: Product[], aliases: AliasGroup[], query: st
       // `신라면` 이 재고 있는 면류 192개를 전부 데려온다. 이미 무언가에
       // 걸린 상품에만, 상품당 한 번만 더한다.
       if (score > 0 && alias?.categories?.some((category) => product.c?.includes(category))) score += 12;
-      if (product.a === "out_of_stock") score -= 500;
+      // 재고 상태는 여기서 보지 않는다. 예전에는 품절에 -500 을 주고 `score > 0`
+      // 만 남겼는데, 감점이 이름 최대 점수보다 커서 사실상 제외였다. 화면의
+      // `품절 제외` 토글을 꺼도 검색기가 이미 버려서 되돌릴 수 없었다.
+      // 품절을 뒤로 보내는 것은 표시 단계(compareForDisplay)의 일이다.
       return { product, score };
     })
     .filter((entry) => entry.score > 0)

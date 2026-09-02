@@ -144,6 +144,39 @@ export function writeStoredList(items: Product[]) {
   );
 }
 
+export type SortMode = "relevance" | "low" | "high";
+
+/**
+ * 표시 순서. **품절은 어떤 정렬에서도 재고 상품 뒤다.**
+ *
+ * 예전에는 검색기가 품절에 `-500` 을 주고 점수가 남은 것만 돌려줬다. 감점이
+ * 이름으로 얻을 수 있는 최대 점수보다 커서 사실상 제외였고, 화면의
+ * `품절 제외` 토글을 꺼도 상품이 돌아오지 않았다. 이제 검색 일치와 재고
+ * 순서를 나눠, 일치 여부는 검색기가 정하고 순서는 여기서 정한다.
+ *
+ * React 를 끌어오지 않는 곳에 둔다. 브라우저 없이 이 계약만 시험할 수 있어야 한다.
+ */
+export function compareForDisplay(sort: SortMode) {
+  const priceGroup = (product: Product) => product.ps === "valid" ? 0 : product.ps === "explicit_free_promotion" ? 1 : 2;
+  // `unknown` 은 품절이 아니다. 필터 계약과 같게 `out_of_stock` 만 뒤로 보낸다.
+  const stockGroup = (product: Product) => product.a === "out_of_stock" ? 1 : 0;
+
+  return (a: Product, b: Product) => {
+    const stockDifference = stockGroup(a) - stockGroup(b);
+    if (stockDifference !== 0) return stockDifference;
+    // 관련도순은 들어온 순서가 이미 관련도순이다. 0 을 돌려 그대로 둔다
+    // (정렬이 안정적이라 재고 그룹만 갈린다).
+    if (sort === "relevance") return 0;
+    const groupDifference = priceGroup(a) - priceGroup(b);
+    if (groupDifference !== 0) return groupDifference;
+    if (a.ps === "valid" && b.ps === "valid") {
+      const priceDifference = sort === "low" ? a.p - b.p : b.p - a.p;
+      if (priceDifference !== 0) return priceDifference;
+    }
+    return a.rid.localeCompare(b.rid);
+  };
+}
+
 export function productPriceLabel(product: Product) {
   if (product.ps === "valid") return `AED ${product.p.toFixed(2)}`;
   if (product.ps === "explicit_free_promotion") return "매장 표기 AED 0";
