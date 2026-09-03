@@ -18,7 +18,7 @@ const SHOPS = {
   beta: { name: "베타마트", t: "fresh", st: "fresh", count: 5 },
 };
 
-type Fixture = { rid: string; s: string; n: string; p: number | null; a: string; c?: string[]; ln?: Record<string, string> };
+type Fixture = { rid: string; s: string; n: string; p: number | null; a: string; c?: string[]; h?: "non_halal"; ln?: Record<string, string> };
 
 /**
  * 표본 구성이 이 시험의 전부입니다.
@@ -54,10 +54,10 @@ function catalogue(overrides: Partial<Fixture>[] = []) {
   };
 }
 
-async function openSearch(page: Page, query: string) {
+async function openSearch(page: Page, query: string, overrides: Partial<Fixture>[] = []) {
   await page.route("**/data/search-index.json", (route) => route.fulfill({
     contentType: "application/json",
-    body: JSON.stringify(catalogue()),
+    body: JSON.stringify(catalogue(overrides)),
   }));
   await page.goto(`/search?q=${encodeURIComponent(query)}`);
   await waitForCatalog(page);
@@ -125,25 +125,40 @@ test("품절만 걸리는 검색에서도 툴바가 남아 토글할 수 있다"
   watch.assertClean("품절만 걸리는 검색");
 });
 
-test("매장·논할랄 필터를 바꿔도 품절 상태가 초기화되지 않는다", async ({ page }) => {
+test("품절·논할랄·매장 필터가 서로를 지우지 않는다", async ({ page }) => {
   const watch = watchForFailures(page);
-  await openSearch(page, "모찌");
+  // 이 시험에서만 품절 상품을 논할랄로 만든다. 두 필터의 **교집합**을 봐야
+  // 하는데, 논할랄 상품이 하나도 없으면 선택창만 바꾸고 아무것도 검증하지
+  // 못한다.
+  await openSearch(page, "모찌", [{ rid: SOLD_OUT, h: "non_halal" }]);
   await toggle(page).click();
-
-  await page.getByLabel("매장").selectOption("beta");
   await expect(toggle(page)).toHaveAttribute("aria-pressed", "false");
-  expect(await shownRids(page)).toContain(SOLD_OUT);
+
+  // 품절은 보여주기로 했지만 논할랄 제외가 기본이라 아직 안 보인다.
+  expect(await shownRids(page)).not.toContain(SOLD_OUT);
 
   await page.getByLabel("논할랄 상품 표시").selectOption("all");
   await expect(toggle(page)).toHaveAttribute("aria-pressed", "false");
-  const visible = await shownRids(page);
+  expect(await shownRids(page)).toContain(SOLD_OUT);
+
+  // 매장을 좁혀도 앞의 두 상태가 살아 있어야 한다.
+  await page.getByLabel("매장").selectOption("beta");
+  await expect(toggle(page)).toHaveAttribute("aria-pressed", "false");
+  let visible = await shownRids(page);
   expect(visible).toContain(SOLD_OUT);
-  // 매장 필터는 그대로 살아 있어야 한다.
   expect(visible.every((rid) => rid.startsWith("beta:"))).toBe(true);
   expect(visible).not.toContain(UNRELATED);
 
-  await page.getByLabel("매장").selectOption("all");
+  // 논할랄만 다시 제외하면, 품절 토글은 그대로인데 그 상품만 빠진다.
+  await page.getByLabel("논할랄 상품 표시").selectOption("exclude");
   await expect(toggle(page)).toHaveAttribute("aria-pressed", "false");
-  expect((await shownRids(page)).sort()).toEqual([...MATCHING].sort());
+  expect(await shownRids(page)).not.toContain(SOLD_OUT);
+
+  await page.getByLabel("매장").selectOption("all");
+  await page.getByLabel("논할랄 상품 표시").selectOption("all");
+  await expect(toggle(page)).toHaveAttribute("aria-pressed", "false");
+  visible = await shownRids(page);
+  expect(visible.sort()).toEqual([...MATCHING].sort());
+  expect(visible).not.toContain(UNRELATED);
   watch.assertClean("필터 조합");
 });
