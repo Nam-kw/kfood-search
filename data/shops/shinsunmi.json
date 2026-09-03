@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-02T04:33:27Z",
-    "product_count": 1020,
-    "discovered_count": 1020,
+    "fetched_at": "2026-09-03T04:22:45Z",
+    "product_count": 1007,
+    "discovered_count": 1007,
     "page_count": 51,
     "price_success_rate": 1.0,
-    "image_count": 1020,
+    "image_count": 1007,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 1003/1020 from 28 categories"
+      "source_categories 990/1007 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1020,
-        "canonical_rows": 1020,
-        "observed_products": 1020,
-        "applied_products": 1020,
-        "applied_rows": 1020,
+        "canonical_products": 1007,
+        "canonical_rows": 1007,
+        "observed_products": 1007,
+        "applied_products": 1007,
+        "applied_rows": 1007,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9088,
-        "last_attempt_at": "2026-09-02T04:47:35Z",
-        "last_success_at": "2026-09-02T04:47:35Z",
+        "hangul_ratio": 0.9076,
+        "last_attempt_at": "2026-09-03T04:37:09Z",
+        "last_success_at": "2026-09-03T04:37:09Z",
         "last_error": null
       }
     }
@@ -1415,32 +1415,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12933",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Bottle Coffee Drink – Starbucks Black 275ML (Exp: 12-Sep-2026)",
-      "name_clean": "DONGSUH Bottle Coffee Drink – Starbucks Black 275ML (Exp: 12-Sep-2026)",
-      "price": 3.87,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0026-dongsuh-bottle-coffee-drink-starbucks-black-275ml-exp-12-sep-2026-12933",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12486/image_1024/%5BGR-BEV-0026%5D%20DONGSUH%20Bottle%20Coffee%20Drink%20%E2%80%93%20Starbucks%20Black%20275ML%20(Exp:%2012-Sep-2026)?unique=5c7f62f",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "동서 스타벅스 파이크 플레이스 블랙커피 275ML (Exp: 12-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12934",
       "source_variant_id": null,
       "variant_name": null,
@@ -2510,7 +2484,7 @@
       "variant_name": null,
       "name_raw": "WOONGJIN Soft Orange Drink 1.5L (Exp: 1-Sep-2026)",
       "name_clean": "WOONGJIN Soft Orange Drink 1.5L (Exp: 1-Sep-2026)",
-      "price": 5.07,
+      "price": 16.9,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0094-woongjin-soft-orange-drink-15l-exp-1-sep-2026-13001",
@@ -3938,31 +3912,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13094",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DANGJIN Sangnoksu Rice 4KG",
-      "name_clean": "DANGJIN Sangnoksu Rice 4KG",
-      "price": 95.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0016-dangjin-sangnoksu-rice-4kg-13094",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12647/image_1024/%5BGR-RICE-0016%5D%20DANGJIN%20Sangnoksu%20Rice%204KG%20?unique=1b6fb5a",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "당진 상록수쌀/박스포장 4kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13095",
       "source_variant_id": null,
       "variant_name": null,
@@ -4741,33 +4690,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13144",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTEFOOD Cooking Sauce – Mirim 1.8L (Non-Halal)",
-      "name_clean": "LOTTEFOOD Cooking Sauce – Mirim 1.8L (Non-Halal)",
-      "price": 55.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0008-lottefood-cooking-sauce-mirim-18l-non-halal-13144",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12697/image_1024/%5BGR-SAUCE-0008%5D%20LOTTEFOOD%20Cooking%20Sauce%20%E2%80%93%20Mirim%201.8L%20(Non-Halal)?unique=079f870",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Non-Muslim",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "롯데 미림 1.8L (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13145",
       "source_variant_id": null,
       "variant_name": null,
@@ -5198,31 +5120,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13181",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Goso 67G",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Goso 67G",
-      "price": 8.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0037-lotte-snack-kkokkalcorn-goso-67g-13181",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12734/image_1024/%5BGR-SNACK-0037%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Goso%2067G?unique=079f870",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 꼬깔콘(고소한맛) 67G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13182",
       "source_variant_id": null,
       "variant_name": null,
@@ -5323,24 +5220,25 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13192",
+      "source_product_id": "13191",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Oksusu 67G",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Oksusu 67G",
-      "price": 8.3,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Goso 134g",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Goso 134g",
+      "price": 14.9,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0048-lotte-snack-kkokkalcorn-oksusu-67g-13192",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12745/image_1024/%5BGR-SNACK-0048%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Oksusu%2067G?unique=079f870",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0047-lotte-snack-kkokkalcorn-goso-134g-13191",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12744/image_1024/%5BGR-SNACK-0047%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Goso%20134g?unique=5d45607",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 꼬깔콘(군옥수수) 67G"
+        "ko": "롯데 꼬깔콘(고소한맛) 134G (Exp: 28-Sep-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -6713,7 +6611,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0145-donga-otsuka-demisoda-lemon-250ml-13379",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12932/image_1024/%5BGR-BEV-0145%5D%20Donga%20Otsuka%20Demisoda%20Lemon%20250ml?unique=1b6fb5a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12932/image_1024/%5BGR-BEV-0145%5D%20Donga%20Otsuka%20Demisoda%20Lemon%20250ml?unique=a553c06",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -6738,7 +6636,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0146-donga-otsuka-demisoda-peach-250ml-13380",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12933/image_1024/%5BGR-BEV-0146%5D%20Donga%20Otsuka%20Demisoda%20Peach%20250ml?unique=d75a678",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12933/image_1024/%5BGR-BEV-0146%5D%20Donga%20Otsuka%20Demisoda%20Peach%20250ml?unique=3a52c61",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -6763,7 +6661,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0147-donga-otsuka-demisoda-apple-250ml-13381",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12934/image_1024/%5BGR-BEV-0147%5D%20Donga%20Otsuka%20Demisoda%20Apple%20250ml?unique=2ad9904",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12934/image_1024/%5BGR-BEV-0147%5D%20Donga%20Otsuka%20Demisoda%20Apple%20250ml?unique=59ba688",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -6784,11 +6682,11 @@
       "variant_name": null,
       "name_raw": "Donga Otsuka Demisoda Green Grape 250ml",
       "name_clean": "Donga Otsuka Demisoda Green Grape 250ml",
-      "price": 3.15,
+      "price": 4.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0148-donga-otsuka-demisoda-green-grape-250ml-13382",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12935/image_1024/%5BGR-BEV-0148%5D%20Donga%20Otsuka%20Demisoda%20Green%20Grape%20250ml?unique=e92d658",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12935/image_1024/%5BGR-BEV-0148%5D%20Donga%20Otsuka%20Demisoda%20Green%20Grape%20250ml?unique=a04137c",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -12473,84 +12371,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14497",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KOCO Sliced Kimchi 500G",
-      "name_clean": "KOCO Sliced Kimchi 500G",
-      "price": 15.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0049-koco-sliced-kimchi-500g-14497",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14050/image_1024/%5BCH-KMCHI-0049%5D%20KOCO%20Sliced%20Kimchi%20500G?unique=dee1842",
-      "source_categories": [
-        "Kimchi",
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "코코 맛김치 500g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14498",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KOCO Sliced Kimchi 350G",
-      "name_clean": "KOCO Sliced Kimchi 350G",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0050-koco-sliced-kimchi-350g-14498",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14051/image_1024/%5BCH-KMCHI-0050%5D%20KOCO%20Sliced%20Kimchi%20350G?unique=b7cc894",
-      "source_categories": [
-        "Kimchi",
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "코코 맛김치 350g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14499",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KOCO Sliced Kimchi 200G",
-      "name_clean": "KOCO Sliced Kimchi 200G",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0051-koco-sliced-kimchi-200g-14499",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14052/image_1024/%5BCH-KMCHI-0051%5D%20KOCO%20Sliced%20Kimchi%20200G?unique=dee1842",
-      "source_categories": [
-        "Kimchi",
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "코코 맛김치 200g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14500",
       "source_variant_id": null,
       "variant_name": null,
@@ -15533,31 +15353,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17235",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Basak Chip Truffle 45g (Exp: 28-Sep-2026)",
-      "name_clean": "CJ Basak Chip Truffle 45g (Exp: 28-Sep-2026)",
-      "price": 2.67,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007995892-cj-basak-chip-truffle-45g-exp-28-sep-2026-17235",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16770/image_1024/%5B8801007995892%5D%20CJ%20Basak%20Chip%20Truffle%2045g%20(Exp:%2028-Sep-2026)?unique=147fc20",
-      "source_categories": [
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "CJ 바삭칩 트러플 45g (Exp: 28-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007995892",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17236",
       "source_variant_id": null,
       "variant_name": null,
@@ -15580,32 +15375,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801392022104",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17237",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Basak Chip Original 45g (Exp: 1-Oct-2026)",
-      "name_clean": "CJ Basak Chip Original 45g (Exp: 1-Oct-2026)",
-      "price": 4.45,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801392022081-cj-basak-chip-original-45g-exp-1-oct-2026-17237",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16772/image_1024/%5B8801392022081%5D%20CJ%20Basak%20Chip%20Original%2045g%20(Exp:%201-Oct-2026)?unique=0a8958f",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "CJ 바삭칩 오리지널 45g (Exp: 1-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801392022081",
       "price_status": "valid"
     },
     {
@@ -16800,7 +16569,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801526020056-seohae-global-salted-shrimp-1kg-17305",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16840/image_1024/%5B8801526020056%5D%20Seohae%20Global%20%20Salted%20Shrimp%201kg?unique=a9e4d71",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16840/image_1024/%5B8801526020056%5D%20Seohae%20Global%20%20Salted%20Shrimp%201kg?unique=fb2a619",
       "source_categories": [
         "B2B & Wholesale",
         "Frozen Food"
@@ -17366,9 +17135,9 @@
       "name_clean": "CJ HAECHANDLE Seasoned Soybean Paste (Ssamjang) 14kg",
       "price": 215.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007052793-cj-haechandle-seasoned-soybean-paste-ssamjang-14kg-17676",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17211/image_1024/%5B8801007052793%5D%20CJ%20HAECHANDLE%20Seasoned%20Soybean%20Paste%20(Ssamjang)%2014kg?unique=8508d80",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17211/image_1024/%5B8801007052793%5D%20CJ%20HAECHANDLE%20Seasoned%20Soybean%20Paste%20(Ssamjang)%2014kg?unique=df1c6fc",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -19213,33 +18982,6 @@
       ],
       "localized_names": {
         "ko": "브라질산 돼지 목살 구이용 700g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18027",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "name_clean": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011003-brazilian-thin-sliced-samgyeopsal-skinless-700g-non-halal-18027",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17562/image_1024/%5B2011003%5D%20Brazilian%20Thin-Sliced%20Samgyeopsal%20Skinless%20700g%20(Non-Halal)%20?unique=fa76a4c",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "브라질산 무피 대패삼겹살 700g (Non-Halal)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -23337,82 +23079,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007026671",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18443",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Honey Twist Snack 90g (Domestic)",
-      "name_clean": "NONGSHIM Honey Twist Snack 90g (Domestic)",
-      "price": 7.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036177-nongshim-honey-twist-snack-90g-domestic-18443",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17978/image_1024/%5B8801043036177%5D%20NONGSHIM%20Honey%20Twist%20Snack%2090g%20(Domestic)?unique=35522d4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "농심 꿀꽈배기 90g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043036177",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18446",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Meoktaekkang Spicy Cheongyang Mayo Flavor 60g",
-      "name_clean": "NONGSHIM Meoktaekkang Spicy Cheongyang Mayo Flavor 60g",
-      "price": 7.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043068314-nongshim-meoktaekkang-spicy-cheongyang-mayo-flavor-60g-18446",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17981/image_1024/%5B8801043068314%5D%20NONGSHIM%20Meoktaekkang%20Spicy%20Cheongyang%20Mayo%20Flavor%2060g?unique=35522d4",
-      "source_categories": [
-        "Newly Arrived Products",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "농심 먹태깡 청양마요맛 60g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043068314",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18447",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Banana Kick Snack 75g",
-      "name_clean": "NONGSHIM Banana Kick Snack 75g",
-      "price": 7.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036634-nongshim-banana-kick-snack-75g-18447",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17982/image_1024/%5B8801043036634%5D%20NONGSHIM%20Banana%20Kick%20Snack%2075g?unique=8508d80",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "농심 바나나킥 75g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043036634",
       "price_status": "valid"
     },
     {
