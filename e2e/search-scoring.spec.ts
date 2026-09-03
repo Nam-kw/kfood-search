@@ -17,7 +17,9 @@ import { compareForDisplay, type Product } from "../app/lib/catalog";
 
 const ALIASES: AliasGroup[] = [
   { syn: ["라면", "ramyun", "ramen"] },
-  { syn: ["간장", "soy sauce"], categories: ["sauces-seasonings"] },
+  // 실제 설정처럼 구·신 카테고리 ID 를 함께 적는다. 베타를 끄는 것이 공식
+  // 복구 경로라 두 체계 모두에서 가산점이 붙어야 한다.
+  { syn: ["간장", "soy sauce"], categories: ["sauces", "sauces-seasonings"] },
 ];
 
 /** 채점에 쓰이는 필드만 채운다. 나머지는 이 함수가 보지 않는다. */
@@ -129,6 +131,23 @@ test("카테고리 가산점은 이미 걸린 상품에만, 한 번만 붙는다
   expect(found).not.toContain("a:4:_");
   // 카테고리가 맞는 쪽이 위, 종지는 아래.
   expect(found[found.length - 1]).toBe("a:1:_");
+});
+
+test("구·신 카테고리 체계 어느 쪽에서도 가산점이 정확히 한 번 붙는다", () => {
+  // 별칭에 두 체계의 ID 를 함께 적는다. 상품은 모드에 따라 한쪽 ID 만 갖는데,
+  // 전환 중이거나 override 가 겹치면 둘 다 가질 수도 있다. 어느 경우든 가산점은
+  // 한 번이어야 한다. 두 번 붙으면 그 상품만 부당하게 올라간다.
+  const [neither, oldId, newId, both] = [
+    product("a:1:_", "간장 종지", { c: ["household"] }),
+    product("a:2:_", "진간장 500ml", { c: ["sauces"] }),
+    product("a:3:_", "국간장 500ml", { c: ["sauces-seasonings"] }),
+    product("a:4:_", "양조간장 500ml", { c: ["sauces", "sauces-seasonings"] }),
+  ];
+
+  // 셋 다 가산점을 받아 종지보다 앞선다. 이름 점수가 같으므로 rid 로 갈린다.
+  // `both` 가 두 번 받았다면 rid 가 가장 뒤인데도 맨 앞으로 올라온다.
+  const found = rids(scoreProducts([neither, oldId, newId, both], ALIASES, "간장"));
+  expect(found).toEqual(["a:2:_", "a:3:_", "a:4:_", "a:1:_"]);
 });
 
 test("이름이 여러 개면 합산하지 않고 가장 높은 점수를 쓴다", () => {

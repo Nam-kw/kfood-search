@@ -1398,5 +1398,33 @@
     "tests": "tests/test_feedback_worker.py",
     "find": "        if row.get(\"resolution_note\"):\n            print(f\"        종료: {row['resolution_note'][:160]!r}\")\n",
     "replace": ""
+  },
+  {
+    "label": "별칭이 새 체계에서도 동작한다",
+    "file": "config/aliases.json",
+    "tests": "tests/test_aliases.py",
+    "find": "\"categories\":[\"frozen\",\"seafood-fishcake-dried\",\"ready-meals\"]",
+    "replace": "\"categories\":[\"frozen\"]"
+  },
+  {
+    "label": "별칭이 복구 모드에서도 동작한다",
+    "file": "config/aliases.json",
+    "tests": "tests/test_aliases.py",
+    "find": "\"categories\":[\"snacks\",\"snacks-bakery-desserts\"]",
+    "replace": "\"categories\":[\"snacks-bakery-desserts\"]"
+  },
+  {
+    "label": "별칭 ID 오타를 잡는다",
+    "file": "config/aliases.json",
+    "tests": "tests/test_aliases.py",
+    "find": "\"categories\":[\"drinks\",\"beverages\"]",
+    "replace": "\"categories\":[\"drinks\",\"beverage\"]"
+  },
+  {
+    "label": "공개 인덱스의 별칭이 설정과 같다",
+    "file": "public/data/search-index.json",
+    "tests": "tests/test_aliases.py",
+    "find": "\"categories\":[\"frozen\",\"seafood-fishcake-dried\",\"ready-meals\"]",
+    "replace": "\"categories\":[\"frozen\"]"
   }
 ]
