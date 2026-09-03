@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import { scoreProducts, type AliasGroup } from "../app/lib/search";
-import type { Product } from "../app/lib/catalog";
+import { compareForDisplay, type Product } from "../app/lib/catalog";
 
 /**
  * 검색 채점 계약.
@@ -57,17 +57,61 @@ test("별칭은 양방향으로 찾는다", () => {
   expect(rids(scoreProducts(items, ALIASES, "ramyun"))).toContain("a:1:_");
 });
 
-test("품절 상품은 검색 결과에서 빠진다", () => {
+/**
+ * 재고 상태는 **검색 일치 여부를 바꾸지 않는다.**
+ *
+ * 예전에는 품절에 `-500` 을 주고 점수가 남은 것만 돌려줬다. 감점이 이름으로
+ * 얻을 수 있는 최대 점수보다 커서 사실상 제외였고, 화면의 `품절 제외` 토글을
+ * 꺼도 상품이 돌아오지 않았다. 지금은 검색기가 일치만 정하고, 순서는
+ * `compareForDisplay` 가 정한다.
+ */
+test("품절 상품도 이름이 맞으면 검색에 남는다", () => {
+  const soldOut = product("a:1:_", "ramyun", { a: "out_of_stock" });
+
+  expect(rids(scoreProducts([soldOut], ALIASES, "ramyun"))).toEqual(["a:1:_"]);
+});
+
+test("검색어와 무관하면 품절이든 아니든 들어오지 않는다", () => {
   const items = [
-    product("a:1:_", "ramyun", { a: "out_of_stock" }),
-    product("b:1:_", "ramyun"),
+    product("a:1:_", "고추장 500g", { a: "out_of_stock" }),
+    product("a:2:_", "고추장 1kg"),
   ];
 
-  // `score -= 500` 은 이름으로 얻을 수 있는 최대 점수(445 + 카테고리 12)보다
-  // 크다. 뒤로 미는 감점이 아니라 사실상 제외다. 지금 동작을 그대로 적는다.
-  // 바꾸려면 검색 개선으로 따로 다룬다.
-  expect(rids(scoreProducts(items, ALIASES, "ramyun"))).toEqual(["b:1:_"]);
-  expect(scoreProducts([items[0]], ALIASES, "ramyun")).toEqual([]);
+  expect(scoreProducts(items, ALIASES, "ramyun")).toEqual([]);
+});
+
+test("현지화 이름으로 일치한 품절 상품도 남는다", () => {
+  const items = [
+    product("a:1:_", "Shin Ramyun 120g", { a: "out_of_stock", ln: { ko: "신라면 120g" } }),
+  ];
+
+  expect(rids(scoreProducts(items, ALIASES, "신라면"))).toEqual(["a:1:_"]);
+});
+
+test("품절은 어떤 정렬에서도 재고 상품 뒤다", () => {
+  // 품절 쪽이 이름이 더 정확히 맞고 값도 가장 싸다. 그래도 뒤여야 한다.
+  const soldOut = product("a:1:_", "ramyun", { a: "out_of_stock", p: 1 });
+  const inStock = product("b:1:_", "Shin Ramyun 120g", { p: 9 });
+  const unknown = product("c:1:_", "Cup Ramyun", { a: "unknown", p: 5 });
+
+  for (const sort of ["relevance", "low", "high"] as const) {
+    const ordered = [soldOut, inStock, unknown].sort(compareForDisplay(sort));
+    expect(ordered[ordered.length - 1].rid, sort).toBe("a:1:_");
+    // `unknown` 은 품절이 아니다. 필터 계약과 같다.
+    expect(rids(ordered).indexOf("c:1:_"), sort).toBeLessThan(2);
+  }
+});
+
+test("같은 재고 그룹 안에서는 기존 정렬 계약이 그대로다", () => {
+  const cheap = product("b:2:_", "ramyun", { p: 3 });
+  const dear = product("a:1:_", "ramyun", { p: 8 });
+  const free = product("a:2:_", "ramyun", { ps: "explicit_free_promotion", p: null } as Partial<Product>);
+
+  expect(rids([dear, cheap, free].sort(compareForDisplay("low")))).toEqual(["b:2:_", "a:1:_", "a:2:_"]);
+  expect(rids([cheap, dear, free].sort(compareForDisplay("high")))).toEqual(["a:1:_", "b:2:_", "a:2:_"]);
+
+  // 관련도순은 들어온 순서를 지킨다. 검색기가 정한 순위를 뒤집지 않는다.
+  expect(rids([dear, cheap].sort(compareForDisplay("relevance")))).toEqual(["a:1:_", "b:2:_"]);
 });
 
 test("카테고리 가산점은 이미 걸린 상품에만, 한 번만 붙는다", () => {
