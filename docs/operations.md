@@ -51,7 +51,7 @@ python3 -m venv .venv
 
 ## 자동 실행 활성화
 
-`.github/workflows/scrape.yml`은 UAE 시간 오전 4시 17분경 실행하도록 작성되어 있습니다. GitHub 스케줄은 혼잡도에 따라 지연될 수 있습니다.
+`.github/workflows/scrape.yml`은 UAE 시간 오전 2시 17분경 실행하도록 작성되어 있습니다. GitHub 스케줄은 혼잡도에 따라 지연될 수 있습니다.
 
 남은 운영 확인:
 
