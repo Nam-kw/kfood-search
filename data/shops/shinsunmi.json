@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-04T00:07:49Z",
-    "product_count": 1009,
-    "discovered_count": 1009,
-    "page_count": 51,
+    "fetched_at": "2026-09-05T00:07:47Z",
+    "product_count": 970,
+    "discovered_count": 970,
+    "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 1009,
+    "image_count": 970,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 992/1009 from 28 categories"
+      "source_categories 953/970 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1009,
-        "canonical_rows": 1009,
-        "observed_products": 1009,
-        "applied_products": 1009,
-        "applied_rows": 1009,
+        "canonical_products": 970,
+        "canonical_rows": 970,
+        "observed_products": 970,
+        "applied_products": 970,
+        "applied_rows": 970,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9078,
-        "last_attempt_at": "2026-09-04T00:22:11Z",
-        "last_success_at": "2026-09-04T00:22:11Z",
+        "hangul_ratio": 0.9093,
+        "last_attempt_at": "2026-09-05T00:21:56Z",
+        "last_success_at": "2026-09-05T00:21:56Z",
         "last_error": null
       }
     }
@@ -1115,53 +1115,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12910",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JEONG Soybean Milk – Vegemil B 190ML",
-      "name_clean": "JEONG Soybean Milk – Vegemil B 190ML",
-      "price": 4.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0003-jeong-soybean-milk-vegemil-b-190ml-12910",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12463/image_1024/%5BGR-BEV-0003%5D%20JEONG%20Soybean%20Milk%20%E2%80%93%20Vegemil%20B%20190ML?unique=14268e6",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12911",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYUK Soybean Drink – Duyu A 190ML",
-      "name_clean": "SAMYUK Soybean Drink – Duyu A 190ML",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0004-samyuk-soybean-drink-duyu-a-190ml-12911",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12464/image_1024/%5BGR-BEV-0004%5D%20SAMYUK%20Soybean%20Drink%20%E2%80%93%20Duyu%20A%20190ML?unique=cb298fe",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "삼육 두유A(팩) 190ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12920",
       "source_variant_id": null,
       "variant_name": null,
@@ -1397,9 +1350,9 @@
       "name_clean": "MAXIM KANU Dark Roast Americano Mini 90g (0.9G*100T)",
       "price": 150.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0024-maxim-kanu-dark-roast-americano-mini-90g-09g100t-12931",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12484/image_1024/%5BGR-BEV-0024%5D%20MAXIM%20KANU%20Dark%20Roast%20Americano%20Mini%2090g%20(0.9G*100T)?unique=35522d4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12484/image_1024/%5BGR-BEV-0024%5D%20MAXIM%20KANU%20Dark%20Roast%20Americano%20Mini%2090g%20(0.9G*100T)?unique=65a0d42",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1483,58 +1436,6 @@
       ],
       "localized_names": {
         "ko": "동서 카누 돌체라떼 24T"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12939",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Canned Coffee Drink – TOP Latte 275ML",
-      "name_clean": "DONGSUH Canned Coffee Drink – TOP Latte 275ML",
-      "price": 6.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0032-dongsuh-canned-coffee-drink-top-latte-275ml-12939",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12492/image_1024/%5BGR-BEV-0032%5D%20DONGSUH%20Canned%20Coffee%20Drink%20%E2%80%93%20TOP%20Latte%20275ML?unique=a92c48a",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks",
-        "ready-meals"
-      ],
-      "localized_names": {
-        "ko": "동서 맥심 TOP 마스터라떼 275ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12940",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Canned Coffee Drink – TOP Black 275ML",
-      "name_clean": "DONGSUH Canned Coffee Drink – TOP Black 275ML",
-      "price": 6.9,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0033-dongsuh-canned-coffee-drink-top-black-275ml-12940",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12493/image_1024/%5BGR-BEV-0033%5D%20DONGSUH%20Canned%20Coffee%20Drink%20%E2%80%93%20TOP%20Black%20275ML?unique=a92c48a",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks",
-        "ready-meals"
-      ],
-      "localized_names": {
-        "ko": "동서 맥심 TOP 더블랙 275ML"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1746,31 +1647,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12956",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NAMYANG Soft Green Tea Drink – 17Cha 500ML",
-      "name_clean": "NAMYANG Soft Green Tea Drink – 17Cha 500ML",
-      "price": 5.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0049-namyang-soft-green-tea-drink-17cha-500ml-12956",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12509/image_1024/%5BGR-BEV-0049%5D%20NAMYANG%20Soft%20Green%20Tea%20Drink%20%E2%80%93%2017Cha%20500ML?unique=02c4934",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "남양 몸이가벼워지는17차(PET) 500ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12959",
       "source_variant_id": null,
       "variant_name": null,
@@ -1897,31 +1773,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12968",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HY BTS Coffee Drink – Americano 350ML",
-      "name_clean": "HY BTS Coffee Drink – Americano 350ML",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0061-hy-bts-coffee-drink-americano-350ml-12968",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12521/image_1024/%5BGR-BEV-0061%5D%20HY%20BTS%20Coffee%20Drink%20%E2%80%93%20Americano%20350ML?unique=fe91139",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "hy-BTS 핫브류 커피(아메리카노)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12969",
       "source_variant_id": null,
       "variant_name": null,
@@ -1939,31 +1790,6 @@
         "snacks",
         "drinks"
       ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12971",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HY BTS Coffee Drink Caramel Macchiato 230ML",
-      "name_clean": "HY BTS Coffee Drink Caramel Macchiato 230ML",
-      "price": 5.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0064-hy-bts-coffee-drink-caramel-macchiato-230ml-12971",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12524/image_1024/%5BGR-BEV-0064%5D%20HY%20BTS%20Coffee%20Drink%20Caramel%20Macchiato%20230ML?unique=fe91139",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "hy-BTS 파우치 커피(카라멜마키아또) 230ML"
-      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -2192,31 +2018,6 @@
       ],
       "localized_names": {
         "ko": "웅진 초록매실 180ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12989",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOONGJIN Soft Plum Drink 500ML",
-      "name_clean": "WOONGJIN Soft Plum Drink 500ML",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0082-woongjin-soft-plum-drink-500ml-12989",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12542/image_1024/%5BGR-BEV-0082%5D%20WOONGJIN%20Soft%20Plum%20Drink%20500ML?unique=cb298fe",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "웅진 초록매실 500ML"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2479,32 +2280,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13001",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOONGJIN Soft Orange Drink 1.5L (Exp: 1-Sep-2026)",
-      "name_clean": "WOONGJIN Soft Orange Drink 1.5L (Exp: 1-Sep-2026)",
-      "price": 16.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0094-woongjin-soft-orange-drink-15l-exp-1-sep-2026-13001",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12554/image_1024/%5BGR-BEV-0094%5D%20WOONGJIN%20Soft%20Orange%20Drink%201.5L%20(Exp:%201-Sep-2026)?unique=662f1c5",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "웅진 자연은 오렌지 1.5 L (Exp: 1-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13002",
       "source_variant_id": null,
       "variant_name": null,
@@ -2646,31 +2421,6 @@
       ],
       "localized_names": {
         "ko": "녹차원 국내산 가루녹차 50G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13020",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NOKCHAWON Green Tea Latte 180G(18G*10T)",
-      "name_clean": "NOKCHAWON Green Tea Latte 180G(18G*10T)",
-      "price": 30.74,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0113-nokchawon-green-tea-latte-180g18g10t-13020",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12573/image_1024/%5BGR-BEV-0113%5D%20NOKCHAWON%20Green%20Tea%20Latte%20180G(18G*10T)?unique=dee1842",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "녹차원 제주 말차라떼 10STKS"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2858,9 +2608,9 @@
       "name_clean": "SHINSUNMI Walnut Almonds Job’s Tears Tea 8/40T*20G(0.7oz)",
       "price": 60.2,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0129-shinsunmi-walnut-almonds-jobs-tears-tea-840t20g07oz-13036",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12589/image_1024/%5BGR-BEV-0129%5D%20SHINSUNMI%20Walnut%20Almonds%20Job%E2%80%99s%20Tears%20Tea%208-40T*20G(0.7oz)?unique=7be9a43",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12589/image_1024/%5BGR-BEV-0129%5D%20SHINSUNMI%20Walnut%20Almonds%20Job%E2%80%99s%20Tears%20Tea%208-40T*20G(0.7oz)?unique=1208dab",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -3465,7 +3215,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-ramen-0001-dongwon-rice-porridge-abalone-2875g-13065",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12618/image_1024/%5BGR-RAMEN-0001%5D%20DONGWON%20Rice%20Porridge%20%E2%80%93%20Abalone%20287.5G?unique=821bcec",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12618/image_1024/%5BGR-RAMEN-0001%5D%20DONGWON%20Rice%20Porridge%20%E2%80%93%20Abalone%20287.5G?unique=ec7381f",
       "source_categories": [
         "Instant & Ready Meals",
         "Rice, Noodles & Grains"
@@ -4162,31 +3912,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13112",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOORI 10 Mixed Grain 2KG",
-      "name_clean": "WOORI 10 Mixed Grain 2KG",
-      "price": 86.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0034-woori-10-mixed-grain-2kg-13112",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12665/image_1024/%5BGR-RICE-0034%5D%20WOORI%2010%20Mixed%20Grain%202KG?unique=4f8f29b",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "우리 10곡영양혼식 2KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13114",
       "source_variant_id": null,
       "variant_name": null,
@@ -4791,31 +4516,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13150",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Sweet Biscuits – Wafer Strawberry 50G",
-      "name_clean": "HAITAI Sweet Biscuits – Wafer Strawberry 50G",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/haitai-sweet-biscuits-wafer-strawberry-50g-13150",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12703/image_1024/%5BGR-SNACK-0006%5D%20HAITAI%20Sweet%20Biscuits%20%E2%80%93%20Wafer%20Strawberry%2050G?unique=2dd6882",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 미니웨하스(딸기) 50G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13153",
       "source_variant_id": null,
       "variant_name": null,
@@ -5060,59 +4760,6 @@
       ],
       "localized_names": {
         "ko": "농심 고구마깡 83G (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13169",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramyun Snack – Bulgogi Flavor 90G",
-      "name_clean": "OTTOGI Ramyun Snack – Bulgogi Flavor 90G",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0025-ottogi-ramyun-snack-bulgogi-flavor-90g-13169",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12722/image_1024/%5BGR-SNACK-0025%5D%20OTTOGI%20Ramyun%20Snack%20%E2%80%93%20Bulgogi%20Flavor%2090G?unique=b755fbd",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "noodles",
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 뿌셔뿌셔(불고기맛) 90G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13170",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramyun Snack – Grilled Chicken Flavor 90G",
-      "name_clean": "OTTOGI Ramyun Snack – Grilled Chicken Flavor 90G",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0026-ottogi-ramyun-snack-grilled-chicken-flavor-90g-13170",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12723/image_1024/%5BGR-SNACK-0026%5D%20OTTOGI%20Ramyun%20Snack%20%E2%80%93%20Grilled%20Chicken%20Flavor%2090G?unique=b755fbd",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "noodles",
-        "snacks",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 뿌셔뿌셔(양념치킨맛) 90G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5372,31 +5019,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13200",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Sweet Pie – Chaltteok 210G",
-      "name_clean": "LOTTE Sweet Pie – Chaltteok 210G",
-      "price": 20.6,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0056-lotte-sweet-pie-chaltteok-210g-13200",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12753/image_1024/%5BGR-SNACK-0056%5D%20LOTTE%20Sweet%20Pie%20%E2%80%93%20Chaltteok%20210G?unique=4f62117",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 명가찰떡파이 210G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13204",
       "source_variant_id": null,
       "variant_name": null,
@@ -5415,31 +5037,6 @@
       ],
       "localized_names": {
         "ko": "롯데 빠다코코넛 100G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13211",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CROWN Sweet Biscuits – Waffle 135G",
-      "name_clean": "CROWN Sweet Biscuits – Waffle 135G",
-      "price": 13.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0067-crown-sweet-biscuits-waffle-135g-13211",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12764/image_1024/%5BGR-SNACK-0067%5D%20CROWN%20Sweet%20Biscuits%20%E2%80%93%20Waffle%20135G?unique=e2cd1f4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "크라운 버터와플 135g"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5491,31 +5088,6 @@
       ],
       "localized_names": {
         "ko": "크라운 산도(스윗밀크) 161G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13230",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CROWN Biscuits – Cham Alps 295G",
-      "name_clean": "CROWN Biscuits – Cham Alps 295G",
-      "price": 21.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0086-crown-biscuits-cham-alps-295g-13230",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12783/image_1024/%5BGR-SNACK-0086%5D%20CROWN%20Biscuits%20%E2%80%93%20Cham%20Alps%20295G?unique=e2cd1f4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "크라운 참 알프스 295G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5758,9 +5330,9 @@
       "name_clean": "ALCHAN Roasted & Seasoned Seaweed – 12 Dan 12P*8SHT(4G)",
       "price": 23.3,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/alchan-roasted-seaweed-13253",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12806/image_1024/%5BGR-SNACK-0109%5D%20ALCHAN%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%2012%20Dan%2012P*8SHT(4G)?unique=184cd9b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12806/image_1024/%5BGR-SNACK-0109%5D%20ALCHAN%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%2012%20Dan%2012P*8SHT(4G)?unique=a7287c3",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -6027,31 +5599,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13274",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ALCHAN Roasted & Seasoned Seaweed 16P*8SHT(4G)",
-      "name_clean": "ALCHAN Roasted & Seasoned Seaweed 16P*8SHT(4G)",
-      "price": 30.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0130-alchan-roasted-seasoned-seaweed-16p8sht4g-13274",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12827/image_1024/%5BGR-SNACK-0130%5D%20ALCHAN%20Roasted%20%26%20Seasoned%20Seaweed%2016P*8SHT(4G)?unique=0ad11fe",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "localized_names": {
-        "ko": "알찬 재래김(16단 도시락/8매)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13277",
       "source_variant_id": null,
       "variant_name": null,
@@ -6070,81 +5617,6 @@
       ],
       "localized_names": {
         "ko": "베리베리스트로베리 미니웨하스 100G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13278",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BASKIN Cube – Chocolate 55G",
-      "name_clean": "BASKIN Cube – Chocolate 55G",
-      "price": 6.8,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0134-baskin-cube-chocolate-55g-13278",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12831/image_1024/%5BGR-SNACK-0134%5D%20BASKIN%20Cube%20%E2%80%93%20Chocolate%2055G?unique=184cd9b",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "초콜릿무스 큐브 55G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13279",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BASKIN Cube – Cheese Cake 52G",
-      "name_clean": "BASKIN Cube – Cheese Cake 52G",
-      "price": 6.8,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0135-baskin-cube-cheese-cake-52g-13279",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12832/image_1024/%5BGR-SNACK-0135%5D%20BASKIN%20Cube%20%E2%80%93%20Cheese%20Cake%2052G?unique=184cd9b",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "뉴욕치즈케이크 큐브 52G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13280",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BASKIN Cube – Strawberry 52G",
-      "name_clean": "BASKIN Cube – Strawberry 52G",
-      "price": 6.8,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0136-baskin-cube-strawberry-52g-13280",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12833/image_1024/%5BGR-SNACK-0136%5D%20BASKIN%20Cube%20%E2%80%93%20Strawberry%2052G?unique=184cd9b",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "베리베리스트로베리 큐브 52G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -6901,55 +6373,6 @@
       "localized_names": {
         "ko": "청수 물냉면(4인분) 720G"
       },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13394",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ChoungSoo Cold Noodles(Bibim) 720g",
-      "name_clean": "ChoungSoo Cold Noodles(Bibim) 720g",
-      "price": 40.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0016-choungsoo-cold-noodlesbibim-720g-13394",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12947/image_1024/%5BGR-RAMEN-0016%5D%20ChoungSoo%20Cold%20Noodles(Bibim)%20720g?unique=49ab806",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Instant & Ready Meals",
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "청수 비빔냉면(4인분) 720G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13395",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FoodMark PoongKukMyeon Wheat Noodle (Thin Round) 900g",
-      "name_clean": "FoodMark PoongKukMyeon Wheat Noodle (Thin Round) 900g",
-      "price": 14.75,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0059-foodmark-poongkukmyeon-wheat-noodle-thin-round-900g-13395",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12948/image_1024/%5BGR-RICE-0059%5D%20FoodMark%20PoongKukMyeon%20Wheat%20Noodle%20(Thin%20Round)%20900g?unique=2dd6882",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -7810,29 +7233,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13433",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Seariousnacks Crispy seaweed snacks Sea Salt flavor 4g*3EA",
-      "name_clean": "Seariousnacks Crispy seaweed snacks Sea Salt flavor 4g*3EA",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0148-seariousnacks-crispy-seaweed-snacks-sea-salt-flavor-4g3ea-13433",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12986/image_1024/%5BGR-SNACK-0148%5D%20Seariousnacks%20Crispy%20seaweed%20snacks%20Sea%20Salt%20flavor%204g*3EA?unique=b755fbd",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed",
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13434",
       "source_variant_id": null,
       "variant_name": null,
@@ -7853,33 +7253,6 @@
       ],
       "localized_names": {
         "ko": "한울 시리어스 김치맛 도시락김 4g*3EA"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13435",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Seariousnacks Crispy seaweed snacks Fire Chicken flavor 4g*3EA",
-      "name_clean": "Seariousnacks Crispy seaweed snacks Fire Chicken flavor 4g*3EA",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/searious-seaweed-fire-chicken-4g-3ea-13435",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12988/image_1024/%5BGR-SNACK-0150%5D%20Seariousnacks%20Crispy%20seaweed%20snacks%20Fire%20Chicken%20flavor%204g*3EA?unique=b755fbd",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed",
-        "snacks",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "한울 시리어스 불닭맛 도시락김 4g*3EA"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -8180,31 +7553,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13598",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Ramen 120G*5",
-      "name_clean": "SAMYANG Ramen 120G*5",
-      "price": 30.6,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0033-samyang-ramen-120g5-13598",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13151/image_1024/%5BGR-RAMEN-0033%5D%20SAMYANG%20Ramen%20120G*5?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "삼양라면 120g*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13599",
       "source_variant_id": null,
       "variant_name": null,
@@ -8375,32 +7723,6 @@
       ],
       "localized_names": {
         "ko": "삼양 크림 까르보 불닭볶음면 큰컵 120g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13646",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "GOOD SEOUL Frozen Corn Dog Chicken Cheese 80G*4",
-      "name_clean": "GOOD SEOUL Frozen Corn Dog Chicken Cheese 80G*4",
-      "price": 26.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-mandu-0011-good-seoul-frozen-corn-dog-chicken-cheese-80g4-13646",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13199/image_1024/%5BFR-MANDU-0011%5D%20GOOD%20SEOUL%20Frozen%20Corn%20Dog%20Chicken%20Cheese%2080G*4?unique=fb00c2f",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "굿서울 치킨 치즈 핫도그 80g*4입"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -10285,7 +9607,7 @@
       "name_clean": "Earthenware Pot 760ml",
       "price": 33.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gm-kitch-0037-earthenware-pot-760ml-13888",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/13441/image_1024/%5BGM-KITCH-0037%5D%20Earthenware%20Pot%20760ml?unique=7423792",
       "source_categories": [
@@ -12448,31 +11770,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14505",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "GOOD SEOUL Crispy Beef And Cheese Corn Dog 80G*4",
-      "name_clean": "GOOD SEOUL Crispy Beef And Cheese Corn Dog 80G*4",
-      "price": 26.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-mandu-0018-good-seoul-crispy-beef-and-cheese-corn-dog-80g4-14505",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14058/image_1024/%5BFR-MANDU-0018%5D%20GOOD%20SEOUL%20Crispy%20Beef%20And%20Cheese%20Corn%20Dog%2080G*4?unique=db92f95",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "굿서울 바삭한 비프 치즈 핫도그 80g × 4입"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14506",
       "source_variant_id": null,
       "variant_name": null,
@@ -12566,31 +11863,6 @@
         "frozen",
         "kimchi-sides"
       ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14515",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Fried Seaweed Roll 500G",
-      "name_clean": "BIBIGO Fried Seaweed Roll 500G",
-      "price": 30.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/fr-snack-0002-bibigo-fried-seaweed-roll-500g-14515",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14068/image_1024/%5BFR-SNACK-0002%5D%20BIBIGO%20Fried%20Seaweed%20Roll%20500G?unique=184cd9b",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "localized_names": {
-        "ko": "비비고 김말이 튀김 500g"
-      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -13146,6 +12418,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14549",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "OTTOGI Jin Ramen Mild Multi 120G*5",
+      "name_clean": "OTTOGI Jin Ramen Mild Multi 120G*5",
+      "price": 22.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-ramen-0068-ottogi-jin-ramen-mild-multi-120g5-14549",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14102/image_1024/%5BGR-RAMEN-0068%5D%20OTTOGI%20Jin%20Ramen%20Mild%20Multi%20120G*5?unique=4f98cbf",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "오뚜기 진라면 순한맛 멀티 120g×5"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14550",
       "source_variant_id": null,
       "variant_name": null,
@@ -13244,31 +12542,6 @@
       ],
       "localized_names": {
         "ko": "마마 쌀국수 맑은국물 55g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14561",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Buldak Ramen Cheese Cup 70G",
-      "name_clean": "SAMYANG Buldak Ramen Cheese Cup 70G",
-      "price": 5.1,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0089-samyang-buldak-ramen-cheese-cup-70g-14561",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14114/image_1024/%5BGR-RAMEN-0089%5D%20SAMYANG%20Buldak%20Ramen%20Cheese%20Cup%2070G?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "삼양 불닭볶음면 치즈 컵 70g"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13449,32 +12722,6 @@
       ],
       "localized_names": {
         "ko": "농심 신라면 레드 120G*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14574",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Stir Fry Big Cup 103G (Exp: 24-Sep-2026)",
-      "name_clean": "NONGSHIM Shin Stir Fry Big Cup 103G (Exp: 24-Sep-2026)",
-      "price": 2.55,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0103-nongshim-shin-stir-fry-big-cup-103g-exp-24-sep-2026-14574",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14127/image_1024/%5BGR-RAMEN-0103%5D%20NONGSHIM%20Shin%20Stir%20Fry%20Big%20Cup%20103G%20(Exp:%2024-Sep-2026)?unique=8e6634c",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 볶음면 큰컵 103g (Exp: 24-Sep-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13734,6 +12981,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14586",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ Ssamjang Soybean Paste 500G",
+      "name_clean": "CJ Ssamjang Soybean Paste 500G",
+      "price": 17.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-sauce-0060-cj-ssamjang-soybean-paste-500g-14586",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14139/image_1024/%5BGR-SAUCE-0060%5D%20CJ%20Ssamjang%20Soybean%20Paste%20500G?unique=7320e76",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "CJ 해찬들 쌈장 500g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14589",
       "source_variant_id": null,
       "variant_name": null,
@@ -13807,32 +13079,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14661",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Kimchi 120G",
-      "name_clean": "NONGSHIM Shin Ramyun Kimchi 120G",
-      "price": 5.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/31146181018-nongshim-shin-ramyun-kimchi-120g-14661",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14214/image_1024/%5B31146181018%5D%20NONGSHIM%20Shin%20Ramyun%20Kimchi%20120G?unique=55a5a8c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 김치 120g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14669",
       "source_variant_id": null,
       "variant_name": null,
@@ -13883,31 +13129,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14671",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramen Stir Fry Spicy Cheese 130G",
-      "name_clean": "OTTOGI Ramen Stir Fry Spicy Cheese 130G",
-      "price": 5.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/8801045178226-ottogi-ramen-stir-fry-spicy-cheese-130g-14671",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14224/image_1024/%5B8801045178226%5D%20OTTOGI%20Ramen%20Stir%20Fry%20Spicy%20Cheese%20130G?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 라면볶이 매운치즈맛 130g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045178226",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14676",
       "source_variant_id": null,
       "variant_name": null,
@@ -13915,9 +13136,9 @@
       "name_clean": "SAMYANG Buldak Ramen Original 140G",
       "price": 7.2,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801073110502-samyang-buldak-ramen-original-140g-14676",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14229/image_1024/%5B8801073110502%5D%20SAMYANG%20Buldak%20Ramen%20Original%20140G?unique=3ab123c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14229/image_1024/%5B8801073110502%5D%20SAMYANG%20Buldak%20Ramen%20Original%20140G?unique=74d0b78",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -14320,29 +13541,6 @@
       ],
       "category_ids": [
         "frozen"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15685",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BRONS Matcha Chocolate Aure 13.5G X10",
-      "name_clean": "BRONS Matcha Chocolate Aure 13.5G X10",
-      "price": 18.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0183-brons-matcha-chocolate-aure-135g-x10-15685",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15220/image_1024/%5BGR-BEV-0183%5D%20BRONS%20Matcha%20Chocolate%20Aure%2013.5G%20X10?unique=fe91139",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -14861,9 +14059,9 @@
       "name_clean": "Binggrae Strawberry Flavored Milk Drink 200ml",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801104940023-binggrae-strawberry-flavored-milk-drink-200ml-16002",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15537/image_1024/%5B8801104940023%5D%20Binggrae%20Strawberry%20Flavored%20Milk%20Drink%20200ml?unique=fe91139",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15537/image_1024/%5B8801104940023%5D%20Binggrae%20Strawberry%20Flavored%20Milk%20Drink%20200ml?unique=da60956",
       "source_categories": [
         "Drinks & Beverages",
         "Snacks & Sweets"
@@ -14948,57 +14146,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801105117578",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "16010",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HERSHEY'S Mandarin Sandwich Cookies - 75g",
-      "name_clean": "HERSHEY'S Mandarin Sandwich Cookies - 75g",
-      "price": 7.25,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/8809827251488-hersheys-mandarin-sandwich-cookies-75g-16010",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15545/image_1024/%5B8809827251488%5D%20HERSHEY'S%20Mandarin%20Sandwich%20Cookies%20-%2075g?unique=2dd6882",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "허쉬 만다린 샌드 쿠키 75g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809827251488",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "16011",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HERSHEY'S Green Tea Sandwich Cookies - 75g",
-      "name_clean": "HERSHEY'S Green Tea Sandwich Cookies - 75g",
-      "price": 7.25,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/hersheys-green-tea-sandwich-cookies-75g-16011",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15546/image_1024/HERSHEY'S%20Green%20Tea%20Sandwich%20Cookies%20-%2075g?unique=2dd6882",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "허쉬 녹차 샌드 쿠키 75g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
@@ -15355,30 +14502,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17234",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Milk Classic Rice Snack (Milk Flavor) - 500g",
-      "name_clean": "Milk Classic Rice Snack (Milk Flavor) - 500g",
-      "price": 28.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/8809560522036-milk-classic-rice-snack-milk-flavor-500g-17234",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16769/image_1024/%5B8809560522036%5D%20Milk%20Classic%20Rice%20Snack%20(Milk%20Flavor)%20-%20500g?unique=ed970a2",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks",
-        "rice-grains",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809560522036",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17236",
       "source_variant_id": null,
       "variant_name": null,
@@ -15526,32 +14649,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17244",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Binggrae Coffee Flavored Milk Drink 6*200ml",
-      "name_clean": "Binggrae Coffee Flavored Milk Drink 6*200ml",
-      "price": 29.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801104940245-binggrae-coffee-flavored-milk-drink-6200ml-17244",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16779/image_1024/%5B8801104940245%5D%20Binggrae%20Coffee%20Flavored%20Milk%20Drink%206*200ml?unique=5b29ce4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "localized_names": {
-        "ko": "빙그레 멸균 커피우유 6*200ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801104940245",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17245",
       "source_variant_id": null,
       "variant_name": null,
@@ -15684,9 +14781,9 @@
       "name_clean": "BIBIGO Crispy Seaweed Snacks Korean BBQ Flavour (3P) 15g",
       "price": 9.2,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706428-bibigo-crispy-seaweed-snacks-korean-bbq-flavour-3p-15g-17250",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16785/image_1024/%5B807176706428%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Korean%20BBQ%20Flavour%20(3P)%2015g?unique=3cdc5f6",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16785/image_1024/%5B807176706428%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Korean%20BBQ%20Flavour%20(3P)%2015g?unique=5964083",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -15712,7 +14809,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706404-bibigo-crispy-seaweed-snacks-wasabi-flavour-3p-15g-17251",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16786/image_1024/%5B807176706404%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Wasabi%20Flavour%20(3P)%2015g?unique=3cdc5f6",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16786/image_1024/%5B807176706404%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Wasabi%20Flavour%20(3P)%2015g?unique=c5f2d6e",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -15761,7 +14858,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007783604-bibigo-crispy-seaweed-snacks-hot-chicken-flavour-3p-15g-17253",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16788/image_1024/%5B8801007783604%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Hot%20Chicken%20Flavour%20(3P)%2015g?unique=8508d80",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16788/image_1024/%5B8801007783604%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Hot%20Chicken%20Flavour%20(3P)%2015g?unique=c45427f",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -15801,31 +14898,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8802783200576",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17255",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Pororo Water Jelly (Orange) 120ml",
-      "name_clean": "Pororo Water Jelly (Orange) 120ml",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/8809695254055-pororo-water-jelly-orange-120ml-17255",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16790/image_1024/%5B8809695254055%5D%20Pororo%20Water%20Jelly%20(Orange)%20120ml?unique=d287b88",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "뽀로로 워터젤리 오렌지맛 120ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809695254055",
       "price_status": "valid"
     },
     {
@@ -16841,33 +15913,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "4902551011152",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17318",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Samho Fish Cake Skewers for Soup 520G",
-      "name_clean": "CJ Samho Fish Cake Skewers for Soup 520G",
-      "price": 30.0,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/8801242645545-cj-samho-fish-cake-skewers-for-soup-520g-17318",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16853/image_1024/%5B8801242645545%5D%20CJ%20Samho%20Fish%20Cake%20Skewers%20for%20Soup%20520G?unique=bd667ef",
-      "source_categories": [
-        "Frozen Food",
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "삼호어묵 사색꼬치탕용 520g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801242645545",
       "price_status": "valid"
     },
     {
@@ -18152,32 +17197,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809852546207",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17732",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JMELLA In France Lime & Basil Hair Treatment",
-      "name_clean": "JMELLA In France Lime & Basil Hair Treatment",
-      "price": 18.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809711716451-jmella-in-france-lime-basil-hair-treatment-17732",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17267/image_1024/%5B8809711716451%5D%20JMELLA%20In%20France%20Lime%20%26%20Basil%20Hair%20Treatment%20?unique=3af98a9",
-      "source_categories": [
-        "Household & Daily Goods",
-        "Newly Arrived Products"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "제이멜라 인 프랑스 라임 앤 바질 헤어 트리트먼트 500ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809711716451",
       "price_status": "valid"
     },
     {
@@ -22468,6 +21487,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18411",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ HETBAHN Rice Porridge with Abalone 420g",
+      "name_clean": "CJ HETBAHN Rice Porridge with Abalone 420g",
+      "price": 32.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007745657-cj-hetbahn-rice-porridge-with-abalone-420g-18411",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17946/image_1024/%5B8801007745657%5D%20CJ%20HETBAHN%20Rice%20Porridge%20with%20Abalone%20420g?unique=187519e",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "rice-grains",
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "CJ 햇반 전복죽 420g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007745657",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18412",
       "source_variant_id": null,
       "variant_name": null,
@@ -25067,32 +24112,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045144146",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18546",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAJO DAERIM Thin Square Fish Cakes 1kg",
-      "name_clean": "SAJO DAERIM Thin Square Fish Cakes 1kg",
-      "price": 29.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801066151055-sajo-daerim-thin-square-fish-cakes-1kg-18546",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18081/image_1024/%5B8801066151055%5D%20SAJO%20DAERIM%20Thin%20Square%20Fish%20Cakes%201kg?unique=be37b52",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "대림선 부산어묵 얇은사각2 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801066151055",
       "price_status": "valid"
     },
     {
