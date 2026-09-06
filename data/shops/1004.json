@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-05T00:07:47Z",
-    "product_count": 1611,
-    "discovered_count": 1611,
+    "fetched_at": "2026-09-05T23:54:51Z",
+    "product_count": 1633,
+    "discovered_count": 1633,
     "page_count": 7,
-    "price_success_rate": 1.0,
-    "image_count": 1610,
-    "image_coverage_rate": 0.999379,
+    "price_success_rate": 0.999388,
+    "image_count": 1630,
+    "image_coverage_rate": 0.998163,
     "warnings": [
-      "collections 96 indexed for 1596 products",
-      "source_collection_products 1596/1611 rows 1596/1611"
+      "collections 96 indexed for 1618 products",
+      "source_collection_products 1618/1633 rows 1618/1633"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1611,
-        "canonical_rows": 1611,
-        "observed_products": 1611,
-        "applied_products": 1611,
-        "applied_rows": 1611,
+        "canonical_products": 1633,
+        "canonical_rows": 1633,
+        "observed_products": 1633,
+        "applied_products": 1633,
+        "applied_rows": 1633,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9739,
-        "last_attempt_at": "2026-09-05T00:11:57Z",
-        "last_success_at": "2026-09-05T00:11:57Z",
+        "hangul_ratio": 0.9731,
+        "last_attempt_at": "2026-09-05T23:58:52Z",
+        "last_success_at": "2026-09-05T23:58:52Z",
         "last_error": null
       }
     }
@@ -1383,7 +1383,7 @@
       "name_clean": "Thai Pandan Leaves",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-pandan-leaves?variant=43912900214850",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/89258937c8c60fe72cdab76888e62c10.jpg?v=1782977974",
       "source_categories": [
@@ -1406,6 +1406,43 @@
       ],
       "localized_names": {
         "ko": "태국 판단 잎"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289840529474",
+      "source_variant_id": "43912904212546",
+      "variant_name": null,
+      "name_raw": "Thai Red Chili Small",
+      "name_clean": "Thai Red Chili Small",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/thai-red-chili-small?variant=43912904212546",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d2ec7d1bb6ca3e42d1f9a09241d3ba79.jpg?v=1782977985",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "태국 홍고추 소"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1480,6 +1517,43 @@
       ],
       "localized_names": {
         "ko": "태국 레몬그라스 (팩당)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289846067266",
+      "source_variant_id": "43912909783106",
+      "variant_name": null,
+      "name_raw": "Thai Hairy Basil",
+      "name_clean": "Thai Hairy Basil",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/thai-hairy-basil?variant=43912909783106",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7309fca05cec9ba13da4bd0b9dfa742f.jpg?v=1782977999",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "태국 털 바질"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1568,7 +1642,7 @@
       "name_clean": "Thai Parsley",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-parsley?variant=43912919318594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c4d803cee37edb5335dde1695f397d37.jpg?v=1782978022",
       "source_categories": [
@@ -1665,6 +1739,117 @@
       ],
       "localized_names": {
         "ko": "가지 완두콩"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289885061186",
+      "source_variant_id": "43912948744258",
+      "variant_name": null,
+      "name_raw": "Longan (Without Stem)",
+      "name_clean": "Longan (Without Stem)",
+      "price": 75.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/longan-without-stem?variant=43912948744258",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/87e120ccad1a0d23bd7b92ca41a0fcad.webp?v=1782978094",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "용안 (줄기 제거)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289886306370",
+      "source_variant_id": "43912949989442",
+      "variant_name": null,
+      "name_raw": "Rambutan (Thailand)",
+      "name_clean": "Rambutan (Thailand)",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/rambutan-thailand?variant=43912949989442",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c18247f8c3ed90b333d225f1640730bc.jpg?v=1782978098",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "람부탄(태국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289918517314",
+      "source_variant_id": "43912982593602",
+      "variant_name": null,
+      "name_raw": "Thai Fresh Green Mango Sour",
+      "name_clean": "Thai Fresh Green Mango Sour",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/thai-fresh-green-mango-sour?variant=43912982593602",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9238fdc85752487ae5d2098fa1374be1.jpg?v=1782978174",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "태국 생풋망고 시큼한 맛"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1786,6 +1971,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8289965310018",
+      "source_variant_id": "43913030369346",
+      "variant_name": null,
+      "name_raw": "Guava Red (Thailand)",
+      "name_clean": "Guava Red (Thailand)",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/guava-red-thailand?variant=43913030369346",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6d43ec37c9268df872e291eaf16e0be6.webp?v=1782978291",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "구아바 레드 (태국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8289987592258",
       "source_variant_id": "43913052880962",
       "variant_name": null,
@@ -1816,6 +2038,43 @@
       ],
       "localized_names": {
         "ko": "가지 베이비 그린 라운드"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8289989492802",
+      "source_variant_id": "43913054748738",
+      "variant_name": null,
+      "name_raw": "Jackfruit (Peeled)",
+      "name_clean": "Jackfruit (Peeled)",
+      "price": 75.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/jackfruit-peeled?variant=43913054748738",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7ab9b33ecfa081af1a4a321b8b341ffb.webp?v=1782978350",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "잭프루트 (손질된)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -12824,7 +13083,7 @@
       "name_clean": "Fresh Kaffir Lime Leave",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-kaffir-lime-leave?variant=43915931091010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/aa518d1a5a17eb3196f39cfb60eb009d.jpg?v=1782987295",
       "source_categories": [
@@ -18841,7 +19100,7 @@
       "name_clean": "Pure Sesame Oil",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pure-sesame-oil?variant=43917863256130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dcfc7f539cb1f9671441a8b558b2e15c.png?v=1782990917",
       "source_categories": [
@@ -31178,7 +31437,7 @@
       "name_clean": "Thai Celery",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-celery?variant=43919652716610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5bd2263964ecf83b6fd0032113c4c7b6.jpg?v=1782998230",
       "source_categories": [
@@ -36404,7 +36663,7 @@
       "name_clean": "Chapagetti Ramyun Multi (Import)",
       "price": 32.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/chapagetti-ramyun-multi-import?variant=43919806693442",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/125ccc0617bcd4bf5ad9ab07278037d7.webp?v=1783002143",
       "source_categories": [
@@ -40111,7 +40370,7 @@
       "name_clean": "Cockle",
       "price": 38.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cockle-2?variant=43920063332418",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1bf6f132cc60d7f95bfc58f2285ab226.png?v=1783007971",
       "source_categories": [
@@ -40507,6 +40766,43 @@
       ],
       "localized_names": {
         "ko": "밤고구마"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295731265602",
+      "source_variant_id": "43920099737666",
+      "variant_name": null,
+      "name_raw": "Long Beans (per kg)",
+      "name_clean": "Long Beans (per kg)",
+      "price": 75.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/long-beans-per-kg?variant=43920099737666",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9bcf9536d79ade78ebfe762170d9b309.jpg?v=1783008644",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "줄기 콩 (1kg당)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -41967,6 +42263,154 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295740801090",
+      "source_variant_id": "43920127852610",
+      "variant_name": null,
+      "name_raw": "Guava White Flesh",
+      "name_clean": "Guava White Flesh",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/guava-white-flesh?variant=43920127852610",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8ead45be89000da23a326e1e1512198d.webp?v=1783009472",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "구아바 화이트 과육"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295740833858",
+      "source_variant_id": "43920127885378",
+      "variant_name": null,
+      "name_raw": "Mangosteen (Thailand)",
+      "name_clean": "Mangosteen (Thailand)",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/mangosteen-thailand?variant=43920127885378",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/662fd85e293fc62c0386defdf08690ea.webp?v=1783009475",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "망고스틴 (태국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295740866626",
+      "source_variant_id": "43920127918146",
+      "variant_name": null,
+      "name_raw": "Passion Fruit (Thailand)",
+      "name_clean": "Passion Fruit (Thailand)",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/passion-fruit-thailand?variant=43920127918146",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/521da49dc19f3d4e4000b566c8cee076.webp?v=1783009479",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "패션프루트 (태국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295740932162",
+      "source_variant_id": "43920128016450",
+      "variant_name": null,
+      "name_raw": "Rose Apple Red (Thailand)",
+      "name_clean": "Rose Apple Red (Thailand)",
+      "price": 80.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/rose-apple-red-thailand?variant=43920128016450",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/883fc0348d3208b8a791d846118e3196.webp?v=1783009482",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "로즈 애플 레드 (태국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295741194306",
       "source_variant_id": "43920128540738",
       "variant_name": null,
@@ -42048,7 +42492,7 @@
       "name_clean": "Baby Asparagus (Thailand)",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/baby-asparagus-thailand?variant=43920128704578",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/601bbfa6a9c78e637344e8d99bd25c0b.jpg?v=1783009516",
       "source_categories": [
@@ -42151,6 +42595,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295742767170",
+      "source_variant_id": "43920130965570",
+      "variant_name": null,
+      "name_raw": "Banana Leaves (Fold)",
+      "name_clean": "Banana Leaves (Fold)",
+      "price": 33.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/banana-leaves-fold?variant=43920130965570",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3192fcbf23fef6dbe9d5e79b59395232.png?v=1783009647",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "바나나 잎 (접힌)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295742832706",
       "source_variant_id": "43920131031106",
       "variant_name": null,
@@ -42232,7 +42713,7 @@
       "name_clean": "Morning Glory (Thai)",
       "price": 6.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/morning-glory-thai?variant=43920131129410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/15399979769834e0d793ab1db4975711.jpg?v=1783009660",
       "source_categories": [
@@ -42269,7 +42750,7 @@
       "name_clean": "Coriander Root",
       "price": 14.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/coriander-root?variant=43920131162178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb41ec2eab54f44906d9087bcbed5f89.png?v=1783009664",
       "source_categories": [
@@ -42366,6 +42847,43 @@
       ],
       "localized_names": {
         "ko": "강황 뿌리 흰색"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295743225922",
+      "source_variant_id": "43920131522626",
+      "variant_name": null,
+      "name_raw": "Garlic (Thailand)",
+      "name_clean": "Garlic (Thailand)",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/garlic-thailand?variant=43920131522626",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2c987c336c03c9ec93a20a7a01872cbd.png?v=1783009690",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "마늘 (태국)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -42708,7 +43226,7 @@
       "name_clean": "Palm Heart (Fresh)",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/palm-heart-fresh?variant=43920164651074",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3470813d561634de32d6c3b69ab26aa6.webp?v=1783010098",
       "source_categories": [
@@ -43876,7 +44394,7 @@
       "name_clean": "Nam Dok Mai Mango",
       "price": 85.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nam-dok-mai-mango?variant=43920305061954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c124c05db84224ba4123765520faeabe.webp?v=1783011486",
       "source_categories": [
@@ -49818,6 +50336,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295875248194",
+      "source_variant_id": "43920541352002",
+      "variant_name": null,
+      "name_raw": "Bird's Eye Chili",
+      "name_clean": "Bird's Eye Chili",
+      "price": 100.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/birds-eye-chili?variant=43920541352002",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7f02e041dc6b60d23d3bbc2b4951808d.webp?v=1783016311",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "새눈 고추"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295877902402",
       "source_variant_id": "43920546005058",
       "variant_name": null,
@@ -50361,7 +50916,7 @@
       "name_clean": "Wakamomo Large Baby Peach",
       "price": 90.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/wakamomo-large-baby-peach?variant=43920579100738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9099cd458773f7f34094c02ba594ceff.jpg?v=1783017548",
       "source_categories": [
@@ -54158,6 +54713,76 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295960051778",
+      "source_variant_id": "43920675635266",
+      "variant_name": null,
+      "name_raw": "Fresh Yellow Tofu",
+      "name_clean": "Fresh Yellow Tofu",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/fresh-yellow-tofu?variant=43920675635266",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/97984a6cad7afdd3159c8c0054ac9db4.webp?v=1785452762",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "source_product_type": "Tofu",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "신선한 노란 두부"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295960084546",
+      "source_variant_id": "43920675668034",
+      "variant_name": null,
+      "name_raw": "Fresh White Tofu",
+      "name_clean": "Fresh White Tofu",
+      "price": 28.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/fresh-white-tofu?variant=43920675668034",
+      "source_image_url": null,
+      "source_categories": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "source_product_type": "Tofu",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Tofu"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "신선한 흰 두부"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295960117314",
       "source_variant_id": "43920675700802",
       "variant_name": null,
@@ -54191,6 +54816,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295960281154",
+      "source_variant_id": "43920675864642",
+      "variant_name": null,
+      "name_raw": "Young Chinese Kale",
+      "name_clean": "Young Chinese Kale",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/young-chinese-kale?variant=43920675864642",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a9e05430d189675f42e00ab2ed69cc7f.webp?v=1786792727",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "어린 케일"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295960313922",
       "source_variant_id": "43920675897410",
       "variant_name": null,
@@ -54198,7 +54860,7 @@
       "name_clean": "Water Minosa",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/water-minosa?variant=43920675897410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a31b1a7186710a3d7124ee10dd0e7c92.webp?v=1785483617",
       "source_categories": [
@@ -54272,7 +54934,7 @@
       "name_clean": "White Popinac Seeds",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/white-popinac-seeds?variant=43920675962946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/df89fb55b05c9d4555b0f420d8061664.webp?v=1785483741",
       "source_categories": [
@@ -54346,7 +55008,7 @@
       "name_clean": "Pak Waan",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pak-waan?variant=43920676028482",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a1a25eccc656b56539ccabb03450bc2e.webp?v=1785483623",
       "source_categories": [
@@ -54383,7 +55045,7 @@
       "name_clean": "Laksa Leaf/ Phak Peaw",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/laksa-leaf-phak-peaw?variant=43920676126786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/adcc606ab79f40d85c03cadefcf59bf4.webp?v=1783020567",
       "source_categories": [
@@ -54420,7 +55082,7 @@
       "name_clean": "Phak Ka Yeng / Rice Paddy Plant",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/phak-ka-yeng-rice-paddy-plant?variant=43920676159554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1c51ce2a5305fcfb8b6dd22472e1e823.webp?v=1783020570",
       "source_categories": [
@@ -54458,7 +55120,7 @@
       "name_clean": "Thai Coriander",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-coriander?variant=43920676225090",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0ddf06dca2380d1cf404d5d7b48a22d8.webp?v=1783020575",
       "source_categories": [
@@ -54562,6 +55224,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295961034818",
+      "source_variant_id": "43920676880450",
+      "variant_name": null,
+      "name_raw": "Jelly Mushroom",
+      "name_clean": "Jelly Mushroom",
+      "price": 18.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/jelly-mushroom?variant=43920676880450",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1638e887d2e006c926df31d53bc5d7be.webp?v=1783020593",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "젤리버섯"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295961198658",
       "source_variant_id": "43920677077058",
       "variant_name": null,
@@ -54606,7 +55305,7 @@
       "name_clean": "Conserved Mango",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/conserved-mango?variant=43920677109826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/10b0ac884fbd5531fa9f4f376a377a7b.webp?v=1785483379",
       "source_categories": [
@@ -55561,7 +56260,7 @@
       "name_clean": "Japan Style Fresh Udon Noodles",
       "price": 4.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/japan-style-fresh-udon-noodles?variant=43920687890498",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-08-06at11.32.49AM.jpg?v=1787744901",
       "source_categories": [
@@ -56550,7 +57249,7 @@
       "name_clean": "Mango Green Plum (Sliced)",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mango-green-plum-sliced?variant=43920696836162",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-08-25at1.19.03PM_1.jpg?v=1787745445",
       "source_categories": [
@@ -56942,6 +57641,43 @@
       ],
       "localized_names": {
         "ko": "가지거북"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8301393674306",
+      "source_variant_id": "43931087077442",
+      "variant_name": null,
+      "name_raw": "Durian Monthong (Peeled)",
+      "name_clean": "Durian Monthong (Peeled)",
+      "price": 95.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/durian-monthong-peeled?variant=43931087077442",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bca1114dbda9e299de288cd9ad5ca0d2.webp?v=1785484096",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "두리안 몬통 (껍질 제거)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -60104,7 +60840,7 @@
       "name_clean": "Mango Red Plum (Sliced)",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mango-red-plum-sliced?variant=45083794866242",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-08-25at1.19.03PM.jpg?v=1787745411",
       "source_categories": [
@@ -60206,7 +60942,7 @@
       "name_clean": "Korean Pork Intestines Combo",
       "price": 100.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-pork-intestines-combo?variant=45136942858306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRFPR87575.jpg?v=1788523037",
       "source_categories": [
@@ -60225,7 +60961,9 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Non-Halal"
+        "Non-Halal",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -60235,6 +60973,35 @@
       "promotion_label": null,
       "gtin_candidate": null,
       "price_status": "valid"
+    },
+    {
+      "source_product_id": "8381614260290",
+      "source_variant_id": "45138374033474",
+      "variant_name": null,
+      "name_raw": "Seasoned Onion Seaweed 5g",
+      "name_clean": "Seasoned Onion Seaweed 5g",
+      "price": null,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/seasoned-onion-seaweed-5g?variant=45138374033474",
+      "source_image_url": null,
+      "source_categories": [
+        "Seaweed"
+      ],
+      "source_product_type": "Seaweed",
+      "source_tags": [
+        "Seaweed"
+      ],
+      "source_collections": [
+        "Seaweed"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "missing"
     },
     {
       "source_product_id": "8383835406402",
@@ -60302,6 +61069,40 @@
       ],
       "category_ids": [
         "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8386027421762",
+      "source_variant_id": "45159834484802",
+      "variant_name": null,
+      "name_raw": "Kimchi Gyoza Dumplings (Plant Based)",
+      "name_clean": "Kimchi Gyoza Dumplings (Plant Based)",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/kimchi-gyoza-dumplings-plant-based?variant=45159834484802",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/32ad922937401537ea387be99e1cc508.webp?v=1788621730",
+      "source_categories": [
+        "Dumpling",
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_product_type": "Dumpling",
+      "source_tags": [
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_collections": [
+        "Dumplings",
+        "Frozen"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides"
       ],
       "expiry_date": null,
       "promotion_label": null,

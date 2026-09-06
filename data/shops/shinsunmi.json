@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-05T00:07:47Z",
-    "product_count": 970,
-    "discovered_count": 970,
+    "fetched_at": "2026-09-05T23:54:51Z",
+    "product_count": 967,
+    "discovered_count": 967,
     "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 970,
+    "image_count": 967,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 953/970 from 28 categories"
+      "source_categories 950/967 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 970,
-        "canonical_rows": 970,
-        "observed_products": 970,
-        "applied_products": 970,
-        "applied_rows": 970,
+        "canonical_products": 967,
+        "canonical_rows": 967,
+        "observed_products": 967,
+        "applied_products": 967,
+        "applied_rows": 967,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9093,
-        "last_attempt_at": "2026-09-05T00:21:56Z",
-        "last_success_at": "2026-09-05T00:21:56Z",
+        "hangul_ratio": 0.909,
+        "last_attempt_at": "2026-09-06T00:08:33Z",
+        "last_success_at": "2026-09-06T00:08:33Z",
         "last_error": null
       }
     }
@@ -3023,31 +3023,6 @@
       ],
       "localized_names": {
         "ko": "옛날볶음검은깨 120G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13057",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Parched Sesame 200G",
-      "name_clean": "OTTOGI Parched Sesame 200G",
-      "price": 22.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-oil-0003-ottogi-parched-sesame-200g-13057",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12610/image_1024/%5BGR-OIL-0003%5D%20OTTOGI%20Parched%20Sesame%20200G?unique=a135066",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "옛날볶음참깨 200G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -21974,31 +21949,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18434",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ HETBAHN Black Rice 210g",
-      "name_clean": "CJ HETBAHN Black Rice 210g",
-      "price": 10.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007038780-cj-hetbahn-black-rice-210g-18434",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17969/image_1024/%5B8801007038780%5D%20CJ%20HETBAHN%20Black%20Rice%20210g?unique=22b6aca",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "CJ 햇반 흑미밥 210g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007038780",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18435",
       "source_variant_id": null,
       "variant_name": null,
@@ -23062,31 +23012,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043015684",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18503",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Tempura Udon Cup Noodle Soup 62g*6EA",
-      "name_clean": "NONGSHIM Tempura Udon Cup Noodle Soup 62g*6EA",
-      "price": 40.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043812160-nongshim-tempura-udon-cup-noodle-soup-62g6ea-18503",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18038/image_1024/%5B8801043812160%5D%20NONGSHIM%20Tempura%20Udon%20Cup%20Noodle%20Soup%2062g*6EA?unique=07bf8ed",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 튀김우동컵 62g*6EA"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043812160",
       "price_status": "valid"
     },
     {
