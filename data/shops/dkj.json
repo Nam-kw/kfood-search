@@ -5,7 +5,7 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-05T23:54:51Z",
+    "fetched_at": "2026-09-06T23:56:25Z",
     "product_count": 1446,
     "discovered_count": 1446,
     "page_count": 77,
@@ -608,6 +608,28 @@
       "category_ids": [
         "snacks",
         "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "12375",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ]  도토리묵 420g",
+      "name_clean": "[DKJ] 도토리묵 420g",
+      "price": 19.95,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-도토리묵-420g/12375/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/bea55a2fabdf73849b6113096f7611ea.jpg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -3916,7 +3938,7 @@
       "name_clean": "[Local] 숙주 나물 (500g)",
       "price": 7.35,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local-숙주-나물-500g/12625/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/07/숙주-Local-500g-mungbean-sprout.jpg",
       "source_categories": [
@@ -4454,7 +4476,7 @@
       "name_clean": "[Sarang Bakery] 소프트 롤 케이크 400g",
       "price": 36.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/sarang-bakery-소프트-롤-케이크-400g/12690/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/소프트-롤-케이크.png",
       "source_categories": [
@@ -6765,28 +6787,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/만복향당-일심향-45g/12903/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/01/c46084d61-1.jpg",
-      "source_categories": [
-        "생활용품"
-      ],
-      "category_ids": [
-        "household"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12921",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[멘소래담 아시아퍼시픽]  멘소래담스프레이 200ml (외용 소염,진통제/근육통, 관철통, 타박상, 삔데, 멍든데)",
-      "name_clean": "[멘소래담 아시아퍼시픽] 멘소래담스프레이 200ml (외용 소염,진통제/근육통, 관철통, 타박상, 삔데, 멍든데)",
-      "price": 30.45,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/멘소래담-아시아퍼시픽-멘소래담스프레이-200ml-외용-소염진통제근육통-관철통-타박상-삔데-멍든데/12921/category/53/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/3555c2d3ae91afb8bc308f3cf88975c4.jpg",
       "source_categories": [
         "생활용품"
       ],
@@ -18057,7 +18057,7 @@
       "name_clean": "[오뚜기] 쇠고기스프 (4인분) 80g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-쇠고기스프-4인분-80g/14451/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/a983de0f2b9b1b94e83755e102194dd5.jpg",
       "source_categories": [
@@ -18145,7 +18145,7 @@
       "name_clean": "[China] 배추 (무게기준 출고) 1kg",
       "price": 26.25,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/china-배추-무게기준-출고-1kg/14456/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/ed1e8885fc6fa5b969714a23c3494f06.jpg",
       "source_categories": [
@@ -21902,7 +21902,7 @@
       "name_clean": "[청정원] 쉐프의치킨스톡 340g",
       "price": 30.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/청정원-쉐프의치킨스톡-340g/14799/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202401/0c706d45101a2f811e48774817eff6b2.jpg",
       "source_categories": [
@@ -27016,7 +27016,7 @@
       "name_clean": "[청정원] 햇살담은 두번달인 진간장 골드 1.7L",
       "price": 35.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/청정원-햇살담은-두번달인-진간장-골드-17l/15436/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/c23093d617c4719a95f958428851704f.jpeg",
       "source_categories": [
@@ -27659,7 +27659,7 @@
       "name_clean": "[오뚜기] 옛날조청쌀엿 700g",
       "price": 21.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-옛날조청쌀엿-700g/15481/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/ba73a2d8311b9cd61189faaf74f35a8d.jpg",
       "source_categories": [

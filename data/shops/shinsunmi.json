@@ -5,33 +5,34 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-05T23:54:51Z",
-    "product_count": 967,
-    "discovered_count": 967,
-    "page_count": 49,
+    "fetched_at": "2026-09-06T23:56:25Z",
+    "product_count": 953,
+    "discovered_count": 953,
+    "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 967,
+    "image_count": 953,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 950/967 from 28 categories"
+      "category_only_count=1 ids=18455",
+      "source_categories 936/953 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 967,
-        "canonical_rows": 967,
-        "observed_products": 967,
-        "applied_products": 967,
-        "applied_rows": 967,
+        "canonical_products": 953,
+        "canonical_rows": 953,
+        "observed_products": 955,
+        "applied_products": 953,
+        "applied_rows": 953,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
-        "localized_only_products": 0,
-        "hangul_ratio": 0.909,
-        "last_attempt_at": "2026-09-06T00:08:33Z",
-        "last_success_at": "2026-09-06T00:08:33Z",
+        "localized_only_products": 2,
+        "hangul_ratio": 0.9087,
+        "last_attempt_at": "2026-09-07T00:09:57Z",
+        "last_success_at": "2026-09-07T00:09:57Z",
         "last_error": null
       }
     }
@@ -471,7 +472,7 @@
       "name_clean": "ILMI Seasoned Cucumber 300G",
       "price": 18.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0015-ilmi-seasoned-cucumber-300g-12875",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12428/image_1024/%5BCH-KMCHI-0015%5D%20ILMI%20Seasoned%20Cucumber%20300G?unique=15721a3",
       "source_categories": [
@@ -2601,31 +2602,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13036",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SHINSUNMI Walnut Almonds Job’s Tears Tea 8/40T*20G(0.7oz)",
-      "name_clean": "SHINSUNMI Walnut Almonds Job’s Tears Tea 8/40T*20G(0.7oz)",
-      "price": 60.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0129-shinsunmi-walnut-almonds-jobs-tears-tea-840t20g07oz-13036",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12589/image_1024/%5BGR-BEV-0129%5D%20SHINSUNMI%20Walnut%20Almonds%20Job%E2%80%99s%20Tears%20Tea%208-40T*20G(0.7oz)?unique=1208dab",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "신선미 호두/아몬드/율무차 40T (분말스틱)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13037",
       "source_variant_id": null,
       "variant_name": null,
@@ -3646,7 +3622,7 @@
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0017-dangjin-sangnoksu-rice-10kg-13095",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12648/image_1024/%5BGR-RICE-0017%5D%20DANGJIN%20Sangnoksu%20Rice%2010KG?unique=d5e6c05",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12648/image_1024/%5BGR-RICE-0017%5D%20DANGJIN%20Sangnoksu%20Rice%2010KG?unique=4e75f7c",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -4114,7 +4090,7 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Wheat Udon Noodles 1KG",
       "name_clean": "SHINSUNMI Wheat Udon Noodles 1KG",
-      "price": 24.0,
+      "price": 30.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0049-shinsunmi-wheat-udon-noodles-1kg-13127",
@@ -4466,31 +4442,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13149",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Sweet Biscuits – Wafer Cream (50G*40EA)",
-      "name_clean": "HAITAI Sweet Biscuits – Wafer Cream (50G*40EA)",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0005-haitai-sweet-biscuits-wafer-cream-50g40ea-13149",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12702/image_1024/%5BGR-SNACK-0005%5D%20HAITAI%20Sweet%20Biscuits%20%E2%80%93%20Wafer%20Cream%20(50G*40EA)?unique=2dd6882",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 미니웨하스(크림) 50G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13153",
       "source_variant_id": null,
       "variant_name": null,
@@ -4560,6 +4511,31 @@
       ],
       "localized_names": {
         "ko": "해태 신당동떡볶이 110G (Exp:10-Sep-2026)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13156",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "HAITAI Honey Butter Chip 60G",
+      "name_clean": "HAITAI Honey Butter Chip 60G",
+      "price": 6.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0012-haitai-honey-butter-chip-60g-13156",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12709/image_1024/%5BGR-SNACK-0012%5D%20HAITAI%20Honey%20Butter%20Chip%2060G?unique=38978a3",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "해태 허니버터칩 60G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4642,6 +4618,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13162",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chip Potato Original 60g",
+      "name_clean": "NONGSHIM Chip Potato Original 60g",
+      "price": 8.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0018-nongshim-chip-potato-original-60g-13162",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12715/image_1024/%5BGR-SNACK-0018%5D%20NONGSHIM%20Chip%20Potato%20Original%2060g?unique=4f41131",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "농심 칩포테이토 오리지널 60g (내수용)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13164",
       "source_variant_id": null,
       "variant_name": null,
@@ -4660,56 +4661,6 @@
       ],
       "localized_names": {
         "ko": "농심 미니새우깡 30G*4 (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13165",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Rice Shrimp Crackers 80g",
-      "name_clean": "NONGSHIM Rice Shrimp Crackers 80g",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0021-nongshim-rice-shrimp-crackers-80g-13165",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12718/image_1024/%5BGR-SNACK-0021%5D%20NONGSHIM%20Rice%20Shrimp%20Crackers%2080g?unique=f525b89",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "농심 쌀새우깡 80g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13166",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Spicy Shrimp Crackers 90g",
-      "name_clean": "NONGSHIM Spicy Shrimp Crackers 90g",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0022-nongshim-spicy-shrimp-crackers-90g-13166",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12719/image_1024/%5BGR-SNACK-0022%5D%20NONGSHIM%20Spicy%20Shrimp%20Crackers%2090g?unique=2ad9904",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "농심 매운새우깡 90G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4792,31 +4743,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13187",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Doritos Galbi 84G",
-      "name_clean": "LOTTE Snack – Doritos Galbi 84G",
-      "price": 8.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0043-lotte-snack-doritos-galbi-84g-13187",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12740/image_1024/%5BGR-SNACK-0043%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Galbi%2084G?unique=079f870",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 도리토스 양념갈비치킨맛 84G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13188",
       "source_variant_id": null,
       "variant_name": null,
@@ -4835,6 +4761,31 @@
       ],
       "localized_names": {
         "ko": "롯데 칙촉 120G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13189",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
+      "name_clean": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0045-lotte-cheetos-smoky-barbecue-flavor-82g-13189",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12742/image_1024/%5BGR-SNACK-0045%5D%20LOTTE%20Cheetos%20Smoky%20Barbecue%20Flavor%2082g?unique=6727562",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "롯데 치토스 스모키바베큐맛 82G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4868,31 +4819,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13193",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Doritos Cheese 84G",
-      "name_clean": "LOTTE Snack – Doritos Cheese 84G",
-      "price": 8.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0049-lotte-snack-doritos-cheese-84g-13193",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12746/image_1024/%5BGR-SNACK-0049%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Cheese%2084G?unique=e3f641f",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 도리토스(나쵸치즈) 84G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13194",
       "source_variant_id": null,
       "variant_name": null,
@@ -4911,32 +4837,6 @@
       ],
       "localized_names": {
         "ko": "롯데 꼬깔콘(매콤달콤한맛) 67G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13196",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Rice Star Original 78G",
-      "name_clean": "LOTTE Snack – Rice Star Original 78G",
-      "price": 8.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0052-lotte-snack-rice-star-original-78g-13196",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12749/image_1024/%5BGR-SNACK-0052%5D%20LOTTE%20Snack%20%E2%80%93%20Rice%20Star%20Original%2078G?unique=0ad11fe",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks",
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "롯데 쌀로별(오리지날) 78G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5166,56 +5066,6 @@
       ],
       "localized_names": {
         "ko": "오리온 꼬북칩(초코츄러스) 120G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13237",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ORION Potato Chip – Yegam Original 64G",
-      "name_clean": "ORION Potato Chip – Yegam Original 64G",
-      "price": 8.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0093-orion-potato-chip-yegam-original-64g-13237",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12790/image_1024/%5BGR-SNACK-0093%5D%20ORION%20Potato%20Chip%20%E2%80%93%20Yegam%20Original%2064G?unique=0ad11fe",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "오리온 예감(오리지널) 64G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13238",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ORION Sweet Biscuits – Yegam Cheese 64G",
-      "name_clean": "ORION Sweet Biscuits – Yegam Cheese 64G",
-      "price": 8.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0094-orion-sweet-biscuits-yegam-cheese-64g-13238",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12791/image_1024/%5BGR-SNACK-0094%5D%20ORION%20Sweet%20Biscuits%20%E2%80%93%20Yegam%20Cheese%2064G?unique=0ad11fe",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "오리온 예감(치즈그라탕) 64G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -11677,7 +11527,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=20b5758",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=7b2de54",
       "source_categories": [
         "Kimchi",
         "Kimchi & Side Dishes"
@@ -13686,32 +13536,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "15696",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HDL Chilli Oil Hotpot",
-      "name_clean": "HDL Chilli Oil Hotpot",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0073-hdl-chilli-oil-hotpot-15696",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15231/image_1024/%5BGR-SAUCE-0073%5D%20HDL%20Chilli%20Oil%20Hotpot?unique=4b61f1f",
-      "source_categories": [
-        "Sauce",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "하이디라오 고추기름 훠궈용"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "15697",
       "source_variant_id": null,
       "variant_name": null,
@@ -13731,32 +13555,6 @@
       ],
       "localized_names": {
         "ko": "홍99 훠궈 소스"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15698",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LITTLE SHEEP Spicy Hotpot Base",
-      "name_clean": "LITTLE SHEEP Spicy Hotpot Base",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0075-little-sheep-spicy-hotpot-base-15698",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15233/image_1024/%5BGR-SAUCE-0075%5D%20LITTLE%20SHEEP%20Spicy%20Hotpot%20Base?unique=dee1842",
-      "source_categories": [
-        "Sauce",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "샤오페이양 매운 훠궈 베이스"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -15283,31 +15081,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17286",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Tinned Mackerel Pike 400g",
-      "name_clean": "OTTOGI Tinned Mackerel Pike 400g",
-      "price": 20.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801045721316-ottogi-tinned-mackerel-pike-400g-17286",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16821/image_1024/%5B8801045721316%5D%20OTTOGI%20Tinned%20Mackerel%20Pike%20400g?unique=dee1842",
-      "source_categories": [
-        "Canned Seafood"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 꽁치 통조림 400g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045721316",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17287",
       "source_variant_id": null,
       "variant_name": null,
@@ -15355,31 +15128,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045799476",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17290",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Sesame Seed Oil 160ML",
-      "name_clean": "CJ Sesame Seed Oil 160ML",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007441368-cj-sesame-seed-oil-160ml-17290",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16825/image_1024/%5B8801007441368%5D%20CJ%20Sesame%20Seed%20Oil%20160ML?unique=955678f",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "CJ 참기름 160ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007441368",
       "price_status": "valid"
     },
     {
@@ -15442,7 +15190,7 @@
       "compare_at_price": null,
       "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801256200025-kimpo-bori-rice-25kg-17295",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16830/image_1024/%5B8801256200025%5D%20KIMPO%20Bori%20Rice%202.5kg?unique=8e5c4f7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16830/image_1024/%5B8801256200025%5D%20KIMPO%20Bori%20Rice%202.5kg?unique=5dcdbf0",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -16022,30 +15770,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17327",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Binggrae Coffee Flavored Milk Drink 200ml",
-      "name_clean": "Binggrae Coffee Flavored Milk Drink 200ml",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801104940238-binggrae-coffee-flavored-milk-drink-200ml-17327",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16862/image_1024/%5B8801104940238%5D%20Binggrae%20Coffee%20Flavored%20Milk%20Drink%20200ml?unique=fe91139",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801104940238",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17331",
       "source_variant_id": null,
       "variant_name": null,
@@ -16273,31 +15997,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801075010084",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17684",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Cantata Iced Sweet Americano 230ML",
-      "name_clean": "LOTTE Cantata Iced Sweet Americano 230ML",
-      "price": 5.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801056083557-lotte-cantata-iced-sweet-americano-230ml-17684",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17219/image_1024/%5B8801056083557%5D%20LOTTE%20Cantata%20Iced%20Sweet%20Americano%20230ML?unique=c332058",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 칸타타 아이스 스위트 아메리카노 230ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801056083557",
       "price_status": "valid"
     },
     {
@@ -19737,7 +19436,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052742069-chung-jung-one-rice-vegetable-cream-soup-60g-18297",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17832/image_1024/%5B8801052742069%5D%20CHUNG%20JUNG%20ONE%20Rice%20%26%20Vegetable%20Cream%20Soup%2060g?unique=7928e4f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17832/image_1024/%5B8801052742069%5D%20CHUNG%20JUNG%20ONE%20Rice%20%26%20Vegetable%20Cream%20Soup%2060g?unique=870a6b7",
       "source_categories": [
         "Instant & Ready Meals",
         "Sauces & Cooking Ingredients"
@@ -20320,7 +20019,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8802304703043-sajo-haepyo-shinan-roasted-salt-500g-18321",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17856/image_1024/%5B8802304703043%5D%20SAJO%20HAEPYO%20Shinan%20Roasted%20Salt%20500G?unique=7928e4f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17856/image_1024/%5B8802304703043%5D%20SAJO%20HAEPYO%20Shinan%20Roasted%20Salt%20500G?unique=e30e709",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -22049,34 +21748,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18441",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BEKSUL Luncheon Meat 340g (Non-Halal)",
-      "name_clean": "BEKSUL Luncheon Meat 340g (Non-Halal)",
-      "price": 17.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007026671-beksul-luncheon-meat-340g-non-halal-18441",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17976/image_1024/%5B8801007026671%5D%20BEKSUL%20Luncheon%20Meat%20340g%20(Non-Halal)?unique=2669a6e",
-      "source_categories": [
-        "Canned Seafood",
-        "Instant & Ready Meals",
-        "Non-Muslim",
-        "Promotion"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "백설 런천미트 340g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007026671",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18443",
       "source_variant_id": null,
       "variant_name": null,
@@ -22102,6 +21773,58 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18444",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chicken Leg Snack Hot Charcoal BBQ Flavor 66G",
+      "name_clean": "NONGSHIM Chicken Leg Snack Hot Charcoal BBQ Flavor 66G",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043036559-nongshim-chicken-leg-snack-hot-charcoal-bbq-flavor-66g-18444",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17979/image_1024/%5B8801043036559%5D%20NONGSHIM%20Chicken%20Leg%20Snack%20Hot%20Charcoal%20BBQ%20Flavor%2066G?unique=5843a83",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "농심 닭다리 후라이드 핫숯불바베큐맛 66G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043036559",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18445",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Chicken Leg Snack Fried Chicken Flavor 66g",
+      "name_clean": "NONGSHIM Chicken Leg Snack Fried Chicken Flavor 66g",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043036535-nongshim-chicken-leg-snack-fried-chicken-flavor-66g-18445",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17980/image_1024/%5B8801043036535%5D%20NONGSHIM%20Chicken%20Leg%20Snack%20Fried%20Chicken%20Flavor%2066g?unique=f55207e",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "농심 닭다리 후라이드 66g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043036535",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18448",
       "source_variant_id": null,
       "variant_name": null,
@@ -22124,31 +21847,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043070034",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18450",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shrimp Crackers Large Pack 400g",
-      "name_clean": "NONGSHIM Shrimp Crackers Large Pack 400g",
-      "price": 27.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043026505-nongshim-shrimp-crackers-large-pack-400g-18450",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17985/image_1024/%5B8801043026505%5D%20NONGSHIM%20Shrimp%20Crackers%20Large%20Pack%20400g?unique=35522d4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "농심 새우깡 노래방 400g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043026505",
       "price_status": "valid"
     },
     {
@@ -22203,29 +21901,28 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18457",
+      "source_product_id": "18458",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Jagalchi Octopus Snack 90g",
-      "name_clean": "NONGSHIM Jagalchi Octopus Snack 90g",
-      "price": 7.8,
+      "name_raw": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
+      "name_clean": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
+      "price": 6.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036238-nongshim-jagalchi-octopus-snack-90g-18457",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17992/image_1024/%5B8801043036238%5D%20NONGSHIM%20Jagalchi%20Octopus%20Snack%2090g?unique=35522d4",
+      "url": "https://shinsunmi.ae/shop/8801043031417-nongshim-jjolbyeong-snack-bbq-flavor-82g-18458",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17993/image_1024/%5B8801043031417%5D%20NONGSHIM%20Jjolbyeong%20Snack%20BBQ%20Flavor%2082g?unique=6770668",
       "source_categories": [
-        "Newly Arrived Products",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "농심 자갈치 90g (내수용)"
+        "ko": "농심 쫄병스낵 바베큐맛 82g"
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "8801043036238",
+      "gtin_candidate": "8801043031417",
       "price_status": "valid"
     },
     {
@@ -22963,32 +22660,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18500",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g (Non-Halal)",
-      "name_clean": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g (Non-Halal)",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043015653-nongshim-yukgaejang-bowl-noodle-soup-86g-non-halal-18500",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18035/image_1024/%5B8801043015653%5D%20NONGSHIM%20Yukgaejang%20Bowl%20Noodle%20Soup%2086g%20(Non-Halal)?unique=4ae9326",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 육개장사발면 86g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043015653",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18501",
       "source_variant_id": null,
       "variant_name": null,
@@ -22996,7 +22667,7 @@
       "name_clean": "NONGSHIM Yukgaejang Bowl Noodle Soup 86g*6EA",
       "price": 37.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801043015684-nongshim-yukgaejang-bowl-noodle-soup-86g6ea-18501",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/18036/image_1024/%5B8801043015684%5D%20NONGSHIM%20Yukgaejang%20Bowl%20Noodle%20Soup%2086g*6EA?unique=8508d80",
       "source_categories": [
@@ -23870,7 +23541,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809621371740-lf-food-hakoya-fish-cake-rice-cake-skewers-555g-18539",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18074/image_1024/%5B8809621371740%5D%20LF%20FOOD%20HAKOYA%20Fish%20Cake%20%26%20Rice%20Cake%20Skewers%20555g?unique=55c52e5",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18074/image_1024/%5B8809621371740%5D%20LF%20FOOD%20HAKOYA%20Fish%20Cake%20%26%20Rice%20Cake%20Skewers%20555g?unique=171ae0b",
       "source_categories": [
         "Frozen Food"
       ],
@@ -24228,7 +23899,7 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
       "name_clean": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
-      "price": 24.0,
+      "price": 30.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152838194-shinsunmi-fresh-buckwheat-noodles-1kg-18554",
@@ -24275,32 +23946,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18559",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LF FOOD HAKOYA Corn & Cheese Tonkatsu 280g (Non-Halal)",
-      "name_clean": "LF FOOD HAKOYA Corn & Cheese Tonkatsu 280g (Non-Halal)",
-      "price": 40.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809621373478-lf-food-hakoya-corn-cheese-tonkatsu-280g-non-halal-18559",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18094/image_1024/%5B8809621373478%5D%20LF%20FOOD%20HAKOYA%20Corn%20%26%20Cheese%20Tonkatsu%20280g%20(Non-Halal)?unique=be37b52",
-      "source_categories": [
-        "Frozen Food",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "LF FOOD 하코야 통 콘치즈돈까스 280g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809621373478",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18563",
       "source_variant_id": null,
       "variant_name": null,
@@ -24310,7 +23955,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052739045-chung-jung-one-sunchang-gochujang14kg-18563",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18098/image_1024/%5B8801052739045%5D%20CHUNG%20JUNG%20ONE%20Sunchang%20Gochujang14kg?unique=ca9c2e0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18098/image_1024/%5B8801052739045%5D%20CHUNG%20JUNG%20ONE%20Sunchang%20Gochujang14kg?unique=d5dee19",
       "source_categories": [
         "B2B & Wholesale"
       ],
