@@ -5,12 +5,12 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-06T23:56:25Z",
-    "product_count": 200,
-    "discovered_count": 200,
+    "fetched_at": "2026-09-08T00:26:38Z",
+    "product_count": 207,
+    "discovered_count": 207,
     "page_count": 37,
     "price_success_rate": 1.0,
-    "image_count": 200,
+    "image_count": 207,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -167,7 +167,7 @@
       "price": 42.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/농심-미가깍두기김치-radish-kimchi-15kg-vat-price/1342/category/25/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "url": "https://hmart-uae.com/product/농심-미가깍두기김치-radish-kimchi-15kg-vat-price/1342/category/25/display/1/",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202602/944eb5777e18a90eb7ae57afc99ac11b.jpeg",
       "source_categories": [
         "김치",
@@ -175,6 +175,29 @@
       ],
       "category_ids": [
         "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1343",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(오뚜기)참기름 Sesame Oil 320ml (VAT price)",
+      "name_clean": "(오뚜기)참기름 Sesame Oil 320ml (VAT price)",
+      "price": 31.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/오뚜기참기름-sesame-oil-320ml-vat-price/1343/category/40/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/d646e2e670046f87721415e50fff988a.jpeg",
+      "source_categories": [
+        "기름류",
+        "양념/소스/장류"
+      ],
+      "category_ids": [
+        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -586,29 +609,6 @@
       "source_categories": [
         "양념/소스/장류",
         "조미료/설탕/소금"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "159",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(오뚜기) 고소한 참기름 Sesame Oil  500ml (VAT price)",
-      "name_clean": "(오뚜기) 고소한 참기름 Sesame Oil 500ml (VAT price)",
-      "price": 63.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/오뚜기-고소한-참기름-sesame-oil-500ml-vat-price/159/category/40/display/3/?icid=PRODUCT_LIST.product_listnew",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/3f8b5da8fc0d1f01f797a2cd70623680.jpeg",
-      "source_categories": [
-        "기름류",
-        "양념/소스/장류"
       ],
       "category_ids": [
         "sauces"
@@ -1915,7 +1915,7 @@
       "price": 15.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/청가랑화권-꽃빵-530g-steamed-roll-vat-price/2489/category/65/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "url": "https://hmart-uae.com/product/청가랑화권-꽃빵-530g-steamed-roll-vat-price/2489/category/65/display/1/",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202601/d153fc83fd4037b3c4f7ad761b7b9f00.jpeg",
       "source_categories": [
         "냉동식품/만두류"
@@ -2024,21 +2024,22 @@
       "source_product_id": "2569",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "(수라상)88밀떡떡볶이 454g Wheat Paste With Hot Sauce (VAT Price)",
-      "name_clean": "(수라상)88밀떡떡볶이 454g Wheat Paste With Hot Sauce (VAT Price)",
+      "name_raw": "(수라상)88밀떡떡볶이 454g Wheat Paste With Hot Sauce (VAT Price)~~1+1~~Sale Exp Date : 2026-10-31",
+      "name_clean": "(수라상)88밀떡떡볶이 454g Wheat Paste With Hot Sauce (VAT Price) Sale",
       "price": 21.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/수라상88밀떡떡볶이-454g-wheat-paste-with-hot-sauce-vat-price/2569/category/65/display/1/",
+      "url": "https://hmart-uae.com/product/수라상88밀떡떡볶이-454g-wheat-paste-with-hot-sauce-vat-price11sale-exp-date-20/2569/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202601/5e9f81a5a2af5acb1e8eb5f9249653f8.jpeg",
       "source_categories": [
-        "냉동식품/만두류"
+        "냉동식품/만두류",
+        "세일품목"
       ],
       "category_ids": [
         "sauces"
       ],
-      "expiry_date": null,
-      "promotion_label": null,
+      "expiry_date": "2026-10-31",
+      "promotion_label": "1+1",
       "gtin_candidate": null,
       "price_status": "valid"
     },
@@ -2458,6 +2459,51 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "2804",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "( 요리 )오이소박이 (HALAL) Cucumber Kimchi 500g (VAT Price)",
+      "name_clean": "( 요리 )오이소박이 (HALAL) Cucumber Kimchi 500g (VAT Price)",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/요리-오이소박이-halal-cucumber-kimchi-500g-vat-price/2804/category/25/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/957263bdf25a7c691c538221696e60fc.jpeg",
+      "source_categories": [
+        "김치",
+        "김치/반찬류"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2811",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(Kewipe)마요네스 310ml Mayonnaise (VAT Price)",
+      "name_clean": "(Kewipe)마요네스 310ml Mayonnaise (VAT Price)",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/kewipe마요네스-310ml-mayonnaise-vat-price/2811/category/69/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/b7586d002809170bc7bb041bddd528e6.jpeg",
+      "source_categories": [
+        "양념/소스/장류"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "2825",
       "source_variant_id": null,
       "variant_name": null,
@@ -2513,29 +2559,6 @@
       "availability": "in_stock",
       "url": "https://hmart-uae.com/product/농심-미가깍두기김치-750g-radish-kimchi-vat-price/2844/category/25/display/1/",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202601/bd70964092dd2892e1301b09c1d6f5ac.jpeg",
-      "source_categories": [
-        "김치",
-        "김치/반찬류"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "2845",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(koco)배추김치  1.5kg Cabbage Kimchi (VAT Price)",
-      "name_clean": "(koco)배추김치 1.5kg Cabbage Kimchi (VAT Price)",
-      "price": 42.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/koco배추김치-15kg-cabbage-kimchi-vat-price/2845/category/25/display/3/?icid=PRODUCT_LIST.product_listnew",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202602/9bf593649bc1f4f0cbb2885a8977a35d.jpeg",
       "source_categories": [
         "김치",
         "김치/반찬류"
@@ -2626,7 +2649,7 @@
       "price": 7.35,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/오뚜기자른당면-100g-dangmyeon-vat-price/2861/category/30/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "url": "https://hmart-uae.com/product/오뚜기자른당면-100g-dangmyeon-vat-price/2861/category/30/display/1/",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202512/4b58223095b427fd967adbd4653f02b5.jpeg",
       "source_categories": [
         "냉면/쫄면/당면",
@@ -2715,6 +2738,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "2906",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(CJ)멸치 다시다 Anchovy Instant Soup 500g (VAT price)",
+      "name_clean": "(CJ)멸치 다시다 Anchovy Instant Soup 500g (VAT price)",
+      "price": 47.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/cj멸치-다시다-anchovy-instant-soup-500g-vat-price/2906/category/44/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/6403219814968722220f3768fc412f56.jpeg",
+      "source_categories": [
+        "양념/소스/장류",
+        "조미료/설탕/소금"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "2908",
       "source_variant_id": null,
       "variant_name": null,
@@ -2746,7 +2792,7 @@
       "price": 94.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/맥심모카골드마일드-커피-100-stick-1200g-mocha-gold-mild-vat-price/2913/category/49/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "url": "https://hmart-uae.com/product/맥심모카골드마일드-커피-100-stick-1200g-mocha-gold-mild-vat-price/2913/category/49/display/1/",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202508/af0b384ec0ce38596939155f176c5c66.jpeg",
       "source_categories": [
         "가루/믹스류",
@@ -2787,6 +2833,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "2928",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(백설) 찰밀가루 High Quality Flour 1kg (VAT Price)",
+      "name_clean": "(백설) 찰밀가루 High Quality Flour 1kg (VAT Price)",
+      "price": 12.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/백설-찰밀가루-high-quality-flour-1kg-vat-price/2928/category/49/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/abe23ab63f4615d348118e5cfd46f85e.jpeg",
+      "source_categories": [
+        "가루/믹스류"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "2930",
       "source_variant_id": null,
       "variant_name": null,
@@ -2803,6 +2871,31 @@
       ],
       "category_ids": [
         "seaweed",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2936",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(해표) 까나리액젓 2.5kg Fish Sauce(Kanari) (VAT Price)",
+      "name_clean": "(해표) 까나리액젓 2.5kg Fish Sauce(Kanari) (VAT Price)",
+      "price": 52.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/해표-까나리액젓-25kg-fish-saucekanari-vat-price/2936/category/25/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/e157d5260de59b996a735a820f3b1154.jpeg",
+      "source_categories": [
+        "김치/반찬류",
+        "젓갈류"
+      ],
+      "category_ids": [
+        "sauces",
+        "kimchi-sides",
         "meat-seafood"
       ],
       "expiry_date": null,
@@ -2871,6 +2964,28 @@
       ],
       "category_ids": [
         "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2972",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(해표)멸치액젓 2.5kg Anchovy Sauce (VAT Price)",
+      "name_clean": "(해표)멸치액젓 2.5kg Anchovy Sauce (VAT Price)",
+      "price": 52.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/해표멸치액젓-25kg-anchovy-sauce-vat-price/2972/category/69/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/ca89b5d9dfc2391df58a53d7d5c1e49b.jpeg",
+      "source_categories": [
+        "양념/소스/장류"
+      ],
+      "category_ids": [
+        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -3199,6 +3314,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "3039",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "( 비비고 ) 갈비탕 (Korean Style Soup) 400g VAT Price",
+      "name_clean": "( 비비고 ) 갈비탕 (Korean Style Soup) 400g VAT Price",
+      "price": 36.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/비비고-갈비탕-korean-style-soup-400g-vat-price/3039/category/27/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/ac5025d6e594b31e1e394a0f1404ddc1.jpeg",
+      "source_categories": [
+        "즉석식품",
+        "탕/국"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "3059",
       "source_variant_id": null,
       "variant_name": null,
@@ -3449,6 +3587,29 @@
       ],
       "expiry_date": "2026-09-16",
       "promotion_label": "1+1",
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "3112",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(요리)열무김치 Young Radish Kimchi (HALAL) (1kg)",
+      "name_clean": "(요리)열무김치 Young Radish Kimchi (HALAL) (1kg)",
+      "price": 42.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/요리열무김치-young-radish-kimchi-halal-1kg/3112/category/25/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202605/91f1b33fad303037cf4c79e0b04d8931.jpeg",
+      "source_categories": [
+        "김치",
+        "김치/반찬류"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
       "gtin_candidate": null,
       "price_status": "valid"
     },
@@ -3971,28 +4132,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "52",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(농심)손라면 컵 67g(Soon Veggie Cup Ramyun)Halal(Vat Price)~~1+1~~Sale Exp Date : 2026-09-10",
-      "name_clean": "(농심)손라면 컵 67g(Soon Veggie Cup Ramyun)Halal(Vat Price) Sale",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/농심손라면-컵-67gsoon-veggie-cup-ramyunhalalvat-price11sale-exp-date-2026-09/52/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202604/0a0e4ed811799334a81c9936a1f04888.jpeg",
-      "source_categories": [
-        "세일품목"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": "2026-09-10",
-      "promotion_label": "1+1",
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "608",
       "source_variant_id": null,
       "variant_name": null,
@@ -4056,6 +4195,29 @@
       ],
       "category_ids": [
         "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "70",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(백설) 햇 당면 1kg Dangmyun (VAT Price)",
+      "name_clean": "(백설) 햇 당면 1kg Dangmyun (VAT Price)",
+      "price": 47.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/백설-햇-당면-1kg-dangmyun-vat-price/70/category/30/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202609/705d80186641293203893e36f5c5ae8e.jpeg",
+      "source_categories": [
+        "냉면/쫄면/당면",
+        "면류"
+      ],
+      "category_ids": [
+        "noodles"
       ],
       "expiry_date": null,
       "promotion_label": null,

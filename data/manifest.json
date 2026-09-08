@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-09-06T23:56:25Z",
+  "generated_at": "2026-09-08T00:26:38Z",
   "shops": {
     "1004": {
       "name": "1004 Gourmet",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
-      "product_count": 1633,
-      "price_success_rate": 0.999388,
+      "product_count": 1689,
+      "price_success_rate": 0.999408,
       "last_error": null,
-      "image_count": 1630,
-      "image_coverage_rate": 0.998163
+      "image_count": 1686,
+      "image_coverage_rate": 0.998224
     },
     "asaks": {
       "name": "ASAK Supermarket",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
       "product_count": 590,
       "price_success_rate": 1.0,
@@ -26,8 +26,8 @@
     },
     "shinsunmi": {
       "name": "Shin Sun Mi Mart",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
       "product_count": 953,
       "price_success_rate": 1.0,
@@ -37,35 +37,35 @@
     },
     "onemart": {
       "name": "Dubai One Mart",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
-      "product_count": 440,
+      "product_count": 427,
       "price_success_rate": 1.0,
       "last_error": null,
-      "image_count": 440,
+      "image_count": 427,
       "image_coverage_rate": 1.0
     },
     "dkj": {
       "name": "DKJ Food UAE",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
-      "product_count": 1446,
+      "product_count": 1439,
       "price_success_rate": 1.0,
       "last_error": null,
-      "image_count": 1446,
+      "image_count": 1439,
       "image_coverage_rate": 1.0
     },
     "hmart": {
       "name": "Hanarum Mart",
-      "last_attempt_at": "2026-09-06T23:56:25Z",
-      "last_success_at": "2026-09-06T23:56:25Z",
+      "last_attempt_at": "2026-09-08T00:26:38Z",
+      "last_success_at": "2026-09-08T00:26:38Z",
       "status": "fresh",
-      "product_count": 200,
+      "product_count": 207,
       "price_success_rate": 1.0,
       "last_error": null,
-      "image_count": 200,
+      "image_count": 207,
       "image_coverage_rate": 1.0
     }
   }
