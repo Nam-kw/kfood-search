@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-08T00:26:38Z",
-    "product_count": 953,
-    "discovered_count": 953,
+    "fetched_at": "2026-09-09T00:16:39Z",
+    "product_count": 950,
+    "discovered_count": 950,
     "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 953,
+    "image_count": 950,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 936/953 from 28 categories"
+      "source_categories 933/950 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 953,
-        "canonical_rows": 953,
-        "observed_products": 953,
-        "applied_products": 953,
-        "applied_rows": 953,
+        "canonical_products": 950,
+        "canonical_rows": 950,
+        "observed_products": 950,
+        "applied_products": 950,
+        "applied_rows": 950,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9087,
-        "last_attempt_at": "2026-09-08T00:40:38Z",
-        "last_success_at": "2026-09-08T00:40:38Z",
+        "hangul_ratio": 0.9084,
+        "last_attempt_at": "2026-09-09T00:30:35Z",
+        "last_success_at": "2026-09-09T00:30:35Z",
         "last_error": null
       }
     }
@@ -956,31 +956,6 @@
       ],
       "localized_names": {
         "ko": "일미 깻잎 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12901",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Seasoned Black Bean 1KG",
-      "name_clean": "ILMI Seasoned Black Bean 1KG",
-      "price": 50.7,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0041-ilmi-seasoned-black-bean-1kg-12901",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12454/image_1024/%5BCH-KMCHI-0041%5D%20ILMI%20Seasoned%20Black%20Bean%201KG?unique=af85ac3",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 콩자반 1kg"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2551,31 +2526,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13034",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SHINSUNMI Honey Citron Tea – KMF Halal 580G",
-      "name_clean": "SHINSUNMI Honey Citron Tea – KMF Halal 580G",
-      "price": 22.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0127-shinsunmi-honey-citron-tea-kmf-halal-580g-13034",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12587/image_1024/%5BGR-BEV-0127%5D%20SHINSUNMI%20Honey%20Citron%20Tea%20%E2%80%93%20KMF%20Halal%20580G?unique=cb298fe",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "신선미 꿀유자차 (KMF HALAL) 580G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13035",
       "source_variant_id": null,
       "variant_name": null,
@@ -2885,7 +2835,7 @@
       "name_clean": "NAMUL Dried Radish 120G",
       "price": 12.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-canned-0010-namul-dried-radish-120g-13051",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12604/image_1024/%5BGR-CANNED-0010%5D%20NAMUL%20Dried%20Radish%20120G?unique=85ca512",
       "source_categories": [
@@ -6988,7 +6938,7 @@
       "name_clean": "DaeJoo Red pepper powder (Fine) 1kg",
       "price": 44.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0038-daejoo-red-pepper-powder-fine-1kg-13429",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12982/image_1024/%5BGR-SAUCE-0038%5D%20DaeJoo%20Red%20pepper%20powder%20(Fine)%201kg?unique=f799820",
       "source_categories": [
@@ -12415,32 +12365,6 @@
       ],
       "localized_names": {
         "ko": "농심 순라면 112G*5 (Exp: 29-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14568",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Big Cup 114G (Exp:15-Oct-2026)",
-      "name_clean": "NONGSHIM Shin Ramyun Big Cup 114G (Exp:15-Oct-2026)",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0097-nongshim-shin-ramyun-big-cup-114g-exp15-oct-2026-14568",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14121/image_1024/%5BGR-RAMEN-0097%5D%20NONGSHIM%20Shin%20Ramyun%20Big%20Cup%20114G%20(Exp:15-Oct-2026)?unique=fda9325",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면볼 114G (Exp:15-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
