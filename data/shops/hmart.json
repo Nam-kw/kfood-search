@@ -5,12 +5,12 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-10T00:16:20Z",
-    "product_count": 207,
-    "discovered_count": 207,
+    "fetched_at": "2026-09-11T00:12:11Z",
+    "product_count": 206,
+    "discovered_count": 206,
     "page_count": 37,
     "price_success_rate": 1.0,
-    "image_count": 207,
+    "image_count": 206,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -983,6 +983,29 @@
       ],
       "category_ids": [
         "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1938",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(농심)짜파게티140g*5(Chapagetti Ramyun)Halal(VAT price)",
+      "name_clean": "(농심)짜파게티140g*5(Chapagetti Ramyun)Halal(VAT price)",
+      "price": 28.35,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/농심짜파게티140g5chapagetti-ramyunhalalvat-price/1938/category/33/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202512/e656deee961d55daf176916f3593b482.jpeg",
+      "source_categories": [
+        "라면/컵라면",
+        "면류"
+      ],
+      "category_ids": [
+        "noodles"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -3241,29 +3264,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "3028",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(오뚜기) 발아현미 (Cooked Rice Sprouted Brown) 210g VAT Price",
-      "name_clean": "(오뚜기) 발아현미 (Cooked Rice Sprouted Brown) 210g VAT Price",
-      "price": 10.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/오뚜기-발아현미-cooked-rice-sprouted-brown-210g-vat-price/3028/category/27/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202602/a23119899ba8cfb9739bf30087180cf1.jpeg",
-      "source_categories": [
-        "즉석식품",
-        "햇반"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "3030",
       "source_variant_id": null,
       "variant_name": null,
@@ -3858,7 +3858,7 @@
       "price": 26.25,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/농심-신라면-shinramen-120gx5개-halal-vat-price/42/category/33/display/1/",
+      "url": "https://hmart-uae.com/product/농심-신라면-shinramen-120gx5개-halal-vat-price/42/category/33/display/3/?icid=PRODUCT_LIST.product_listnew",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202512/bf3f3e72764244f582950d7b2e3211c3.jpeg",
       "source_categories": [
         "라면/컵라면",
@@ -4152,30 +4152,6 @@
       ],
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "62",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(농심)너구리 컵 62g(Neoguri Cup Ramyun)Halal(VAT price)~~1+1~~Sale Exp Date : 2026-09-10",
-      "name_clean": "(농심)너구리 컵 62g(Neoguri Cup Ramyun)Halal(VAT price) Sale",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/농심너구리-컵-62gneoguri-cup-ramyunhalalvat-price11sale-exp-date-2026-09-10/62/category/33/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202604/76084d293426a6b5ff1831c74967d407.jpeg",
-      "source_categories": [
-        "라면/컵라면",
-        "면류",
-        "세일품목"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": "2026-09-10",
-      "promotion_label": "1+1",
       "gtin_candidate": null,
       "price_status": "valid"
     },
