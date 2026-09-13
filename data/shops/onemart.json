@@ -5,12 +5,12 @@
     "name": "Dubai One Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-12T00:20:01Z",
-    "product_count": 398,
-    "discovered_count": 398,
-    "page_count": 46,
+    "fetched_at": "2026-09-13T00:00:38Z",
+    "product_count": 456,
+    "discovered_count": 456,
+    "page_count": 55,
     "price_success_rate": 1.0,
-    "image_count": 398,
+    "image_count": 456,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -153,6 +153,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "102",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "데미소다 레몬 250 ml_유통기한 2027. 08. 07 [8801097160071]",
+      "name_clean": "데미소다 레몬 250 ml",
+      "price": 5.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/데미소다-레몬-250-ml유통기한-2027-08-07-8801097160071/102/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250627/f8afe064a07b138dda7ca0a970605b4d.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-08-07",
+      "promotion_label": null,
+      "gtin_candidate": "8801097160071",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1030",
       "source_variant_id": null,
       "variant_name": null,
@@ -254,10 +277,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-초록원-오미자-엑기스-660gm유통기한-2027-04-03-8807920890269/1067/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20241230/f1209727dc76cb2b654ca85b827926f7.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-04-03",
       "promotion_label": "Weekend Sale",
@@ -285,6 +310,29 @@
       "expiry_date": "2026-10-07",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801045520759",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1071",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "초록원 꿀 유자차 580gm_유통기한 2027. 12. 11 [8807920890399]",
+      "name_clean": "초록원 꿀 유자차 580gm",
+      "price": 23.1,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/초록원-꿀-유자차-580gm유통기한-2027-12-11-8807920890399/1071/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20241230/68c7d8974c0e9f31a41e140e69a0c523.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-12-11",
+      "promotion_label": null,
+      "gtin_candidate": "8807920890399",
       "price_status": "valid"
     },
     {
@@ -515,26 +563,26 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "1150",
+      "source_product_id": "115",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Clearance Sale] 농심 생생 우동 253gm_유통기한 2026. 09. 30 [8801043015486]",
-      "name_clean": "Clearance Sale] 농심 생생 우동 253gm",
-      "price": 10.5,
-      "compare_at_price": 16.8,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/clearance-sale-농심-생생-우동-253gm유통기한-2026-09-30-8801043015486/1150/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250228/83f116de940416fa2d23bc56f04cb2cd.jpg",
+      "name_raw": "크라운 산도 딸기 161 GM_유통기한 2027. 04. 06 [8801111917421]",
+      "name_clean": "크라운 산도 딸기 161 GM",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-산도-딸기-161-gm유통기한-2027-04-06-8801111917421/115/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260211/61457db351912e802064954f5509a107.jpg",
       "source_categories": [
-        "★특가★",
-        "면류"
+        "간식/음료"
       ],
       "category_ids": [
-        "noodles"
+        "snacks",
+        "drinks"
       ],
-      "expiry_date": "2026-09-30",
+      "expiry_date": "2027-04-06",
       "promotion_label": null,
-      "gtin_candidate": "8801043015486",
+      "gtin_candidate": "8801111917421",
       "price_status": "valid"
     },
     {
@@ -584,6 +632,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1178",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "크라운 뽀또 치즈타르트 161gm_유통기한 2027. 03. 09 [8801111614139]",
+      "name_clean": "크라운 뽀또 치즈타르트 161gm",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-뽀또-치즈타르트-161gm유통기한-2027-03-09-8801111614139/1178/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250302/7de25611f4f45ff1bc2c2815072ec577.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-09",
+      "promotion_label": null,
+      "gtin_candidate": "8801111614139",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1179",
       "source_variant_id": null,
       "variant_name": null,
@@ -603,6 +674,29 @@
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "118",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "크라운 콘칲 70gm_유통기한 2026. 10. 14 [8801111611312]",
+      "name_clean": "크라운 콘칲 70gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-콘칲-70gm유통기한-2026-10-14-8801111611312/118/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250715/8a841911e6a0d2d9185ba58f4e2dfd2c.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-10-14",
+      "promotion_label": null,
+      "gtin_candidate": "8801111611312",
       "price_status": "valid"
     },
     {
@@ -719,6 +813,29 @@
       "expiry_date": "2027-02-20",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "123",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 갈아만든 배 238ml_유통기한 2027. 11. 05 [8801105000535]",
+      "name_clean": "해태 갈아만든 배 238ml",
+      "price": 5.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-갈아만든-배-238ml유통기한-2027-11-05-8801105000535/123/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250209/56891b7dc5f4f8e36efe6aab18e8b533.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-11-05",
+      "promotion_label": null,
+      "gtin_candidate": "8801105000535",
       "price_status": "valid"
     },
     {
@@ -854,6 +971,29 @@
       "expiry_date": "2027-05-04",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8802149552424",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "127",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "마미손 고무 장갑 (중) [8801250001289]",
+      "name_clean": "마미손 고무 장갑 (중)",
+      "price": 13.65,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/마미손-고무-장갑-중-8801250001289/127/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250625/1272367629509abfa35cf52c45576129.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801250001289",
       "price_status": "valid"
     },
     {
@@ -999,28 +1139,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "1371",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Weekend Sale] 롯데 설레임 쿠키 앤 크림 160ml_제조 2025. 03. 31 [8801062872893]",
-      "name_clean": "롯데 설레임 쿠키 앤 크림 160ml 제조 2025. 03. 31",
-      "price": 6.3,
-      "compare_at_price": 9.45,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/weekend-sale-롯데-설레임-쿠키-앤-크림-160ml제조-2025-03-31-8801062872893/1371/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250613/883aeaa102107605714d1fcc9d8fab0c.jpg",
-      "source_categories": [
-        "★특가★"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": "Weekend Sale",
-      "gtin_candidate": "8801062872893",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "1372",
       "source_variant_id": null,
       "variant_name": null,
@@ -1087,6 +1205,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1388",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "쿠캣 메이드 한 입 만쥬 300gm_유통기한 2027. 03. 03 [8809330422740]",
+      "name_clean": "쿠캣 메이드 한 입 만쥬 300gm",
+      "price": 47.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/쿠캣-메이드-한-입-만쥬-300gm유통기한-2027-03-03-8809330422740/1388/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250611/0ed07b2432e1d5846af41fd43e0885d7.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-03",
+      "promotion_label": null,
+      "gtin_candidate": "8809330422740",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1390",
       "source_variant_id": null,
       "variant_name": null,
@@ -1121,10 +1262,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-얼티브-모나카-초코-140-ml제조-2025-11-03-8801392135699/1397/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250613/bc9599214e12fd6e18c51a47e6d4c545.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
@@ -1143,10 +1286,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-얼티브-모나카-밤맛-140-ml제조-2025-11-10-8801392135712/1398/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250613/5fae41ba7266c6bccabdb5fb5da90bff.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
@@ -1280,10 +1425,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-해태-폴라포-요구르트-120-ml제조-2025-06-10-8809713222479/1411/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250801/22120667107289438f3abf5326c4c7e6.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
@@ -1332,6 +1479,29 @@
       "expiry_date": "2027-07-16",
       "promotion_label": null,
       "gtin_candidate": "8801075011036",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1416",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "용궁에서 온 미니 붕어빵 꽉찬 팥앙금 1kg_유통기한 2027. 05. 13 [8809462890325]",
+      "name_clean": "용궁에서 온 미니 붕어빵 꽉찬 팥앙금 1kg",
+      "price": 58.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/용궁에서-온-미니-붕어빵-꽉찬-팥앙금-1kg유통기한-2027-05-13-8809462890325/1416/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250806/885c67b678b852df3b8c1e3ed086052c.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-05-13",
+      "promotion_label": null,
+      "gtin_candidate": "8809462890325",
       "price_status": "valid"
     },
     {
@@ -1423,6 +1593,29 @@
       "expiry_date": "2028-07-01",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801500157926",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "144",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "마미손 고무 장갑 (대) [8801250941158]",
+      "name_clean": "마미손 고무 장갑 (대)",
+      "price": 14.7,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/마미손-고무-장갑-대-8801250941158/144/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250625/906b62d5e0bf24be5bd774051fa3bb1f.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801250941158",
       "price_status": "valid"
     },
     {
@@ -1571,7 +1764,7 @@
       "name_clean": "하루 한끼 순살 가자미 500gm",
       "price": 56.7,
       "compare_at_price": 79.8,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/weekend-sale-하루-한끼-순살-가자미-500gm유통기한-2027-10-16-8809543319288/1480/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250820/d63d7ffb0f5cc9a9ca09f5416fe9421d.jpg",
       "source_categories": [
@@ -1620,14 +1813,39 @@
       "url": "https://dubaionemart.com/product/weekend-sale-혼합-음료-수박-에이드-230ml10유통기한-2027-01-03-8809184807588/1491/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/7814244988da26c835701159866ba583.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
+        "snacks",
         "drinks"
       ],
       "expiry_date": "2027-01-03",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8809184807588",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1492",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "혼합 음료 복숭아 아이스티 230ml*10_유통기한 2027. 01. 06 [8809184805577]",
+      "name_clean": "혼합 음료 복숭아 아이스티 230ml*10",
+      "price": 33.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/혼합-음료-복숭아-아이스티-230ml10유통기한-2027-01-06-8809184805577/1492/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/d025656a73e8e3cf77c73b33e0b761d5.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-01-06",
+      "promotion_label": null,
+      "gtin_candidate": "8809184805577",
       "price_status": "valid"
     },
     {
@@ -1642,9 +1860,11 @@
       "url": "https://dubaionemart.com/product/weekend-sale-혼합-음료-청포도-에이드-230ml10유통기한-2027-01-08-8809184805591/1493/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/f2832d688221dd518b875cc47891d3c1.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
+        "snacks",
         "drinks"
       ],
       "expiry_date": "2027-01-08",
@@ -1664,14 +1884,109 @@
       "url": "https://dubaionemart.com/product/weekend-sale-혼합-음료-블루베리-에이드-230ml10유통기한-2027-01-01-8809184808868/1494/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/059020fe527251d4984d5404ccfa6ca7.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
+        "snacks",
         "drinks"
       ],
       "expiry_date": "2027-01-01",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8809184808868",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1496",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "채소로 만든 부각 스낵 한부각 김 부각 30gm_유통기한 2026. 12. 18 [8809458030216]",
+      "name_clean": "채소로 만든 부각 스낵 한부각 김 부각 30gm",
+      "price": 17.85,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/채소로-만든-부각-스낵-한부각-김-부각-30gm유통기한-2026-12-18-8809458030216/1496/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251014/d237b197f86725865f0fc6657b824d5f.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks",
+        "seaweed"
+      ],
+      "expiry_date": "2026-12-18",
+      "promotion_label": null,
+      "gtin_candidate": "8809458030216",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1497",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "채소로 만든 부각 스낵 한부각 고추 부각 30gm_유통기한 2026. 12. 18 [8809458030209]",
+      "name_clean": "채소로 만든 부각 스낵 한부각 고추 부각 30gm",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/채소로-만든-부각-스낵-한부각-고추-부각-30gm유통기한-2026-12-18-8809458030209/1497/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251014/2f9bbb062cb0c01d857c666693ea3af8.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-18",
+      "promotion_label": null,
+      "gtin_candidate": "8809458030209",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1498",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "채소로 만든 부각 스낵 한부각 감자 부각 30gm_유통기한 2026. 12. 18 [8809458030193]",
+      "name_clean": "채소로 만든 부각 스낵 한부각 감자 부각 30gm",
+      "price": 17.85,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/채소로-만든-부각-스낵-한부각-감자-부각-30gm유통기한-2026-12-18-8809458030193/1498/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251014/bcf303d0e6df74c8d4bbae3edacca4ba.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-18",
+      "promotion_label": null,
+      "gtin_candidate": "8809458030193",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1499",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "채소로 만든 부각 스낵 한부각 당근 부각 30gm_유통기한 2026. 12. 18 [8809458030223]",
+      "name_clean": "채소로 만든 부각 스낵 한부각 당근 부각 30gm",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/채소로-만든-부각-스낵-한부각-당근-부각-30gm유통기한-2026-12-18-8809458030223/1499/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251014/1c5b3acee2809707b59198dee298f0fc.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-18",
+      "promotion_label": null,
+      "gtin_candidate": "8809458030223",
       "price_status": "valid"
     },
     {
@@ -1697,6 +2012,121 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1500",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "채소로 만든 부각 스낵 한부각 호박 부각 30gm_유통기한 2026. 12. 18 [8809458030247]",
+      "name_clean": "채소로 만든 부각 스낵 한부각 호박 부각 30gm",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/채소로-만든-부각-스낵-한부각-호박-부각-30gm유통기한-2026-12-18-8809458030247/1500/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251014/09b3f316f2f632266d0a0714270fa734.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-18",
+      "promotion_label": null,
+      "gtin_candidate": "8809458030247",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1503",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "심박] 이순간 프로틴 사과 콤부차 5g*15_유통기한 2027. 12. 07 [8809604883123]",
+      "name_clean": "심박] 이순간 프로틴 사과 콤부차 5g*15",
+      "price": 34.65,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/심박-이순간-프로틴-사과-콤부차-5g15유통기한-2027-12-07-8809604883123/1503/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/8c3f66746e5a2b0d08375b306f74f818.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-12-07",
+      "promotion_label": null,
+      "gtin_candidate": "8809604883123",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1504",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "심박] 이순간 프로틴 자두 콤부차 5g*15_유통기한 2027. 12. 07 [8809604883116]",
+      "name_clean": "심박] 이순간 프로틴 자두 콤부차 5g*15",
+      "price": 34.65,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/심박-이순간-프로틴-자두-콤부차-5g15유통기한-2027-12-07-8809604883116/1504/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/03457104621b0a4dc8001e1651b0207b.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-12-07",
+      "promotion_label": null,
+      "gtin_candidate": "8809604883116",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1505",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "심박] 이순간 프로틴 복숭아 콤부차 5g*15_유통기한 2027. 12. 10 [8809604883130]",
+      "name_clean": "심박] 이순간 프로틴 복숭아 콤부차 5g*15",
+      "price": 34.65,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/심박-이순간-프로틴-복숭아-콤부차-5g15유통기한-2027-12-10-8809604883130/1505/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/0f11dab0971c9e7d3423d3e370abe379.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-12-10",
+      "promotion_label": null,
+      "gtin_candidate": "8809604883130",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1506",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "심박] 이순간 프로틴 샤인머스켓 콤부차 5g*15_유통기한 2027. 03. 09 [8809604883338]",
+      "name_clean": "심박] 이순간 프로틴 샤인머스켓 콤부차 5g*15",
+      "price": 34.65,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/심박-이순간-프로틴-샤인머스켓-콤부차-5g15유통기한-2027-03-09-8809604883338/1506/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/e338ceed2e2ee18aca2055560f8f8270.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-09",
+      "promotion_label": null,
+      "gtin_candidate": "8809604883338",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1511",
       "source_variant_id": null,
       "variant_name": null,
@@ -1708,10 +2138,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-심박-오늘도-생기있게-이순간-샤인머스켓-젤리-스틱-20g10유통기한-2027-07-13-88099897/1511/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/578ec8fb2ec007594134593d3dd52911.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-07-13",
       "promotion_label": "Weekend Sale",
@@ -1730,10 +2162,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-심박-오늘도-생기있게-이순간-복숭아-젤리-스틱-20g10유통기한-2027-07-14-8809989730/1512/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/c616e9d5f0e617caa1eb510cf4237b99.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-07-14",
       "promotion_label": "Weekend Sale",
@@ -2018,7 +2452,7 @@
       "name_clean": "청정원 싱글파우치 알리오 올리오 소스 100gm",
       "price": 9.45,
       "compare_at_price": 13.65,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/weekend-sale-청정원-싱글파우치-알리오-올리오-소스-100gm유통기한-2026-10-11-8801052040035/1554/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250930/c6c0af9330352c22c15bc85498575bf5.jpg",
       "source_categories": [
@@ -2272,10 +2706,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-옛날-십원빵-슈크림-270gm유통기한-2027-04-16-8801066064089/1623/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251210/b4680bd50066d011f419cf15b19f4ca2.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-04-16",
       "promotion_label": "Weekend Sale",
@@ -2294,10 +2730,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-옛날-십원빵-크림-치즈-270gm유통기한-2027-04-16-8801066064072/1624/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251210/2579048e4b08181d3fef623ecefa6b9b.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-04-16",
       "promotion_label": "Weekend Sale",
@@ -2440,6 +2878,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1671",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "삼립 카스타드 소보루 130gm_유통기한 2027. 06. 03 [8801068097559]",
+      "name_clean": "삼립 카스타드 소보루 130gm",
+      "price": 8.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/삼립-카스타드-소보루-130gm유통기한-2027-06-03-8801068097559/1671/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260114/1c5446dec2a91fd7a719400c3900a479.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-06-03",
+      "promotion_label": null,
+      "gtin_candidate": "8801068097559",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1672",
       "source_variant_id": null,
       "variant_name": null,
@@ -2451,10 +2912,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-삼립-허니-카스테라-140gm유통기한-2026-12-01-8801068406634/1672/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260114/ae3c8e4c11a083997d902a734d66235d.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-12-01",
       "promotion_label": "Weekend Sale",
@@ -3288,6 +3751,52 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "1790",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "광동 쌍화탕 110 mL*10_유통기한 2027. 04. 09 [8806418005212]",
+      "name_clean": "광동 쌍화탕 110 mL*10",
+      "price": 65.1,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/광동-쌍화탕-110-ml10유통기한-2027-04-09-8806418005212/1790/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260206/391f0381a44ab322ed2782116da91252.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-04-09",
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1791",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 먹태깡 청양 마요맛 60gm_유통기한 2026. 11. 15 [8801043068314]",
+      "name_clean": "농심 먹태깡 청양 마요맛 60gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-먹태깡-청양-마요맛-60gm유통기한-2026-11-15-8801043068314/1791/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260206/ad9250ed57c0d3b77f17ed7375b4c4c7.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-15",
+      "promotion_label": null,
+      "gtin_candidate": "8801043068314",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "1792",
       "source_variant_id": null,
       "variant_name": null,
@@ -3333,6 +3842,29 @@
       "expiry_date": "2027-03-11",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801117359607",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "용궁에서 온 붕어빵 꽉찬 팥앙금 1050gm_유통기한 2027. 03. 01 [8809462890189]",
+      "name_clean": "용궁에서 온 붕어빵 꽉찬 팥앙금 1050gm",
+      "price": 77.7,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/용궁에서-온-붕어빵-꽉찬-팥앙금-1050gm유통기한-2027-03-01-8809462890189/17/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250528/e20b76c6f8e270a8271ab399fa6fd15d.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-01",
+      "promotion_label": null,
+      "gtin_candidate": "8809462890189",
       "price_status": "valid"
     },
     {
@@ -3608,30 +4140,6 @@
       "expiry_date": "2027-01-09",
       "promotion_label": null,
       "gtin_candidate": "8801007150420",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "1865",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Clearance Sale] CJ 얼티브 프로틴 로얄 밀크티 250 mL_유통기한 2026. 09. 17 [8801392130069]",
-      "name_clean": "Clearance Sale] CJ 얼티브 프로틴 로얄 밀크티 250 mL",
-      "price": 3.15,
-      "compare_at_price": 10.5,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/clearance-sale-cj-얼티브-프로틴-로얄-밀크티-250-ml유통기한-2026-09-17-8801392130069/1865/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260602/1784fd5cf91d1e64d50ad2878c2bf77c.jpg",
-      "source_categories": [
-        "★특가★",
-        "간식/음료"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": "2026-09-17",
-      "promotion_label": null,
-      "gtin_candidate": "8801392130069",
       "price_status": "valid"
     },
     {
@@ -3941,6 +4449,29 @@
       "expiry_date": "2026-11-09",
       "promotion_label": null,
       "gtin_candidate": "8801045572642",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "188",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "롯데 설레임 카페 라떼 160 ml_제조 2025. 03. 13 [8801062442911]",
+      "name_clean": "롯데 설레임 카페 라떼 160 ml 제조 2025. 03. 13",
+      "price": 9.45,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/롯데-설레임-카페-라떼-160-ml제조-2025-03-13-8801062442911/188/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250715/0d250cb20276158151df8c10c418db0d.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801062442911",
       "price_status": "valid"
     },
     {
@@ -5462,10 +5993,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-해태-폴라포-스포츠-120-ml제조-2025-06-11-8809713220581/195/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/0b953c145b513b1518eb18559979937e.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
@@ -5607,6 +6140,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "196",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 폴라포 피치 120 ml_제조 2025. 06. 05 [8809713220598]",
+      "name_clean": "해태 폴라포 피치 120 ml 제조 2025. 06. 05",
+      "price": 6.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-폴라포-피치-120-ml제조-2025-06-05-8809713220598/196/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/d6609aac4c02ba07008edea7acc61d88.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809713220598",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "197",
       "source_variant_id": null,
       "variant_name": null,
@@ -5618,10 +6174,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-해태-폴라포-포도-120-ml제조-2025-03-13-8809713220048/197/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/ae12f4d4f0708d04777b26bbddaf8497.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": "Weekend Sale",
@@ -6043,10 +6601,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-삼립-단팥-호빵-255gm유통기한-2027-05-30-8801068380972/240/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260115/14bbde1b340b7de8329d2d8318fe0263.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-05-30",
       "promotion_label": "Weekend Sale",
@@ -6110,10 +6670,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-동서-보리차-15개입-150gm유통기한-2027-07-22-8801037001808/276/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250311/0432de12d63a0525717b28460a08d94a.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-07-22",
       "promotion_label": "Weekend Sale",
@@ -6143,6 +6705,29 @@
       "expiry_date": "2026-12-10",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8809053270291",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "279",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "크라운 산도 스윗 밀크 161gm_유통기한 2027. 03. 05 [8801111917469]",
+      "name_clean": "크라운 산도 스윗 밀크 161gm",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-산도-스윗-밀크-161gm유통기한-2027-03-05-8801111917469/279/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250325/8e966a145d9683bfb7f56c108ddd50b2.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-05",
+      "promotion_label": null,
+      "gtin_candidate": "8801111917469",
       "price_status": "valid"
     },
     {
@@ -6324,6 +6909,75 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "319",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 알새우칩 68gm_유통기한 2026. 11. 08 [8801043036399]",
+      "name_clean": "농심 알새우칩 68gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-알새우칩-68gm유통기한-2026-11-08-8801043036399/319/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250519/34608ded204a443947dd7c75bf957608.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-08",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036399",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "320",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 조청 유과 96gm_유통기한 2026. 10. 31 [8801043036719]",
+      "name_clean": "농심 조청 유과 96gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-조청-유과-96gm유통기한-2026-10-31-8801043036719/320/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250504/acdd0e95bd3f816611bc7daef707a5b3.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-10-31",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036719",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "323",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 오징어 집 78 GM_유통기한 2026. 11. 02 [8801043036337]",
+      "name_clean": "농심 오징어 집 78 GM",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-오징어-집-78-gm유통기한-2026-11-02-8801043036337/323/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251003/27099edea87f6e79e6c8aabdbc49008f.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-02",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036337",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "324",
       "source_variant_id": null,
       "variant_name": null,
@@ -6335,10 +6989,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-양파링-80gm유통기한-2026-10-10-8801043036597/324/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250409/0b5a96fc3d9cea3ed70e2e59c11c9b2c.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-10",
       "promotion_label": "Weekend Sale",
@@ -6357,14 +7013,62 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-바나나킥-75gm유통기한-2026-11-15-8801043036634/325/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250325/f2852c06acee13f4f19b42a425ca433d.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-11-15",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801043036634",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "326",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 닭다리 후라이드 66gm_유통기한 2026. 11. 15 [8801043036535]",
+      "name_clean": "농심 닭다리 후라이드 66gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-닭다리-후라이드-66gm유통기한-2026-11-15-8801043036535/326/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/5a98e576971f3c6c4b7d95a20a8aa1c0.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-15",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036535",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "327",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 꿀 꽈배기 90 GM_유통기한 2026. 10. 25 [8801043036177]",
+      "name_clean": "농심 꿀 꽈배기 90 GM",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-꿀-꽈배기-90-gm유통기한-2026-10-25-8801043036177/327/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260211/d8288d2d57d194a2ea9bf614be9e5ca0.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-10-25",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036177",
       "price_status": "valid"
     },
     {
@@ -6379,10 +7083,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-양파깡-83gm유통기한-2026-10-18-8801043036498/328/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250519/d794d2ac4a471fd67a6e12f560480ad1.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-18",
       "promotion_label": "Weekend Sale",
@@ -6401,10 +7107,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-고구마깡-83-gm유통기한-2026-11-08-8801043036092/329/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250519/9e09155ff8fa72f30150c82c55e50cdc.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-11-08",
       "promotion_label": "Weekend Sale",
@@ -6419,14 +7127,16 @@
       "name_clean": "Clearance Sale] 농심 새우깡 90gm",
       "price": 4.2,
       "compare_at_price": 9.87,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-농심-새우깡-90gm유통기한-2026-09-30-8801043035989/330/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260211/3026a5f4eadb2d154c11d36a08f30765.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-09-30",
       "promotion_label": null,
@@ -6569,6 +7279,75 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "345",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 초코칩 쿠키 104 GM_유통기한 2027. 01. 22 [8801117267605]",
+      "name_clean": "오리온 초코칩 쿠키 104 GM",
+      "price": 11.55,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-초코칩-쿠키-104-gm유통기한-2027-01-22-8801117267605/345/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250213/15997661be0f8849bee54fb60f728c71.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-01-22",
+      "promotion_label": null,
+      "gtin_candidate": "8801117267605",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "347",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 통크 초코 45gm_유통기한 2027. 03. 03 [8801117120306]",
+      "name_clean": "오리온 통크 초코 45gm",
+      "price": 9.45,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-통크-초코-45gm유통기한-2027-03-03-8801117120306/347/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/b380cd0fdf92de9e4f323ad55e4c512f.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-03",
+      "promotion_label": null,
+      "gtin_candidate": "8801117120306",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "349",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "롯데 빈츠 102gm_유통기한 2027. 04. 08 [8801062634415]",
+      "name_clean": "롯데 빈츠 102gm",
+      "price": 24.15,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/롯데-빈츠-102gm유통기한-2027-04-08-8801062634415/349/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250409/1be1e7a68f7d4ca76a33fc2c88cc1ea0.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-04-08",
+      "promotion_label": null,
+      "gtin_candidate": "8801062634415",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "34",
       "source_variant_id": null,
       "variant_name": null,
@@ -6603,10 +7382,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-롯데-샌드-105gm유통기한-2027-03-11-8801062870509/351/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250331/bc0a038be22bb0edb94f3a5d8be301f9.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-03-11",
       "promotion_label": "Weekend Sale",
@@ -6614,26 +7395,165 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "362",
+      "source_product_id": "354",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Weekend Sale] 농심 튀김우동 큰사발 111gm_유통기한 2026. 10. 09 [8801043016070]",
-      "name_clean": "농심 튀김우동 큰사발 111gm",
-      "price": 5.25,
-      "compare_at_price": 10.5,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/weekend-sale-농심-튀김우동-큰사발-111gm유통기한-2026-10-09-8801043016070/362/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250616/ef5e32d17848b66fd14aff5ae4294a72.jpg",
+      "name_raw": "롯데 엄마 손 파이 127gm_유통기한 2027. 03. 04 [8801062521241]",
+      "name_clean": "롯데 엄마 손 파이 127gm",
+      "price": 25.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/롯데-엄마-손-파이-127gm유통기한-2027-03-04-8801062521241/354/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250331/ed885048657b765d43e930d901d82bf2.jpg",
       "source_categories": [
-        "★특가★",
-        "면류"
+        "간식/음료"
       ],
       "category_ids": [
-        "noodles"
+        "snacks",
+        "drinks"
       ],
-      "expiry_date": "2026-10-09",
-      "promotion_label": "Weekend Sale",
-      "gtin_candidate": "8801043016070",
+      "expiry_date": "2027-03-04",
+      "promotion_label": null,
+      "gtin_candidate": "8801062521241",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "355",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 초코 송이 50gm_유통기한 2027. 03. 26 [8801117446901]",
+      "name_clean": "오리온 초코 송이 50gm",
+      "price": 8.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-초코-송이-50gm유통기한-2027-03-26-8801117446901/355/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/2d73f46b9622339aa101135a0654f862.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-26",
+      "promotion_label": null,
+      "gtin_candidate": "8801117446901",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "356",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 땅콩 강정 80 GM_유통기한 2026. 11. 05 [8801117761806]",
+      "name_clean": "오리온 땅콩 강정 80 GM",
+      "price": 10.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-땅콩-강정-80-gm유통기한-2026-11-05-8801117761806/356/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250410/18c9e36f88e68bc76075483050074cd3.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-05",
+      "promotion_label": null,
+      "gtin_candidate": "8801117761806",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "359",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 고래밥 볶음 양념맛 46gm_유통기한 2026. 12. 07 [8801117141301]",
+      "name_clean": "오리온 고래밥 볶음 양념맛 46gm",
+      "price": 7.35,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-고래밥-볶음-양념맛-46gm유통기한-2026-12-07-8801117141301/359/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250414/9dca497fa13983c3bc13ee9141f02c95.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-07",
+      "promotion_label": null,
+      "gtin_candidate": "8801117141301",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "361",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "롯데 레쓰비 마일드 캔 커피 175ml_유통기한 2027. 01. 06 [8801056290016]",
+      "name_clean": "롯데 레쓰비 마일드 캔 커피 175ml",
+      "price": 4.62,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/롯데-레쓰비-마일드-캔-커피-175ml유통기한-2027-01-06-8801056290016/361/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250309/a29615fdd5da148fef64179375a07074.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks",
+        "ready-meals"
+      ],
+      "expiry_date": "2027-01-06",
+      "promotion_label": null,
+      "gtin_candidate": "8801056290016",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "365",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 포스틱 84gm_유통기한 2026. 11. 19 [8801043036436]",
+      "name_clean": "농심 포스틱 84gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-포스틱-84gm유통기한-2026-11-19-8801043036436/365/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250515/bc9a912bc27a2c4884332cc013032a7f.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-19",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036436",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "371",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 탱크 보이 배 120 ml_제조 2025. 05. 21 [8809713220390]",
+      "name_clean": "해태 탱크 보이 배 120 ml 제조 2025. 05. 21",
+      "price": 5.88,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-탱크-보이-배-120-ml제조-2025-05-21-8809713220390/371/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250307/3bf7792143f970f03e28f92f643c6bdb.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809713220390",
       "price_status": "valid"
     },
     {
@@ -7266,14 +8186,108 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-벌집-핏자-90gm유통기한-2026-11-09-8801043036313/463/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260209/aeed844129132cc994d8132226ec0444.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-11-09",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801043036313",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "470",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 홈런볼 초코 46gm_유통기한 2027. 03. 15 [8801019315527]",
+      "name_clean": "해태 홈런볼 초코 46gm",
+      "price": 10.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-홈런볼-초코-46gm유통기한-2027-03-15-8801019315527/470/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/6699e8506e6a9c07e35d8d99c6eef72e.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-15",
+      "promotion_label": null,
+      "gtin_candidate": "8801019315527",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "475",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 후렌치 파이 사과 192gm_유통기한 2027. 02. 25 [8801019307140]",
+      "name_clean": "해태 후렌치 파이 사과 192gm",
+      "price": 23.1,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-후렌치-파이-사과-192gm유통기한-2027-02-25-8801019307140/475/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250717/b7eaec2c0a56c8344da9212dbc3bc4ff.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-02-25",
+      "promotion_label": null,
+      "gtin_candidate": "8801019307140",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "476",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 후렌치 파이 딸기 19gm_유통기한 2027. 03. 25 [8801019307133]",
+      "name_clean": "해태 후렌치 파이 딸기 19gm",
+      "price": 23.1,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-후렌치-파이-딸기-19gm유통기한-2027-03-25-8801019307133/476/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250717/cf890202ebec8f3898e42bd6545161f3.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-25",
+      "promotion_label": null,
+      "gtin_candidate": "8801019307133",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "477",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 사브레 84gm_유통기한 2027. 03. 16 [8801019314742]",
+      "name_clean": "해태 사브레 84gm",
+      "price": 9.45,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-사브레-84gm유통기한-2027-03-16-8801019314742/477/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250618/203634e6557a9893572d85d0f974c9c4.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-16",
+      "promotion_label": null,
+      "gtin_candidate": "8801019314742",
       "price_status": "valid"
     },
     {
@@ -7366,6 +8380,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "496",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "용궁에서 온 붕어빵 꽉찬 슈크림 1050gm_유통기한 2027. 03. 01 [8809462890219]",
+      "name_clean": "용궁에서 온 붕어빵 꽉찬 슈크림 1050gm",
+      "price": 79.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/용궁에서-온-붕어빵-꽉찬-슈크림-1050gm유통기한-2027-03-01-8809462890219/496/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250528/1c41f81c1298e58a8f958431619b8e19.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-01",
+      "promotion_label": null,
+      "gtin_candidate": "8809462890219",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "500",
       "source_variant_id": null,
       "variant_name": null,
@@ -7399,10 +8436,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-크라운-참쌀-설병-128gm유통기한-2026-12-03-8801111922715/503/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/5d927cf0a22a7ad963918358ad17c7c0.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-12-03",
       "promotion_label": "Weekend Sale",
@@ -7429,6 +8468,29 @@
       "expiry_date": "2027-03-05",
       "promotion_label": null,
       "gtin_candidate": "8809210080206",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "505",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "데미소다 복숭아 250 ml_유통기한 2027. 05. 07 [8801097168404]",
+      "name_clean": "데미소다 복숭아 250 ml",
+      "price": 5.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/데미소다-복숭아-250-ml유통기한-2027-05-07-8801097168404/505/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250627/851ad2330e8c3aaeb02be5cf9bf01b3a.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-05-07",
+      "promotion_label": null,
+      "gtin_candidate": "8801097168404",
       "price_status": "valid"
     },
     {
@@ -7580,10 +8642,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-인디안-밥-83-gm유통기한-2026-10-29-8801043036672/522/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250510/861b77440b68dd077b58258cb6875e8d.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-29",
       "promotion_label": "Weekend Sale",
@@ -7902,6 +8966,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "640",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "크라운 빅파이 딸기 216 GM_유통기한 2026. 12. 04 [8801111180481]",
+      "name_clean": "크라운 빅파이 딸기 216 GM",
+      "price": 19.95,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-빅파이-딸기-216-gm유통기한-2026-12-04-8801111180481/640/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260212/77a8f1cdc4e19d110e6feace05c7f409.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-04",
+      "promotion_label": null,
+      "gtin_candidate": "8801111180481",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "642",
       "source_variant_id": null,
       "variant_name": null,
@@ -8039,6 +9126,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "708",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 감자깡 75 GM_유통기한 2026. 11. 16 [8801043036139]",
+      "name_clean": "농심 감자깡 75 GM",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-감자깡-75-gm유통기한-2026-11-16-8801043036139/708/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250504/1db5baddd12a49161202e2ad99cfe2fd.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-11-16",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036139",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "709",
       "source_variant_id": null,
       "variant_name": null,
@@ -8050,10 +9160,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-농심-매운-새우깡-90gm유통기한-2026-10-19-8801043036078/709/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250511/1a4d4024e36a40ec431efd4e3ae3a3dd.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-19",
       "promotion_label": "Weekend Sale",
@@ -8104,6 +9216,29 @@
       "expiry_date": "2026-10-20",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "713",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "농심 새우깡 미니팩 30 gm*4_유통기한 2026. 10. 15 [8801043036016]",
+      "name_clean": "농심 새우깡 미니팩 30 gm*4",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/농심-새우깡-미니팩-30-gm4유통기한-2026-10-15-8801043036016/713/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250409/a92effc0d69d8f2c57be66b6fbf408d8.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-10-15",
+      "promotion_label": null,
+      "gtin_candidate": "8801043036016",
       "price_status": "valid"
     },
     {
@@ -8175,6 +9310,75 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "718",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 예감 오리지널 64gm_유통기한 2026. 12. 22 [8801117282202]",
+      "name_clean": "오리온 예감 오리지널 64gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-예감-오리지널-64gm유통기한-2026-12-22-8801117282202/718/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251223/8a5f084c407707d31cb12d7d2840d62c.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-22",
+      "promotion_label": null,
+      "gtin_candidate": "8801117282202",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "719",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 예감 볶음 양파맛 64 GM_유통기한 2027. 01. 12 [8801117139001]",
+      "name_clean": "오리온 예감 볶음 양파맛 64 GM",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-예감-볶음-양파맛-64-gm유통기한-2027-01-12-8801117139001/719/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260211/73e9aa2f34fb05c71972a2f75472d9aa.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-01-12",
+      "promotion_label": null,
+      "gtin_candidate": "8801117139001",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "720",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "롯데 마가렛트 176 GM_유통기한 2026. 12. 25 [8801062873418]",
+      "name_clean": "롯데 마가렛트 176 GM",
+      "price": 25.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/롯데-마가렛트-176-gm유통기한-2026-12-25-8801062873418/720/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250707/c56e11fce926e657464a7987e823d078.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2026-12-25",
+      "promotion_label": null,
+      "gtin_candidate": "8801062873418",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "724",
       "source_variant_id": null,
       "variant_name": null,
@@ -8186,10 +9390,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-오뚜기-뿌셔뿌셔-불고기-맛-90-gm유통기한-2026-10-12-8801045560038/724/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250209/70ed72863ab2cb626a2d5f78ee1f6960.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-12",
       "promotion_label": "Weekend Sale",
@@ -8208,10 +9414,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-오뚜기-뿌셔뿌셔-바베큐-맛-90gm유통기한-2026-10-07-8801045560076/725/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250209/1fd7b902b8a214262609a326e444451a.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2026-10-07",
       "promotion_label": "Weekend Sale",
@@ -8230,9 +9438,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-오뚜기-뿌셔뿌셔-양념-치킨맛-90gm유통기한-2026-10-07-8801045560052/726/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250209/70ddfcb04919f27734fa1b5ba663f002.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
+        "snacks",
+        "drinks",
         "sauces"
       ],
       "expiry_date": "2026-10-07",
@@ -8298,10 +9509,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-크라운-화이트-하임-47gm유통기한-2027-01-09-8801111186230/732/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260213/ec5f3c01c61429c284b23f578e183c47.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-01-09",
       "promotion_label": "Weekend Sale",
@@ -8309,25 +9522,49 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "735",
+      "source_product_id": "733",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Clearance Sale] 해태 신당동 떡볶이 110gm_유통기한 2026. 09. 23 [8801019606311]",
-      "name_clean": "Clearance Sale] 해태 신당동 떡볶이 110gm",
-      "price": 5.25,
-      "compare_at_price": 9.45,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/clearance-sale-해태-신당동-떡볶이-110gm유통기한-2026-09-23-8801019606311/735/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260213/ddb005ef08f4e37fd5d518f9bb8ce831.jpg",
+      "name_raw": "크라운 초코 하임 47gm_유통기한 2026. 10. 20 [8801111186209]",
+      "name_clean": "크라운 초코 하임 47gm",
+      "price": 9.45,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/크라운-초코-하임-47gm유통기한-2026-10-20-8801111186209/733/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250515/affffc8cc5f414bf3b8491ba63042bce.jpg",
       "source_categories": [
-        "★특가★"
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
-      "expiry_date": "2026-09-23",
+      "expiry_date": "2026-10-20",
       "promotion_label": null,
-      "gtin_candidate": "8801019606311",
+      "gtin_candidate": "8801111186209",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "734",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "해태 구운 감자 2번들 48gm_유통기한 2027. 03. 03 [8801019310355]",
+      "name_clean": "해태 구운 감자 2번들 48gm",
+      "price": 9.45,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/해태-구운-감자-2번들-48gm유통기한-2027-03-03-8801019310355/734/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250401/5002242ebe86da677bcba3f7604e56d2.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-03",
+      "promotion_label": null,
+      "gtin_candidate": "8801019310355",
       "price_status": "valid"
     },
     {
@@ -8364,14 +9601,39 @@
       "url": "https://dubaionemart.com/product/weekend-sale-삼립-크림빵-75gm유통기한-2027-06-03-8801068131666/760/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260115/806fbb9e1c2e10129d9310c58f422bca.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-06-03",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801068131666",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "762",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "삼립 정통 보름달 88 GM_유통기한 2027. 06. 03 [8801068912913]",
+      "name_clean": "삼립 정통 보름달 88 GM",
+      "price": 6.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/삼립-정통-보름달-88-gm유통기한-2027-06-03-8801068912913/762/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260119/2e8e4babcde7d14079f2ad5583dc0203.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-06-03",
+      "promotion_label": null,
+      "gtin_candidate": "8801068912913",
       "price_status": "valid"
     },
     {
@@ -8552,6 +9814,52 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "823",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "용궁에서 온 국화빵 단팥 500gm_유통기한 2027. 05. 13 [8809462890233]",
+      "name_clean": "용궁에서 온 국화빵 단팥 500gm",
+      "price": 42.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/용궁에서-온-국화빵-단팥-500gm유통기한-2027-05-13-8809462890233/823/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/2e836993d97ca993a72fd7e5ebadf9a0.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-05-13",
+      "promotion_label": null,
+      "gtin_candidate": "8809462890233",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "824",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "용궁에서 온 국화빵 슈크림 500gm_유통기한 2027. 05. 13 [8809462890318]",
+      "name_clean": "용궁에서 온 국화빵 슈크림 500gm",
+      "price": 45.15,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/용궁에서-온-국화빵-슈크림-500gm유통기한-2027-05-13-8809462890318/824/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/1eacb4e3723068f88a8e2bc6aa58a138.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-05-13",
+      "promotion_label": null,
+      "gtin_candidate": "8809462890318",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "82",
       "source_variant_id": null,
       "variant_name": null,
@@ -8631,10 +9939,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-비비고-단팥-붕어빵-300gm유통기한-2027-06-21-8801392047701/875/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251208/c9867ffc39b122588413056d3668bf3b.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-06-21",
       "promotion_label": "Weekend Sale",
@@ -8653,10 +9963,12 @@
       "url": "https://dubaionemart.com/product/weekend-sale-비비고-슈크림-붕어빵-300gm유통기한-2027-05-26-8801392047725/876/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250717/73f8373887104840ae4f1f44ff2aad06.jpg",
       "source_categories": [
-        "★특가★"
+        "★특가★",
+        "간식/음료"
       ],
       "category_ids": [
-        "other"
+        "snacks",
+        "drinks"
       ],
       "expiry_date": "2027-05-26",
       "promotion_label": "Weekend Sale",
@@ -8705,6 +10017,29 @@
       "expiry_date": "2027-05-21",
       "promotion_label": null,
       "gtin_candidate": "8801007343884",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "899",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "오리온 예감 치즈 그라탕 64gm_유통기한 2027. 02. 05 [8801117282301]",
+      "name_clean": "오리온 예감 치즈 그라탕 64gm",
+      "price": 9.87,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/오리온-예감-치즈-그라탕-64gm유통기한-2027-02-05-8801117282301/899/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251223/c2596ac0b183dcd0ecb60c33f24795e4.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-02-05",
+      "promotion_label": null,
+      "gtin_candidate": "8801117282301",
       "price_status": "valid"
     },
     {
@@ -8822,6 +10157,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "926",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "데미소다 애플 250 ml_유통기한 2027. 07. 13 [8801097160064]",
+      "name_clean": "데미소다 애플 250 ml",
+      "price": 5.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/데미소다-애플-250-ml유통기한-2027-07-13-8801097160064/926/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250627/fab32145549f632e8fe98c00482575ec.png",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-07-13",
+      "promotion_label": null,
+      "gtin_candidate": "8801097160064",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "927",
       "source_variant_id": null,
       "variant_name": null,
@@ -8911,6 +10269,52 @@
       "expiry_date": "2026-10-15",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8801128503594",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "944",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "서울식품 뻥이요 골드 270gm_유통기한 2027. 03. 19 [8801151150017]",
+      "name_clean": "서울식품 뻥이요 골드 270gm",
+      "price": 29.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/서울식품-뻥이요-골드-270gm유통기한-2027-03-19-8801151150017/944/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250413/6723f17337071772f48976b93a92cf2a.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-19",
+      "promotion_label": null,
+      "gtin_candidate": "8801151150017",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "945",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "서울식품 허니 뻥이요 240gm_유통기한 2027. 03. 09 [8801151150024]",
+      "name_clean": "서울식품 허니 뻥이요 240gm",
+      "price": 29.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dubaionemart.com/product/서울식품-허니-뻥이요-240gm유통기한-2027-03-09-8801151150024/945/category/47/display/1/",
+      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250413/f2ea6b4ec3ca2c32b9750b1938a59098.jpg",
+      "source_categories": [
+        "간식/음료"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": "2027-03-09",
+      "promotion_label": null,
+      "gtin_candidate": "8801151150024",
       "price_status": "valid"
     },
     {
