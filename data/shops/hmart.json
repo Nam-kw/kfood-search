@@ -5,7 +5,7 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-15T00:39:23Z",
+    "fetched_at": "2026-09-16T00:22:20Z",
     "product_count": 207,
     "discovered_count": 207,
     "page_count": 36,
@@ -185,12 +185,12 @@
       "source_product_id": "1343",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "(오뚜기)참기름 Sesame Oil 320ml (VAT price)",
-      "name_clean": "(오뚜기)참기름 Sesame Oil 320ml (VAT price)",
+      "name_raw": "( 비비고 ) 참기름 Sesame Oil (HALAL) 160ml (VAT price)",
+      "name_clean": "( 비비고 ) 참기름 Sesame Oil (HALAL) 160ml (VAT price)",
       "price": 31.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/오뚜기참기름-sesame-oil-320ml-vat-price/1343/category/40/display/3/?icid=PRODUCT_LIST.product_listnew",
+      "url": "https://hmart-uae.com/product/비비고-참기름-sesame-oil-halal-160ml-vat-price/1343/category/40/display/3/?icid=PRODUCT_LIST.product_listnew",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202609/d646e2e670046f87721415e50fff988a.jpeg",
       "source_categories": [
         "기름류",
@@ -2483,6 +2483,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "2682",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "배추김치 750g Cabbage Kimchi (VAT Price)",
+      "name_clean": "배추김치 750g Cabbage Kimchi (VAT Price)",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/배추김치-750g-cabbage-kimchi-vat-price/2682/category/25/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/6814fcec535c6f716499c47844d7517c.jpeg",
+      "source_categories": [
+        "김치",
+        "김치/반찬류"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "2689",
       "source_variant_id": null,
       "variant_name": null,
@@ -4023,31 +4046,6 @@
       ],
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "49",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(농심)김치컵 라면 75g(Kimchi Cup ramyun)Halal(VAT price)~~1+1~~Sale Exp Date : 2026-09-24",
-      "name_clean": "(농심)김치컵 라면 75g(Kimchi Cup ramyun)Halal(VAT price) Sale",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/농심김치컵-라면-75gkimchi-cup-ramyunhalalvat-price11sale-exp-date-2026-09-24/49/category/33/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/af2fbff92d97b9b71a5d82bceda7b32c.jpeg",
-      "source_categories": [
-        "라면/컵라면",
-        "면류",
-        "세일품목"
-      ],
-      "category_ids": [
-        "noodles",
-        "kimchi-sides"
-      ],
-      "expiry_date": "2026-09-24",
-      "promotion_label": "1+1",
       "gtin_candidate": null,
       "price_status": "valid"
     },
