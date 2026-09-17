@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-16T00:22:20Z",
-    "product_count": 954,
-    "discovered_count": 954,
-    "page_count": 48,
+    "fetched_at": "2026-09-17T00:33:39Z",
+    "product_count": 962,
+    "discovered_count": 962,
+    "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 954,
+    "image_count": 962,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 939/954 from 28 categories"
+      "source_categories 947/962 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 954,
-        "canonical_rows": 954,
-        "observed_products": 954,
-        "applied_products": 954,
-        "applied_rows": 954,
+        "canonical_products": 962,
+        "canonical_rows": 962,
+        "observed_products": 962,
+        "applied_products": 962,
+        "applied_rows": 962,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9099,
-        "last_attempt_at": "2026-09-16T00:35:52Z",
-        "last_success_at": "2026-09-16T00:35:52Z",
+        "hangul_ratio": 0.9106,
+        "last_attempt_at": "2026-09-17T00:47:19Z",
+        "last_success_at": "2026-09-17T00:47:19Z",
         "last_error": null
       }
     }
@@ -1540,6 +1540,31 @@
       ],
       "localized_names": {
         "ko": "롯데칠성 칸타타 프리미엄라떼(캔) 175ML"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "12953",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTECHILSUNG Soft Coffee Drink – Let’s Be 175ML",
+      "name_clean": "LOTTECHILSUNG Soft Coffee Drink – Let’s Be 175ML",
+      "price": 3.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0046-lottechilsung-soft-coffee-drink-lets-be-175ml-12953",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12506/image_1024/%5BGR-BEV-0046%5D%20LOTTECHILSUNG%20Soft%20Coffee%20Drink%20%E2%80%93%20Let%E2%80%99s%20Be%20175ML?unique=1f6bb04",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "롯데칠성 레쓰비마일드(캔) 175ML"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3413,6 +3438,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13094",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DANGJIN Sangnoksu Korean Rice 4kg",
+      "name_clean": "DANGJIN Sangnoksu Korean Rice 4kg",
+      "price": 130.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0016-dangjin-sangnoksu-korean-rice-4kg-13094",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12647/image_1024/%5BGR-RICE-0016%5D%20DANGJIN%20Sangnoksu%20Korean%20Rice%204kg?unique=62ebb16",
+      "source_categories": [
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "당진 상록수쌀 4kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13095",
       "source_variant_id": null,
       "variant_name": null,
@@ -3441,13 +3491,13 @@
       "source_product_id": "13096",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "DANGJIN Rice – Haenaru Ssal 10KG",
-      "name_clean": "DANGJIN Rice – Haenaru Ssal 10KG",
-      "price": 230.0,
+      "name_raw": "DANGJIN Haenaru Samgwang Rice 10kg",
+      "name_clean": "DANGJIN Haenaru Samgwang Rice 10kg",
+      "price": 260.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0018-dangjin-rice-haenaru-ssal-10kg-13096",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12649/image_1024/%5BGR-RICE-0018%5D%20DANGJIN%20Rice%20%E2%80%93%20Haenaru%20Ssal%2010KG%20?unique=7c82135",
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0018-dangjin-haenaru-samgwang-rice-10kg-13096",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12649/image_1024/%5BGR-RICE-0018%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%2010kg?unique=53efe62",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -3455,7 +3505,32 @@
         "rice-grains"
       ],
       "localized_names": {
-        "ko": "당진 해나루쌀(품종:삼광) 10kg"
+        "ko": "당진 해나루쌀 삼광 10kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13097",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DANGJIN Haenaru Samgwang Rice 4kg",
+      "name_clean": "DANGJIN Haenaru Samgwang Rice 4kg",
+      "price": 125.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0019-dangjin-haenaru-samgwang-rice-4kg-13097",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12650/image_1024/%5BGR-RICE-0019%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%204kg?unique=642fcdc",
+      "source_categories": [
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "당진 해나루쌀 삼광 4kg"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3656,6 +3731,31 @@
       ],
       "localized_names": {
         "ko": "우리 찰흑미 2KG"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13112",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "WOORI 10-Grain Nutritious Mixed Rice 2kg",
+      "name_clean": "WOORI 10-Grain Nutritious Mixed Rice 2kg",
+      "price": 110.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0034-woori-10-grain-nutritious-mixed-rice-2kg-13112",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12665/image_1024/%5BGR-RICE-0034%5D%20WOORI%2010-Grain%20Nutritious%20Mixed%20Rice%202kg?unique=5355c5a",
+      "source_categories": [
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "우리 10곡 영양혼식 2kg"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4190,31 +4290,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13153",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Sweet Biscuits – Ivy Almond 178G",
-      "name_clean": "HAITAI Sweet Biscuits – Ivy Almond 178G",
-      "price": 16.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/haitai-ivy-almond-biscuits-178g-13153",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12706/image_1024/%5BGR-SNACK-0009%5D%20HAITAI%20Sweet%20Biscuits%20%E2%80%93%20Ivy%20Almond%20178G?unique=1710fe0",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 아이비 아몬드 크래커 178G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13154",
       "source_variant_id": null,
       "variant_name": null,
@@ -4583,31 +4658,6 @@
       ],
       "localized_names": {
         "ko": "롯데 칸쵸 57G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13198",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Sweet Biscuits – Binch 204 G",
-      "name_clean": "LOTTE Sweet Biscuits – Binch 204 G",
-      "price": 27.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0054-lotte-sweet-biscuits-binch-204-g-13198",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12751/image_1024/%5BGR-SNACK-0054%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Binch%20204%20G?unique=1710fe0",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 빈츠 204G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -10797,7 +10847,7 @@
       "name_clean": "OPP Tape 48mm x100m",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gm-stat-0062-opp-tape-48mm-x100m-13956",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/13509/image_1024/%5BGM-STAT-0062%5D%20OPP%20Tape%2048mm%20x100m?unique=1710fe0",
       "source_categories": [
@@ -11197,7 +11247,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=d082f3e",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=5a7dd0b",
       "source_categories": [
         "Kimchi",
         "Kimchi & Side Dishes"
@@ -14118,6 +14168,31 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007055145",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17249",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Roasted Seaweed Flakes 50g",
+      "name_clean": "BIBIGO Roasted Seaweed Flakes 50g",
+      "price": 16.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007346496-bibigo-roasted-seaweed-flakes-50g-17249",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16784/image_1024/%5B8801007346496%5D%20BIBIGO%20Roasted%20Seaweed%20Flakes%2050g?unique=f32fab5",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "localized_names": {
+        "ko": "비비고 김자반 50g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007346496",
       "price_status": "valid"
     },
     {
@@ -23577,13 +23652,13 @@
       "source_product_id": "18550",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "SHINSUNMI Vegetable Pan-Fried Dumplings 1.4kg",
-      "name_clean": "SHINSUNMI Vegetable Pan-Fried Dumplings 1.4kg",
+      "name_raw": "SHINSUNMI Vegetable Pan-Fried Dumpling 1.4kg",
+      "name_clean": "SHINSUNMI Vegetable Pan-Fried Dumpling 1.4kg",
       "price": 55.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809152838354-shinsunmi-vegetable-pan-fried-dumplings-14kg-18550",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18085/image_1024/%5B8809152838354%5D%20SHINSUNMI%20Vegetable%20Pan-Fried%20Dumplings%201.4kg?unique=a38de62",
+      "url": "https://shinsunmi.ae/shop/8809152838354-shinsunmi-vegetable-pan-fried-dumpling-14kg-18550",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18085/image_1024/%5B8809152838354%5D%20SHINSUNMI%20Vegetable%20Pan-Fried%20Dumpling%201.4kg?unique=8f9a6a9",
       "source_categories": [
         "B2B & Wholesale",
         "Frozen Food"
@@ -23889,9 +23964,9 @@
       "name_clean": "JONGGA Whole Cabbage Kimchi 500g",
       "price": 43.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144032-jongga-whole-cabbage-kimchi-500g-18581",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18116/image_1024/%5B808248144032%5D%20JONGGA%20Whole%20Cabbage%20Kimchi%20500g?unique=2204be7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18116/image_1024/%5B808248144032%5D%20JONGGA%20Whole%20Cabbage%20Kimchi%20500g?unique=7beef76",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Newly Arrived Products"
@@ -23915,9 +23990,9 @@
       "name_clean": "JONGGA Whole Radish Kimchi 1kg",
       "price": 80.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144063-jongga-whole-radish-kimchi-1kg-18582",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18117/image_1024/%5B808248144063%5D%20JONGGA%20Whole%20Radish%20Kimchi%201kg?unique=bea3ef0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18117/image_1024/%5B808248144063%5D%20JONGGA%20Whole%20Radish%20Kimchi%201kg?unique=4e9ccf7",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Newly Arrived Products"
@@ -23941,9 +24016,9 @@
       "name_clean": "JONGGA Whole Radish Kimchi 500g",
       "price": 42.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144070-jongga-whole-radish-kimchi-500g-18583",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18118/image_1024/%5B808248144070%5D%20JONGGA%20Whole%20Radish%20Kimchi%20500g?unique=0274a20",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18118/image_1024/%5B808248144070%5D%20JONGGA%20Whole%20Radish%20Kimchi%20500g?unique=c17654f",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Newly Arrived Products"
@@ -23967,11 +24042,12 @@
       "name_clean": "JONGGA Seasoned Perilla Leaves 200g",
       "price": 40.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801024193417-jongga-seasoned-perilla-leaves-200g-18584",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18119/image_1024/%5B8801024193417%5D%20JONGGA%20Seasoned%20Perilla%20Leaves%20200g?unique=ef63b40",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18119/image_1024/%5B8801024193417%5D%20JONGGA%20Seasoned%20Perilla%20Leaves%20200g?unique=10c813d",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Newly Arrived Products"
       ],
       "category_ids": [
         "other"
@@ -23990,13 +24066,13 @@
       "variant_name": null,
       "name_raw": "JONGGA Firm Tofu for Pan-Frying 300g",
       "name_clean": "JONGGA Firm Tofu for Pan-Frying 300g",
-      "price": 1.0,
+      "price": 9.9,
       "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/jongga-firm-tofu-for-pan-frying-300g-18585",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18120/image_1024/JONGGA%20Firm%20Tofu%20for%20Pan-Frying%20300g?unique=73862da",
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024957507-jongga-firm-tofu-for-pan-frying-300g-18585",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18120/image_1024/%5B8801024957507%5D%20JONGGA%20Firm%20Tofu%20for%20Pan-Frying%20300g?unique=47b4939",
       "source_categories": [
-        "Fruits & Vegetables"
+        "Kimchi & Side Dishes"
       ],
       "category_ids": [
         "chilled"
@@ -24006,7 +24082,132 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": null,
+      "gtin_candidate": "8801024957507",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18586",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Soft Tofu for Stew 300g",
+      "name_clean": "JONGGA Soft Tofu for Stew 300g",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024957491-jongga-soft-tofu-for-stew-300g-18586",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18121/image_1024/%5B8801024957491%5D%20JONGGA%20Soft%20Tofu%20for%20Stew%20300g?unique=10bea58",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "종가 콩이가득 두부 찌개용 300g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801024957491",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18587",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Diced Radish Kimchi (Kkakdugi) 500g",
+      "name_clean": "JONGGA Diced Radish Kimchi (Kkakdugi) 500g",
+      "price": 28.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024110308-jongga-diced-radish-kimchi-kkakdugi-500g-18587",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18122/image_1024/%5B8801024110308%5D%20JONGGA%20Diced%20Radish%20Kimchi%20(Kkakdugi)%20500g?unique=3960240",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "종가 깍두기 500g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801024110308",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18588",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Sliced Cabbage Kimchi 300g",
+      "name_clean": "JONGGA Sliced Cabbage Kimchi 300g",
+      "price": 23.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/887267000031-jongga-sliced-cabbage-kimchi-300g-18588",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18123/image_1024/%5B887267000031%5D%20JONGGA%20Sliced%20Cabbage%20Kimchi%20300g?unique=9a7bdfa",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "종가 맛김치 300g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0887267000031",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18589",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Cut Cabbage Kimchi 1kg",
+      "name_clean": "JONGGA Cut Cabbage Kimchi 1kg",
+      "price": 51.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/808248144049-jongga-cut-cabbage-kimchi-1kg-18589",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=b050ad4",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "종가 맛김치 1kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0808248144049",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18590",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Stir-Fried Kimchi 190g",
+      "name_clean": "JONGGA Stir-Fried Kimchi 190g",
+      "price": 20.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024161607-jongga-stir-fried-kimchi-190g-18590",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18125/image_1024/%5B8801024161607%5D%20JONGGA%20Stir-Fried%20Kimchi%20190g?unique=edf9a33",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "종가 볶음김치 190g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801024161607",
       "price_status": "valid"
     }
   ]
