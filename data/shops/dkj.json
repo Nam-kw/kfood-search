@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-17T00:33:39Z",
-    "product_count": 1447,
-    "discovered_count": 1447,
+    "fetched_at": "2026-09-18T00:21:14Z",
+    "product_count": 1449,
+    "discovered_count": 1449,
     "page_count": 78,
     "price_success_rate": 1.0,
-    "image_count": 1447,
+    "image_count": 1449,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -266,7 +266,7 @@
       "name_clean": "[CJ] 비비고 왕교자만두 1pcs 420g",
       "price": 24.15,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/cj-비비고-왕교자만두-1pcs-420g/12315/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202609/08a8b9fc4f2be6899ceee41fd881eeb4.jpg",
       "source_categories": [
@@ -3096,7 +3096,7 @@
       "variant_name": null,
       "name_raw": "[DKJ]애호박새우젓볶음 400g",
       "name_clean": "[DKJ]애호박새우젓볶음 400g",
-      "price": 24.15,
+      "price": 27.3,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj애호박새우젓볶음-400g/12540/category/46/display/1/",
@@ -3228,7 +3228,7 @@
       "variant_name": null,
       "name_raw": "[DKJ]  오이고추된장무침(삼겹살 구이와 찰떡 궁합) 250g",
       "name_clean": "[DKJ] 오이고추된장무침(삼겹살 구이와 찰떡 궁합) 250g",
-      "price": 15.75,
+      "price": 21.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-오이고추된장무침삼겹살-구이와-찰떡-궁합-250g/12552/category/46/display/1/",
@@ -3999,7 +3999,7 @@
       "variant_name": null,
       "name_raw": "[Local] 작은 애호박  400g(4-5ea)",
       "name_clean": "[Local] 작은 애호박 400g(4-5ea)",
-      "price": 6.83,
+      "price": 8.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-작은-애호박-400g4-5ea/12643/category/28/display/1/",
@@ -6667,7 +6667,7 @@
       "name_clean": "[오뚜기] 옛날메밀국수 1kg",
       "price": 31.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-옛날메밀국수-1kg/12922/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202409/9599f99827d27d7fc99477d4d246e422.jpg",
       "source_categories": [
@@ -8730,6 +8730,28 @@
       ],
       "category_ids": [
         "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13183",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[오뚜기] 돈까스소스 470g",
+      "name_clean": "[오뚜기] 돈까스소스 470g",
+      "price": 15.15,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/오뚜기-돈까스소스-470g/13183/category/50/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/02/돈까스소스-475g.jpg",
+      "source_categories": [
+        "장류/소스/양념/분말/기름"
+      ],
+      "category_ids": [
+        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -15264,7 +15286,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 냉면 오이&무절임 190g(2-3인분)/비빔&물냉면에 사용",
       "name_clean": "[DKJ] 냉면 오이&무절임 190g(2-3인분)/비빔&물냉면에 사용",
-      "price": 6.3,
+      "price": 8.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-냉면-오이무절임-190g2-3인분비빔물냉면에-사용/14206/category/47/display/1/",
@@ -15420,7 +15442,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 오이미역냉국 1.4kg(3~4인분)",
       "name_clean": "[DKJ] 오이미역냉국 1.4kg(3~4인분)",
-      "price": 32.55,
+      "price": 34.65,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-오이미역냉국-14kg34인분/14221/category/46/display/1/",
@@ -15935,7 +15957,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 오이지 무침 220g",
       "name_clean": "[DKJ] 오이지 무침 220g",
-      "price": 29.4,
+      "price": 31.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-오이지-무침-220g/14311/category/46/display/1/",
@@ -17082,7 +17104,7 @@
       "name_clean": "[오뚜기] 옛날국수소면 900g",
       "price": 23.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-옛날국수소면-900g/14378/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/97ad47c379c65849a25903378a23b9fc.jpg",
       "source_categories": [
@@ -17713,7 +17735,7 @@
       "name_clean": "[China] 배추 (무게기준 출고) 1kg",
       "price": 26.25,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/china-배추-무게기준-출고-1kg/14456/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/ed1e8885fc6fa5b969714a23c3494f06.jpg",
       "source_categories": [
@@ -19938,7 +19960,7 @@
       "variant_name": null,
       "name_raw": "[DKJ]  통오이지 500g(6-7pcs)",
       "name_clean": "[DKJ] 통오이지 500g(6-7pcs)",
-      "price": 27.3,
+      "price": 29.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-통오이지-500g6-7pcs/14635/category/28/display/1/",
@@ -20060,29 +20082,6 @@
       ],
       "category_ids": [
         "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14664",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[동서]맥심카누라떼커피",
-      "name_clean": "[동서]맥심카누라떼커피",
-      "price": 30.64,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/동서맥심카누라떼커피/14664/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/6657e80bf1cb68d127fcae0c2106608a.jpeg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -21757,7 +21756,7 @@
       "name_clean": "[Local]브로콜리 500g",
       "price": 10.4,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local브로콜리-500g/14840/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/8cbc98243b8412d9647783be26312765.jpg",
       "source_categories": [
@@ -21799,7 +21798,7 @@
       "variant_name": null,
       "name_raw": "DKJ]도라지 오이무침 350g",
       "name_clean": "DKJ]도라지 오이무침 350g",
-      "price": 43.05,
+      "price": 45.15,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj도라지-오이무침-350g/14843/category/46/display/1/",
@@ -23613,7 +23612,7 @@
       "name_clean": "[Hymon] 뉴월남쌈 (원형)300 g",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/hymon-뉴월남쌈-원형300-g/15029/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202405/1823d43fd49ce57aaefcb3dc1b895528.jpg",
       "source_categories": [
@@ -30671,7 +30670,7 @@
       "name_clean": "[왕]한가위 쌀 9.07kg",
       "price": 141.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/왕한가위-쌀-907kg/15776/category/27/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202605/7e0d982c36c93e7933c36a645679cc2c.jpeg",
       "source_categories": [
@@ -30694,7 +30693,7 @@
       "name_clean": "[천일] 사누끼우동 1.15kg",
       "price": 26.25,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/천일-사누끼우동-115kg/15779/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202606/324c66b6380f8b9bfc5ca645fadc6673.gif",
       "source_categories": [
@@ -32071,6 +32070,50 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/sofy-바디피트-블록맞춤-생리대-중형26cm-16pcs/15875/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202609/1bc6c597a9e67057e41ee89eae552fa4.jpeg",
+      "source_categories": [
+        "생활용품"
+      ],
+      "category_ids": [
+        "household"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15876",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[케어센스] 일회용 알콜스왑 100pcs",
+      "name_clean": "[케어센스] 일회용 알콜스왑 100pcs",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/케어센스-일회용-알콜스왑-100pcs/15876/category/53/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202609/35afe44f2ac76181a5c879c45c521835.jpg",
+      "source_categories": [
+        "생활용품"
+      ],
+      "category_ids": [
+        "household"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15877",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[현대약품] 누보클렌액 50ml (살균,소독 빠른 상처회복)",
+      "name_clean": "[현대약품] 누보클렌액 50ml (살균,소독 빠른 상처회복)",
+      "price": 32.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/현대약품-누보클렌액-50ml-살균소독-빠른-상처회복/15877/category/53/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202609/4e3367c8ff5422e5a4fc05e8625da890.png",
       "source_categories": [
         "생활용품"
       ],

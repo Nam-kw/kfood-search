@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-17T00:33:39Z",
-    "product_count": 1801,
-    "discovered_count": 1801,
+    "fetched_at": "2026-09-18T00:21:14Z",
+    "product_count": 1802,
+    "discovered_count": 1802,
     "page_count": 8,
     "price_success_rate": 0.999445,
-    "image_count": 1799,
+    "image_count": 1800,
     "image_coverage_rate": 0.99889,
     "warnings": [
-      "collections 96 indexed for 1784 products",
-      "source_collection_products 1784/1801 rows 1784/1801"
+      "collections 96 indexed for 1786 products",
+      "source_collection_products 1786/1802 rows 1786/1802"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1801,
-        "canonical_rows": 1801,
-        "observed_products": 1801,
-        "applied_products": 1801,
-        "applied_rows": 1801,
+        "canonical_products": 1802,
+        "canonical_rows": 1802,
+        "observed_products": 1802,
+        "applied_products": 1802,
+        "applied_rows": 1802,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9656,
-        "last_attempt_at": "2026-09-17T00:37:47Z",
-        "last_success_at": "2026-09-17T00:37:47Z",
+        "hangul_ratio": 1.0,
+        "last_attempt_at": "2026-09-18T00:25:29Z",
+        "last_success_at": "2026-09-18T00:25:29Z",
         "last_error": null
       }
     }
@@ -1117,7 +1117,7 @@
       "name_clean": "Korean Ketnip Sesame Leaf",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-ketnip-sesame-leaf?variant=43912578924610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/43dca386dc269018cbd179b1d1134337.png?v=1782977148",
       "source_categories": [
@@ -3954,7 +3954,7 @@
       "name_clean": "Banana Milk",
       "price": 18.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/banana-milk-1?variant=43913488433218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9f3db4fbef71a3dcdbfea0340e2addd4.png?v=1782980029",
       "source_categories": [
@@ -6627,8 +6627,8 @@
       "variant_name": null,
       "name_raw": "Bourbon Roanne Biscuit Vanilla",
       "name_clean": "Bourbon Roanne Biscuit Vanilla",
-      "price": 10.0,
-      "compare_at_price": 12.0,
+      "price": 12.0,
+      "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bourbon-roanne-biscuit-vanilla?variant=43913764995138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/40373cd077a10a345b67d6b877618086.jpg?v=1782980900",
@@ -6644,10 +6644,8 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Clearance Sale",
         "Confectionery",
         "Munch & Sip",
-        "Sale",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -7462,7 +7460,7 @@
       "name_clean": "CJ Cupbahn Chicken Mayo",
       "price": 21.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-cupbahn-chicken-mayo?variant=43913865592898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ceb3ca951a5d788a4e4f00ed861e4730.jpg?v=1782981172",
       "source_categories": [
@@ -15822,7 +15820,7 @@
       "variant_name": null,
       "name_raw": "Ginger Flavor Cracker",
       "name_clean": "Ginger Flavor Cracker",
-      "price": 7.0,
+      "price": 5.5,
       "compare_at_price": 10.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ginger-flavor-cracker?variant=43916143362114",
@@ -16046,7 +16044,7 @@
       "variant_name": null,
       "name_raw": "Gogo No Kocha Milk Tea",
       "name_clean": "Gogo No Kocha Milk Tea",
-      "price": 8.0,
+      "price": 6.5,
       "compare_at_price": 10.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/gogo-no-kocha-milk-tea?variant=43916223250498",
@@ -17694,8 +17692,8 @@
       "variant_name": null,
       "name_raw": "Haute Cheese",
       "name_clean": "Haute Cheese",
-      "price": 22.0,
-      "compare_at_price": null,
+      "price": 18.0,
+      "compare_at_price": 22.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/haute-cheese?variant=43916525895746",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2000-removebg-preview_df08de6b-df29-4397-be61-a3cef30376aa.png?v=1789473761",
@@ -17713,9 +17711,11 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Clearance Sale",
         "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
+        "Sale",
         "Snacks",
         "Snacks & Sweets",
         "Snacks & Sweets Non-Halal"
@@ -23685,7 +23685,7 @@
       "variant_name": null,
       "name_raw": "Milky Candy",
       "name_clean": "Milky Candy",
-      "price": 9.0,
+      "price": 8.0,
       "compare_at_price": 11.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/milky-candy?variant=43918289371202",
@@ -24101,7 +24101,7 @@
       "name_clean": "MoguMogu Lychee 320ml",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/mogumogu-lychee-320ml?variant=43918369357890",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb0d332b3ef4b58824139f0c16ac51f1.jpg?v=1782992391",
       "source_categories": [
@@ -27020,7 +27020,7 @@
       "name_clean": "Pantai Red Curry Paste",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pantai-red-curry-paste?variant=43918875000898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/37967ee6845a945cbec2b674bc8c2215.png?v=1782993685",
       "source_categories": [
@@ -27945,7 +27945,7 @@
       "variant_name": null,
       "name_raw": "Pickled Radish (KKodul)",
       "name_clean": "Pickled Radish (KKodul)",
-      "price": 10.0,
+      "price": 8.0,
       "compare_at_price": 16.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pickled-radish-kkodul?variant=43919064825922",
@@ -28118,7 +28118,8 @@
         "Clearance Sale",
         "Instant & Ready Meals",
         "Just Arrived from Korea",
-        "Ramyun & Instant Noodles"
+        "Ramyun & Instant Noodles",
+        "Sale"
       ],
       "category_ids": [
         "noodles",
@@ -28138,7 +28139,7 @@
       "variant_name": null,
       "name_raw": "Pocky Almond Crush",
       "name_clean": "Pocky Almond Crush",
-      "price": 12.0,
+      "price": 10.0,
       "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pocky-almond-crush?variant=43919106310210",
@@ -28216,7 +28217,7 @@
       "variant_name": null,
       "name_raw": "Pocky Chocolate",
       "name_clean": "Pocky Chocolate",
-      "price": 12.0,
+      "price": 10.0,
       "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pocky-chocolate?variant=43919108866114",
@@ -28332,7 +28333,7 @@
       "variant_name": null,
       "name_raw": "Pocky Slim",
       "name_clean": "Pocky Slim",
-      "price": 12.0,
+      "price": 10.0,
       "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pocky-slim?variant=43919113191490",
@@ -29989,7 +29990,7 @@
       "name_clean": "Riceberry Rice",
       "price": 30.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/riceberry-rice?variant=43919465119810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/61507176cea441b169ed05831c2c0af8.png?v=1782995656",
       "source_categories": [
@@ -34722,8 +34723,8 @@
       "variant_name": null,
       "name_raw": "Sweet Potato Flavored Snack (Import)",
       "name_clean": "Sweet Potato Flavored Snack (Import)",
-      "price": 4.0,
-      "compare_at_price": 7.5,
+      "price": 7.5,
+      "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sweet-potato-flavored-snack-import?variant=43919648325698",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1e4047fc1c6003917e340163b4ddd8f9.jpg?v=1782997919",
@@ -34739,9 +34740,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Clearance Sale",
         "Munch & Sip",
-        "Sale",
         "Snacks",
         "Snacks & Sweets"
       ],
@@ -37846,6 +37845,47 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295608025154",
+      "source_variant_id": "43919677259842",
+      "variant_name": null,
+      "name_raw": "Yuzu Ponzu",
+      "name_clean": "Yuzu Ponzu",
+      "price": 16.0,
+      "compare_at_price": 36.0,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/yuzu-ponzu?variant=43919677259842",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6f74a092720d691c25884dd0752c045e.jpg?v=1782999686",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Seasonings & Oils",
+        "Soy Sauce"
+      ],
+      "source_product_type": "Soy Sauce",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Seasonings & Oils",
+        "Soy Sauce"
+      ],
+      "source_collections": [
+        "Clearance Sale",
+        "Non-Halal",
+        "Sale",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal",
+        "Soy Sauce"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "유자 폰즈"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295608123458",
       "source_variant_id": "43919677358146",
       "variant_name": null,
@@ -38678,7 +38718,7 @@
       "variant_name": null,
       "name_raw": "Tobikko Flying Fish Roe Red",
       "name_clean": "Tobikko Flying Fish Roe Red",
-      "price": 90.0,
+      "price": 85.0,
       "compare_at_price": 165.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tobikko-flying-fish-roe-red?variant=43919687417922",
@@ -40561,7 +40601,7 @@
       "variant_name": null,
       "name_raw": "Tobikko Flying Fish Roe Gold",
       "name_clean": "Tobikko Flying Fish Roe Gold",
-      "price": 90.0,
+      "price": 85.0,
       "compare_at_price": 160.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tobikko-flying-fish-roe-gold?variant=43919778414658",
@@ -50981,7 +51021,7 @@
       "name_clean": "Premium Dark Soy Sauce",
       "price": 27.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/premium-dark-soy-sauce-2?variant=43920328589378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/14270bfd54e9a847917501de0915d94a.webp?v=1783012135",
       "source_categories": [
@@ -52484,7 +52524,7 @@
         "drinks"
       ],
       "localized_names": {
-        "ko": "라운드랩 자작나무 수분 패드 80매"
+        "ko": "라운드랩 자작나무 수분 패드"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -54891,7 +54931,7 @@
       "variant_name": null,
       "name_raw": "Shrimp Head Snack Tom Yum Goong",
       "name_clean": "Shrimp Head Snack Tom Yum Goong",
-      "price": 5.0,
+      "price": 4.0,
       "compare_at_price": 8.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-tom-yum-goong?variant=43920498098242",
@@ -54931,7 +54971,7 @@
       "variant_name": null,
       "name_raw": "Shrimp Head Snack Sriracha",
       "name_clean": "Shrimp Head Snack Sriracha",
-      "price": 5.0,
+      "price": 3.5,
       "compare_at_price": 8.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-sriracha?variant=43920498131010",
@@ -54971,7 +55011,7 @@
       "variant_name": null,
       "name_raw": "Shrimp Head Snack Original",
       "name_clean": "Shrimp Head Snack Original",
-      "price": 5.0,
+      "price": 4.0,
       "compare_at_price": 8.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-original?variant=43920498163778",
@@ -55011,7 +55051,7 @@
       "variant_name": null,
       "name_raw": "Shrimp Head Snack Salted Egg",
       "name_clean": "Shrimp Head Snack Salted Egg",
-      "price": 5.0,
+      "price": 4.0,
       "compare_at_price": 8.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-salted-egg?variant=43920499081282",
@@ -55565,13 +55605,21 @@
       "url": "https://1004gourmet.com/products/pancake-mix-gluten-free?variant=43920536272962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c6cea49a3210b8488b5742ad9725ca80.jpg?v=1783016187",
       "source_categories": [
-        "Flour"
+        "Flour",
+        "Flour & Baking",
+        "Pantry & Food Essentials"
       ],
       "source_product_type": "Flour",
       "source_tags": [
-        "Flour"
+        "Flour & Baking",
+        "Pantry & Food Essentials"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Clearance Sale",
+        "Flour & Baking",
+        "Pantry & Food Essentials",
+        "Sale"
+      ],
       "category_ids": [
         "other"
       ],
@@ -57070,8 +57118,8 @@
       "variant_name": null,
       "name_raw": "Choco-Bi",
       "name_clean": "Choco-Bi",
-      "price": 6.0,
-      "compare_at_price": 9.0,
+      "price": 9.0,
+      "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/choco-bi?variant=43920579199042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0da9abf5f2e6bc28998e23c6d35f9f82.jpg?v=1783017555",
@@ -57357,8 +57405,10 @@
       ],
       "source_collections": [
         "Beverages",
+        "Clearance Sale",
         "Munch & Sip",
-        "Ready-to-Drink"
+        "Ready-to-Drink",
+        "Sale"
       ],
       "category_ids": [
         "drinks"
@@ -59779,7 +59829,7 @@
       "variant_name": null,
       "name_raw": "Spicy & Numbing Chilli Oil",
       "name_clean": "Spicy & Numbing Chilli Oil",
-      "price": 20.0,
+      "price": 17.0,
       "compare_at_price": 30.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/spicy-numbing-chilli-oil?variant=43920647553090",
@@ -60504,8 +60554,8 @@
       "variant_name": null,
       "name_raw": "Euro Strawberry Cake",
       "name_clean": "Euro Strawberry Cake",
-      "price": 15.0,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/euro-strawberry-cake?variant=43920661839938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/00f12c8936e3b8038b6818dafb02b27d.webp?v=1783019893",
@@ -60521,8 +60571,10 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Clearance Sale",
         "Confectionery",
         "Munch & Sip",
+        "Sale",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -60542,8 +60594,8 @@
       "variant_name": null,
       "name_raw": "Euro Puff Cake with Pandan Cream",
       "name_clean": "Euro Puff Cake with Pandan Cream",
-      "price": 15.0,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/euro-puff-cake-with-pandan-cream?variant=43920661938242",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/74a4fd8f53146dc7eb57db2e407b8177.webp?v=1783019896",
@@ -60559,8 +60611,10 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Clearance Sale",
         "Confectionery",
         "Munch & Sip",
+        "Sale",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -63801,7 +63855,7 @@
         "other"
       ],
       "localized_names": {
-        "ko": "댕기머리 프로페셔널 허니테라피 플러스 트리트먼트 500ml (새 바코드)"
+        "ko": "댕기머리 프로페셔널 허니 테라피 플러스 트리트먼트 500ml"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -65756,6 +65810,9 @@
         "rice-grains",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "태국식 쌀국수면 1mm (1kg)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65791,6 +65848,9 @@
         "rice-grains",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "태국식 쌀국수 센야이 (1kg)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65824,6 +65884,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "맛김치 400g"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65857,6 +65920,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "CJ 비비고 썰은 배추김치 500g"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65892,6 +65958,9 @@
         "snacks",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "단호박죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65926,6 +65995,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "밤 단팥죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65958,6 +66030,9 @@
       "category_ids": [
         "sauces"
       ],
+      "localized_names": {
+        "ko": "큐피 마요네즈 520ml"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -65997,6 +66072,9 @@
         "ready-meals",
         "meat-seafood"
       ],
+      "localized_names": {
+        "ko": "소고기죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66035,6 +66113,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "야채죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66073,6 +66154,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "전복죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66111,6 +66195,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "참치죽"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66148,6 +66235,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "CJ 다용도 찌개육수"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66187,6 +66277,9 @@
         "noodles",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "(농축) 동치미맛 냉면 육수 2.1kg"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66226,6 +66319,9 @@
         "noodles",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "가쓰오 우동국물 2.1kg"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66260,6 +66356,9 @@
       "category_ids": [
         "chilled"
       ],
+      "localized_names": {
+        "ko": "목이버섯 100g"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66307,6 +66406,9 @@
         "seaweed",
         "snacks"
       ],
+      "localized_names": {
+        "ko": "조미 매운맛 구운 김 묶음"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66356,6 +66458,9 @@
         "seaweed",
         "snacks"
       ],
+      "localized_names": {
+        "ko": "양파맛 재래김 묶음"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66390,6 +66495,9 @@
       "category_ids": [
         "chilled"
       ],
+      "localized_names": {
+        "ko": "백도(소프트)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66431,6 +66539,9 @@
         "drinks",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "바나나맛우유 라이트 (4입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66472,6 +66583,9 @@
         "drinks",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "바나나맛우유 (4개입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66485,7 +66599,7 @@
       "name_clean": "Strawberry Milk (4-Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/strawberry-milk-4-pack?variant=44548745134146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b90db8179482724a722a19e2300e2243.webp?v=1785454082",
       "source_categories": [
@@ -66513,6 +66627,9 @@
         "drinks",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "딸기 우유 (4개입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66552,6 +66669,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "싱하 소다 (6입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66592,6 +66712,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "싱하 소다 (24개입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66631,6 +66754,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "마사피 워터 (1.5L x 6개)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66670,6 +66796,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "마사피 생수 (500ml x 12개)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66705,6 +66834,9 @@
         "noodles",
         "frozen"
       ],
+      "localized_names": {
+        "ko": "쫄면사리"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66740,6 +66872,9 @@
         "noodles",
         "frozen"
       ],
+      "localized_names": {
+        "ko": "프리미엄 메밀면 (250g x 5)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66775,6 +66910,9 @@
         "noodles",
         "frozen"
       ],
+      "localized_names": {
+        "ko": "프리미엄 사누키 우동 (250g x 5개)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66811,6 +66949,9 @@
         "frozen",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "냉동 얇은 소면 1kg (200g x 5)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66846,6 +66987,9 @@
         "noodles",
         "frozen"
       ],
+      "localized_names": {
+        "ko": "프리미엄 사누키 우동 (부드러운 식감) 1.15kg (230g x 5개)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66882,6 +67026,9 @@
         "frozen",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "냉동 칼국수 (230g x 5개입)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66919,6 +67066,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "당근 사과 주스"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66956,6 +67106,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "귤사과주스"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -66993,6 +67146,9 @@
       "category_ids": [
         "drinks"
       ],
+      "localized_names": {
+        "ko": "ABC 주스"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67023,6 +67179,9 @@
       "category_ids": [
         "other"
       ],
+      "localized_names": {
+        "ko": "삶은 메추리알"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67056,6 +67215,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "코코 맛김치 1kg"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67090,6 +67252,9 @@
       "category_ids": [
         "chilled"
       ],
+      "localized_names": {
+        "ko": "망고 레드 자두 (슬라이스)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67124,6 +67289,9 @@
       "category_ids": [
         "sauces"
       ],
+      "localized_names": {
+        "ko": "볶은 참깨"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67158,6 +67326,9 @@
       "category_ids": [
         "chilled"
       ],
+      "localized_names": {
+        "ko": "샤인머스캣 슈"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67191,6 +67362,9 @@
       "category_ids": [
         "other"
       ],
+      "localized_names": {
+        "ko": "카네이션 엑스트라 (UHT)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67231,6 +67405,9 @@
         "frozen",
         "meat-seafood"
       ],
+      "localized_names": {
+        "ko": "한국식 돼지곱창 모듬"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67260,6 +67437,9 @@
       "category_ids": [
         "seaweed"
       ],
+      "localized_names": {
+        "ko": "양념 양파 김 5g"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67299,6 +67479,9 @@
       "category_ids": [
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "뼈 없는 갈비찜"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67338,6 +67521,9 @@
         "ready-meals",
         "meat-seafood"
       ],
+      "localized_names": {
+        "ko": "소뼈 없는 갈비탕"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67383,6 +67569,9 @@
         "kimchi-sides",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "떡갈비"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67423,6 +67612,9 @@
         "frozen",
         "meat-seafood"
       ],
+      "localized_names": {
+        "ko": "양념 돼지고기 구이"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67467,6 +67659,9 @@
         "frozen",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "감자탕"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67512,6 +67707,9 @@
         "sauces",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "냉면 육수 (동양식 채소 냉육수)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67546,6 +67744,9 @@
       "category_ids": [
         "chilled"
       ],
+      "localized_names": {
+        "ko": "일본 귤(하우스 밀감)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67591,6 +67792,9 @@
         "ready-meals",
         "meat-seafood"
       ],
+      "localized_names": {
+        "ko": "얼큰한 돼지고기 짬뽕 국물"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67626,6 +67830,9 @@
       "category_ids": [
         "frozen"
       ],
+      "localized_names": {
+        "ko": "바삭한 만두 (식물성)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67671,6 +67878,9 @@
         "sauces",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "동양식 야채 냉육수 (5kg)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67716,6 +67926,9 @@
         "sauces",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "냉면 육수 (동치미 맛)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67750,6 +67963,9 @@
         "frozen",
         "kimchi-sides"
       ],
+      "localized_names": {
+        "ko": "김치 교자 만두 (식물성)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67784,6 +68000,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "탭칠리 사워크라우트 - 소금만 첨가"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67818,6 +68037,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "탑칠리 사워크라우트 - 비트"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67851,6 +68073,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "탭칠리 김치 - 클래식 매운맛"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67884,6 +68109,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "탭칠리 비건 김치"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67918,6 +68146,9 @@
         "kimchi-sides",
         "chilled"
       ],
+      "localized_names": {
+        "ko": "탑칠리 발효 피클"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67963,6 +68194,9 @@
         "sauces",
         "ready-meals"
       ],
+      "localized_names": {
+        "ko": "동치미 냉면"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -67996,6 +68230,9 @@
       "category_ids": [
         "frozen"
       ],
+      "localized_names": {
+        "ko": "맛있는 서울 야채 만두"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -68035,6 +68272,9 @@
       "category_ids": [
         "other"
       ],
+      "localized_names": {
+        "ko": "단백질 파우더 (초코맛)"
+      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
