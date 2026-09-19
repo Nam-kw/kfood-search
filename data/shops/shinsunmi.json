@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-18T00:21:14Z",
-    "product_count": 960,
-    "discovered_count": 960,
-    "page_count": 48,
+    "fetched_at": "2026-09-19T00:22:37Z",
+    "product_count": 966,
+    "discovered_count": 966,
+    "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 960,
+    "image_count": 966,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 945/960 from 28 categories"
+      "source_categories 951/966 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 960,
-        "canonical_rows": 960,
-        "observed_products": 960,
-        "applied_products": 960,
-        "applied_rows": 960,
+        "canonical_products": 966,
+        "canonical_rows": 966,
+        "observed_products": 966,
+        "applied_products": 966,
+        "applied_rows": 966,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9083,
-        "last_attempt_at": "2026-09-18T00:35:13Z",
-        "last_success_at": "2026-09-18T00:35:13Z",
+        "hangul_ratio": 0.9089,
+        "last_attempt_at": "2026-09-19T00:36:11Z",
+        "last_success_at": "2026-09-19T00:36:11Z",
         "last_error": null
       }
     }
@@ -593,9 +593,9 @@
       "name_clean": "ILMI Chewy Dried Radish Strips 1KG",
       "price": 38.8,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0024-ilmi-chewy-dried-radish-strips-1kg-12884",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12437/image_1024/%5BCH-KMCHI-0024%5D%20ILMI%20Chewy%20Dried%20Radish%20Strips%201KG?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12437/image_1024/%5BCH-KMCHI-0024%5D%20ILMI%20Chewy%20Dried%20Radish%20Strips%201KG?unique=81fadc0",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -1677,7 +1677,7 @@
       "variant_name": null,
       "name_raw": "DONGA Soft Drink – Black Bean 340ML (Exp: 19-Sep-2026)",
       "name_clean": "DONGA Soft Drink – Black Bean 340ML (Exp: 19-Sep-2026)",
-      "price": 1.5,
+      "price": 5.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0055-donga-soft-drink-black-bean-340ml-exp-19-sep-2026-12962",
@@ -4487,6 +4487,56 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13175",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON YANGBAN Roasted Seaweed with Olive Oil 13.5g",
+      "name_clean": "DONGWON YANGBAN Roasted Seaweed with Olive Oil 13.5g",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0031-dongwon-yangban-roasted-seaweed-with-olive-oil-135g-13175",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12728/image_1024/%5BGR-SNACK-0031%5D%20DONGWON%20YANGBAN%20Roasted%20Seaweed%20with%20Olive%20Oil%2013.5g?unique=453d597",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "localized_names": {
+        "ko": "동원 양반 올리브김 (4.5g*3봉)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13176",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON Seasoned Laver Seaweed Perilla Oil (4.5G*3)",
+      "name_clean": "DONGWON Seasoned Laver Seaweed Perilla Oil (4.5G*3)",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0032-dongwon-seasoned-laver-seaweed-perilla-oil-45g3-13176",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12729/image_1024/%5BGR-SNACK-0032%5D%20DONGWON%20Seasoned%20Laver%20Seaweed%20Perilla%20Oil%20(4.5G*3)?unique=711de11",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "localized_names": {
+        "ko": "동원 양반 들기름김 (4.5g*3봉)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13182",
       "source_variant_id": null,
       "variant_name": null,
@@ -6607,7 +6657,7 @@
       "name_clean": "KwangChe Red pepper powder (Fine) 1kg",
       "price": 45.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0035-kwangche-red-pepper-powder-fine-1kg-13426",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12979/image_1024/%5BGR-SAUCE-0035%5D%20KwangChe%20Red%20pepper%20powder%20(Fine)%201kg?unique=1710fe0",
       "source_categories": [
@@ -8828,32 +8878,6 @@
       ],
       "localized_names": {
         "ko": "Herzog 독일 명품 다마스커스 디자인 쉐프나이프 선물용"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13877",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JonnyFree Non-Stick Rice Paddle White",
-      "name_clean": "JonnyFree Non-Stick Rice Paddle White",
-      "price": 19.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gm-kitch-0026-jonnyfree-non-stick-rice-paddle-white-13877",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13430/image_1024/%5BGM-KITCH-0026%5D%20JonnyFree%20Non-Stick%20Rice%20Paddle%20White?unique=a6d0721",
-      "source_categories": [
-        "Household & Daily Goods",
-        "Kitchenware"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "조니프리 밥알이 묻지 않는 밥주걱, 화이트"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13801,7 +13825,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801118253683-lotte-greek-yougurt-strawberry-85ml-17223",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16758/image_1024/%5B8801118253683%5D%20LOTTE%20Greek%20Yougurt%20Strawberry%2085ml?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16758/image_1024/%5B8801118253683%5D%20LOTTE%20Greek%20Yougurt%20Strawberry%2085ml?unique=a7cbcbc",
       "source_categories": [
         "Frozen Food",
         "Ice Cream & Dessert"
@@ -14075,7 +14099,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007685632-bibigo-korean-style-seasoned-seaweed-12p-48g-17246",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16781/image_1024/%5B8801007685632%5D%20BIBIGO%20Korean%20Style%20Seasoned%20Seaweed%20(12P)%2048g?unique=7b30db9",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16781/image_1024/%5B8801007685632%5D%20BIBIGO%20Korean%20Style%20Seasoned%20Seaweed%20(12P)%2048g?unique=0c43f7e",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -14151,7 +14175,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007346496-bibigo-roasted-seaweed-flakes-50g-17249",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16784/image_1024/%5B8801007346496%5D%20BIBIGO%20Roasted%20Seaweed%20Flakes%2050g?unique=f32fab5",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16784/image_1024/%5B8801007346496%5D%20BIBIGO%20Roasted%20Seaweed%20Flakes%2050g?unique=72265ed",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -14176,7 +14200,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706428-bibigo-crispy-seaweed-snacks-korean-bbq-flavour-3p-15g-17250",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16785/image_1024/%5B807176706428%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Korean%20BBQ%20Flavour%20(3P)%2015g?unique=5964083",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16785/image_1024/%5B807176706428%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Korean%20BBQ%20Flavour%20(3P)%2015g?unique=08bf5b6",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -14225,7 +14249,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706107-bibigo-crispy-seaweed-snacks-sesame-flavour-3p-15g-17252",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16787/image_1024/%5B807176706107%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Sesame%20Flavour%20(3P)%2015g?unique=3cdc5f6",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16787/image_1024/%5B807176706107%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Sesame%20Flavour%20(3P)%2015g?unique=dfec8c7",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -16937,7 +16961,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007649238-cj-corn-syrup-5kg-17752",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17287/image_1024/%5B8801007649238%5D%20CJ%20Corn%20Syrup%205kg?unique=b6cc120",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17287/image_1024/%5B8801007649238%5D%20CJ%20Corn%20Syrup%205kg?unique=b071891",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -20319,7 +20343,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801062871131-lotte-chocolate-cereal-cookie-42g-18354",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17889/image_1024/%5B8801062871131%5D%20LOTTE%20Chocolate%20Cereal%20Cookie%2042G?unique=0ad11fe",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17889/image_1024/%5B8801062871131%5D%20LOTTE%20Chocolate%20Cereal%20Cookie%2042G?unique=26789ce",
       "source_categories": [],
       "category_ids": [
         "snacks"
@@ -20503,7 +20527,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176704868-bibigo-roasted-seaweed-for-wrap-roll-10g-5-sheets-18372",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17907/image_1024/%5B807176704868%5D%20BIBIGO%20Roasted%20Seaweed%20for%20Wrap%20%26%20Roll%2010g%20(5%20Sheets)?unique=0b08de9",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17907/image_1024/%5B807176704868%5D%20BIBIGO%20Roasted%20Seaweed%20for%20Wrap%20%26%20Roll%2010g%20(5%20Sheets)?unique=fee783a",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -20528,7 +20552,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176703779-bibigo-korean-style-seasoned-seaweed-80g-20g4ea-18373",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17908/image_1024/%5B807176703779%5D%20BIBIGO%20Korean-Style%20Seasoned%20Seaweed%2080g%20(20g*4EA)?unique=0b08de9",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17908/image_1024/%5B807176703779%5D%20BIBIGO%20Korean-Style%20Seasoned%20Seaweed%2080g%20(20g*4EA)?unique=935ca13",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -24149,6 +24173,133 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801024161607",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18595",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ILGA VITA Whole Pickled Radish 3.75kg",
+      "name_clean": "ILGA VITA Whole Pickled Radish 3.75kg",
+      "price": 99.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809053272936-ilga-vita-whole-pickled-radish-375kg-18595",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18130/image_1024/%5B8809053272936%5D%20ILGA%20VITA%20Whole%20Pickled%20Radish%203.75kg?unique=c920e87",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "일가집 비타 관단무지 3.75kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809053272936",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18597",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON YANGBAN Roasted Seaweed with Sesame Oil 13.5g",
+      "name_clean": "DONGWON YANGBAN Roasted Seaweed with Sesame Oil 13.5g",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801047627319-dongwon-yangban-roasted-seaweed-with-sesame-oil-135g-18597",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18132/image_1024/%5B8801047627319%5D%20DONGWON%20YANGBAN%20Roasted%20Seaweed%20with%20Sesame%20Oil%2013.5g?unique=d4853cc",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "localized_names": {
+        "ko": "동원 양반 참기름김 (4.5g*3봉)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801047627319",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18598",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Volcano Chicken Stir-Fried Noodles Multi Pack 560g (140g*4EA) (Halal)",
+      "name_clean": "PALDO Volcano Chicken Stir-Fried Noodles Multi Pack 560g (140g*4EA) (Halal)",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/648436101283-paldo-volcano-chicken-stir-fried-noodles-multi-pack-560g-140g4ea-halal-18598",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18133/image_1024/%5B648436101283%5D%20PALDO%20Volcano%20Chicken%20Stir-Fried%20Noodles%20Multi%20Pack%20560g%20(140g*4EA)%20(Halal)?unique=d7885f2",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "팔도 볼케이노 치킨볶음면 멀티팩 560g (Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0648436101283",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18599",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Hwa Ramyun Hot & Spicy Multi Pack 600g (Halal)",
+      "name_clean": "PALDO Hwa Ramyun Hot & Spicy Multi Pack 600g (Halal)",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/648436104185-paldo-hwa-ramyun-hot-spicy-multi-pack-600g-halal-18599",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18134/image_1024/%5B648436104185%5D%20PALDO%20Hwa%20Ramyun%20Hot%20%26%20Spicy%20Multi%20Pack%20600g%20(Halal)?unique=e47e39a",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "팔도 화라면 멀티팩 600g (Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0648436104185",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18600",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Ilpoom Jjajang Noodles 190g",
+      "name_clean": "PALDO Ilpoom Jjajang Noodles 190g",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/648436100859-paldo-ilpoom-jjajang-noodles-190g-18600",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18135/image_1024/%5B648436100859%5D%20PALDO%20Ilpoom%20Jjajang%20Noodles%20190g?unique=08d68a3",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "팔도 일품 짜장면 190g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0648436100859",
       "price_status": "valid"
     }
   ]
