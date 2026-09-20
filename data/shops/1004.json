@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-19T00:22:37Z",
-    "product_count": 1820,
-    "discovered_count": 1820,
+    "fetched_at": "2026-09-20T00:09:47Z",
+    "product_count": 1824,
+    "discovered_count": 1824,
     "page_count": 8,
-    "price_success_rate": 0.999451,
-    "image_count": 1818,
-    "image_coverage_rate": 0.998901,
+    "price_success_rate": 0.999452,
+    "image_count": 1822,
+    "image_coverage_rate": 0.998904,
     "warnings": [
-      "collections 96 indexed for 1804 products",
-      "source_collection_products 1804/1820 rows 1804/1820"
+      "collections 96 indexed for 1808 products",
+      "source_collection_products 1808/1824 rows 1808/1824"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1820,
-        "canonical_rows": 1820,
-        "observed_products": 1820,
-        "applied_products": 1820,
-        "applied_rows": 1820,
+        "canonical_products": 1824,
+        "canonical_rows": 1824,
+        "observed_products": 1824,
+        "applied_products": 1824,
+        "applied_rows": 1824,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 1.0,
-        "last_attempt_at": "2026-09-19T00:26:45Z",
-        "last_success_at": "2026-09-19T00:26:45Z",
+        "hangul_ratio": 0.9984,
+        "last_attempt_at": "2026-09-20T00:14:14Z",
+        "last_success_at": "2026-09-20T00:14:14Z",
         "last_error": null
       }
     }
@@ -1382,7 +1382,7 @@
       "name_clean": "Thai Hot Basil",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hot-basil?variant=43912896938050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6e862cb03f15c2c6c33e9a2fccd6e8d9.jpg?v=1782977967",
       "source_categories": [
@@ -1494,7 +1494,7 @@
       "name_clean": "Thai Red Chili Small",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-red-chili-small?variant=43912904212546",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d2ec7d1bb6ca3e42d1f9a09241d3ba79.jpg?v=1782977985",
       "source_categories": [
@@ -1605,7 +1605,7 @@
       "name_clean": "Thai Hairy Basil",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hairy-basil?variant=43912909783106",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7309fca05cec9ba13da4bd0b9dfa742f.jpg?v=1782977999",
       "source_categories": [
@@ -1679,7 +1679,7 @@
       "name_clean": "Thai Chives",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-chives?variant=43912917614658",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb39ab62eae023c8f194fd650d865fc4.jpg?v=1782978018",
       "source_categories": [
@@ -1716,7 +1716,7 @@
       "name_clean": "Thai Parsley",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-parsley?variant=43912919318594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c4d803cee37edb5335dde1695f397d37.jpg?v=1782978022",
       "source_categories": [
@@ -2124,7 +2124,7 @@
       "name_clean": "Eggplant Baby Green Round",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/eggplant-baby-green-round?variant=43913052880962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/585dfd4a3d8e8fbcecc2642f0f30450b.jpg?v=1782978347",
       "source_categories": [
@@ -2198,7 +2198,7 @@
       "name_clean": "Baby Corn (Thailand)",
       "price": 75.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/baby-corn-thailand?variant=43913058517058",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1ad4f775481e50af8192e8ff7e58e970.jpg?v=1782978360",
       "source_categories": [
@@ -3524,7 +3524,7 @@
       "name_clean": "Korean Assorted Ssam Vegetable",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-assorted-ssam-vegetable?variant=43913402744898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/39696c232bd2affd06d92dcaedaf8490.jpg?v=1782979570",
       "source_categories": [
@@ -4157,7 +4157,7 @@
       "name_clean": "Bbonta Ice Cream Watermelon (Import)",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bbonta-ice-cream-watermelon-import?variant=43913505538114",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/447560ae983dfc560ad7aeba4c8afa90.png?v=1782980091",
       "source_categories": [
@@ -8902,7 +8902,7 @@
       "name_clean": "Cantabile Peach Flavored Iced Tea",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cantabile-peach-flavored-iced-tea?variant=43914095099970",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9846045d50c521a65483ab70a92078ac.png?v=1782981768",
       "source_categories": [
@@ -14001,7 +14001,7 @@
       "variant_name": null,
       "name_raw": "Farmers Aloe Vera Original Drink",
       "name_clean": "Farmers Aloe Vera Original Drink",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-original-drink?variant=43915857002562",
@@ -14040,7 +14040,7 @@
       "variant_name": null,
       "name_raw": "Farmers Aloe Vera Pineapple",
       "name_clean": "Farmers Aloe Vera Pineapple",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-pineapple?variant=43915857985602",
@@ -14079,7 +14079,7 @@
       "variant_name": null,
       "name_raw": "Farmers Aloe Vera Sabores Coconut Drink",
       "name_clean": "Farmers Aloe Vera Sabores Coconut Drink",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-sabores-coconut-drink?variant=43915859591234",
@@ -14118,7 +14118,7 @@
       "variant_name": null,
       "name_raw": "Farmers Aloe Vera Strawberry Drink",
       "name_clean": "Farmers Aloe Vera Strawberry Drink",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-strawberry-drink?variant=43915860344898",
@@ -14157,7 +14157,7 @@
       "variant_name": null,
       "name_raw": "Farmers Aloe Vera Watermelon",
       "name_clean": "Farmers Aloe Vera Watermelon",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-watermelon?variant=43915861131330",
@@ -14754,7 +14754,7 @@
       "name_clean": "Fresh Kaffir Lime Leave",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-kaffir-lime-leave?variant=43915931091010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/aa518d1a5a17eb3196f39cfb60eb009d.jpg?v=1782987295",
       "source_categories": [
@@ -17631,7 +17631,7 @@
       "name_clean": "Half Dried Persimmon",
       "price": 270.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/half-dried-persimmon?variant=43916499419202",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/51610e0ff7d93c018346242da571058d.webp?v=1782988630",
       "source_categories": [
@@ -20424,7 +20424,7 @@
       "name_clean": "Kabosu Beverage / Juice",
       "price": 66.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kabosu-beverage-juice?variant=43917560152130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b2e3df6accbabbaa34e24ef85eab651.jpg?v=1782990192",
       "source_categories": [
@@ -23729,7 +23729,7 @@
       "name_clean": "Melona Ice Cream Banana (Import)",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/melona-ice-cream-banana-import?variant=43918265614402",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/20797cde66412427af9f3eea238fec8d.jpg?v=1782992052",
       "source_categories": [
@@ -24163,7 +24163,7 @@
       "name_clean": "Japanese Mizuna, Potherb Mustard Leaf 200g (per pack)",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/japanese-mizuna-potherb-mustard-leaf-200g-per-pack?variant=43918340882498",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5d9b74ab11d1d3115d61f27afdf2c495.jpg?v=1782992293",
       "source_categories": [
@@ -24283,7 +24283,7 @@
       "name_clean": "MoguMogu Blackcurrant 320ml",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/mogumogu-blackcurrant-320ml?variant=43918366179394",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ed1bb384f513f1590e2223d9c94cf199.jpg?v=1782992380",
       "source_categories": [
@@ -24707,7 +24707,7 @@
       "name_clean": "Multi Cooker POT KP-1001FT",
       "price": 125.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/multi-cooker-pot-kp-1001ft?variant=43918436008002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7abfa1c6c2cb30c01b87d26bc0250b34.jpg?v=1782992601",
       "source_categories": [
@@ -27284,7 +27284,7 @@
       "name_clean": "Pantai Red Curry Paste",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pantai-red-curry-paste?variant=43918875000898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/37967ee6845a945cbec2b674bc8c2215.png?v=1782993685",
       "source_categories": [
@@ -28677,7 +28677,7 @@
       "name_clean": "Podo Bongbong, Grape Drink",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/podo-bongbong-grape-drink?variant=43919116664898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/af827efb8f2b240c122437a3d528df34.jpg?v=1782994414",
       "source_categories": [
@@ -29258,7 +29258,7 @@
       "variant_name": null,
       "name_raw": "Premium Coffee Sweet Black Drink",
       "name_clean": "Premium Coffee Sweet Black Drink",
-      "price": 12.5,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/premium-coffee-sweet-black-drink?variant=43919219818562",
@@ -34115,7 +34115,7 @@
       "name_clean": "Spicy Fried Squid",
       "price": 32.0,
       "compare_at_price": 40.01,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/spicy-fried-squid?variant=43919638954050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/603f56d28f763063ff42dc53cf3e59e1.jpg?v=1782997455",
       "source_categories": [
@@ -34606,7 +34606,7 @@
       "name_clean": "Strawberry Flavored Milk",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/strawberry-flavored-milk?variant=43919645016130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b63fd87ea131464d2f147ab4a220d9a1.png?v=1782997722",
       "source_categories": [
@@ -34891,7 +34891,7 @@
       "name_clean": "Sweet Chili Sauce For Chicken (Gallon)",
       "price": 130.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sweet-chili-sauce-for-chicken-gallon?variant=43919647998018",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1042a8ae3fd757cb40ec820091282b6a.png?v=1782997880",
       "source_categories": [
@@ -35114,7 +35114,7 @@
       "name_clean": "Sweet rice snacks",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sweet-rice-snacks?variant=43919648784450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5ebb8b08beb8f34667792a0fba3bc42b.jpg?v=1782997973",
       "source_categories": [
@@ -35592,7 +35592,7 @@
       "name_clean": "Thai Celery",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-celery?variant=43919652716610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5bd2263964ecf83b6fd0032113c4c7b6.jpg?v=1782998230",
       "source_categories": [
@@ -36653,7 +36653,7 @@
       "name_clean": "Vegetarian Oyster Sauce",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/vegetarian-oyster-sauce?variant=43919663726658",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b88e9b45b96239e925ad365e2f306c51.png?v=1782998799",
       "source_categories": [
@@ -37251,7 +37251,7 @@
       "name_clean": "Xinghua Cooking Vinegar",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/xinghua-cooking-vinegar?variant=43919673294914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6bafcbe78119fb5462c796c0614516c5.jpg?v=1782999402",
       "source_categories": [
@@ -37473,42 +37473,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8295605665858",
-      "source_variant_id": "43919673655362",
-      "variant_name": null,
-      "name_raw": "Yakinori - Sea Laver",
-      "name_clean": "Yakinori - Sea Laver",
-      "price": 90.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/yakinori-sea-laver-1?variant=43919673655362",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/11ddcb5083f77d398d5eadd3d0336fcf.png?v=1782999437",
-      "source_categories": [
-        "Kitchen Essentials",
-        "Seaweed"
-      ],
-      "source_product_type": "Seaweed",
-      "source_tags": [
-        "Kitchen Essentials",
-        "Seaweed"
-      ],
-      "source_collections": [
-        "Kitchen Essentials",
-        "K•Fish",
-        "Seaweed"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "localized_names": {
-        "ko": "구운 김 - 바다 상록수"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8295605829698",
       "source_variant_id": "43919673851970",
       "variant_name": null,
@@ -37575,6 +37539,42 @@
       ],
       "localized_names": {
         "ko": "양갱, 팥묵"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295605993538",
+      "source_variant_id": "43919674048578",
+      "variant_name": null,
+      "name_raw": "Yang Fan Preserved Beans",
+      "name_clean": "Yang Fan Preserved Beans",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/yang-fan-preserved-beans?variant=43919674048578",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/113c712f69a6752b7ead3d09a2a0c2a8_258965ea-0913-4b07-9796-c254f0f34b7a.webp?v=1789821240",
+      "source_categories": [
+        "Canned Goods",
+        "Dried Food",
+        "Pantry & Food Essentials"
+      ],
+      "source_product_type": "Dried Food",
+      "source_tags": [
+        "Canned Goods",
+        "Pantry & Food Essentials"
+      ],
+      "source_collections": [
+        "Canned Goods",
+        "Pantry & Food Essentials"
+      ],
+      "category_ids": [
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "양판 보존콩"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -39820,7 +39820,7 @@
       "name_clean": "Matdongsan Snack",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/matdongsan-snack?variant=43919689875522",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/30df661bcc1683f6513f67d528a7f9d7.webp?v=1783000597",
       "source_categories": [
@@ -43487,7 +43487,7 @@
       "name_clean": "Ice Hazelnut",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/ice-hazelnut?variant=43919939895362",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0f7cfb1103a6813fb0bd110b062f7617.jpg?v=1783004621",
       "source_categories": [
@@ -44237,7 +44237,7 @@
       "name_clean": "Fresh Thai Taro",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-thai-taro?variant=43919998124098",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/18933e720e4000d817b67ff6e539a0fa.png?v=1783005336",
       "source_categories": [
@@ -46158,7 +46158,7 @@
       "name_clean": "Thai Fingerroot Grachai",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-fingerroot-grachai?variant=43920063823938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbc44b10092cf7a05b10e59895532957.jpg?v=1783007998",
       "source_categories": [
@@ -48423,7 +48423,7 @@
       "name_clean": "Lime Kaffir Fruit (Thailand)",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/lime-kaffir-fruit-thailand?variant=43920128671810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cb3133959832e9fa1f06558c6e0e1e2c.jpg?v=1783009512",
       "source_categories": [
@@ -48570,7 +48570,7 @@
       "name_clean": "Banana Leaves (Fold)",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/banana-leaves-fold?variant=43920130965570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3192fcbf23fef6dbe9d5e79b59395232.png?v=1783009647",
       "source_categories": [
@@ -48644,7 +48644,7 @@
       "name_clean": "Morning Glory Chinese",
       "price": 6.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/morning-glory-chinese?variant=43920131063874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5ce2bc6c9601feb9d2cc93546f2a02a0_855156db-54fe-4e4a-9fa4-91d42b5a3f47.png?v=1783009655",
       "source_categories": [
@@ -48681,7 +48681,7 @@
       "name_clean": "Morning Glory (Thai)",
       "price": 6.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/morning-glory-thai?variant=43920131129410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/15399979769834e0d793ab1db4975711.jpg?v=1783009660",
       "source_categories": [
@@ -48718,7 +48718,7 @@
       "name_clean": "Coriander Root",
       "price": 14.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/coriander-root?variant=43920131162178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb41ec2eab54f44906d9087bcbed5f89.png?v=1783009664",
       "source_categories": [
@@ -48755,7 +48755,7 @@
       "name_clean": "Baby Kailan Leaves",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/baby-kailan-leaves?variant=43920131424322",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4c8bb99a4fef32b5379e5e05b047cc87.webp?v=1783009682",
       "source_categories": [
@@ -48829,7 +48829,7 @@
       "name_clean": "Garlic (Thailand)",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/garlic-thailand?variant=43920131522626",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2c987c336c03c9ec93a20a7a01872cbd.png?v=1783009690",
       "source_categories": [
@@ -50582,7 +50582,7 @@
       "name_clean": "Nam Dok Mai Mango",
       "price": 85.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nam-dok-mai-mango?variant=43920305061954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c124c05db84224ba4123765520faeabe.webp?v=1783011486",
       "source_categories": [
@@ -53566,7 +53566,7 @@
       "name_clean": "Cereal Choco Oat",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cereal-choco-oat?variant=43920420012098",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a11b402a1e37363ae0d5bca672a79f7c.png?v=1783013443",
       "source_categories": [
@@ -53962,7 +53962,7 @@
       "name_clean": "Koco Sliced Kimchi",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/koco-sliced-kimchi?variant=43920445210690",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/87c691270a1f98de541b68316130a2d3.webp?v=1783014098",
       "source_categories": [
@@ -57086,7 +57086,7 @@
       "name_clean": "Bird's Eye Chili",
       "price": 100.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/birds-eye-chili?variant=43920541352002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7f02e041dc6b60d23d3bbc2b4951808d.webp?v=1783016311",
       "source_categories": [
@@ -61961,7 +61961,7 @@
       "name_clean": "Water Minosa",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/water-minosa?variant=43920675897410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a31b1a7186710a3d7124ee10dd0e7c92.webp?v=1785483617",
       "source_categories": [
@@ -61998,7 +61998,7 @@
       "name_clean": "Acacia Pennata / Cha-Om",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/acacia-pennata-cha-om?variant=43920675930178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c0f06466a83bc420b8be1aa7f998330b.webp?v=1785483375",
       "source_categories": [
@@ -62035,7 +62035,7 @@
       "name_clean": "White Popinac Seeds",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/white-popinac-seeds?variant=43920675962946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/df89fb55b05c9d4555b0f420d8061664.webp?v=1785483741",
       "source_categories": [
@@ -62183,7 +62183,7 @@
       "name_clean": "Phak Ka Yeng / Rice Paddy Plant",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/phak-ka-yeng-rice-paddy-plant?variant=43920676159554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1c51ce2a5305fcfb8b6dd22472e1e823.webp?v=1783020570",
       "source_categories": [
@@ -62221,7 +62221,7 @@
       "name_clean": "Thai Coriander",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-coriander?variant=43920676225090",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0ddf06dca2380d1cf404d5d7b48a22d8.webp?v=1783020575",
       "source_categories": [
@@ -62332,7 +62332,7 @@
       "name_clean": "Jelly Mushroom",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jelly-mushroom?variant=43920676880450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1638e887d2e006c926df31d53bc5d7be.webp?v=1783020593",
       "source_categories": [
@@ -62406,7 +62406,7 @@
       "name_clean": "Conserved Mango",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/conserved-mango?variant=43920677109826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/10b0ac884fbd5531fa9f4f376a377a7b.webp?v=1785483379",
       "source_categories": [
@@ -63168,7 +63168,7 @@
       "name_clean": "Lauretana Vap Sparkling Water 750ml",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/lauretana-vap-sparkling-water-750ml?variant=43920687628354",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5e9c94f84cb4ef9dd5844ab0083bb253.webp?v=1786343535",
       "source_categories": [
@@ -64348,7 +64348,7 @@
       "variant_name": null,
       "name_raw": "Corn Silk Tea",
       "name_clean": "Corn Silk Tea",
-      "price": 6.0,
+      "price": 5.0,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/corn-silk-tea?variant=43920697360450",
@@ -64682,7 +64682,7 @@
       "name_clean": "Eggplant Turtle",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/eggplant-turtle?variant=43931084128322",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cfffcdbe4e812fdd71abb971d264e1b7.webp?v=1785483387",
       "source_categories": [
@@ -64719,7 +64719,7 @@
       "name_clean": "Durian Monthong (Peeled)",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/durian-monthong-peeled?variant=43931087077442",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bca1114dbda9e299de288cd9ad5ca0d2.webp?v=1785484096",
       "source_categories": [
@@ -66705,6 +66705,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8327940210754",
+      "source_variant_id": "44547109584962",
+      "variant_name": null,
+      "name_raw": "Fresh Lotus Stalk",
+      "name_clean": "Fresh Lotus Stalk",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/fresh-lotus-stalk?variant=44547109584962",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dea1d821604bd21759972e8353e39e49.webp?v=1786792753",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "신선한 연근대"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8327941652546",
       "source_variant_id": "44547114958914",
       "variant_name": null,
@@ -66905,7 +66942,7 @@
       "name_clean": "Abalone Porridge",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/abalone-porridge?variant=44547132063810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d08a2a2fd873daf39bcad45b48e932e9.webp?v=1785367060",
       "source_categories": [
@@ -67287,7 +67324,7 @@
       "name_clean": "Banana Milk Light (4-Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/banana-milk-light-4-pack?variant=44548745068610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2acf6109f6cfea5b85358a097b5e7d51.webp?v=1785454075",
       "source_categories": [
@@ -67331,7 +67368,7 @@
       "name_clean": "Banana Milk (4-Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/banana-milk-4-pack?variant=44548745101378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b257724d4731675cb5f1cbf91e499df.webp?v=1785454078",
       "source_categories": [
@@ -67375,7 +67412,7 @@
       "name_clean": "Strawberry Milk (4-Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/strawberry-milk-4-pack?variant=44548745134146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b90db8179482724a722a19e2300e2243.webp?v=1785454082",
       "source_categories": [
@@ -68154,7 +68191,7 @@
       "name_clean": "Korean Pork Intestines Combo",
       "price": 100.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-pork-intestines-combo?variant=45136942858306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRFPR87575.jpg?v=1788523037",
       "source_categories": [
@@ -68835,7 +68872,7 @@
       "name_clean": "Tabchilli Kimchi - Classic Spicy",
       "price": 40.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/tabchilli-kimchi-classic-spicy?variant=45169698734146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b55d2d3f708b1a6be713a9e80e2e34b.webp?v=1789207531",
       "source_categories": [
@@ -69139,6 +69176,102 @@
       "localized_names": {
         "ko": "단백질 파우더 (초코맛)"
       },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8405024800834",
+      "source_variant_id": "45235052576834",
+      "variant_name": null,
+      "name_raw": "Kewpie Roasted Sesame Dressing",
+      "name_clean": "Kewpie Roasted Sesame Dressing",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/kewpie-roasted-sesame-dressing-copy?variant=45235052576834",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cc0ca055b70f8640100777d52d3033b8.webp?v=1789820864",
+      "source_categories": [
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Seasonings & Spices",
+      "source_tags": [
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8406354624578",
+      "source_variant_id": "45239967875138",
+      "variant_name": null,
+      "name_raw": "Yakinori - Sea Laver",
+      "name_clean": "Yakinori - Sea Laver",
+      "price": 90.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/yakinori-sea-laver-2?variant=45239967875138",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/11ddcb5083f77d398d5eadd3d0336fcf_df40854d-0b51-4d95-9381-b8901773b5f0.png?v=1789793168",
+      "source_categories": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "source_product_type": "Seaweed",
+      "source_tags": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "source_collections": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8406355804226",
+      "source_variant_id": "45239972593730",
+      "variant_name": null,
+      "name_raw": "Yakinori - Sea Laver",
+      "name_clean": "Yakinori - Sea Laver",
+      "price": 90.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/yakinori-sea-laver-1?variant=45239972593730",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/11ddcb5083f77d398d5eadd3d0336fcf.png?v=1789793414",
+      "source_categories": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "source_product_type": "Seaweed",
+      "source_tags": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "source_collections": [
+        "Kitchen Essentials",
+        "Seaweed"
+      ],
+      "category_ids": [
+        "seaweed"
+      ],
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
