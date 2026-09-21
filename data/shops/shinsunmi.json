@@ -5,87 +5,37 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-20T00:09:47Z",
-    "product_count": 985,
-    "discovered_count": 985,
-    "page_count": 50,
+    "fetched_at": "2026-09-21T00:17:30Z",
+    "product_count": 1008,
+    "discovered_count": 1008,
+    "page_count": 51,
     "price_success_rate": 1.0,
-    "image_count": 985,
+    "image_count": 1008,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 970/985 from 27 categories"
+      "source_categories 993/1008 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 985,
-        "canonical_rows": 985,
-        "observed_products": 985,
-        "applied_products": 985,
-        "applied_rows": 985,
+        "canonical_products": 1008,
+        "canonical_rows": 1008,
+        "observed_products": 1008,
+        "applied_products": 1008,
+        "applied_rows": 1008,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9117,
-        "last_attempt_at": "2026-09-20T00:23:57Z",
-        "last_success_at": "2026-09-20T00:23:57Z",
+        "hangul_ratio": 0.9157,
+        "last_attempt_at": "2026-09-21T00:32:15Z",
+        "last_success_at": "2026-09-21T00:32:15Z",
         "last_error": null
       }
     }
   },
   "products": [
-    {
-      "source_product_id": "12851",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Dried Anchovy – Gairi 1.5KG",
-      "name_clean": "Dried Anchovy – Gairi 1.5KG",
-      "price": 180.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/chi-0001-dried-anchovy-gairi-15kg-12851",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12404/image_1024/%5BCHI-0001%5D%20Dried%20Anchovy%20%E2%80%93%20Gairi%201.5KG?unique=41fff3a",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "건멸치(가이리) B급 1.5KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12853",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Dried Anchovy – Jiri 1.5KG",
-      "name_clean": "Dried Anchovy – Jiri 1.5KG",
-      "price": 207.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/chi-0003-dried-anchovy-jiri-15kg-12853",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12406/image_1024/%5BCHI-0003%5D%20Dried%20Anchovy%20%E2%80%93%20Jiri%201.5KG?unique=1710fe0",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "건멸치(지리) B급 1.5KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
     {
       "source_product_id": "12854",
       "source_variant_id": null,
@@ -96,7 +46,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/chi-0004-dried-anchovy-jiri-150g-12854",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12407/image_1024/%5BCHI-0004%5D%20Dried%20Anchovy%20%E2%80%93%20Jiri%20150G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12407/image_1024/%5BCHI-0004%5D%20Dried%20Anchovy%20%E2%80%93%20Jiri%20150G?unique=9dc8ebb",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -121,7 +71,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/chi-0005-dried-anchovy-gairi-150g-12855",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12408/image_1024/%5BCHI-0005%5D%20Dried%20Anchovy%20%E2%80%93%20Gairi%20150G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12408/image_1024/%5BCHI-0005%5D%20Dried%20Anchovy%20%E2%80%93%20Gairi%20150G?unique=8dc4b67",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -146,7 +96,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/chi-0006-dried-anchovy-dashi-150g-12856",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12409/image_1024/%5BCHI-0006%5D%20Dried%20Anchovy%20%E2%80%93%20Dashi%20150G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12409/image_1024/%5BCHI-0006%5D%20Dried%20Anchovy%20%E2%80%93%20Dashi%20150G?unique=3e2a6d8",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -212,31 +162,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12860",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Seasoned Dried Fish Jwipo 500G",
-      "name_clean": "Seasoned Dried Fish Jwipo 500G",
-      "price": 75.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/chi-0010-seasoned-dried-fish-jwipo-500g-12860",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12413/image_1024/%5BCHI-0010%5D%20Seasoned%20Dried%20Fish%20Jwipo%20500G?unique=1710fe0",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "건쥐포 500G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12861",
       "source_variant_id": null,
       "variant_name": null,
@@ -267,13 +192,14 @@
       "variant_name": null,
       "name_raw": "ILMI Salted Shrimp 250G",
       "name_clean": "ILMI Salted Shrimp 250G",
-      "price": 30.0,
+      "price": 22.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0002-ilmi-salted-shrimp-250g-12862",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12415/image_1024/%5BCH-KMCHI-0002%5D%20ILMI%20Salted%20Shrimp%20250G?unique=83d1ac7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12415/image_1024/%5BCH-KMCHI-0002%5D%20ILMI%20Salted%20Shrimp%20250G?unique=6939eec",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -305,6 +231,32 @@
       ],
       "localized_names": {
         "ko": "일미 맛단무지 250G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "12865",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ILMI Kimbap Pickled Radish (Vita) 400G",
+      "name_clean": "ILMI Kimbap Pickled Radish (Vita) 400G",
+      "price": 14.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/ch-kmchi-0005-ilmi-kimbap-pickled-radish-vita-400g-12865",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12418/image_1024/%5BCH-KMCHI-0005%5D%20ILMI%20Kimbap%20Pickled%20Radish%20(Vita)%20400G?unique=10faf41",
+      "source_categories": [
+        "Kimchi & Side Dishes",
+        "Promotion"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "일미 비타김밥단무지 400G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -543,13 +495,14 @@
       "variant_name": null,
       "name_raw": "ILMI Sliced Pickled Radish for Wraps 350G",
       "name_clean": "ILMI Sliced Pickled Radish for Wraps 350G",
-      "price": 15.0,
+      "price": 10.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0016-ilmi-sliced-pickled-radish-for-wraps-350g-12876",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12429/image_1024/%5BCH-KMCHI-0016%5D%20ILMI%20Sliced%20Pickled%20Radish%20for%20Wraps%20350G?unique=0d81233",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12429/image_1024/%5BCH-KMCHI-0016%5D%20ILMI%20Sliced%20Pickled%20Radish%20for%20Wraps%20350G?unique=645f7e1",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -568,11 +521,11 @@
       "variant_name": null,
       "name_raw": "ILMI Wasabi Sliced Pickled Radish for Wraps 350G",
       "name_clean": "ILMI Wasabi Sliced Pickled Radish for Wraps 350G",
-      "price": 15.0,
+      "price": 10.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0017-ilmi-wasabi-sliced-pickled-radish-for-wraps-350g-12877",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12430/image_1024/%5BCH-KMCHI-0017%5D%20ILMI%20Wasabi%20Sliced%20Pickled%20Radish%20for%20Wraps%20350G?unique=b5cb1be",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12430/image_1024/%5BCH-KMCHI-0017%5D%20ILMI%20Wasabi%20Sliced%20Pickled%20Radish%20for%20Wraps%20350G?unique=d799e73",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -670,13 +623,14 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Dried Radish Strips 180G",
       "name_clean": "ILMI Seasoned Dried Radish Strips 180G",
-      "price": 21.0,
+      "price": 16.8,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0022-ilmi-seasoned-dried-radish-strips-180g-12882",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12435/image_1024/%5BCH-KMCHI-0022%5D%20ILMI%20Seasoned%20Dried%20Radish%20Strips%20180G?unique=e26875f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12435/image_1024/%5BCH-KMCHI-0022%5D%20ILMI%20Seasoned%20Dried%20Radish%20Strips%20180G?unique=f506843",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -692,13 +646,14 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Black Bean 150G",
       "name_clean": "ILMI Seasoned Black Bean 150G",
-      "price": 22.0,
+      "price": 15.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0023-ilmi-seasoned-black-bean-150g-12883",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12436/image_1024/%5BCH-KMCHI-0023%5D%20ILMI%20Seasoned%20Black%20Bean%20150G?unique=f6e8211",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12436/image_1024/%5BCH-KMCHI-0023%5D%20ILMI%20Seasoned%20Black%20Bean%20150G?unique=cc35646",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -818,13 +773,14 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Lotus Root 500G",
       "name_clean": "ILMI Seasoned Lotus Root 500G",
-      "price": 45.0,
+      "price": 33.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0028-ilmi-seasoned-lotus-root-500g-12888",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12441/image_1024/%5BCH-KMCHI-0028%5D%20ILMI%20Seasoned%20Lotus%20Root%20500G?unique=ba4e536",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12441/image_1024/%5BCH-KMCHI-0028%5D%20ILMI%20Seasoned%20Lotus%20Root%20500G?unique=b6e217e",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -843,13 +799,14 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Sesame Leaves 500G",
       "name_clean": "ILMI Seasoned Sesame Leaves 500G",
-      "price": 40.0,
+      "price": 32.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0029-ilmi-seasoned-sesame-leaves-500g-12889",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12442/image_1024/%5BCH-KMCHI-0029%5D%20ILMI%20Seasoned%20Sesame%20Leaves%20500G?unique=611efc5",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12442/image_1024/%5BCH-KMCHI-0029%5D%20ILMI%20Seasoned%20Sesame%20Leaves%20500G?unique=f0fd758",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -868,11 +825,11 @@
       "variant_name": null,
       "name_raw": "ILMI Peeled Garlic 500G",
       "name_clean": "ILMI Peeled Garlic 500G",
-      "price": 40.0,
+      "price": 32.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0030-ilmi-peeled-garlic-500g-12890",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12443/image_1024/%5BCH-KMCHI-0030%5D%20ILMI%20Peeled%20Garlic%20500G?unique=22df26e",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12443/image_1024/%5BCH-KMCHI-0030%5D%20ILMI%20Peeled%20Garlic%20500G?unique=7d35ca4",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
@@ -943,14 +900,15 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Red Pepper Leaves 1KG",
       "name_clean": "ILMI Seasoned Red Pepper Leaves 1KG",
-      "price": 45.0,
+      "price": 40.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0034-ilmi-seasoned-red-pepper-leaves-1kg-12894",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12447/image_1024/%5BCH-KMCHI-0034%5D%20ILMI%20Seasoned%20Red%20Pepper%20Leaves%201KG?unique=85a67fa",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12447/image_1024/%5BCH-KMCHI-0034%5D%20ILMI%20Seasoned%20Red%20Pepper%20Leaves%201KG?unique=a435196",
       "source_categories": [
         "B2B & Wholesale",
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -969,44 +927,20 @@
       "variant_name": null,
       "name_raw": "ILMI Whole Pickled Radish (Danmuji) 500G",
       "name_clean": "ILMI Whole Pickled Radish (Danmuji) 500G",
-      "price": 33.0,
+      "price": 26.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0035-ilmi-whole-pickled-radish-danmuji-500g-12895",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12448/image_1024/%5BCH-KMCHI-0035%5D%20ILMI%20Whole%20Pickled%20Radish%20(Danmuji)%20500G?unique=d1086f3",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12448/image_1024/%5BCH-KMCHI-0035%5D%20ILMI%20Whole%20Pickled%20Radish%20(Danmuji)%20500G?unique=0123513",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
         "ko": "일미 치자통통단무지 500G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12896",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Whole Pickled Radish (Danmuji) 500G",
-      "name_clean": "ILMI Whole Pickled Radish (Danmuji) 500G",
-      "price": 23.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0036-ilmi-whole-pickled-radish-danmuji-500g-12896",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12449/image_1024/%5BCH-KMCHI-0036%5D%20ILMI%20Whole%20Pickled%20Radish%20(Danmuji)%20500G?unique=2f081fc",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 통단무지 500G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1146,14 +1080,15 @@
       "variant_name": null,
       "name_raw": "ILMI Seasoned Dried Radish Strips 1kg",
       "name_clean": "ILMI Seasoned Dried Radish Strips 1kg",
-      "price": 65.0,
+      "price": 58.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0042-ilmi-seasoned-dried-radish-strips-1kg-12902",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12455/image_1024/%5BCH-KMCHI-0042%5D%20ILMI%20Seasoned%20Dried%20Radish%20Strips%201kg?unique=b71eec8",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12455/image_1024/%5BCH-KMCHI-0042%5D%20ILMI%20Seasoned%20Dried%20Radish%20Strips%201kg?unique=d8fce56",
       "source_categories": [
         "B2B & Wholesale",
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -1901,32 +1836,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12962",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGA Soft Drink – Black Bean 340ML (Exp: 19-Sep-2026)",
-      "name_clean": "DONGA Soft Drink – Black Bean 340ML (Exp: 19-Sep-2026)",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0055-donga-soft-drink-black-bean-340ml-exp-19-sep-2026-12962",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12515/image_1024/%5BGR-BEV-0055%5D%20DONGA%20Soft%20Drink%20%E2%80%93%20Black%20Bean%20340ML%20(Exp:%2019-Sep-2026)?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "동아 블랙빈 테라티(PET) (Exp: 19-Sep-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12964",
       "source_variant_id": null,
       "variant_name": null,
@@ -2005,12 +1914,13 @@
       "variant_name": null,
       "name_raw": "PALDO Soft Sikhye Drink 238ML",
       "name_clean": "PALDO Soft Sikhye Drink 238ML",
-      "price": 5.5,
+      "price": 4.95,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0065-paldo-soft-sikhye-drink-238ml-12972",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12525/image_1024/%5BGR-BEV-0065%5D%20PALDO%20Soft%20Sikhye%20Drink%20238ML?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12525/image_1024/%5BGR-BEV-0065%5D%20PALDO%20Soft%20Sikhye%20Drink%20238ML?unique=c10cae3",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -2085,7 +1995,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0075-ilhwa-soft-cider-drink-15l-exp-3-oct-2026-12982",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12535/image_1024/%5BGR-BEV-0075%5D%20ILHWA%20Soft%20Cider%20Drink%201.5L%20(Exp:%203-Oct-2026)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12535/image_1024/%5BGR-BEV-0075%5D%20ILHWA%20Soft%20Cider%20Drink%201.5L%20(Exp:%203-Oct-2026)?unique=ff1177c",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion",
@@ -2679,6 +2589,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13031",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Honey Citron Tea – KMF Halal 1KG",
+      "name_clean": "SHINSUNMI Honey Citron Tea – KMF Halal 1KG",
+      "price": 40.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0124-shinsunmi-honey-citron-tea-kmf-halal-1kg-13031",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12584/image_1024/%5BGR-BEV-0124%5D%20SHINSUNMI%20Honey%20Citron%20Tea%20%E2%80%93%20KMF%20Halal%201KG?unique=1c7012d",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "신선미 꿀유자차 (KMF HALAL) 1kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13033",
       "source_variant_id": null,
       "variant_name": null,
@@ -2697,6 +2632,31 @@
       ],
       "localized_names": {
         "ko": "신선미 꿀레몬차 1KG"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13034",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Honey Citron Tea – KMF Halal 580G",
+      "name_clean": "SHINSUNMI Honey Citron Tea – KMF Halal 580G",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0127-shinsunmi-honey-citron-tea-kmf-halal-580g-13034",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12587/image_1024/%5BGR-BEV-0127%5D%20SHINSUNMI%20Honey%20Citron%20Tea%20%E2%80%93%20KMF%20Halal%20580G?unique=d591bf7",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "신선미 꿀유자차 (KMF HALAL) 580G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3267,14 +3227,15 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Rice Cake – Tteokbokki (KMF Halal) 1.2KG",
       "name_clean": "SHINSUNMI Rice Cake – Tteokbokki (KMF Halal) 1.2KG",
-      "price": 24.0,
+      "price": 19.2,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-ramen-0011-shinsunmi-rice-cake-tteokbokki-kmf-halal-12kg-13075",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12628/image_1024/%5BGR-RAMEN-0011%5D%20SHINSUNMI%20Rice%20Cake%20%E2%80%93%20Tteokbokki%20(KMF%20Halal)%201.2KG?unique=ac9a7e4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12628/image_1024/%5BGR-RAMEN-0011%5D%20SHINSUNMI%20Rice%20Cake%20%E2%80%93%20Tteokbokki%20(KMF%20Halal)%201.2KG?unique=9bd43c8",
       "source_categories": [
         "B2B & Wholesale",
         "Instant & Ready Meals",
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -3644,12 +3605,13 @@
       "variant_name": null,
       "name_raw": "DANGJIN Sangnoksu Korean Rice 4kg (Milling Date:2026.07.15)",
       "name_clean": "DANGJIN Sangnoksu Korean Rice 4kg (Milling Date:2026.07.15)",
-      "price": 130.0,
+      "price": 117.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0016-dangjin-sangnoksu-korean-rice-4kg-milling-date20260715-13094",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12647/image_1024/%5BGR-RICE-0016%5D%20DANGJIN%20Sangnoksu%20Korean%20Rice%204kg%20(Milling%20Date:2026.07.15)?unique=ec9f81d",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12647/image_1024/%5BGR-RICE-0016%5D%20DANGJIN%20Sangnoksu%20Korean%20Rice%204kg%20(Milling%20Date:2026.07.15)?unique=785f51a",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -3669,12 +3631,13 @@
       "variant_name": null,
       "name_raw": "DANGJIN Haenaru Samgwang Rice 10kg (Milling Date: 2026.07.15)",
       "name_clean": "DANGJIN Haenaru Samgwang Rice 10kg (Milling Date: 2026.07.15)",
-      "price": 260.0,
+      "price": 234.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0018-dangjin-haenaru-samgwang-rice-10kg-milling-date-20260715-13096",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12649/image_1024/%5BGR-RICE-0018%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%2010kg%20(Milling%20Date:%202026.07.15)?unique=5fa512e",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12649/image_1024/%5BGR-RICE-0018%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%2010kg%20(Milling%20Date:%202026.07.15)?unique=30a1b97",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -3698,7 +3661,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0019-dangjin-haenaru-samgwang-rice-4kg-milling-date-20260715-13097",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12650/image_1024/%5BGR-RICE-0019%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%204kg%20(Milling%20Date:%202026.07.15)?unique=dacabe1",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12650/image_1024/%5BGR-RICE-0019%5D%20DANGJIN%20Haenaru%20Samgwang%20Rice%204kg%20(Milling%20Date:%202026.07.15)?unique=637b3bc",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -3794,12 +3757,13 @@
       "variant_name": null,
       "name_raw": "WOORI Glutinous Rice 2KG",
       "name_clean": "WOORI Glutinous Rice 2KG",
-      "price": 95.0,
+      "price": 66.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0024-woori-glutinous-rice-2kg-13102",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12655/image_1024/%5BGR-RICE-0024%5D%20WOORI%20Glutinous%20Rice%202KG?unique=d177a66",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12655/image_1024/%5BGR-RICE-0024%5D%20WOORI%20Glutinous%20Rice%202KG?unique=2c70c71",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -3869,12 +3833,13 @@
       "variant_name": null,
       "name_raw": "WOORI Brown Rice 2KG",
       "name_clean": "WOORI Brown Rice 2KG",
-      "price": 90.0,
+      "price": 63.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0028-woori-brown-rice-2kg-13106",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12659/image_1024/%5BGR-RICE-0028%5D%20WOORI%20Brown%20Rice%202KG?unique=515a676",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12659/image_1024/%5BGR-RICE-0028%5D%20WOORI%20Brown%20Rice%202KG?unique=d2c3c79",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -3969,12 +3934,13 @@
       "variant_name": null,
       "name_raw": "WOORI Black Rice 2KG",
       "name_clean": "WOORI Black Rice 2KG",
-      "price": 115.0,
+      "price": 80.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0032-woori-black-rice-2kg-13110",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12663/image_1024/%5BGR-RICE-0032%5D%20WOORI%20Black%20Rice%202KG?unique=5e53bd4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12663/image_1024/%5BGR-RICE-0032%5D%20WOORI%20Black%20Rice%202KG?unique=ab0d237",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4019,12 +3985,13 @@
       "variant_name": null,
       "name_raw": "WOORI 10-Grain Nutritious Mixed Rice 2kg",
       "name_clean": "WOORI 10-Grain Nutritious Mixed Rice 2kg",
-      "price": 110.0,
+      "price": 93.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0034-woori-10-grain-nutritious-mixed-rice-2kg-13112",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12665/image_1024/%5BGR-RICE-0034%5D%20WOORI%2010-Grain%20Nutritious%20Mixed%20Rice%202kg?unique=5580bd3",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12665/image_1024/%5BGR-RICE-0034%5D%20WOORI%2010-Grain%20Nutritious%20Mixed%20Rice%202kg?unique=2e88c50",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4044,12 +4011,13 @@
       "variant_name": null,
       "name_raw": "SANMARU Sprouted 15-Grain Mix 800g",
       "name_clean": "SANMARU Sprouted 15-Grain Mix 800g",
-      "price": 50.0,
+      "price": 40.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0035-sanmaru-sprouted-15-grain-mix-800g-13113",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12666/image_1024/%5BGR-RICE-0035%5D%20SANMARU%20Sprouted%2015-Grain%20Mix%20800g?unique=8d59a39",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12666/image_1024/%5BGR-RICE-0035%5D%20SANMARU%20Sprouted%2015-Grain%20Mix%20800g?unique=daca18b",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4069,12 +4037,13 @@
       "variant_name": null,
       "name_raw": "SANMARU Sprouted 25-Grain Mix 800g",
       "name_clean": "SANMARU Sprouted 25-Grain Mix 800g",
-      "price": 52.0,
+      "price": 41.6,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0036-sanmaru-sprouted-25-grain-mix-800g-13114",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12667/image_1024/%5BGR-RICE-0036%5D%20SANMARU%20Sprouted%2025-Grain%20Mix%20800g?unique=dffccb6",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12667/image_1024/%5BGR-RICE-0036%5D%20SANMARU%20Sprouted%2025-Grain%20Mix%20800g?unique=8f11a77",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4094,12 +4063,13 @@
       "variant_name": null,
       "name_raw": "WOORI Glutinous Brown Rice 1KG",
       "name_clean": "WOORI Glutinous Brown Rice 1KG",
-      "price": 53.0,
+      "price": 47.7,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0037-woori-glutinous-brown-rice-1kg-13115",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12668/image_1024/%5BGR-RICE-0037%5D%20WOORI%20Glutinous%20Brown%20Rice%201KG?unique=b4be360",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12668/image_1024/%5BGR-RICE-0037%5D%20WOORI%20Glutinous%20Brown%20Rice%201KG?unique=3497ad7",
       "source_categories": [
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4291,13 +4261,14 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Wheat Udon Noodles 1KG",
       "name_clean": "SHINSUNMI Wheat Udon Noodles 1KG",
-      "price": 30.0,
+      "price": 24.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0049-shinsunmi-wheat-udon-noodles-1kg-13127",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12680/image_1024/%5BGR-RICE-0049%5D%20SHINSUNMI%20Wheat%20Udon%20Noodles%201KG?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12680/image_1024/%5BGR-RICE-0049%5D%20SHINSUNMI%20Wheat%20Udon%20Noodles%201KG?unique=1e7de18",
       "source_categories": [
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -4311,18 +4282,46 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13128",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SHINSUNMI Dried Thin Noodle Somyun  900G",
+      "name_clean": "SHINSUNMI Dried Thin Noodle Somyun  900G",
+      "price": 16.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0050-shinsunmi-dried-thin-noodle-somyun-900g-13128",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12681/image_1024/%5BGR-RICE-0050%5D%20SHINSUNMI%20Dried%20Thin%20Noodle%20Somyun%20%20900G?unique=49fd60b",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Promotion",
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "신선미 소면 900g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13129",
       "source_variant_id": null,
       "variant_name": null,
       "name_raw": "SHINSUNMI Dried Noodle – Udon 900G",
       "name_clean": "SHINSUNMI Dried Noodle – Udon 900G",
-      "price": 15.0,
+      "price": 13.2,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0051-shinsunmi-dried-noodle-udon-900g-13129",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12682/image_1024/%5BGR-RICE-0051%5D%20SHINSUNMI%20Dried%20Noodle%20%E2%80%93%20Udon%20900G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12682/image_1024/%5BGR-RICE-0051%5D%20SHINSUNMI%20Dried%20Noodle%20%E2%80%93%20Udon%20900G?unique=38c98b7",
       "source_categories": [
         "B2B & Wholesale",
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -4465,6 +4464,59 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13135",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "EOLEUMGOL Buckwheat Noodles Soup – Dongchimi Flavor 310ML*5",
+      "name_clean": "EOLEUMGOL Buckwheat Noodles Soup – Dongchimi Flavor 310ML*5",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0057-eoleumgol-buckwheat-noodles-soup-dongchimi-flavor-310ml5-13135",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12688/image_1024/%5BGR-RICE-0057%5D%20EOLEUMGOL%20Buckwheat%20Noodles%20Soup%20%E2%80%93%20Dongchimi%20Flavor%20310ML*5?unique=4bcb093",
+      "source_categories": [
+        "Rice, Noodles & Grains",
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "얼음골 냉면육수(동치미맛) -수출용 (310ML*5)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13136",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "EOLEUMGOL Buckwheat Noodles Soup – Beef Flavor 310ML*5",
+      "name_clean": "EOLEUMGOL Buckwheat Noodles Soup – Beef Flavor 310ML*5",
+      "price": 22.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-rice-0058-eoleumgol-buckwheat-noodles-soup-beef-flavor-310ml5-13136",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12689/image_1024/%5BGR-RICE-0058%5D%20EOLEUMGOL%20Buckwheat%20Noodles%20Soup%20%E2%80%93%20Beef%20Flavor%20310ML*5?unique=941213b",
+      "source_categories": [
+        "Rice, Noodles & Grains",
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "얼음골 냉면육수(쇠고기맛) -수출용 (310ML*5)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13138",
       "source_variant_id": null,
       "variant_name": null,
@@ -4495,12 +4547,13 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Red Pepper Powder (Kimchi) – KMF Halal 908G(2LBS)",
       "name_clean": "SHINSUNMI Red Pepper Powder (Kimchi) – KMF Halal 908G(2LBS)",
-      "price": 43.0,
+      "price": 34.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0003-shinsunmi-red-pepper-powder-kimchi-kmf-halal-908g2lbs-13139",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12692/image_1024/%5BGR-SAUCE-0003%5D%20SHINSUNMI%20Red%20Pepper%20Powder%20(Kimchi)%20%E2%80%93%20KMF%20Halal%20908G(2LBS)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12692/image_1024/%5BGR-SAUCE-0003%5D%20SHINSUNMI%20Red%20Pepper%20Powder%20(Kimchi)%20%E2%80%93%20KMF%20Halal%20908G(2LBS)?unique=d251176",
       "source_categories": [
+        "Promotion",
         "Sauces & Cooking Ingredients"
       ],
       "category_ids": [
@@ -5219,6 +5272,58 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13249",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "UPON SNACKS Bbeongiyo Corn Puff Snack 270G",
+      "name_clean": "UPON SNACKS Bbeongiyo Corn Puff Snack 270G",
+      "price": 19.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0105-upon-snacks-bbeongiyo-corn-puff-snack-270g-13249",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12802/image_1024/%5BGR-SNACK-0105%5D%20UPON%20SNACKS%20Bbeongiyo%20Corn%20Puff%20Snack%20270G?unique=a4c102b",
+      "source_categories": [
+        "Promotion",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "코알라 뻥이요 골드 270G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13250",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "UPON SNACKS Honey Bbeongiyo Popped Corn Snack 240G",
+      "name_clean": "UPON SNACKS Honey Bbeongiyo Popped Corn Snack 240G",
+      "price": 19.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0106-upon-snacks-honey-bbeongiyo-popped-corn-snack-240g-13250",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12803/image_1024/%5BGR-SNACK-0106%5D%20UPON%20SNACKS%20Honey%20Bbeongiyo%20Popped%20Corn%20Snack%20240G?unique=6b5bc85",
+      "source_categories": [
+        "Promotion",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "코알라 스낵 뻥 허니 240g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13253",
       "source_variant_id": null,
       "variant_name": null,
@@ -5320,6 +5425,58 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13262",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JOEUN Crunchy Korean Rice Rolls 80G",
+      "name_clean": "JOEUN Crunchy Korean Rice Rolls 80G",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0118-joeun-crunchy-korean-rice-rolls-80g-13262",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12815/image_1024/%5BGR-SNACK-0118%5D%20JOEUN%20Crunchy%20Korean%20Rice%20Rolls%2080G?unique=55e28cd",
+      "source_categories": [
+        "Promotion",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "조은 쌀강정 80G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13263",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JOEUN Korean Biscuit – Wheat 80G",
+      "name_clean": "JOEUN Korean Biscuit – Wheat 80G",
+      "price": 6.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0119-joeun-korean-biscuit-wheat-80g-13263",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12816/image_1024/%5BGR-SNACK-0119%5D%20JOEUN%20Korean%20Biscuit%20%E2%80%93%20Wheat%2080G?unique=9f566db",
+      "source_categories": [
+        "Promotion",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "조은 밀강정 80G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13264",
       "source_variant_id": null,
       "variant_name": null,
@@ -5351,12 +5508,13 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G",
       "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G",
-      "price": 14.0,
+      "price": 11.2,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0122-shinsunmi-roasted-seasoned-seaweed-laver-60g-13266",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12819/image_1024/%5BGR-SNACK-0122%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20Laver%2060G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12819/image_1024/%5BGR-SNACK-0122%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20Laver%2060G?unique=89d3d95",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -5527,7 +5685,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0140-baskin-chocolate-mousse-corn-snack-54g-13284",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12837/image_1024/%5BGR-SNACK-0140%5D%20BASKIN%20Chocolate%20Mousse%20Corn%20Snack%2054G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12837/image_1024/%5BGR-SNACK-0140%5D%20BASKIN%20Chocolate%20Mousse%20Corn%20Snack%2054G?unique=cfec6eb",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5548,12 +5706,13 @@
       "variant_name": null,
       "name_raw": "GARIMI Seaweed for Triangle Kimbap 15 Sheets (with Mold)",
       "name_clean": "GARIMI Seaweed for Triangle Kimbap 15 Sheets (with Mold)",
-      "price": 27.9,
+      "price": 22.32,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0144-garimi-seaweed-for-triangle-kimbap-15-sheets-with-mold-13288",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12841/image_1024/%5BGR-SNACK-0144%5D%20GARIMI%20Seaweed%20for%20Triangle%20Kimbap%2015%20Sheets%20(with%20Mold)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12841/image_1024/%5BGR-SNACK-0144%5D%20GARIMI%20Seaweed%20for%20Triangle%20Kimbap%2015%20Sheets%20(with%20Mold)?unique=27f45be",
       "source_categories": [
+        "Promotion",
         "Sauces & Cooking Ingredients"
       ],
       "category_ids": [
@@ -6180,7 +6339,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-ramen-0015-choungsoo-cold-noodlesmul-naengmyeon-720g-13393",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12946/image_1024/%5BGR-RAMEN-0015%5D%20ChoungSoo%20Cold%20Noodles(Mul%20NaengMyeon)%20720g?unique=7b30db9",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12946/image_1024/%5BGR-RAMEN-0015%5D%20ChoungSoo%20Cold%20Noodles(Mul%20NaengMyeon)%20720g?unique=1d54683",
       "source_categories": [
         "B2B & Wholesale",
         "Instant & Ready Meals",
@@ -6191,6 +6350,33 @@
       ],
       "localized_names": {
         "ko": "청수 물냉면(4인분) 720G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13394",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ChoungSoo Cold Noodles(Bibim) 720g",
+      "name_clean": "ChoungSoo Cold Noodles(Bibim) 720g",
+      "price": 40.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-ramen-0016-choungsoo-cold-noodlesbibim-720g-13394",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12947/image_1024/%5BGR-RAMEN-0016%5D%20ChoungSoo%20Cold%20Noodles(Bibim)%20720g?unique=e5f2e04",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Instant & Ready Meals",
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "청수 비빔냉면(4인분) 720G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -7891,32 +8077,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13826",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "3M Fresh Hygiene Gloves 100pcs",
-      "name_clean": "3M Fresh Hygiene Gloves 100pcs",
-      "price": 14.0,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/gm-clean-0016-3m-fresh-hygiene-gloves-100pcs-13826",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13379/image_1024/%5BGM-CLEAN-0016%5D%203M%20Fresh%20Hygiene%20Gloves%20100pcs?unique=1710fe0",
-      "source_categories": [
-        "Household & Daily Goods",
-        "Kitchenware"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "3M 프레시 실속 위생 장갑 100매"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13827",
       "source_variant_id": null,
       "variant_name": null,
@@ -8052,7 +8212,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gm-clean-0022-3m-fresh-hygiene-gloves-70pcs-13832",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13385/image_1024/%5BGM-CLEAN-0022%5D%203M%20Fresh%20Hygiene%20Gloves%2070pcs?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13385/image_1024/%5BGM-CLEAN-0022%5D%203M%20Fresh%20Hygiene%20Gloves%2070pcs?unique=9044e96",
       "source_categories": [
         "Household & Daily Goods",
         "Kitchenware"
@@ -9749,7 +9909,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gm-stat-0009-4-color-clip-ballpoint-pen-07mm-8pcs-13903",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13456/image_1024/%5BGM-STAT-0009%5D%204%20Color%20Clip%20Ballpoint%20Pen%200.7mm%208pcs?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13456/image_1024/%5BGM-STAT-0009%5D%204%20Color%20Clip%20Ballpoint%20Pen%200.7mm%208pcs?unique=129df88",
       "source_categories": [
         "Stationery"
       ],
@@ -10024,7 +10184,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gm-stat-0020-antibacterial-board-marker-blue-red-2pcs-13914",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13467/image_1024/%5BGM-STAT-0020%5D%20Antibacterial%20Board%20Marker%20Blue%20Red%202pcs?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13467/image_1024/%5BGM-STAT-0020%5D%20Antibacterial%20Board%20Marker%20Blue%20Red%202pcs?unique=bb37552",
       "source_categories": [
         "Stationery"
       ],
@@ -10946,7 +11106,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gm-stat-0057-3m-scotch-magic-tape-13951",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13504/image_1024/%5BGM-STAT-0057%5D%203M%20Scotch%20Magic%20Tape?unique=2f9bf7f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13504/image_1024/%5BGM-STAT-0057%5D%203M%20Scotch%20Magic%20Tape?unique=a5aaddc",
       "source_categories": [
         "Stationery"
       ],
@@ -11097,7 +11257,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2080-pure-pink-salt-toothpaste-125g-13957",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13510/image_1024/%5BHB-PERS-0001%5D%202080%20Pure%20Pink%20Salt%20Toothpaste%20125g?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13510/image_1024/%5BHB-PERS-0001%5D%202080%20Pure%20Pink%20Salt%20Toothpaste%20125g?unique=94e0784",
       "source_categories": [
         "Household & Daily Goods"
       ],
@@ -11122,7 +11282,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/hb-pers-0002-2080-gingivalis-toothpaste-original-125g-13958",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13511/image_1024/%5BHB-PERS-0002%5D%202080%20Gingivalis%20Toothpaste%20Original%20125g?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13511/image_1024/%5BHB-PERS-0002%5D%202080%20Gingivalis%20Toothpaste%20Original%20125g?unique=464a30f",
       "source_categories": [
         "Household & Daily Goods"
       ],
@@ -11147,7 +11307,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2080-gingivalis-herbal-mint-toothpaste-125g-korea-uae-13959",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13512/image_1024/%5BHB-PERS-0003%5D%202080%20Gingivalis%20Toothpaste%20Herbal%20Mint%20125g?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13512/image_1024/%5BHB-PERS-0003%5D%202080%20Gingivalis%20Toothpaste%20Herbal%20Mint%20125g?unique=2565ff2",
       "source_categories": [
         "Household & Daily Goods"
       ],
@@ -11466,13 +11626,14 @@
       "variant_name": null,
       "name_raw": "KOCO Sliced Kimchi 1KG",
       "name_clean": "KOCO Sliced Kimchi 1KG",
-      "price": 30.0,
+      "price": 27.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=5a7dd0b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=66f9898",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "kimchi-sides"
@@ -11603,29 +11764,6 @@
       "category_ids": [
         "frozen",
         "kimchi-sides"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14517",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "2D Strawberry Ice Cream Bar 75G",
-      "name_clean": "2D Strawberry Ice Cream Bar 75G",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/fr-snack-0004-2d-strawberry-ice-cream-bar-75g-14517",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14070/image_1024/%5BFR-SNACK-0004%5D%202D%20Strawberry%20Ice%20Cream%20Bar%2075G?unique=f9b8f1d",
-      "source_categories": [
-        "Frozen Food",
-        "Ice Cream & Dessert"
-      ],
-      "category_ids": [
-        "other"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -12162,32 +12300,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14549",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Jin Ramen Mild Multi 120G*5",
-      "name_clean": "OTTOGI Jin Ramen Mild Multi 120G*5",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0068-ottogi-jin-ramen-mild-multi-120g5-14549",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14102/image_1024/%5BGR-RAMEN-0068%5D%20OTTOGI%20Jin%20Ramen%20Mild%20Multi%20120G*5?unique=72f3e36",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 진라면 순한맛 멀티 120g×5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14550",
       "source_variant_id": null,
       "variant_name": null,
@@ -12477,13 +12589,14 @@
       "variant_name": null,
       "name_raw": "NONGSHIM Chapagetti Bundle 140G*5",
       "name_clean": "NONGSHIM Chapagetti Bundle 140G*5",
-      "price": 27.0,
+      "price": 22.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-ramen-0105-nongshim-chapagetti-bundle-140g5-14576",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14129/image_1024/%5BGR-RAMEN-0105%5D%20NONGSHIM%20Chapagetti%20Bundle%20140G*5?unique=7c829e8",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14129/image_1024/%5BGR-RAMEN-0105%5D%20NONGSHIM%20Chapagetti%20Bundle%20140G*5?unique=894ecad",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -14324,12 +14437,13 @@
       "variant_name": null,
       "name_raw": "BIBIGO Korean Style Seasoned Seaweed (12P) 48g",
       "name_clean": "BIBIGO Korean Style Seasoned Seaweed (12P) 48g",
-      "price": 26.0,
+      "price": 20.8,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007685632-bibigo-korean-style-seasoned-seaweed-12p-48g-17246",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16781/image_1024/%5B8801007685632%5D%20BIBIGO%20Korean%20Style%20Seasoned%20Seaweed%20(12P)%2048g?unique=0c43f7e",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16781/image_1024/%5B8801007685632%5D%20BIBIGO%20Korean%20Style%20Seasoned%20Seaweed%20(12P)%2048g?unique=a3bee7f",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -15588,6 +15702,33 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17322",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Mandu Fried Mandu 450g*2 (Non-Halal)",
+      "name_clean": "BIBIGO Mandu Fried Mandu 450g*2 (Non-Halal)",
+      "price": 48.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007301648-bibigo-mandu-fried-mandu-450g2-non-halal-17322",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16857/image_1024/%5B8801007301648%5D%20BIBIGO%20Mandu%20Fried%20Mandu%20450g*2%20(Non-Halal)?unique=d35b78b",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 군만두 450g*2입 (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007301648",
       "price_status": "valid"
     },
     {
@@ -17234,28 +17375,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17754",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "2D Pineapple Ice Cream Bar 75g",
-      "name_clean": "2D Pineapple Ice Cream Bar 75g",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/6977245210881-2d-pineapple-ice-cream-bar-75g-17754",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17289/image_1024/%5B6977245210881%5D%202D%20Pineapple%20Ice%20Cream%20Bar%2075g?unique=e3f641f",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "6977245210881",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17755",
       "source_variant_id": null,
       "variant_name": null,
@@ -17430,13 +17549,14 @@
       "variant_name": null,
       "name_raw": "CJ Fish Cake (Square) 1kg",
       "name_clean": "CJ Fish Cake (Square) 1kg",
-      "price": 35.0,
+      "price": 28.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801242651188-cj-fish-cake-square-1kg-18013",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=dafa235",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=f01ebae",
       "source_categories": [
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -17581,12 +17701,13 @@
       "variant_name": null,
       "name_raw": "DAESANG Dried Seaweed 200G",
       "name_clean": "DAESANG Dried Seaweed 200G",
-      "price": 38.0,
+      "price": 30.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801052202075-daesang-dried-seaweed-200g-18020",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17555/image_1024/%5B8801052202075%5D%20DAESANG%20Dried%20Seaweed%20200G?unique=a9e4d71",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17555/image_1024/%5B8801052202075%5D%20DAESANG%20Dried%20Seaweed%20200G?unique=75adb9b",
       "source_categories": [
+        "Promotion",
         "Sauces & Cooking Ingredients"
       ],
       "category_ids": [
@@ -17660,11 +17781,11 @@
       "variant_name": null,
       "name_raw": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
       "name_clean": "Brazilian Thin-Sliced Samgyeopsal Skinless 700g (Non-Halal)",
-      "price": 35.0,
+      "price": 31.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011003-brazilian-thin-sliced-samgyeopsal-skinless-700g-non-halal-18027",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17562/image_1024/%5B2011003%5D%20Brazilian%20Thin-Sliced%20Samgyeopsal%20Skinless%20700g%20(Non-Halal)%20?unique=ef99b69",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17562/image_1024/%5B2011003%5D%20Brazilian%20Thin-Sliced%20Samgyeopsal%20Skinless%20700g%20(Non-Halal)%20?unique=ecac275",
       "source_categories": [
         "Frozen Food",
         "Newly Arrived Products",
@@ -17741,16 +17862,16 @@
       "variant_name": null,
       "name_raw": "SSM Dwaeji Bulgogi Marinade 1kg (Non-Halal)",
       "name_clean": "SSM Dwaeji Bulgogi Marinade 1kg (Non-Halal)",
-      "price": 69.0,
+      "price": 62.1,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011006-ssm-dwaeji-bulgogi-marinade-1kg-non-halal-18030",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17565/image_1024/%5B2011006%5D%20SSM%20Dwaeji%20Bulgogi%20Marinade%201kg%20(Non-Halal)?unique=696342f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17565/image_1024/%5B2011006%5D%20SSM%20Dwaeji%20Bulgogi%20Marinade%201kg%20(Non-Halal)?unique=859e90c",
       "source_categories": [
         "Chilled Food",
         "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
+        "Non-Muslim",
+        "Promotion"
       ],
       "category_ids": [
         "sauces"
@@ -17796,16 +17917,16 @@
       "variant_name": null,
       "name_raw": "SSM Gochujang Marinated Samgyeopsal 1kg (Non-Halal)",
       "name_clean": "SSM Gochujang Marinated Samgyeopsal 1kg (Non-Halal)",
-      "price": 75.0,
+      "price": 67.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011008-ssm-gochujang-marinated-samgyeopsal-1kg-non-halal-18032",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17567/image_1024/%5B2011008%5D%20SSM%20Gochujang%20Marinated%20Samgyeopsal%201kg%20(Non-Halal)?unique=696342f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17567/image_1024/%5B2011008%5D%20SSM%20Gochujang%20Marinated%20Samgyeopsal%201kg%20(Non-Halal)?unique=a375036",
       "source_categories": [
         "Chilled Food",
         "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
+        "Non-Muslim",
+        "Promotion"
       ],
       "category_ids": [
         "sauces"
@@ -17956,15 +18077,16 @@
       "variant_name": null,
       "name_raw": "SSM Marinated Beef Bulgogi 1kg",
       "name_clean": "SSM Marinated Beef Bulgogi 1kg",
-      "price": 70.0,
+      "price": 63.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011015-ssm-marinated-beef-bulgogi-1kg-18039",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17574/image_1024/%5B2011015%5D%20SSM%20Marinated%20Beef%20Bulgogi%201kg?unique=696342f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17574/image_1024/%5B2011015%5D%20SSM%20Marinated%20Beef%20Bulgogi%201kg?unique=6fa5aba",
       "source_categories": [
         "Chilled Food",
         "Frozen Food",
-        "Newly Arrived Products"
+        "Newly Arrived Products",
+        "Promotion"
       ],
       "category_ids": [
         "meat-seafood"
@@ -20728,12 +20850,13 @@
       "variant_name": null,
       "name_raw": "BIBIGO Fire-Roasted Seaweed with Sesame Oil 16 Pack",
       "name_clean": "BIBIGO Fire-Roasted Seaweed with Sesame Oil 16 Pack",
-      "price": 45.0,
+      "price": 36.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176720981-bibigo-fire-roasted-seaweed-with-sesame-oil-16-pack-18371",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17906/image_1024/%5B807176720981%5D%20BIBIGO%20Fire-Roasted%20Seaweed%20with%20Sesame%20Oil%2016%20Pack?unique=b6cc120",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17906/image_1024/%5B807176720981%5D%20BIBIGO%20Fire-Roasted%20Seaweed%20with%20Sesame%20Oil%2016%20Pack?unique=93098fd",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -22752,13 +22875,14 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Vegetable Fried Dumplings 600g (24*25g)",
       "name_clean": "SHINSUNMI Vegetable Fried Dumplings 600g (24*25g)",
-      "price": 25.0,
+      "price": 20.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152839627-shinsunmi-vegetable-fried-dumplings-600g-2425g-18504",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18039/image_1024/%5B8809152839627%5D%20SHINSUNMI%20Vegetable%20Fried%20Dumplings%20600g%20(24*25g)?unique=bb5d57f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18039/image_1024/%5B8809152839627%5D%20SHINSUNMI%20Vegetable%20Fried%20Dumplings%20600g%20(24*25g)?unique=ec29552",
       "source_categories": [
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "frozen"
@@ -23849,13 +23973,14 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Kimchi Dumplings 600g (24*25g)",
       "name_clean": "SHINSUNMI Kimchi Dumplings 600g (24*25g)",
-      "price": 26.0,
+      "price": 20.8,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152839603-shinsunmi-kimchi-dumplings-600g-2425g-18551",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18086/image_1024/%5B8809152839603%5D%20SHINSUNMI%20Kimchi%20Dumplings%20600g%20(24*25g)?unique=bb5d57f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18086/image_1024/%5B8809152839603%5D%20SHINSUNMI%20Kimchi%20Dumplings%20600g%20(24*25g)?unique=ca19f9a",
       "source_categories": [
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -23875,14 +24000,15 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Seafood Dumplings 600g (24*25g)",
       "name_clean": "SHINSUNMI Seafood Dumplings 600g (24*25g)",
-      "price": 28.0,
+      "price": 22.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152839597-shinsunmi-seafood-dumplings-600g-2425g-18552",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18087/image_1024/%5B8809152839597%5D%20SHINSUNMI%20Seafood%20Dumplings%20600g%20(24*25g)?unique=bb5d57f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18087/image_1024/%5B8809152839597%5D%20SHINSUNMI%20Seafood%20Dumplings%20600g%20(24*25g)?unique=27f284a",
       "source_categories": [
         "B2B & Wholesale",
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "frozen",
@@ -23902,13 +24028,14 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Fresh Kalguksu Noodles 1kg",
       "name_clean": "SHINSUNMI Fresh Kalguksu Noodles 1kg",
-      "price": 30.0,
+      "price": 24.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152838170-shinsunmi-fresh-kalguksu-noodles-1kg-18553",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18088/image_1024/%5B8809152838170%5D%20SHINSUNMI%20Fresh%20Kalguksu%20Noodles%201kg?unique=a38de62",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18088/image_1024/%5B8809152838170%5D%20SHINSUNMI%20Fresh%20Kalguksu%20Noodles%201kg?unique=339c732",
       "source_categories": [
-        "Frozen Food"
+        "Frozen Food",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -23927,14 +24054,15 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
       "name_clean": "SHINSUNMI Fresh Buckwheat Noodles 1kg",
-      "price": 30.0,
+      "price": 24.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809152838194-shinsunmi-fresh-buckwheat-noodles-1kg-18554",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18089/image_1024/%5B8809152838194%5D%20SHINSUNMI%20Fresh%20Buckwheat%20Noodles%201kg?unique=a38de62",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18089/image_1024/%5B8809152838194%5D%20SHINSUNMI%20Fresh%20Buckwheat%20Noodles%201kg?unique=c75fc05",
       "source_categories": [
         "Frozen Food",
-        "Newly Arrived Products"
+        "Newly Arrived Products",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -24157,14 +24285,15 @@
       "variant_name": null,
       "name_raw": "JONGGA Whole Radish Kimchi 1kg",
       "name_clean": "JONGGA Whole Radish Kimchi 1kg",
-      "price": 80.0,
+      "price": 64.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144063-jongga-whole-radish-kimchi-1kg-18582",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18117/image_1024/%5B808248144063%5D%20JONGGA%20Whole%20Radish%20Kimchi%201kg?unique=5e569a3",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18117/image_1024/%5B808248144063%5D%20JONGGA%20Whole%20Radish%20Kimchi%201kg?unique=97814b8",
       "source_categories": [
         "Kimchi & Side Dishes",
-        "Newly Arrived Products"
+        "Newly Arrived Products",
+        "Promotion"
       ],
       "category_ids": [
         "kimchi-sides"
@@ -24209,14 +24338,15 @@
       "variant_name": null,
       "name_raw": "JONGGA Seasoned Perilla Leaves 200g",
       "name_clean": "JONGGA Seasoned Perilla Leaves 200g",
-      "price": 40.0,
+      "price": 32.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801024193417-jongga-seasoned-perilla-leaves-200g-18584",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18119/image_1024/%5B8801024193417%5D%20JONGGA%20Seasoned%20Perilla%20Leaves%20200g?unique=87d24e7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18119/image_1024/%5B8801024193417%5D%20JONGGA%20Seasoned%20Perilla%20Leaves%20200g?unique=226edd5",
       "source_categories": [
         "Kimchi & Side Dishes",
-        "Newly Arrived Products"
+        "Newly Arrived Products",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -24285,13 +24415,14 @@
       "variant_name": null,
       "name_raw": "JONGGA Diced Radish Kimchi (Kkakdugi) 500g",
       "name_clean": "JONGGA Diced Radish Kimchi (Kkakdugi) 500g",
-      "price": 28.0,
+      "price": 22.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801024110308-jongga-diced-radish-kimchi-kkakdugi-500g-18587",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18122/image_1024/%5B8801024110308%5D%20JONGGA%20Diced%20Radish%20Kimchi%20(Kkakdugi)%20500g?unique=c297446",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18122/image_1024/%5B8801024110308%5D%20JONGGA%20Diced%20Radish%20Kimchi%20(Kkakdugi)%20500g?unique=a114108",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "kimchi-sides"
@@ -24310,13 +24441,14 @@
       "variant_name": null,
       "name_raw": "JONGGA Sliced Cabbage Kimchi 300g",
       "name_clean": "JONGGA Sliced Cabbage Kimchi 300g",
-      "price": 23.5,
+      "price": 18.8,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/887267000031-jongga-sliced-cabbage-kimchi-300g-18588",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18123/image_1024/%5B887267000031%5D%20JONGGA%20Sliced%20Cabbage%20Kimchi%20300g?unique=ff32a6a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18123/image_1024/%5B887267000031%5D%20JONGGA%20Sliced%20Cabbage%20Kimchi%20300g?unique=d7892b3",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "kimchi-sides"
@@ -24335,13 +24467,14 @@
       "variant_name": null,
       "name_raw": "JONGGA Cut Cabbage Kimchi 1kg",
       "name_clean": "JONGGA Cut Cabbage Kimchi 1kg",
-      "price": 51.0,
+      "price": 45.9,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144049-jongga-cut-cabbage-kimchi-1kg-18589",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=d4b5d36",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=18c6bd0",
       "source_categories": [
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "kimchi-sides"
@@ -24380,19 +24513,47 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18591",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Pure Rice Sliced Rice Cakes 500g",
+      "name_clean": "JONGGA Pure Rice Sliced Rice Cakes 500g",
+      "price": 11.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024944545-jongga-pure-rice-sliced-rice-cakes-500g-18591",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18126/image_1024/%5B8801024944545%5D%20JONGGA%20Pure%20Rice%20Sliced%20Rice%20Cakes%20500g?unique=ea7bf12",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion",
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "종가집 순쌀 떡국떡 500g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801024944545",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18592",
       "source_variant_id": null,
       "variant_name": null,
       "name_raw": "ILGA Half-Moon Pickled Radish 3kg",
       "name_clean": "ILGA Half-Moon Pickled Radish 3kg",
-      "price": 55.0,
+      "price": 38.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801253129317-ilga-half-moon-pickled-radish-3kg-18592",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18127/image_1024/%5B8801253129317%5D%20ILGA%20Half-Moon%20Pickled%20Radish%203kg?unique=35e3cba",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18127/image_1024/%5B8801253129317%5D%20ILGA%20Half-Moon%20Pickled%20Radish%203kg?unique=ccb3e8a",
       "source_categories": [
         "B2B & Wholesale",
-        "Kimchi & Side Dishes"
+        "Kimchi & Side Dishes",
+        "Promotion"
       ],
       "category_ids": [
         "other"
@@ -24589,13 +24750,14 @@
       "variant_name": null,
       "name_raw": "NONGSHIM Shin Ramyun Stir-Fry with Cheese Multi Pack 544g",
       "name_clean": "NONGSHIM Shin Ramyun Stir-Fry with Cheese Multi Pack 544g",
-      "price": 29.0,
+      "price": 23.2,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043068765-nongshim-shin-ramyun-stir-fry-with-cheese-multi-pack-544g-18602",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18137/image_1024/%5B8801043068765%5D%20NONGSHIM%20Shin%20Ramyun%20Stir-Fry%20with%20Cheese%20Multi%20Pack%20544g?unique=fb2e161",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18137/image_1024/%5B8801043068765%5D%20NONGSHIM%20Shin%20Ramyun%20Stir-Fry%20with%20Cheese%20Multi%20Pack%20544g?unique=fdc335a",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -24614,13 +24776,14 @@
       "variant_name": null,
       "name_raw": "Nongshim Shin Ramyun Multi 600g (Halal)",
       "name_clean": "Nongshim Shin Ramyun Multi 600g (Halal)",
-      "price": 25.0,
+      "price": 17.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043021883-nongshim-shin-ramyun-multi-600g-halal-18603",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18138/image_1024/%5B8801043021883%5D%20Nongshim%20Shin%20Ramyun%20Multi%20600g%20(Halal)?unique=5773aef",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18138/image_1024/%5B8801043021883%5D%20Nongshim%20Shin%20Ramyun%20Multi%20600g%20(Halal)?unique=b6731db",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -24639,13 +24802,14 @@
       "variant_name": null,
       "name_raw": "NONGSHIM Shin Ramyun Kimchi Multi Pack 600g",
       "name_clean": "NONGSHIM Shin Ramyun Kimchi Multi Pack 600g",
-      "price": 25.0,
+      "price": 20.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043055048-nongshim-shin-ramyun-kimchi-multi-pack-600g-18604",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18139/image_1024/%5B8801043055048%5D%20NONGSHIM%20Shin%20Ramyun%20Kimchi%20Multi%20Pack%20600g?unique=248e2ae",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18139/image_1024/%5B8801043055048%5D%20NONGSHIM%20Shin%20Ramyun%20Kimchi%20Multi%20Pack%20600g?unique=d91b564",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "noodles",
@@ -24782,6 +24946,512 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "0031146047857",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18610",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Thick Korean Meat Patties 560g",
+      "name_clean": "BIBIGO Thick Korean Meat Patties 560g",
+      "price": 33.38,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007226965-bibigo-thick-korean-meat-patties-560g-18610",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18145/image_1024/%5B8801007226965%5D%20BIBIGO%20Thick%20Korean%20Meat%20Patties%20560g?unique=9342fed",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "비비고 도톰 동그랑땡 560g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007226965",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18611",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Wang Gyoza Dumplings 420g (Non-Halal)",
+      "name_clean": "BIBIGO Wang Gyoza Dumplings 420g (Non-Halal)",
+      "price": 15.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007830483-bibigo-wang-gyoza-dumplings-420g-non-halal-18611",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18146/image_1024/%5B8801007830483%5D%20BIBIGO%20Wang%20Gyoza%20Dumplings%20420g%20(Non-Halal)?unique=43d3baa",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 왕교자 420g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007830483",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18612",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Barley & Potato Mandu 400G*2EA (Non-Halal)",
+      "name_clean": "BIBIGO Barley & Potato Mandu 400G*2EA (Non-Halal)",
+      "price": 37.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007433394-bibigo-barley-potato-mandu-400g2ea-non-halal-18612",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18147/image_1024/%5B8801007433394%5D%20BIBIGO%20Barley%20%26%20Potato%20Mandu%20400G*2EA%20(Non-Halal)?unique=20eb98d",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 찰보리 감자만두 400G*2EA (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007433394",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18613",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ GOURMET Crispy Meat Cutlet 450g (Non-Halal)",
+      "name_clean": "CJ GOURMET Crispy Meat Cutlet 450g (Non-Halal)",
+      "price": 41.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007795737-cj-gourmet-crispy-meat-cutlet-450g-non-halal-18613",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18148/image_1024/%5B8801007795737%5D%20CJ%20GOURMET%20Crispy%20Meat%20Cutlet%20450g%20(Non-Halal)?unique=456466c",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "CJ 고메 바삭튀겨낸 돈카츠 통등심 450g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007795737",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18614",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Mini Mandu 370g*2EA (Non-Halal)",
+      "name_clean": "BIBIGO Mini Mandu 370g*2EA (Non-Halal)",
+      "price": 62.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007298986-bibigo-mini-mandu-370g2ea-non-halal-18614",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18149/image_1024/%5B8801007298986%5D%20BIBIGO%20Mini%20Mandu%20370g*2EA%20(Non-Halal)?unique=bdf291b",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 물만두 370g*2EA (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007298986",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18615",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ GOURMET Mozzarella Meat Cutlet 450g (Non-Halal)",
+      "name_clean": "CJ GOURMET Mozzarella Meat Cutlet 450g (Non-Halal)",
+      "price": 47.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007795751-cj-gourmet-mozzarella-meat-cutlet-450g-non-halal-18615",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18150/image_1024/%5B8801007795751%5D%20CJ%20GOURMET%20Mozzarella%20Meat%20Cutlet%20450g%20(Non-Halal)?unique=5034af0",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "CJ 고메 모짜렐라 돈카츠 450g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007795751",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18616",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Mini Tteokgalbi 490g (Non-Halal)",
+      "name_clean": "BIBIGO Mini Tteokgalbi 490g (Non-Halal)",
+      "price": 35.98,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007361666-bibigo-mini-tteokgalbi-490g-non-halal-18616",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18151/image_1024/%5B8801007361666%5D%20BIBIGO%20Mini%20Tteokgalbi%20490g%20(Non-Halal)?unique=9cdc8c2",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "비비고 한입 떡갈비 490g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007361666",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18617",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO King-Size Mandu 490g*2EA (Non-Halal)",
+      "name_clean": "BIBIGO King-Size Mandu 490g*2EA (Non-Halal)",
+      "price": 62.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007323541-bibigo-king-size-mandu-490g2ea-non-halal-18617",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18152/image_1024/%5B8801007323541%5D%20BIBIGO%20King-Size%20Mandu%20490g*2EA%20(Non-Halal)?unique=f6f920d",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 왕만두 (490g*2개입) (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007323541",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18618",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Eonyang-Style Grilled Meat Bulgogi 460g (Non-Halal)",
+      "name_clean": "BIBIGO Eonyang-Style Grilled Meat Bulgogi 460g (Non-Halal)",
+      "price": 32.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007298412-bibigo-eonyang-style-grilled-meat-bulgogi-460g-non-halal-18618",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18153/image_1024/%5B8801007298412%5D%20BIBIGO%20Eonyang-Style%20Grilled%20Meat%20Bulgogi%20460g%20(Non-Halal)?unique=f79948d",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "비비고 언양식 바싹 불고기 460g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007298412",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18619",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Shrimp Mandu 315g (Non-Halal)",
+      "name_clean": "BIBIGO Shrimp Mandu 315g (Non-Halal)",
+      "price": 17.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007555676-bibigo-shrimp-mandu-315g-non-halal-18619",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18154/image_1024/%5B8801007555676%5D%20BIBIGO%20Shrimp%20Mandu%20315g%20(Non-Halal)?unique=af8f57f",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "비비고 새우 왕교자 315g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007555676",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18620",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Namdo Tteokgalbi 450g (Non-Halal)",
+      "name_clean": "BIBIGO Namdo Tteokgalbi 450g (Non-Halal)",
+      "price": 43.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007298436-bibigo-namdo-tteokgalbi-450g-non-halal-18620",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18155/image_1024/%5B8801007298436%5D%20BIBIGO%20Namdo%20Tteokgalbi%20450g%20(Non-Halal)?unique=b6a7215",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "비비고 남도 떡갈비 450g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007298436",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18621",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON Gaeseong Wang Gyoza 600g (Non-Halal)",
+      "name_clean": "DONGWON Gaeseong Wang Gyoza 600g (Non-Halal)",
+      "price": 14.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801047309154-dongwon-gaeseong-wang-gyoza-600g-non-halal-18621",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18156/image_1024/%5B8801047309154%5D%20DONGWON%20Gaeseong%20Wang%20Gyoza%20600g%20(Non-Halal)?unique=11f1b9f",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "동원 개성 왕교자 600g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801047309154",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18623",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON Gaeseong Crispy Fried Dumplings 700g*2EA (Non-Halal)",
+      "name_clean": "DONGWON Gaeseong Crispy Fried Dumplings 700g*2EA (Non-Halal)",
+      "price": 43.13,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801047313427-dongwon-gaeseong-crispy-fried-dumplings-700g2ea-non-halal-18623",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18158/image_1024/%5B8801047313427%5D%20DONGWON%20Gaeseong%20Crispy%20Fried%20Dumplings%20700g*2EA%20(Non-Halal)?unique=ca877cd",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "동원 개성 더 바삭한 군만두 700g × 2개입"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801047313427",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18624",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGWON Dim Sum Xiao Long Bao 390g*2EA (Non-Halal)",
+      "name_clean": "DONGWON Dim Sum Xiao Long Bao 390g*2EA (Non-Halal)",
+      "price": 52.4,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801047317234-dongwon-dim-sum-xiao-long-bao-390g2ea-non-halal-18624",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18159/image_1024/%5B8801047317234%5D%20DONGWON%20Dim%20Sum%20Xiao%20Long%20Bao%20390g*2EA%20(Non-Halal)?unique=d98d4b6",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim",
+        "Promotion"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "동원 딤섬 샤오롱바오 390g*2개입"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801047317234",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18625",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BADA SARANG Seasoned Dried Filefish Sheets 400G",
+      "name_clean": "BADA SARANG Seasoned Dried Filefish Sheets 400G",
+      "price": 65.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809322530805-bada-sarang-seasoned-dried-filefish-sheets-400g-18625",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18160/image_1024/%5B8809322530805%5D%20BADA%20SARANG%20Seasoned%20Dried%20Filefish%20Sheets%20400G?unique=de66a18",
+      "source_categories": [
+        "Frozen Food"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "바다사랑 쥐포 400G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18626",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "JONGGA Thin Pure Rice Tteokbokki Rice Cakes 1kg",
+      "name_clean": "JONGGA Thin Pure Rice Tteokbokki Rice Cakes 1kg",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801024944576-jongga-thin-pure-rice-tteokbokki-rice-cakes-1kg-18626",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18161/image_1024/%5B8801024944576%5D%20JONGGA%20Thin%20Pure%20Rice%20Tteokbokki%20Rice%20Cakes%201kg?unique=a394ff7",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Frozen Food",
+        "Rice, Noodles & Grains"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "종가 얇은 순쌀 떡볶이떡 1kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801024944576",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18627",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "O'FOOD Cold Noodles with Chilled Broth 780g",
+      "name_clean": "O'FOOD Cold Noodles with Chilled Broth 780g",
+      "price": 24.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801052059532-ofood-cold-noodles-with-chilled-broth-780g-18627",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18162/image_1024/%5B8801052059532%5D%20O'FOOD%20Cold%20Noodles%20with%20Chilled%20Broth%20780g?unique=1ce9ab5",
+      "source_categories": [
+        "Chilled Food",
+        "Instant & Ready Meals",
+        "Promotion"
+      ],
+      "category_ids": [
+        "noodles",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "오푸드 시원한 물냉면 780g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801052059532",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18628",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "O'FOOD Chewy Noodles with Spicy Sauce 410g",
+      "name_clean": "O'FOOD Chewy Noodles with Spicy Sauce 410g",
+      "price": 24.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801052059556-ofood-chewy-noodles-with-spicy-sauce-410g-18628",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18163/image_1024/%5B8801052059556%5D%20O'FOOD%20Chewy%20Noodles%20with%20Spicy%20Sauce%20410g?unique=d286696",
+      "source_categories": [
+        "Chilled Food",
+        "Instant & Ready Meals",
+        "weekly-deals"
+      ],
+      "category_ids": [
+        "noodles",
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오푸드 새콤달콤 비빔쫄면 410g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801052059556",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18629",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "O'FOOD Cold Noodles with Spicy Sauce 680g",
+      "name_clean": "O'FOOD Cold Noodles with Spicy Sauce 680g",
+      "price": 24.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801052059549-ofood-cold-noodles-with-spicy-sauce-680g-18629",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18164/image_1024/%5B8801052059549%5D%20O'FOOD%20Cold%20Noodles%20with%20Spicy%20Sauce%20680g?unique=90082fb",
+      "source_categories": [
+        "Chilled Food",
+        "Instant & Ready Meals",
+        "Promotion"
+      ],
+      "category_ids": [
+        "noodles",
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오푸드 매콤달콤 비빔냉면 680g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801052059549",
       "price_status": "valid"
     }
   ]
