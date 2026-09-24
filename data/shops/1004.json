@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-23T00:35:01Z",
-    "product_count": 1826,
-    "discovered_count": 1826,
+    "fetched_at": "2026-09-24T00:31:35Z",
+    "product_count": 1847,
+    "discovered_count": 1847,
     "page_count": 8,
-    "price_success_rate": 0.999452,
-    "image_count": 1824,
-    "image_coverage_rate": 0.998905,
+    "price_success_rate": 0.999459,
+    "image_count": 1845,
+    "image_coverage_rate": 0.998917,
     "warnings": [
-      "collections 96 indexed for 1810 products",
-      "source_collection_products 1810/1826 rows 1810/1826"
+      "collections 96 indexed for 1831 products",
+      "source_collection_products 1831/1847 rows 1831/1847"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1826,
-        "canonical_rows": 1826,
-        "observed_products": 1826,
-        "applied_products": 1826,
-        "applied_rows": 1826,
+        "canonical_products": 1847,
+        "canonical_rows": 1847,
+        "observed_products": 1847,
+        "applied_products": 1847,
+        "applied_rows": 1847,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.9984,
-        "last_attempt_at": "2026-09-23T00:39:08Z",
-        "last_success_at": "2026-09-23T00:39:08Z",
+        "last_attempt_at": "2026-09-24T00:39:15Z",
+        "last_success_at": "2026-09-24T00:39:15Z",
         "last_error": null
       }
     }
@@ -1192,7 +1192,7 @@
       "name_clean": "Daepa Welsh Onion",
       "price": 34.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/daepa-welsh-onion?variant=43912582201410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5c833983c1a9b222ca72c1fc57d3a8be.jpg?v=1782977157",
       "source_categories": [
@@ -1229,7 +1229,7 @@
       "name_clean": "Korean Chili, Poot Gochu",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-chili-poot-gochu?variant=43912583839810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/854552d1eba6058703dc12bcd0efcac4.jpg?v=1782977162",
       "source_categories": [
@@ -1382,7 +1382,7 @@
       "name_clean": "Thai Hot Basil",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hot-basil?variant=43912896938050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6e862cb03f15c2c6c33e9a2fccd6e8d9.jpg?v=1782977967",
       "source_categories": [
@@ -1716,7 +1716,7 @@
       "name_clean": "Thai Parsley",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-parsley?variant=43912919318594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c4d803cee37edb5335dde1695f397d37.jpg?v=1782978022",
       "source_categories": [
@@ -2954,7 +2954,7 @@
       "name_clean": "3 Minute Curry Mild Flavor",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/3-minute-curry-mild-flavor?variant=43913243983938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8cfa0599cd03c340ae0e958836bc8e00.jpg?v=1782978860",
       "source_categories": [
@@ -2973,6 +2973,7 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
+        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -3014,7 +3015,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -3088,7 +3088,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink",
         "Sale",
@@ -3239,7 +3238,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -3580,7 +3578,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -3643,7 +3640,7 @@
       "name_clean": "BIBIGO Gamjatang",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-gamjatang?variant=43913435349058",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/402b89b8e4d5395e7085b73e1d798532.jpg?v=1782979747",
       "source_categories": [
@@ -3662,6 +3659,7 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
+        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -3895,7 +3893,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Sale",
         "Weekend Promotion"
@@ -3975,7 +3972,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -4057,7 +4053,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -4234,7 +4229,7 @@
       "name_clean": "Beef Bone Powder",
       "price": 46.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/beef-bone-powder?variant=43913513795650",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/318d0447d0891b31b0f02e0ca24f8695.jpg?v=1782980119",
       "source_categories": [
@@ -4250,6 +4245,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces Seasonings & Oils",
         "Sauces Seasonings & Oils Non-Halal",
@@ -4325,7 +4321,6 @@
         "Vinegar"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces Seasonings & Oils",
         "Sauces Seasonings & Oils Non-Halal",
@@ -4365,7 +4360,6 @@
         "Vinegar"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces Seasonings & Oils",
         "Sauces Seasonings & Oils Non-Halal",
@@ -4391,7 +4385,7 @@
       "name_clean": "Beksul Dweji Bulgogi BBQ Sauce Spicy",
       "price": 17.0,
       "compare_at_price": 21.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/beksul-dweji-bulgogi-bbq-sauce-spicy?variant=43913534570562",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6086fc694e4615537959dc87f16020ba.jpg?v=1782980198",
       "source_categories": [
@@ -4406,6 +4400,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Sauces & Marinades",
@@ -4488,7 +4483,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -4496,6 +4490,47 @@
       ],
       "localized_names": {
         "ko": "백설 튀김가루"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8290467479618",
+      "source_variant_id": "43913539387458",
+      "variant_name": null,
+      "name_raw": "Beksul Hot Cake Mix",
+      "name_clean": "Beksul Hot Cake Mix",
+      "price": 18.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/beksul-hot-cake-mix?variant=43913539387458",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b31fe2dbe2a2cea6f63962b4d1621a56.jpg?v=1782980215",
+      "source_categories": [
+        "Flour & Baking",
+        "Non-Halal",
+        "Pantry & Food Essentials",
+        "Powder"
+      ],
+      "source_product_type": "Powder",
+      "source_tags": [
+        "Flour & Baking",
+        "Non-Halal",
+        "Pantry & Food Essentials"
+      ],
+      "source_collections": [
+        "Flour & Baking",
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Pantry & Food Essentials",
+        "Pantry & Food Essentials Non-Halal"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "백설 핫케익 믹스"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4524,7 +4559,6 @@
       ],
       "source_collections": [
         "Best Seller",
-        "Just Arrived from Korea",
         "Sale",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -4780,7 +4814,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -4897,7 +4930,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5027,7 +5059,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5072,7 +5103,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5115,7 +5145,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5316,7 +5345,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -5619,7 +5647,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -5662,7 +5689,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -5848,7 +5874,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5891,7 +5916,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -5934,7 +5958,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -6057,6 +6080,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -6102,7 +6126,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Meat & Seafood",
         "Meat & Seafood Non-Halal",
         "Non-Halal",
@@ -6146,7 +6169,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -6189,7 +6211,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -6230,7 +6251,6 @@
       ],
       "source_collections": [
         "Dwenjang",
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "Korean Pastes",
         "Sauces Seasonings & Oils"
@@ -6578,6 +6598,85 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8290626699330",
+      "source_variant_id": "43913712107586",
+      "variant_name": null,
+      "name_raw": "Black Sugar Matcha Latte Drink",
+      "name_clean": "Black Sugar Matcha Latte Drink",
+      "price": 11.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/black-sugar-matcha-latte-drink?variant=43913712107586",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a86ad3dc564dfdbb9519168bb9c1d031.jpg?v=1782980751",
+      "source_categories": [
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_product_type": "Beverage",
+      "source_tags": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "흑설탕 말차 라떼 음료"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8290628370498",
+      "source_variant_id": "43913713745986",
+      "variant_name": null,
+      "name_raw": "Black Sugar Milk Tea",
+      "name_clean": "Black Sugar Milk Tea",
+      "price": 11.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/black-sugar-milk-tea?variant=43913713745986",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d31e123d9b8149101aa0dea354302879.jpg?v=1782980755",
+      "source_categories": [
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_product_type": "Beverage",
+      "source_tags": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "흑당 밀크티"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8290664906818",
       "source_variant_id": "43913750413378",
       "variant_name": null,
@@ -6600,7 +6699,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Sale",
         "Weekend Promotion"
@@ -7318,7 +7416,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -7530,7 +7627,7 @@
       "name_clean": "CJ Cupbahn Chicken Hot Mayo with Rice",
       "price": 21.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-cupbahn-chicken-hot-mayo-with-rice?variant=43913862840386",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1c594abb99867d7450b80faea4e51cfe.jpg?v=1782981164",
       "source_categories": [
@@ -7549,7 +7646,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -7649,6 +7745,48 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8290781462594",
+      "source_variant_id": "43913868607554",
+      "variant_name": null,
+      "name_raw": "CJ Dongchimi Mul Nengmyun",
+      "name_clean": "CJ Dongchimi Mul Nengmyun",
+      "price": 38.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/cj-dongchimi-mul-nengmyun?variant=43913868607554",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/51bcbd3c66d56b5950e5b8c393279c59.jpg?v=1782981179",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Meals",
+        "Non-Halal",
+        "Noodle"
+      ],
+      "source_product_type": "Noodle",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Instant Meals",
+        "Non-Halal"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant & Ready Meals Non-Halal",
+        "Instant Meals",
+        "Just Arrived from Korea",
+        "Non-Halal"
+      ],
+      "category_ids": [
+        "noodles",
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "CJ 동치미 물냉면"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8290790015042",
       "source_variant_id": "43913877160002",
       "variant_name": null,
@@ -7672,7 +7810,6 @@
       "source_collections": [
         "Best Seller",
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ready-to-Eat"
       ],
       "category_ids": [
@@ -7770,7 +7907,7 @@
       "name_clean": "CJ Instant Black Rice",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-instant-black-rice?variant=43913885646914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1f286d37f0f040f113691fcae7f71268.jpg?v=1782981225",
       "source_categories": [
@@ -7785,8 +7922,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Instant Meals",
-        "Just Arrived from Korea"
+        "Instant Meals"
       ],
       "category_ids": [
         "rice-grains",
@@ -7828,7 +7964,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Rice & Grains"
       ],
@@ -7888,7 +8023,7 @@
       "name_clean": "CJ Kalguksu Noodles",
       "price": 24.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-kalguksu-noodles?variant=43913894559810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/03c751b458a85b1eadff3903cdab5485.webp?v=1782981248",
       "source_categories": [
@@ -7944,7 +8079,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -7990,7 +8124,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -8068,7 +8201,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -8357,7 +8489,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -8998,7 +9129,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -9151,7 +9281,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -9331,7 +9460,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -9355,7 +9483,7 @@
       "variant_name": null,
       "name_raw": "Chamboongeobbang Pie",
       "name_clean": "Chamboongeobbang Pie",
-      "price": 47.5,
+      "price": 38.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chamboongeobbang-pie?variant=43914151755842",
@@ -9374,6 +9502,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -9455,7 +9584,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -9529,7 +9657,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -9686,7 +9813,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -9838,7 +9964,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -9877,7 +10002,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -9916,7 +10040,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -9954,7 +10077,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -9978,7 +10100,7 @@
       "name_clean": "Chicken Pop Gangjeong Snack",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chicken-pop-gangjeong-snack?variant=43914218537026",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6f25b3aaabc2d9f9ba44d90549d9386b.jpg?v=1782982094",
       "source_categories": [
@@ -9995,6 +10117,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -10216,7 +10339,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Ramyun & Instant Noodles"
       ],
@@ -10293,7 +10415,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -10334,7 +10455,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -10453,7 +10573,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -10477,7 +10596,7 @@
       "name_clean": "Choonjang, Black Bean Paste",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/choonjang-black-bean-paste?variant=43914294165570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0240934a972de5b5b617e296170b74c4.png?v=1782982314",
       "source_categories": [
@@ -10497,6 +10616,7 @@
       ],
       "source_collections": [
         "Dwenjang",
+        "Just Arrived from Korea",
         "Kitchen Essentials",
         "Korean Pastes",
         "Non-Halal",
@@ -10729,6 +10849,49 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8291228647490",
+      "source_variant_id": "43914349215810",
+      "variant_name": null,
+      "name_raw": "Churros Snack",
+      "name_clean": "Churros Snack",
+      "price": 8.51,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/churros-snack?variant=43914349215810",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2d52b87df622edcf560d002df2e43fd5.png?v=1782982426",
+      "source_categories": [
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Snacks",
+      "source_tags": [
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks",
+        "Snacks & Sweets",
+        "Snacks & Sweets Non-Halal"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "츄러스 간식"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8291229892674",
       "source_variant_id": "43914350624834",
       "variant_name": null,
@@ -10902,7 +11065,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -11016,6 +11178,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -11040,7 +11203,7 @@
       "name_clean": "Cooking Sauce Mirim",
       "price": 19.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cooking-sauce-mirim?variant=43914439032898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ab7cd0c3bd0c60acc2faf0421d93f2f7.jpg?v=1782982677",
       "source_categories": [
@@ -11055,6 +11218,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -11079,7 +11243,7 @@
       "name_clean": "Cooking Sauce Mirim",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cooking-sauce-mirim-1?variant=43914440409154",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/01d084a939a30afaa0b9c810e1ff9894.jpg?v=1782982680",
       "source_categories": [
@@ -11094,6 +11258,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -11287,7 +11452,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -11593,7 +11757,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -11845,7 +12008,7 @@
       "name_clean": "Crushed Pear Drink",
       "price": 4.0,
       "compare_at_price": 5.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/crushed-pear-drink?variant=43914509975618",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3640919551c5ed07a625f98f537b54ad.jpg?v=1782982922",
       "source_categories": [
@@ -11902,7 +12065,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "K•Fish",
         "Non-Halal",
         "Sauces Seasonings & Oils",
@@ -11928,7 +12090,7 @@
       "name_clean": "Cupban Hwangteh Gukbap",
       "price": 19.01,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cupban-hwangteh-gukbap?variant=43914519969858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/03711702602594e398567d4e9ade2d94.jpg?v=1782982964",
       "source_categories": [
@@ -11947,7 +12109,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -12044,6 +12205,47 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8291386458178",
+      "source_variant_id": "43914525016130",
+      "variant_name": null,
+      "name_raw": "Curry Powder (Medium Spicy)",
+      "name_clean": "Curry Powder (Medium Spicy)",
+      "price": 26.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/curry-powder-medium-spicy?variant=43914525016130",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/481e6fc9801441b5b16352ba40dd09f4.jpg?v=1782982984",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Meals",
+        "Non-Halal",
+        "Powder"
+      ],
+      "source_product_type": "Powder",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Instant Meals",
+        "Non-Halal"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant & Ready Meals Non-Halal",
+        "Instant Meals",
+        "Just Arrived from Korea",
+        "Non-Halal"
+      ],
+      "category_ids": [
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "카레 가루 (약간 매운맛)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8291387408450",
       "source_variant_id": "43914525966402",
       "variant_name": null,
@@ -12068,6 +12270,7 @@
       ],
       "source_collections": [
         "Cooking Ingredients & Spreads",
+        "Just Arrived from Korea",
         "Non-Halal",
         "Pantry & Food Essentials",
         "Pantry & Food Essentials Non-Halal"
@@ -12343,6 +12546,47 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8292371431490",
+      "source_variant_id": "43915603476546",
+      "variant_name": null,
+      "name_raw": "Dadam Mapa Tofu Sauce",
+      "name_clean": "Dadam Mapa Tofu Sauce",
+      "price": 11.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/dadam-mapa-tofu-sauce?variant=43915603476546",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/957371e9df63ae54e21034a6102fb7a3.jpg?v=1782985985",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal"
+      ],
+      "category_ids": [
+        "sauces",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "다담 마파두부 양념"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8292379492418",
       "source_variant_id": "43915611537474",
       "variant_name": null,
@@ -12365,7 +12609,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -12622,7 +12865,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles",
         "Sale",
         "Weekend Promotion"
@@ -12663,7 +12905,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -12750,6 +12991,46 @@
       ],
       "localized_names": {
         "ko": "해양심층수 새우젓"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8292429070402",
+      "source_variant_id": "43915664621634",
+      "variant_name": null,
+      "name_raw": "Dipping Sauce (Cheese)",
+      "name_clean": "Dipping Sauce (Cheese)",
+      "price": 18.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/dipping-sauce-cheese?variant=43915664621634",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/697b43c3ff3eb69c11f19b6f1fb6b65b.jpg?v=1782986191",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "찍어 먹는 소스 (치즈)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13316,7 +13597,6 @@
         "Seaweed"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "K•Fish",
         "Seaweed"
@@ -13534,7 +13814,6 @@
         "Seaweed"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "K•Fish",
         "Seaweed"
@@ -13763,7 +14042,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -14068,6 +14346,45 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8292611129410",
+      "source_variant_id": "43915856248898",
+      "variant_name": null,
+      "name_raw": "Farmers Aloe Vera Mango Drink",
+      "name_clean": "Farmers Aloe Vera Mango Drink",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/farmers-aloe-vera-mango-drink?variant=43915856248898",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1e7ac022ab457c805b7a87ca723b5254.jpg?v=1782987034",
+      "source_categories": [
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_product_type": "Beverage",
+      "source_tags": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "파머스 알로에베라 망고 음료"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8292611915842",
       "source_variant_id": "43915857002562",
       "variant_name": null,
@@ -14075,7 +14392,7 @@
       "name_clean": "Farmers Aloe Vera Original Drink",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-original-drink?variant=43915857002562",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d0b98ece7fd454a05abc0853a064d518.png?v=1782987038",
       "source_categories": [
@@ -14114,7 +14431,7 @@
       "name_clean": "Farmers Aloe Vera Pineapple",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-pineapple?variant=43915857985602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7c106bc72b951168a4a08027ca715cc9.jpg?v=1782987041",
       "source_categories": [
@@ -14153,7 +14470,7 @@
       "name_clean": "Farmers Aloe Vera Sabores Coconut Drink",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-sabores-coconut-drink?variant=43915859591234",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d08d7ad77119e46be64cc3475d126007.jpg?v=1782987049",
       "source_categories": [
@@ -14231,7 +14548,7 @@
       "name_clean": "Farmers Aloe Vera Watermelon",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/farmers-aloe-vera-watermelon?variant=43915861131330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb443fd68e9250a8e5b8f576d1b4dae1.jpg?v=1782987056",
       "source_categories": [
@@ -14885,7 +15202,6 @@
         "Frozen Non-Halal",
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -14925,7 +15241,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -15696,7 +16011,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -15962,7 +16276,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -16116,7 +16429,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -16282,7 +16594,7 @@
       "name_clean": "Gohan Desuyo Sauce",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/gohan-desuyo-sauce?variant=43916232294466",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/30a42e2a14d55c810c05aba58dc3e2bb.png?v=1782987993",
       "source_categories": [
@@ -16621,7 +16933,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -16701,7 +17012,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -16865,7 +17175,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -16910,7 +17219,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -16948,7 +17256,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -17133,7 +17440,6 @@
       ],
       "source_collections": [
         "Confectionery",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks & Sweets",
@@ -17173,7 +17479,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -18305,7 +18610,7 @@
       "name_clean": "Hetbahn Everyday Cooked Multigrain Rice",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/hetbahn-everyday-cooked-multigrain-rice?variant=43916553322562",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-14at8.40.30AM.jpg?v=1789361072",
       "source_categories": [
@@ -18325,7 +18630,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Rice & Grains"
       ],
@@ -18401,7 +18705,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -18686,7 +18989,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -18758,7 +19060,6 @@
         "Vinegar"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Vinegar"
       ],
@@ -18874,7 +19175,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -19316,7 +19616,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -19355,7 +19654,6 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -19434,7 +19732,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -19475,7 +19772,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Soups",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -19483,6 +19779,47 @@
       ],
       "localized_names": {
         "ko": "사골 즉석국 (사골 인스턴트 식품 / 국)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8293444223042",
+      "source_variant_id": "43917233094722",
+      "variant_name": null,
+      "name_raw": "Instant Soup Mix (Yukgejang)",
+      "name_clean": "Instant Soup Mix (Yukgejang)",
+      "price": 17.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/instant-soup-mix-yukgejang?variant=43917233094722",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/60396fdaf650c9bd59e60c333425d34c.jpg?v=1782989664",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Food",
+        "Instant Soups",
+        "Non-Halal"
+      ],
+      "source_product_type": "Instant Food",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Instant Soups",
+        "Non-Halal"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant & Ready Meals Non-Halal",
+        "Instant Soups",
+        "Just Arrived from Korea",
+        "Non-Halal"
+      ],
+      "category_ids": [
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "인스턴트 사골 육개장 믹스"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19830,7 +20167,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -19872,7 +20208,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -19914,7 +20249,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -19956,7 +20290,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -20117,7 +20450,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -20163,7 +20495,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -20434,7 +20765,6 @@
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip"
       ],
       "category_ids": [
@@ -20496,7 +20826,7 @@
       "name_clean": "Kabosu Beverage / Juice",
       "price": 66.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kabosu-beverage-juice?variant=43917560152130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b2e3df6accbabbaa34e24ef85eab651.jpg?v=1782990192",
       "source_categories": [
@@ -21094,7 +21424,7 @@
       "variant_name": null,
       "name_raw": "Kimchi Sabalmyun Instant Noodles",
       "name_clean": "Kimchi Sabalmyun Instant Noodles",
-      "price": 7.0,
+      "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kimchi-sabalmyun-instant-noodles?variant=43917652590658",
@@ -21473,7 +21803,7 @@
       "variant_name": null,
       "name_raw": "Kkokkal Cone Chips (Original)",
       "name_clean": "Kkokkal Cone Chips (Original)",
-      "price": 18.0,
+      "price": 21.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kkokkal-cone-chips-original?variant=43917702824002",
@@ -21576,7 +21906,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -21818,6 +22147,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8293896028226",
+      "source_variant_id": "43917810466882",
+      "variant_name": null,
+      "name_raw": "Kudzu Naengmyun",
+      "name_clean": "Kudzu Naengmyun",
+      "price": 37.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/kudzu-naengmyun?variant=43917810466882",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/eb197bf99ce8db9b8dd2c17f509558d3.webp?v=1790162182",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Noodle"
+      ],
+      "source_product_type": "Noodle",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "noodles",
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "칡냉면"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8293927354434",
       "source_variant_id": "43917849919554",
       "variant_name": null,
@@ -21972,7 +22338,7 @@
       "name_clean": "Pure Sesame Oil",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pure-sesame-oil?variant=43917863256130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dcfc7f539cb1f9671441a8b558b2e15c.png?v=1782990917",
       "source_categories": [
@@ -22311,7 +22677,6 @@
       "source_collections": [
         "Best Seller",
         "Chilled & Fresh",
-        "Just Arrived from Korea",
         "Rice Cake"
       ],
       "category_ids": [
@@ -22831,7 +23196,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -22854,7 +23218,7 @@
       "name_clean": "Malang Cow Milk",
       "price": 17.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/malang-cow-milk?variant=43918150795330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/54c3fa9b8c0a9ee57df28e415b4be9bb.jpg?v=1782991684",
       "source_categories": [
@@ -22871,6 +23235,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -22914,6 +23279,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -23353,7 +23719,7 @@
       "name_clean": "Master Kong Honey Jasmine Tea 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-honey-jasmine-tea-500ml?variant=43918215413826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9c16c00cbfc60808511b5ec68f7c869a.jpg?v=1782991870",
       "source_categories": [
@@ -23431,7 +23797,7 @@
       "name_clean": "Master Kong Iced Black Tea (Drink)",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-iced-black-tea-drink?variant=43918217871426",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/acdbf7e2c69be785ac533faeeb2c3447.jpg?v=1782991878",
       "source_categories": [
@@ -23470,7 +23836,7 @@
       "name_clean": "Master Kong Jasmine Tea 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-jasmine-tea-500ml?variant=43918219214914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6433b81c50c67a2ecf72eab788cb14c2.jpg?v=1782991882",
       "source_categories": [
@@ -23509,7 +23875,7 @@
       "name_clean": "Master Kong Peach Beverage / Juice 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-peach-beverage-juice-500ml?variant=43918220197954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/38438b2b18ba8652d80cb3f9127ff0fc.jpg?v=1782991886",
       "source_categories": [
@@ -23649,7 +24015,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Meat & Seafood",
         "Seafood"
@@ -23694,7 +24059,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Meat & Seafood",
         "Seafood"
@@ -24067,7 +24431,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -24294,7 +24657,6 @@
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip"
       ],
       "category_ids": [
@@ -24970,7 +25332,7 @@
       "name_clean": "Mushroom Cream Spaghetti Sauce",
       "price": 24.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mushroom-cream-spaghetti-sauce?variant=43918464254018",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b29bc233c7012d9863a79fa179757e4d.jpg?v=1782992677",
       "source_categories": [
@@ -24985,6 +25347,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -25032,7 +25395,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -25071,7 +25433,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -25182,7 +25543,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -25228,7 +25588,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -25274,7 +25633,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -25283,6 +25641,47 @@
       ],
       "localized_names": {
         "ko": "내장탕"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8294504464450",
+      "source_variant_id": "43918487191618",
+      "variant_name": null,
+      "name_raw": "Nagasaki Powder",
+      "name_clean": "Nagasaki Powder",
+      "price": 19.01,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/nagasaki-powder?variant=43918487191618",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6a19d4470d5f60bcd7ef833ff5e60ffc.jpg?v=1782992737",
+      "source_categories": [
+        "Non-Halal",
+        "Powder",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Powder",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "나가사키 가루"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -25383,8 +25782,7 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Household",
-        "Just Arrived from Korea"
+        "Household"
       ],
       "category_ids": [
         "household"
@@ -25419,8 +25817,7 @@
       ],
       "source_collections": [
         "Home & Living",
-        "Household",
-        "Just Arrived from Korea"
+        "Household"
       ],
       "category_ids": [
         "household"
@@ -25498,7 +25895,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -25521,7 +25917,7 @@
       "name_clean": "Neoguri Ramyun Mild Multi",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/neoguri-ramyun-mild-multi?variant=43918534312002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9954970ca84d99870478e20f3b992cf3.png?v=1782992854",
       "source_categories": [
@@ -25539,6 +25935,7 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
+        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -25578,7 +25975,6 @@
       "source_collections": [
         "Best Seller",
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -25724,7 +26120,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -26292,7 +26687,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -26494,7 +26888,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -26504,6 +26897,49 @@
       ],
       "localized_names": {
         "ko": "오란다 과자"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8294710214722",
+      "source_variant_id": "43918716895298",
+      "variant_name": null,
+      "name_raw": "Oreo O's",
+      "name_clean": "Oreo O's",
+      "price": 32.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/oreo-os?variant=43918716895298",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2eb927ce58c6d8915d869194b73f2232.jpg?v=1782993264",
+      "source_categories": [
+        "Cereal",
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Cereal",
+      "source_tags": [
+        "Cereal",
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Cereal",
+        "Just Arrived from Korea",
+        "Munch & Sip",
+        "Non-Halal",
+        "Snacks & Sweets",
+        "Snacks & Sweets Non-Halal"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "오레오 오즈"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -26754,7 +27190,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -26830,6 +27265,7 @@
       ],
       "source_collections": [
         "Canned Goods",
+        "Just Arrived from Korea",
         "K•Fish",
         "Non-Halal",
         "Pantry & Food Essentials",
@@ -26869,7 +27305,6 @@
       ],
       "source_collections": [
         "Cooking Oil",
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils"
       ],
       "category_ids": [
@@ -26904,7 +27339,6 @@
         "Seaweed"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "K•Fish",
         "Seaweed"
@@ -27088,7 +27522,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -27463,7 +27896,7 @@
       "name_clean": "Pantai Tom Yum Paste",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pantai-tom-yum-paste?variant=43918880604226",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ec645dc66cbd58af101da5e861230744.png?v=1782993708",
       "source_categories": [
@@ -27657,7 +28090,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -28453,7 +28885,6 @@
       "source_collections": [
         "Clearance Sale",
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles",
         "Sale"
       ],
@@ -28749,7 +29180,7 @@
       "name_clean": "Podo Bongbong, Grape Drink",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/podo-bongbong-grape-drink?variant=43919116664898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/af827efb8f2b240c122437a3d528df34.jpg?v=1782994414",
       "source_categories": [
@@ -29001,7 +29432,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -29039,7 +29469,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -29078,7 +29507,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -29196,7 +29624,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sale",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices",
@@ -29318,6 +29745,45 @@
       ],
       "localized_names": {
         "ko": "프리미엄 다크 간장"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295187939394",
+      "source_variant_id": "43919217819714",
+      "variant_name": null,
+      "name_raw": "Premium Caffe Latte Drink",
+      "name_clean": "Premium Caffe Latte Drink",
+      "price": 11.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/premium-caffe-latte-drink?variant=43919217819714",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fef822aaaf6853856e75ad3fa5ebaaca.jpg?v=1782994774",
+      "source_categories": [
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_product_type": "Beverage",
+      "source_tags": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "프리미엄 카페 라떼 음료"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -29459,7 +29925,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -29568,7 +30033,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -29591,7 +30055,7 @@
       "variant_name": null,
       "name_raw": "Ramyeon Bokki Instant Cup Noodles",
       "name_clean": "Ramyeon Bokki Instant Cup Noodles",
-      "price": 8.0,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ramyeon-bokki-instant-cup-noodles?variant=43919339552834",
@@ -29739,7 +30203,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -29968,7 +30431,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -30006,7 +30468,6 @@
       ],
       "source_collections": [
         "Best Seller",
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -30084,7 +30545,6 @@
       "source_collections": [
         "Best Seller",
         "Gochujang",
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "Korean Pastes",
         "Sauces Seasonings & Oils"
@@ -30166,6 +30626,47 @@
       ],
       "localized_names": {
         "ko": "최상급 쌀가루"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295400800322",
+      "source_variant_id": "43919437037634",
+      "variant_name": null,
+      "name_raw": "Rice Milk Original No Sugar Added",
+      "name_clean": "Rice Milk Original No Sugar Added",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/rice-milk-original-no-sugar-added?variant=43919437037634",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/acd02602e31414bf1aacf1a5d16b7748.jpg?v=1782995562",
+      "source_categories": [
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_product_type": "Beverage",
+      "source_tags": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
+      "category_ids": [
+        "drinks",
+        "rice-grains",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "라이스 밀크 오리지널 무설탕"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -30613,7 +31114,6 @@
       "source_collections": [
         "Beverages",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Tea Bags"
       ],
@@ -30818,7 +31318,7 @@
       "name_clean": "Seasoned Squid",
       "price": 29.51,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/seasoned-squid?variant=43919586558018",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6edf02d4a88a798938e2b88bc7b78a13.jpg?v=1782995968",
       "source_categories": [
@@ -30912,7 +31412,6 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -30937,7 +31436,7 @@
       "name_clean": "Sagori Gomtang Cup Noodles",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sagori-gomtang-cup-noodles?variant=43919604154434",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbb7a00b6a01501055daf1f25378e096.webp?v=1782996109",
       "source_categories": [
@@ -30978,7 +31477,7 @@
       "variant_name": null,
       "name_raw": "Sagori Gomtang Ramyun Multi",
       "name_clean": "Sagori Gomtang Ramyun Multi",
-      "price": 35.0,
+      "price": 37.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sagori-gomtang-ramyun-multi?variant=43919604187202",
@@ -31250,8 +31749,7 @@
       ],
       "source_collections": [
         "Dried Foods",
-        "Instant & Ready Meals",
-        "Just Arrived from Korea"
+        "Instant & Ready Meals"
       ],
       "category_ids": [
         "ready-meals"
@@ -31823,7 +32321,6 @@
         "Frozen",
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Sale",
         "Weekend Promotion"
       ],
@@ -31863,7 +32360,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -31902,7 +32398,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -32204,7 +32699,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -32252,6 +32746,49 @@
       ],
       "localized_names": {
         "ko": "매생이"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295571423298",
+      "source_variant_id": "43919613362242",
+      "variant_name": null,
+      "name_raw": "Seaweed Soup Ramyun Multi",
+      "name_clean": "Seaweed Soup Ramyun Multi",
+      "price": 35.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/seaweed-soup-ramyun-multi?variant=43919613362242",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/507e13ff969f0b936eba90e13b9977d1.jpg?v=1782996671",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Ramyun",
+        "Non-Halal",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_product_type": "Instant Ramyun",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Non-Halal",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant & Ready Meals Non-Halal",
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Ramyun & Instant Noodles"
+      ],
+      "category_ids": [
+        "noodles",
+        "seaweed",
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "미역국 라면 멀티"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -32323,7 +32860,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -32401,7 +32937,6 @@
       ],
       "source_collections": [
         "Cooking Oil",
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils"
       ],
       "category_ids": [
@@ -32421,7 +32956,7 @@
       "variant_name": null,
       "name_raw": "Sesame Ramyun Cup",
       "name_clean": "Sesame Ramyun Cup",
-      "price": 9.0,
+      "price": 11.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sesame-ramyun-cup?variant=43919615393858",
@@ -32480,7 +33015,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -32664,7 +33198,7 @@
       "name_clean": "Shin Ramyun Black Cup",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-black-cup?variant=43919616049218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2569ad1bbb445af603a399f7040e1b5d.webp?v=1782996865",
       "source_categories": [
@@ -32806,7 +33340,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -32969,7 +33502,6 @@
       ],
       "source_collections": [
         "Best Seller",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -33028,7 +33560,7 @@
       "name_clean": "Japanese Shishitou Pepper 100g (per pack)",
       "price": 30.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/japanese-shishitou-pepper-100g-per-pack?variant=43919618048066",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b3bc9a31e48d5343243d38ec2f00fcf0.png?v=1782996943",
       "source_categories": [
@@ -33155,7 +33687,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -33303,7 +33834,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -33649,7 +34179,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -33728,7 +34257,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -33870,7 +34398,7 @@
       "name_clean": "Songpyeon",
       "price": 39.0,
       "compare_at_price": 50.51,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/songpyeon?variant=43919633907778",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3f2a95873bdf06905339383305b2e226.jpg?v=1782997284",
       "source_categories": [
@@ -34008,6 +34536,7 @@
       ],
       "source_collections": [
         "Canned Goods",
+        "Just Arrived from Korea",
         "Non-Halal",
         "Pantry & Food Essentials",
         "Pantry & Food Essentials Non-Halal"
@@ -34300,7 +34829,7 @@
       "name_clean": "Squid Brand Fish Sauce",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/squid-brand-fish-sauce?variant=43919640461378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b57a27b972d0e4e9ddb16e11609302dd.jpg?v=1782997570",
       "source_categories": [
@@ -34858,7 +35387,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -34904,7 +35432,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -35037,7 +35564,7 @@
       "name_clean": "Sweet Corn Ice Cream Bar",
       "price": 4.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sweet-corn-ice-cream-bar?variant=43919648063554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7518da0ce51b64e724201480d0a8d560.jpg?v=1782997888",
       "source_categories": [
@@ -35162,7 +35689,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -35184,9 +35710,9 @@
       "variant_name": null,
       "name_raw": "Sweet rice snacks",
       "name_clean": "Sweet rice snacks",
-      "price": 21.0,
+      "price": 24.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sweet-rice-snacks?variant=43919648784450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5ebb8b08beb8f34667792a0fba3bc42b.jpg?v=1782997973",
       "source_categories": [
@@ -35203,6 +35729,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -35432,6 +35959,46 @@
       ],
       "localized_names": {
         "ko": "타피오카 전분"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295592329282",
+      "source_variant_id": "43919651700802",
+      "variant_name": null,
+      "name_raw": "Tartar Sauce",
+      "name_clean": "Tartar Sauce",
+      "price": 18.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/tartar-sauce?variant=43919651700802",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f8d0e7da8601f842d69c88a1b44f3af4.jpg?v=1782998145",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "타르타르 소스"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -35964,7 +36531,7 @@
       "name_clean": "Tico Dark Choco",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tico-dark-choco?variant=43919654977602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/35d9b84d6e07c83d034f5327948e4802.webp?v=1782998322",
       "source_categories": [
@@ -36376,7 +36943,7 @@
       "name_clean": "Tumsae Ramyun",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tumsae-ramyun?variant=43919656517698",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9eb961935c9e6bcfba233cb576289f68.webp?v=1782998491",
       "source_categories": [
@@ -36394,6 +36961,7 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
+        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -36432,7 +37000,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -36470,7 +37037,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -36627,7 +37193,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -36849,7 +37414,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -36999,7 +37563,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -37036,7 +37599,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -37073,7 +37635,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -37110,7 +37671,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -37323,7 +37883,7 @@
       "name_clean": "Xinghua Cooking Vinegar",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/xinghua-cooking-vinegar?variant=43919673294914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6bafcbe78119fb5462c796c0614516c5.jpg?v=1782999402",
       "source_categories": [
@@ -37414,7 +37974,6 @@
       ],
       "source_collections": [
         "Confectionery",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Sale",
         "Snacks & Sweets",
@@ -37833,7 +38392,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -37871,7 +38429,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -37894,7 +38451,7 @@
       "name_clean": "Yomamtte Plain Ice Cream Corn",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yomamtte-plain-ice-cream-corn?variant=43919675523138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1e51e109a9fab11714ff88e1431dd402.png?v=1782999559",
       "source_categories": [
@@ -37952,7 +38509,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -38924,7 +39480,7 @@
       "name_clean": "Brazil Pork Neck Sliced",
       "price": 50.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/brazil-pork-neck-sliced?variant=43919679848514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-11at2.56.04PM.jpg?v=1789124383",
       "source_categories": [
@@ -39199,7 +39755,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39238,7 +39793,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39277,7 +39831,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39316,7 +39869,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Snacks",
         "Snacks & Sweets",
@@ -39356,7 +39908,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39439,7 +39990,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -39556,7 +40106,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39595,7 +40144,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39634,7 +40182,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39673,7 +40220,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39712,7 +40258,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39751,7 +40296,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39790,7 +40334,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39829,7 +40372,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39868,7 +40410,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39907,7 +40448,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39946,7 +40486,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -39985,7 +40524,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -40299,7 +40837,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -40433,6 +40970,47 @@
       ],
       "localized_names": {
         "ko": "부산 돼지국밥"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295624048706",
+      "source_variant_id": "43919731621954",
+      "variant_name": null,
+      "name_raw": "Sagol Gomtang",
+      "name_clean": "Sagol Gomtang",
+      "price": 13.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/sagol-gomtang?variant=43919731621954",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d51cfd4b6a7d22da20cea712dc39c29f.jpg?v=1783001299",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Soups",
+        "Non-Halal",
+        "Soup"
+      ],
+      "source_product_type": "Soup",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Instant Soups",
+        "Non-Halal"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant & Ready Meals Non-Halal",
+        "Instant Soups",
+        "Just Arrived from Korea",
+        "Non-Halal"
+      ],
+      "category_ids": [
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "사골 곰탕"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -40588,6 +41166,7 @@
       ],
       "source_collections": [
         "Cooking Ingredients & Spreads",
+        "Just Arrived from Korea",
         "Non-Halal",
         "Pantry & Food Essentials",
         "Pantry & Food Essentials Non-Halal"
@@ -40626,7 +41205,6 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -40666,7 +41244,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -40705,7 +41282,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -41836,7 +42412,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -41916,7 +42491,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -42138,7 +42712,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -42495,6 +43068,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -43084,7 +43658,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -43125,7 +43698,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -43167,7 +43739,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -43208,7 +43779,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -43292,7 +43862,6 @@
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip"
       ],
       "category_ids": [
@@ -43335,7 +43904,6 @@
         "Beverages",
         "Coffee Sachets",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip"
       ],
       "category_ids": [
@@ -43654,7 +44222,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -43882,7 +44449,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -44517,6 +45083,7 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -44558,6 +45125,7 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -45123,7 +45691,6 @@
       "source_collections": [
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sale",
         "Weekend Promotion"
@@ -45317,7 +45884,6 @@
       ],
       "source_collections": [
         "Frozen",
-        "Just Arrived from Korea",
         "Sale",
         "Weekend Promotion"
       ],
@@ -45356,7 +45922,6 @@
       ],
       "source_collections": [
         "Frozen",
-        "Just Arrived from Korea",
         "Sale",
         "Weekend Promotion"
       ],
@@ -45515,7 +46080,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -46230,7 +46794,7 @@
       "name_clean": "Thai Fingerroot Grachai",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/thai-fingerroot-grachai?variant=43920063823938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbc44b10092cf7a05b10e59895532957.jpg?v=1783007998",
       "source_categories": [
@@ -46299,7 +46863,7 @@
       "name_clean": "Korean Hobak Goguma Sweet Potato (per kg)",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-hobak-goguma-sweet-potato-per-kg?variant=43920065232962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0c132f1261d5955a9483768524869cf2.jpg?v=1783008079",
       "source_categories": [
@@ -46461,7 +47025,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -46688,7 +47251,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Pantry & Food Essentials",
         "Sale",
@@ -46728,7 +47290,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Pantry & Food Essentials"
       ],
@@ -46766,7 +47327,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Pantry & Food Essentials",
         "Sale",
@@ -46812,7 +47372,6 @@
         "Canned Goods",
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "K•Fish",
         "Pantry & Food Essentials"
       ],
@@ -46851,7 +47410,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "K•Fish",
         "Pantry & Food Essentials"
       ],
@@ -46887,7 +47445,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "K•Fish",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
@@ -47360,7 +47917,7 @@
       "name_clean": "Hobak Goguma, Korean Sweet Potato L Size (Bulk)",
       "price": 75.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/hobak-goguma-korean-sweet-potato-l-size-bulk?variant=43920111697986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3f73b17f28a9453590150afb24634680.png?v=1783008929",
       "source_categories": [
@@ -47526,7 +48083,6 @@
         "Banchan & Side Dishes",
         "Chilled & Fresh",
         "Chilled & Fresh Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -47568,7 +48124,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -47609,7 +48164,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -47650,7 +48204,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -47692,7 +48245,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -47729,7 +48281,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -47793,7 +48344,7 @@
       "name_clean": "Saeupyo Seasoned Laver",
       "price": 5.5,
       "compare_at_price": 9.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/saeupyo-seasoned-laver?variant=43920123756610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/137846053fd9412637b19b0ee9fcefca.jpg?v=1783009246",
       "source_categories": [
@@ -47841,7 +48392,7 @@
       "name_clean": "Saeupyo Seasoned Green Laver",
       "price": 5.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/saeupyo-seasoned-green-laver?variant=43920123854914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/05008ee5675cce4e267696e9a236cb85.jpg?v=1783009250",
       "source_categories": [
@@ -47889,7 +48440,7 @@
       "name_clean": "Saeupyo Grape Oil Mixed Seasoned Laver",
       "price": 5.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/saeupyo-grape-oil-mixed-seasoned-laver?variant=43920123920450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/26dd6ab292eecc1ad62a9b665cb8b1f7.jpg?v=1783009254",
       "source_categories": [
@@ -49292,7 +49843,6 @@
       ],
       "source_collections": [
         "Canned Goods",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -49696,7 +50246,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -49735,7 +50284,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -49882,7 +50430,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -49959,7 +50506,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -50004,7 +50550,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -50051,7 +50596,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -50524,7 +51068,6 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils",
@@ -52323,7 +52866,6 @@
         "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces & Marinades",
         "Sauces Seasonings & Oils"
       ],
@@ -52402,7 +52944,6 @@
       ],
       "source_collections": [
         "Gochujang",
-        "Just Arrived from Korea",
         "Kitchen Essentials",
         "Korean Pastes",
         "Sauces Seasonings & Oils"
@@ -53004,6 +53545,48 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295801651266",
+      "source_variant_id": "43920362438722",
+      "variant_name": null,
+      "name_raw": "Fried Bean Curd",
+      "name_clean": "Fried Bean Curd",
+      "price": 16.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/fried-bean-curd-2?variant=43920362438722",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a8364da8c77efdccab0b6ae4d6e24712.jpg?v=1783012652",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Non-Halal",
+        "Side Dish",
+        "Tofu"
+      ],
+      "source_product_type": "Side Dish",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Non-Halal",
+        "Tofu"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Chilled & Fresh Non-Halal",
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Tofu"
+      ],
+      "category_ids": [
+        "kimchi-sides",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "두부튀김"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295801847874",
       "source_variant_id": "43920362733634",
       "variant_name": null,
@@ -53026,7 +53609,6 @@
       ],
       "source_collections": [
         "Flour & Baking",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -53097,7 +53679,6 @@
         "Soy Sauce"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Soy Sauce"
       ],
@@ -53533,7 +54114,6 @@
       ],
       "source_collections": [
         "Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Ready-to-Drink"
       ],
@@ -53655,7 +54235,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -53746,7 +54325,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -53971,7 +54549,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Pantry & Food Essentials",
         "Rice & Grains"
       ],
@@ -53988,6 +54565,88 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295834779714",
+      "source_variant_id": "43920444457026",
+      "variant_name": null,
+      "name_raw": "Wasabi Paste Mild",
+      "name_clean": "Wasabi Paste Mild",
+      "price": 17.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/wasabi-paste-mild?variant=43920444457026",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d84beeb354ee6230ec97e660e7552dc7.jpg?v=1783014082",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Seasonings & Spices",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "순한 고추냉이 페이스트"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295834943554",
+      "source_variant_id": "43920444883010",
+      "variant_name": null,
+      "name_raw": "Wasabi Paste",
+      "name_clean": "Wasabi Paste",
+      "price": 19.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/wasabi-paste-1?variant=43920444883010",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/21484b07f288229c591082aeeb27b757.jpg?v=1783014086",
+      "source_categories": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Seasonings & Spices",
+      "source_tags": [
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Just Arrived from Korea",
+        "Non-Halal",
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils",
+        "Sauces Seasonings & Oils Non-Halal"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "고추냉이 페이스트"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295835172930",
       "source_variant_id": "43920445112386",
       "variant_name": null,
@@ -53995,7 +54654,7 @@
       "name_clean": "Wasabi Paste 200pcs",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wasabi-paste-200pcs?variant=43920445112386",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d886979791c161ef10e91bdd0735d7f9.jpg?v=1783014094",
       "source_categories": [
@@ -54010,6 +54669,7 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
+        "Just Arrived from Korea",
         "Non-Halal",
         "Sauces Seasonings & Oils",
         "Sauces Seasonings & Oils Non-Halal",
@@ -55127,8 +55787,7 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Instant Meals",
-        "Just Arrived from Korea"
+        "Instant Meals"
       ],
       "category_ids": [
         "seaweed",
@@ -55243,7 +55902,6 @@
       ],
       "source_collections": [
         "Health & Wellness",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Pantry & Food Essentials",
         "Sale",
@@ -55536,7 +56194,6 @@
       "source_collections": [
         "Beverages",
         "Instant Beverages",
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Tea & Coffee Powders"
       ],
@@ -55633,7 +56290,7 @@
       "name_clean": "Sanchae Bibim Namul",
       "price": 13.0,
       "compare_at_price": 20.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sanchae-bibim-namul?variant=43920486367298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e4b18ec3d58da3cd3f954d133a8879ef.png?v=1783015161",
       "source_categories": [
@@ -55858,7 +56515,7 @@
       "name_clean": "Shrimp Head Snack Salted Egg",
       "price": 4.0,
       "compare_at_price": 8.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-salted-egg?variant=43920499081282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/75bcfda9f2aef615230f8b2d10cd0c17.webp?v=1783015415",
       "source_categories": [
@@ -56125,7 +56782,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -56163,7 +56819,6 @@
       ],
       "source_collections": [
         "Instant & Ready Meals",
-        "Just Arrived from Korea",
         "Ramyun & Instant Noodles"
       ],
       "category_ids": [
@@ -56260,7 +56915,7 @@
       "name_clean": "Ramune Lychee",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/ramune-lychee?variant=43920530276418",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/350484ec2b732d8ca10492436a896805.jpg?v=1783015909",
       "source_categories": [
@@ -57195,7 +57850,7 @@
       "name_clean": "Bronoir (Brownie Choco Chip Cookie)",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bronoir-brownie-choco-chip-cookie?variant=43920542367810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/85e96205fe31b9630405404883bff5b8.jpg?v=1783016375",
       "source_categories": [
@@ -57210,7 +57865,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -57452,7 +58106,7 @@
       "variant_name": null,
       "name_raw": "Shin Ramyun Toomba (Multi)",
       "name_clean": "Shin Ramyun Toomba (Multi)",
-      "price": 32.0,
+      "price": 35.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-toomba-multi?variant=43920565207106",
@@ -57629,7 +58283,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Non-Halal",
         "Snacks",
@@ -57670,7 +58323,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -57709,7 +58361,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -57889,7 +58540,7 @@
       "name_clean": "Wakamomo Large Baby Peach",
       "price": 90.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/wakamomo-large-baby-peach?variant=43920579100738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9099cd458773f7f34094c02ba594ceff.jpg?v=1783017548",
       "source_categories": [
@@ -58843,7 +59494,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Soups",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -58915,7 +59565,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -58989,7 +59638,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -59978,6 +60626,7 @@
       ],
       "source_collections": [
         "Cooking Ingredients & Spreads",
+        "Just Arrived from Korea",
         "Pantry & Food Essentials"
       ],
       "category_ids": [
@@ -61404,7 +62053,7 @@
       "name_clean": "Euro Strawberry Cake",
       "price": 12.0,
       "compare_at_price": 15.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/euro-strawberry-cake?variant=43920661839938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/00f12c8936e3b8038b6818dafb02b27d.webp?v=1783019893",
       "source_categories": [
@@ -62107,7 +62756,7 @@
       "name_clean": "White Popinac Seeds",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/white-popinac-seeds?variant=43920675962946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/df89fb55b05c9d4555b0f420d8061664.webp?v=1785483741",
       "source_categories": [
@@ -63561,7 +64210,6 @@
         "Snacks & Sweets"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Munch & Sip",
         "Snacks",
         "Snacks & Sweets"
@@ -63604,7 +64252,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -63645,7 +64292,6 @@
         "Dumplings",
         "Frozen",
         "Frozen Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -64496,7 +65142,7 @@
       "name_clean": "Striking Popping Candy Blueberry Flavor 15g",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/striking-popping-candy-blueberry-flavor-15g?variant=43920697983042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a363529b93fea032d3ec3d3446974409.webp?v=1785453453",
       "source_categories": [
@@ -64846,7 +65492,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Ready-to-Eat"
@@ -64888,7 +65533,6 @@
       "source_collections": [
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Ready-to-Eat"
@@ -65462,7 +66106,7 @@
       "name_clean": "Triple Chocolate Truffles 30g",
       "price": 14.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/triple-chocolate-truffles-30g?variant=43931089207362",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cbb5f1640c5661bb25d1046b8247517f.webp?v=1783202996",
       "source_categories": [
@@ -68047,7 +68691,7 @@
       "name_clean": "Peeled Quail Eggs",
       "price": 58.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/peeled-quail-eggs-1?variant=45023849250882",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6a2d388abfd2c54d8fe119e00009977c.webp?v=1787889786",
       "source_categories": [
@@ -68167,7 +68811,6 @@
         "Seasonings & Spices"
       ],
       "source_collections": [
-        "Just Arrived from Korea",
         "Sauces Seasonings & Oils",
         "Seasonings & Spices"
       ],
@@ -68263,7 +68906,7 @@
       "name_clean": "Korean Pork Intestines Combo",
       "price": 100.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-pork-intestines-combo?variant=45136942858306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRFPR87575.jpg?v=1788523037",
       "source_categories": [
@@ -68306,7 +68949,7 @@
       "name_clean": "Seasoned Onion Seaweed 5g",
       "price": null,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/seasoned-onion-seaweed-5g?variant=45138374033474",
       "source_image_url": null,
       "source_categories": [
@@ -68357,7 +69000,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Sale",
@@ -68401,7 +69043,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "Non-Halal"
       ],
       "category_ids": [
@@ -68447,7 +69088,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Sale",
@@ -68493,7 +69133,6 @@
         "Frozen",
         "Frozen Non-Halal",
         "Frozen Processed Foods",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Sale",
@@ -68542,7 +69181,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal"
       ],
@@ -68589,7 +69227,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal"
       ],
@@ -68674,7 +69311,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Soups",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal"
       ],
@@ -68715,7 +69351,6 @@
       "source_collections": [
         "Dumplings",
         "Frozen",
-        "Just Arrived from Korea",
         "New Arrivals"
       ],
       "category_ids": [
@@ -68760,7 +69395,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal"
       ],
@@ -68808,7 +69442,6 @@
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
         "Instant Meals",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal"
       ],
@@ -68944,7 +69577,7 @@
       "name_clean": "Tabchilli Kimchi - Classic Spicy",
       "price": 40.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/tabchilli-kimchi-classic-spicy?variant=45169698734146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b55d2d3f708b1a6be713a9e80e2e34b.webp?v=1789207531",
       "source_categories": [
@@ -69075,7 +69708,6 @@
         "Frozen Non-Halal",
         "Instant & Ready Meals",
         "Instant & Ready Meals Non-Halal",
-        "Just Arrived from Korea",
         "Non-Halal",
         "Ramyun & Instant Noodles"
       ],
@@ -69236,7 +69868,6 @@
       ],
       "source_collections": [
         "Health & Wellness",
-        "Just Arrived from Korea",
         "New Arrivals",
         "Non-Halal",
         "Pantry & Food Essentials",
