@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-24T00:31:35Z",
-    "product_count": 998,
-    "discovered_count": 998,
+    "fetched_at": "2026-09-25T00:34:17Z",
+    "product_count": 994,
+    "discovered_count": 994,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 998,
+    "image_count": 994,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 983/998 from 28 categories"
+      "source_categories 979/994 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 998,
-        "canonical_rows": 998,
-        "observed_products": 998,
-        "applied_products": 998,
-        "applied_rows": 998,
+        "canonical_products": 994,
+        "canonical_rows": 994,
+        "observed_products": 994,
+        "applied_products": 994,
+        "applied_rows": 994,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9148,
-        "last_attempt_at": "2026-09-24T00:49:33Z",
-        "last_success_at": "2026-09-24T00:49:33Z",
+        "hangul_ratio": 0.9155,
+        "last_attempt_at": "2026-09-25T00:48:28Z",
+        "last_success_at": "2026-09-25T00:48:28Z",
         "last_error": null
       }
     }
@@ -7754,29 +7754,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13817",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Rubber Gloves With Hook Size L",
-      "name_clean": "Rubber Gloves With Hook Size L",
-      "price": 12.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gm-clean-0007-rubber-gloves-with-hook-size-l-13817",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13370/image_1024/%5BGM-CLEAN-0007%5D%20Rubber%20Gloves%20With%20Hook%20Size%20L?unique=1710fe0",
-      "source_categories": [
-        "Household & Daily Goods",
-        "Kitchenware"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13818",
       "source_variant_id": null,
       "variant_name": null,
@@ -12225,32 +12202,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14551",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramen Cheese Multi 111G*4",
-      "name_clean": "OTTOGI Ramen Cheese Multi 111G*4",
-      "price": 20.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0070-ottogi-ramen-cheese-multi-111g4-14551",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14104/image_1024/%5BGR-RAMEN-0070%5D%20OTTOGI%20Ramen%20Cheese%20Multi%20111G*4?unique=b718674",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 치즈라면 111g*4"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14552",
       "source_variant_id": null,
       "variant_name": null,
@@ -15293,31 +15244,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17306",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OKF Farms Yougurt Peach 500ml",
-      "name_clean": "OKF Farms Yougurt Peach 500ml",
-      "price": 10.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809713914671-okf-farms-yougurt-peach-500ml-17306",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16841/image_1024/%5B8809713914671%5D%20OKF%20Farms%20Yougurt%20Peach%20500ml?unique=02c4934",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "OKF 팜스 요구르트 복숭아 500ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809713914671",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17307",
       "source_variant_id": null,
       "variant_name": null,
@@ -17669,33 +17595,6 @@
       ],
       "localized_names": {
         "ko": "브라질산 무피 대패삼겹살 700g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18028",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
-      "name_clean": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011004-brazilian-samgyeopsal-skinless-700g-non-halal-18028",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17563/image_1024/%5B2011004%5D%20Brazilian%20Samgyeopsal%20Skinless%20700G%20(Non-Halal)?unique=696342f",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "브라질산 무피 돼지삼겹살 700G (Non-Halal)"
       },
       "expiry_date": null,
       "promotion_label": null,
