@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-25T00:34:17Z",
-    "product_count": 1874,
-    "discovered_count": 1874,
+    "fetched_at": "2026-09-26T00:38:10Z",
+    "product_count": 1876,
+    "discovered_count": 1876,
     "page_count": 8,
-    "price_success_rate": 0.999466,
-    "image_count": 1872,
-    "image_coverage_rate": 0.998933,
+    "price_success_rate": 0.999467,
+    "image_count": 1874,
+    "image_coverage_rate": 0.998934,
     "warnings": [
-      "collections 96 indexed for 1857 products",
-      "source_collection_products 1857/1874 rows 1857/1874"
+      "collections 96 indexed for 1859 products",
+      "source_collection_products 1859/1876 rows 1859/1876"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1874,
-        "canonical_rows": 1874,
-        "observed_products": 1874,
-        "applied_products": 1874,
-        "applied_rows": 1874,
+        "canonical_products": 1876,
+        "canonical_rows": 1876,
+        "observed_products": 1876,
+        "applied_products": 1876,
+        "applied_rows": 1876,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9952,
-        "last_attempt_at": "2026-09-25T00:38:31Z",
-        "last_success_at": "2026-09-25T00:38:31Z",
+        "hangul_ratio": 0.9941,
+        "last_attempt_at": "2026-09-26T00:47:26Z",
+        "last_success_at": "2026-09-26T00:47:26Z",
         "last_error": null
       }
     }
@@ -82,7 +82,7 @@
       "name_clean": "Brazil Beef Bulgogi Sliced",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-bulgogi-sliced?variant=43912364195906",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b43ce231-81eb-402e-ba7f-4a3d396ca23dd5d9f73bc9cdc6aefe47a02f9b7f84a4_8dcf5a229db7c86f3b33d639a37e8bd5_IMG_0017.jpg?v=1788344267",
       "source_categories": [
@@ -118,7 +118,7 @@
       "name_clean": "Brazil Beef Shabu Shabu Thin Sliced",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-shabu-shabu-thin-sliced?variant=43912365047874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/be82d2c65486a3da56937cf702935121.webp?v=1785925250",
       "source_categories": [
@@ -224,7 +224,7 @@
       "name_clean": "Brazil Beef Mince",
       "price": 90.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-mince?variant=43912367996994",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b7302fefd1537cd06a71b23b0c563e3e.jpg?v=1782976432",
       "source_categories": [
@@ -1005,7 +1005,7 @@
       "name_clean": "Korean Nutari Oyster Mushroom(Pack)",
       "price": 19.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-nutari-oyster-mushroompack?variant=43912570699842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/12b59ecd9cb027425e2ac79ea807e738.jpg?v=1782977123",
       "source_categories": [
@@ -3858,7 +3858,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -5488,8 +5490,8 @@
       "variant_name": null,
       "name_raw": "Bibigo Mat Kimchi (Sliced)(PET)",
       "name_clean": "Bibigo Mat Kimchi (Sliced)(PET)",
-      "price": 23.0,
-      "compare_at_price": null,
+      "price": 19.01,
+      "compare_at_price": 23.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-mat-kimchi-slicedpet?variant=43913620979778",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a1e5689cb9ae949b83e12f71a926ccf6.jpg?v=1782980470",
@@ -5505,7 +5507,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -7573,8 +7577,8 @@
       "variant_name": null,
       "name_raw": "CJ Cabbage Kimchi (Whole)",
       "name_clean": "CJ Cabbage Kimchi (Whole)",
-      "price": 57.5,
-      "compare_at_price": null,
+      "price": 49.0,
+      "compare_at_price": 57.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-cabbage-kimchi-whole?variant=43913847504962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e113fdad492109ae38edd2aeb8c895a6.jpg?v=1782981124",
@@ -7590,7 +7594,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -7610,8 +7616,8 @@
       "variant_name": null,
       "name_raw": "CJ Cabbage Kimchi (Whole)",
       "name_clean": "CJ Cabbage Kimchi (Whole)",
-      "price": 110.0,
-      "compare_at_price": null,
+      "price": 94.0,
+      "compare_at_price": 110.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-cabbage-kimchi-whole-1?variant=43913848782914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e113fdad492109ae38edd2aeb8c895a6_d85b89ab-f86b-4cd4-a0ca-2f234f2fdc76.jpg?v=1782981128",
@@ -7627,7 +7633,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -7647,8 +7655,8 @@
       "variant_name": null,
       "name_raw": "CJ Chong Gak Radish Kimchi",
       "name_clean": "CJ Chong Gak Radish Kimchi",
-      "price": 33.49,
-      "compare_at_price": null,
+      "price": 29.0,
+      "compare_at_price": 33.49,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-chong-gak-radish-kimchi-2?variant=43913857204290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dbd1ddab61d02a0ef71a33ef87d9bad5.png?v=1782981150",
@@ -7664,7 +7672,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -7933,7 +7943,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-hetbahn-cooked-rice-1?variant=43913877160002",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8959594a7184504a8801320ed7648e52_7b701f36-2f4a-443d-9e42-68bf9eba4ecb.jpg?v=1782981203",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-25at3.34.59PM.jpg?v=1790336348",
       "source_categories": [
         "Instant & Ready Meals",
         "Ready To Eat",
@@ -8126,8 +8136,8 @@
       "variant_name": null,
       "name_raw": "CJ Kakdugi Cubed Radish Kimchi",
       "name_clean": "CJ Kakdugi Cubed Radish Kimchi",
-      "price": 26.5,
-      "compare_at_price": null,
+      "price": 23.0,
+      "compare_at_price": 26.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-kakdugi-cubed-radish-kimchi-1?variant=43913893937218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1dc97e7b8e760b8d20d85973f83777c6.jpg?v=1782981244",
@@ -8143,7 +8153,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -8547,7 +8559,7 @@
       "variant_name": null,
       "name_raw": "CJ Tasty Soy Tofu Pan",
       "name_clean": "CJ Tasty Soy Tofu Pan",
-      "price": 6.0,
+      "price": 6.01,
       "compare_at_price": 12.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-tasty-soy-tofu-pan?variant=43913931685954",
@@ -8565,6 +8577,8 @@
         "Best Seller",
         "Chilled & Fresh",
         "Just Arrived from Korea",
+        "Sale",
+        "Special Promotion",
         "Tofu"
       ],
       "category_ids": [
@@ -8584,7 +8598,7 @@
       "variant_name": null,
       "name_raw": "CJ Tasty Soy Tofu Soft",
       "name_clean": "CJ Tasty Soy Tofu Soft",
-      "price": 4.75,
+      "price": 4.5,
       "compare_at_price": 9.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-tasty-soy-tofu-soft?variant=43913933094978",
@@ -8602,6 +8616,8 @@
         "Best Seller",
         "Chilled & Fresh",
         "Just Arrived from Korea",
+        "Sale",
+        "Special Promotion",
         "Tofu"
       ],
       "category_ids": [
@@ -8621,7 +8637,7 @@
       "variant_name": null,
       "name_raw": "CJ Tasty Soy Tofu Stew",
       "name_clean": "CJ Tasty Soy Tofu Stew",
-      "price": 5.75,
+      "price": 5.5,
       "compare_at_price": 11.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-tasty-soy-tofu-stew?variant=43913934438466",
@@ -8639,6 +8655,8 @@
         "Best Seller",
         "Chilled & Fresh",
         "Just Arrived from Korea",
+        "Sale",
+        "Special Promotion",
         "Tofu"
       ],
       "category_ids": [
@@ -8695,8 +8713,8 @@
       "variant_name": null,
       "name_raw": "Yeolmoo Young Radish Kimchi",
       "name_clean": "Yeolmoo Young Radish Kimchi",
-      "price": 33.49,
-      "compare_at_price": null,
+      "price": 29.0,
+      "compare_at_price": 33.49,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yeolmoo-young-radish-kimchi?variant=43913941811266",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/81c2d4a7ffd27e04b7cbad807d2d38f2.jpg?v=1782981382",
@@ -8712,7 +8730,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -8959,8 +8979,8 @@
       "variant_name": null,
       "name_raw": "Canned Mackerel",
       "name_clean": "Canned Mackerel",
-      "price": 18.0,
-      "compare_at_price": null,
+      "price": 14.0,
+      "compare_at_price": 18.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/canned-mackerel?variant=43914069901378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bcf64725006801324cd3173d0bc19ac8.jpg?v=1782981705",
@@ -14032,8 +14052,8 @@
       "variant_name": null,
       "name_raw": "Dried Seaweed (For Instant Food / Soup)",
       "name_clean": "Dried Seaweed (For Instant Food / Soup)",
-      "price": 55.0,
-      "compare_at_price": null,
+      "price": 41.0,
+      "compare_at_price": 55.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/dried-seaweed-for-instant-food-soup?variant=43915747295298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7e887322afea45acf7f9f09f825e72c5.jpg?v=1782986526",
@@ -14104,8 +14124,8 @@
       "variant_name": null,
       "name_raw": "Dried Squid",
       "name_clean": "Dried Squid",
-      "price": 105.0,
-      "compare_at_price": null,
+      "price": 78.5,
+      "compare_at_price": 105.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/dried-squid-1?variant=43915750703170",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5857bd213e3042c969328cdc8eaa95c4.jpg?v=1782986548",
@@ -16149,7 +16169,7 @@
       "name_clean": "Frozen Salted Whole Octopus",
       "price": 130.0,
       "compare_at_price": 170.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/frozen-salted-whole-octopus?variant=43916037914690",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f3f2514bc0503c98378327a05634bf9e.jpg?v=1782987555",
       "source_categories": [
@@ -16453,9 +16473,9 @@
       "variant_name": null,
       "name_raw": "Gat Kimchi (Mustard Leaves Kimchi) 500g",
       "name_clean": "Gat Kimchi (Mustard Leaves Kimchi) 500g",
-      "price": 45.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
+      "price": 38.0,
+      "compare_at_price": 45.0,
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/gat-kimchi-mustard-leaves-kimchi-500g?variant=43916118556738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e46a255451647b19ef35e248cf60ce07.jpg?v=1782987738",
       "source_categories": [
@@ -16470,7 +16490,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -17739,8 +17761,8 @@
       "variant_name": null,
       "name_raw": "Green Onion Kimchi 300g",
       "name_clean": "Green Onion Kimchi 300g",
-      "price": 45.0,
-      "compare_at_price": null,
+      "price": 38.0,
+      "compare_at_price": 45.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/green-onion-kimchi-300g?variant=43916365856834",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/76a700e2f0ccbca4f3d2516fcfc1fabe.png?v=1782988318",
@@ -17756,7 +17778,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -20757,8 +20781,8 @@
       "variant_name": null,
       "name_raw": "Jongga Whole Cabbage Kimchi 1kg",
       "name_clean": "Jongga Whole Cabbage Kimchi 1kg",
-      "price": 57.5,
-      "compare_at_price": null,
+      "price": 49.0,
+      "compare_at_price": 57.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jongga-whole-cabbage-kimchi-1kg?variant=43917502742594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/23a80a97d7f35f2a667722ffe3b0b9de.png?v=1782990047",
@@ -20774,7 +20798,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -22053,7 +22079,7 @@
       "name_clean": "Kitkat Mini Strawberry Flavor",
       "price": 10.0,
       "compare_at_price": 24.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kitkat-mini-strawberry-flavor-1?variant=43917690961986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ba3fb0f1f56740c7bfd8b4acdcc2f38d.webp?v=1782990517",
       "source_categories": [
@@ -27581,8 +27607,8 @@
       "variant_name": null,
       "name_raw": "Ottogi Canned Tuna (For Kimchi Stew)",
       "name_clean": "Ottogi Canned Tuna (For Kimchi Stew)",
-      "price": 14.0,
-      "compare_at_price": null,
+      "price": 10.5,
+      "compare_at_price": 14.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ottogi-canned-tuna-for-kimchi-stew?variant=43918790623298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/77f979c3a6231e5e7bdc10c48a0acf5f.png?v=1782993441",
@@ -27659,8 +27685,8 @@
       "variant_name": null,
       "name_raw": "Ottogi Dried Cut Seaweed (For Instant Food / Soup)",
       "name_clean": "Ottogi Dried Cut Seaweed (For Instant Food / Soup)",
-      "price": 15.0,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 15.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ottogi-dried-cut-seaweed-for-instant-food-soup?variant=43918801764418",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bc641eb80308bd2148a62fee5574e771.png?v=1782993470",
@@ -30441,7 +30467,7 @@
       "name_clean": "QP Mayo",
       "price": 37.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/qp-mayo?variant=43919276146754",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b77e25c1146a8d3c474c16fa18532f5f.png?v=1782994994",
       "source_categories": [
@@ -33454,7 +33480,7 @@
       "name_clean": "Sesame Ramyun Cup",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sesame-ramyun-cup?variant=43919615393858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-15at3.47.33PM_1.jpg?v=1789472888",
       "source_categories": [
@@ -35175,7 +35201,7 @@
       "name_clean": "Spicy Fried Squid",
       "price": 32.0,
       "compare_at_price": 40.01,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/spicy-fried-squid?variant=43919638954050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/603f56d28f763063ff42dc53cf3e59e1.jpg?v=1782997455",
       "source_categories": [
@@ -36528,6 +36554,8 @@
         "Best Seller",
         "Chilled & Fresh",
         "Just Arrived from Korea",
+        "Sale",
+        "Special Promotion",
         "Tofu"
       ],
       "category_ids": [
@@ -38609,8 +38637,8 @@
       "variant_name": null,
       "name_raw": "Yakinori - Sea Laver",
       "name_clean": "Yakinori - Sea Laver",
-      "price": 48.0,
-      "compare_at_price": null,
+      "price": 36.0,
+      "compare_at_price": 48.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yakinori-sea-laver?variant=43919673622594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5db38b0272824afac32e6570d57eb6bd.jpg?v=1782999433",
@@ -41401,8 +41429,8 @@
       "variant_name": null,
       "name_raw": "Canned Saury",
       "name_clean": "Canned Saury",
-      "price": 34.0,
-      "compare_at_price": null,
+      "price": 26.0,
+      "compare_at_price": 34.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/canned-saury-2?variant=43919726641218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1a67d0921dcff2361fb6993f52787784.jpg?v=1783001276",
@@ -43798,7 +43826,7 @@
       "name_clean": "Dried Shiitake Mushroom (Slice)",
       "price": 48.0,
       "compare_at_price": 58.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dried-shiitake-mushroom-slice?variant=43919912009794",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/036c84c5a74de5c1a5fa565f2ca5ce6b.jpg?v=1783003919",
       "source_categories": [
@@ -46961,8 +46989,8 @@
       "variant_name": null,
       "name_raw": "Seaweed Salad",
       "name_clean": "Seaweed Salad",
-      "price": 36.0,
-      "compare_at_price": null,
+      "price": 27.0,
+      "compare_at_price": 36.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/seaweed-salad-1?variant=43920020766786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/50af14976ac17deef9b3b27c96e90a39.png?v=1783006411",
@@ -46999,8 +47027,8 @@
       "variant_name": null,
       "name_raw": "Wasabi Seaweed Salad",
       "name_clean": "Wasabi Seaweed Salad",
-      "price": 15.5,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 15.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wasabi-seaweed-salad?variant=43920020799554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a61611784527646e5e41adce17722aeb.png?v=1783006415",
@@ -47035,8 +47063,8 @@
       "variant_name": null,
       "name_raw": "Wasabi Seaweed Salad",
       "name_clean": "Wasabi Seaweed Salad",
-      "price": 38.0,
-      "compare_at_price": null,
+      "price": 29.0,
+      "compare_at_price": 38.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wasabi-seaweed-salad-1?variant=43920020996162",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9432d13b45d02322f27271440381f2cc.png?v=1783006420",
@@ -47081,8 +47109,8 @@
       "variant_name": null,
       "name_raw": "Yuzu Seaweed Salad",
       "name_clean": "Yuzu Seaweed Salad",
-      "price": 15.5,
-      "compare_at_price": null,
+      "price": 12.0,
+      "compare_at_price": 15.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yuzu-seaweed-salad?variant=43920021028930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c65d301409496db213589ebbf6e50605.png?v=1783006426",
@@ -47127,8 +47155,8 @@
       "variant_name": null,
       "name_raw": "Yuzu Seaweed Salad",
       "name_clean": "Yuzu Seaweed Salad",
-      "price": 38.0,
-      "compare_at_price": null,
+      "price": 29.0,
+      "compare_at_price": 38.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yuzu-seaweed-salad-1?variant=43920021061698",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b73198cfb275ba7a19f10ea828371279.png?v=1783006430",
@@ -47202,7 +47230,7 @@
       "name_clean": "Korean Fruits Gift Set (Apple, Pear & Shine Muscat)",
       "price": 330.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-fruits-gift-set-apple-pear-shine-muscat?variant=43920021585986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/75d0f0ffdd09294881e8f1890a4c949d.webp?v=1783006472",
       "source_categories": [
@@ -47911,7 +47939,7 @@
       "name_clean": "Korean Yellow Melon",
       "price": 120.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-yellow-melon?variant=43920090792002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/29c9ad09fc5c700daa7e2f2d8874db95.jpg?v=1783008525",
       "source_categories": [
@@ -48217,8 +48245,8 @@
       "variant_name": null,
       "name_raw": "Sampio Sea Salt",
       "name_clean": "Sampio Sea Salt",
-      "price": 37.0,
-      "compare_at_price": null,
+      "price": 28.0,
+      "compare_at_price": 37.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sampio-sea-salt?variant=43920100556866",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbdc1cdf3ac8be805f988d3abd54c8c0.jpg?v=1783008693",
@@ -48777,8 +48805,8 @@
       "variant_name": null,
       "name_raw": "Sea Salt",
       "name_clean": "Sea Salt",
-      "price": 70.0,
-      "compare_at_price": null,
+      "price": 55.0,
+      "compare_at_price": 70.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sea-salt-3?variant=43920117071938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a3100667ac7bd6ab3cd130ea0702d760.jpg?v=1783009004",
@@ -49180,7 +49208,7 @@
       "name_clean": "Saeupyo Seasoned Green Laver",
       "price": 5.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/saeupyo-seasoned-green-laver?variant=43920123854914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/05008ee5675cce4e267696e9a236cb85.jpg?v=1783009250",
       "source_categories": [
@@ -54054,8 +54082,8 @@
       "variant_name": null,
       "name_raw": "Mackerel Fillet",
       "name_clean": "Mackerel Fillet",
-      "price": 43.0,
-      "compare_at_price": null,
+      "price": 33.0,
+      "compare_at_price": 43.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mackerel-fillet-2?variant=43920360341570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d3af411c950b54f6d3146cd6829fa7be.png?v=1783012528",
@@ -54091,9 +54119,9 @@
       "variant_name": null,
       "name_raw": "Fermented Whole Cabbage Kimchi 1kg",
       "name_clean": "Fermented Whole Cabbage Kimchi 1kg",
-      "price": 57.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
+      "price": 40.01,
+      "compare_at_price": 57.5,
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/fermented-whole-cabbage-kimchi-1kg?variant=43920361095234",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a0090bf18db62377da5002e0d4cc496e.png?v=1783012593",
       "source_categories": [
@@ -54108,7 +54136,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54128,8 +54158,8 @@
       "variant_name": null,
       "name_raw": "Chonggak Kimchi Pony Tail Radish Kimchi",
       "name_clean": "Chonggak Kimchi Pony Tail Radish Kimchi",
-      "price": 37.5,
-      "compare_at_price": null,
+      "price": 31.5,
+      "compare_at_price": 37.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chonggak-kimchi-pony-tail-radish-kimchi?variant=43920361259074",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/826bd368d0e8b0dd36650b40bbef582e.png?v=1783012597",
@@ -54145,7 +54175,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54165,8 +54197,8 @@
       "variant_name": null,
       "name_raw": "Kaktugi Kimchi (Cut Radish Kimchi)",
       "name_clean": "Kaktugi Kimchi (Cut Radish Kimchi)",
-      "price": 24.0,
-      "compare_at_price": null,
+      "price": 20.5,
+      "compare_at_price": 24.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kaktugi-kimchi-cut-radish-kimchi?variant=43920361291842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7feba7818e27834ff1040777672dfd8c.png?v=1783012601",
@@ -54182,7 +54214,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54202,8 +54236,8 @@
       "variant_name": null,
       "name_raw": "Chonggak Kimchi (Pony Tail Radish Kimchi)",
       "name_clean": "Chonggak Kimchi (Pony Tail Radish Kimchi)",
-      "price": 57.5,
-      "compare_at_price": null,
+      "price": 49.0,
+      "compare_at_price": 57.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chonggak-kimchi-pony-tail-radish-kimchi-1?variant=43920361357378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fc620aa6cd19e2356da8ad0eaaecb39e.png?v=1783012610",
@@ -54219,7 +54253,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54239,8 +54275,8 @@
       "variant_name": null,
       "name_raw": "Yulmu Kimchi (Young Radish Leaves Kimchi)",
       "name_clean": "Yulmu Kimchi (Young Radish Leaves Kimchi)",
-      "price": 28.0,
-      "compare_at_price": null,
+      "price": 23.5,
+      "compare_at_price": 28.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yulmu-kimchi-young-radish-leaves-kimchi?variant=43920361422914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7d34c17f4c4226cf3a889136ee45e087.jpg?v=1783012615",
@@ -54256,7 +54292,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54276,8 +54314,8 @@
       "variant_name": null,
       "name_raw": "Poggi Kimchi (Whole Cabbage Kimchi)500g",
       "name_clean": "Poggi Kimchi (Whole Cabbage Kimchi)500g",
-      "price": 30.0,
-      "compare_at_price": null,
+      "price": 26.0,
+      "compare_at_price": 30.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/poggi-kimchi-whole-cabbage-kimchi500g?variant=43920361455682",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4eae524d12ebfb7b4389af7dea87fe1d.png?v=1783012619",
@@ -54293,7 +54331,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -54387,9 +54427,9 @@
       "variant_name": null,
       "name_raw": "Jeolla-do Poggi Kimchi (Whole Cabbage Kimchi) 1kg",
       "name_clean": "Jeolla-do Poggi Kimchi (Whole Cabbage Kimchi) 1kg",
-      "price": 57.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
+      "price": 49.0,
+      "compare_at_price": 57.5,
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/jeolla-do-poggi-kimchi-whole-cabbage-kimchi-1kg?variant=43920362373186",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3599730e0f9f3661bbb7c6367b6bcd91.png?v=1783012648",
       "source_categories": [
@@ -54404,7 +54444,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -57863,8 +57905,8 @@
       "variant_name": null,
       "name_raw": "Mat Kimchi (Cut Cabbage Kimchi)",
       "name_clean": "Mat Kimchi (Cut Cabbage Kimchi)",
-      "price": 55.0,
-      "compare_at_price": null,
+      "price": 46.0,
+      "compare_at_price": 55.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mat-kimchi-cut-cabbage-kimchi-3?variant=43920531521602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f7d5d1bdf2d2217cc851aea585efbcf3.jpg?v=1783015975",
@@ -57880,7 +57922,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -59064,7 +59108,7 @@
       "name_clean": "Red Ginseng Everyone Red",
       "price": 230.0,
       "compare_at_price": 300.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/red-ginseng-everyone-red-1?variant=43920565305410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/71ec16da1e117d2ca6d66b8754022f1a_4ad944d3-6bae-4548-9c81-c5ea04529894.jpg?v=1783017141",
       "source_categories": [
@@ -59576,7 +59620,7 @@
       "name_clean": "Tomato Pretz",
       "price": 6.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/tomato-pretz?variant=43920579461186",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c89022152e4ea2d4f6d82f69f42c29f2.jpg?v=1783017578",
       "source_categories": [
@@ -60173,7 +60217,7 @@
       "name_clean": "Red Ginseng Everyone Blue",
       "price": 230.0,
       "compare_at_price": 310.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/red-ginseng-everyone-blue-1?variant=43920590667842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6972427d7099669ef07e08ded9a8098d.jpg?v=1783017927",
       "source_categories": [
@@ -68232,8 +68276,8 @@
       "variant_name": null,
       "name_raw": "Mat Kimchi (Cut Cabbage Kimchi) 400g",
       "name_clean": "Mat Kimchi (Cut Cabbage Kimchi) 400g",
-      "price": 21.0,
-      "compare_at_price": null,
+      "price": 18.0,
+      "compare_at_price": 21.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mat-kimchi-cut-cabbage-kimchi-400g?variant=44547103522882",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ae106b23d8f2b30a90463f87bf4a9c88.webp?v=1785366912",
@@ -68249,7 +68293,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -68269,8 +68315,8 @@
       "variant_name": null,
       "name_raw": "CJ Napa Cabbage Kimchi (Sliced) 500g",
       "name_clean": "CJ Napa Cabbage Kimchi (Sliced) 500g",
-      "price": 30.0,
-      "compare_at_price": null,
+      "price": 26.0,
+      "compare_at_price": 30.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-napa-cabbage-kimchi-sliced-500g?variant=44547104243778",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7c99f24f2d8b523ac29e1a3dcf510d1a.webp?v=1785366916",
@@ -68286,7 +68332,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Just Arrived from Korea",
-        "Kimchi"
+        "Kimchi",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -68896,12 +68944,10 @@
         "Bundles & Sets",
         "Kitchen Essentials",
         "Munch & Sip",
-        "Sale",
         "Seaweed",
         "Seaweed Bundle",
         "Seaweed Snacks",
-        "Snacks & Sweets",
-        "Special Promotion"
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "seaweed",
@@ -70654,7 +70700,7 @@
       "name_clean": "Premium Hanwoo + Bulgogi Combo",
       "price": 350.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/premium-hanwoo-bulgogi-combo-2?variant=45179490926658",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ca27fcbcbae7a52e91071f6d4568fcce.webp?v=1789705086",
       "source_categories": [
@@ -70672,9 +70718,7 @@
       "source_collections": [
         "Beef",
         "Bundles & Sets",
-        "Meat & Seafood",
-        "Sale",
-        "Weekend Promotion"
+        "Meat & Seafood"
       ],
       "category_ids": [
         "meat-seafood"
@@ -70875,8 +70919,8 @@
       "variant_name": null,
       "name_raw": "Yakinori - Sea Laver",
       "name_clean": "Yakinori - Sea Laver",
-      "price": 90.0,
-      "compare_at_price": null,
+      "price": 70.0,
+      "compare_at_price": 90.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yakinori-sea-laver-1?variant=45239972593730",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/11ddcb5083f77d398d5eadd3d0336fcf.png?v=1789793414",
@@ -70981,8 +71025,8 @@
       "variant_name": null,
       "name_raw": "White Cabbage Kimchi (Pet)",
       "name_clean": "White Cabbage Kimchi (Pet)",
-      "price": 20.0,
-      "compare_at_price": null,
+      "price": 17.0,
+      "compare_at_price": 20.0,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kimchi-cabbage-copy?variant=45265038704706",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d5a55aee506a330117b7462d20b4090c.webp?v=1790254655",
@@ -70998,7 +71042,9 @@
       "source_collections": [
         "Chilled & Fresh",
         "Kimchi",
-        "New Arrivals"
+        "New Arrivals",
+        "Sale",
+        "Special Promotion"
       ],
       "category_ids": [
         "kimchi-sides",
@@ -71041,6 +71087,44 @@
       ],
       "category_ids": [
         "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8412939026498",
+      "source_variant_id": "45265343807554",
+      "variant_name": null,
+      "name_raw": "Premium Hanwoo + Bulgogi Combo (Set 2)",
+      "name_clean": "Premium Hanwoo + Bulgogi Combo (Set 2)",
+      "price": 350.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/premium-hanwoo-bulgogi-combo-set-2?variant=45265343807554",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ca27fcbcbae7a52e91071f6d4568fcce_aafa7d36-a17b-436b-9075-a9811652e3eb.webp?v=1790337848",
+      "source_categories": [
+        "Beef",
+        "Bundles & Sets",
+        "Meat & Seafood",
+        "Promotion Items"
+      ],
+      "source_product_type": "Promotion Items",
+      "source_tags": [
+        "Beef",
+        "Bundles & Sets",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Beef",
+        "Bundles & Sets",
+        "Meat & Seafood",
+        "Sale",
+        "Weekend Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -71111,6 +71195,40 @@
       "category_ids": [
         "drinks",
         "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8414672191554",
+      "source_variant_id": "45268532330562",
+      "variant_name": null,
+      "name_raw": "Potato Noodle Soup Ramyun (Imported)",
+      "name_clean": "Potato Noodle Soup Ramyun (Imported)",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/potato-noodle-soup-ramyun-imported-1?variant=45268532330562",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/240175347737a334aebc1680b766e2c6_325f7374-efc5-449b-aadf-d1f66c97c918.jpg?v=1790310249",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Ramyun",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_product_type": "Instant Ramyun",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
+      "category_ids": [
+        "noodles",
+        "ready-meals"
       ],
       "expiry_date": null,
       "promotion_label": null,
