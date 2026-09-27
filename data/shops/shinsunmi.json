@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-26T00:38:10Z",
-    "product_count": 990,
-    "discovered_count": 990,
+    "fetched_at": "2026-09-27T00:38:35Z",
+    "product_count": 992,
+    "discovered_count": 992,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 990,
+    "image_count": 992,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 975/990 from 28 categories"
+      "source_categories 977/992 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 990,
-        "canonical_rows": 990,
-        "observed_products": 990,
-        "applied_products": 990,
-        "applied_rows": 990,
+        "canonical_products": 992,
+        "canonical_rows": 992,
+        "observed_products": 992,
+        "applied_products": 992,
+        "applied_rows": 992,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9152,
-        "last_attempt_at": "2026-09-26T00:57:30Z",
-        "last_success_at": "2026-09-26T00:57:30Z",
+        "hangul_ratio": 0.9173,
+        "last_attempt_at": "2026-09-27T00:53:03Z",
+        "last_success_at": "2026-09-27T00:53:03Z",
         "last_error": null
       }
     }
@@ -4844,6 +4844,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13185",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Choco Stick – Almond 37G",
+      "name_clean": "LOTTE Choco Stick – Almond 37G",
+      "price": 5.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0041-lotte-choco-stick-almond-37g-13185",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12738/image_1024/%5BGR-SNACK-0041%5D%20LOTTE%20Choco%20Stick%20%E2%80%93%20Almond%2037G?unique=dd910b8",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "롯데 아몬드빼빼로 37G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13187",
       "source_variant_id": null,
       "variant_name": null,
@@ -4878,7 +4903,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0044-lotte-sweet-biscuits-chik-choc-120g-13188",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12741/image_1024/%5BGR-SNACK-0044%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Chik%20Choc%20120G?unique=8b44ea7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12741/image_1024/%5BGR-SNACK-0044%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Chik%20Choc%20120G?unique=bb951ae",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -4962,6 +4987,31 @@
       ],
       "localized_names": {
         "ko": "롯데 빠다코코넛 100G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13207",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Pepero Crunky 39G",
+      "name_clean": "LOTTE Snack – Pepero Crunky 39G",
+      "price": 5.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0063-lotte-snack-pepero-crunky-39g-13207",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12760/image_1024/%5BGR-SNACK-0063%5D%20LOTTE%20Snack%20%E2%80%93%20Pepero%20Crunky%2039G?unique=762426b",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 빼빼로 크런키 39G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5475,6 +5525,81 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13278",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BASKIN Cube – Chocolate 55G",
+      "name_clean": "BASKIN Cube – Chocolate 55G",
+      "price": 6.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0134-baskin-cube-chocolate-55g-13278",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12831/image_1024/%5BGR-SNACK-0134%5D%20BASKIN%20Cube%20%E2%80%93%20Chocolate%2055G?unique=1283987",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "초콜릿무스 큐브 55G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13279",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BASKIN Cube – Cheese Cake 52G",
+      "name_clean": "BASKIN Cube – Cheese Cake 52G",
+      "price": 6.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0135-baskin-cube-cheese-cake-52g-13279",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12832/image_1024/%5BGR-SNACK-0135%5D%20BASKIN%20Cube%20%E2%80%93%20Cheese%20Cake%2052G?unique=b1bef32",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "뉴욕치즈케이크 큐브 52G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13280",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BASKIN Cube – Strawberry 52G",
+      "name_clean": "BASKIN Cube – Strawberry 52G",
+      "price": 6.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0136-baskin-cube-strawberry-52g-13280",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12833/image_1024/%5BGR-SNACK-0136%5D%20BASKIN%20Cube%20%E2%80%93%20Strawberry%2052G?unique=da97f1c",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "베리베리스트로베리 큐브 52G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13281",
       "source_variant_id": null,
       "variant_name": null,
@@ -5543,6 +5668,31 @@
       ],
       "localized_names": {
         "ko": "초콜릿 무스 콘스낵 54G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13285",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BASKIN Crunch – Banana Jubilee 60G",
+      "name_clean": "BASKIN Crunch – Banana Jubilee 60G",
+      "price": 5.6,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0141-baskin-crunch-banana-jubilee-60g-13285",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12838/image_1024/%5BGR-SNACK-0141%5D%20BASKIN%20Crunch%20%E2%80%93%20Banana%20Jubilee%2060G?unique=f6e3e51",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "바나나 쥬빌레 크런치(60g)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -11782,29 +11932,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14532",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "REAL SOFT Cheesecake Chocolate 70G",
-      "name_clean": "REAL SOFT Cheesecake Chocolate 70G",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-snack-0019-real-soft-cheesecake-chocolate-70g-14532",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14085/image_1024/%5BFR-SNACK-0019%5D%20REAL%20SOFT%20Cheesecake%20Chocolate%2070G?unique=722cc38",
-      "source_categories": [
-        "Cheesecake",
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14534",
       "source_variant_id": null,
       "variant_name": null,
@@ -12145,6 +12272,32 @@
       ],
       "localized_names": {
         "ko": "오뚜기 진라면 매운맛 120*5"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "14551",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "OTTOGI Ramen Cheese Multi 111G*4",
+      "name_clean": "OTTOGI Ramen Cheese Multi 111G*4",
+      "price": 20.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-ramen-0070-ottogi-ramen-cheese-multi-111g4-14551",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14104/image_1024/%5BGR-RAMEN-0070%5D%20OTTOGI%20Ramen%20Cheese%20Multi%20111G*4?unique=6761782",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "오뚜기 치즈라면 111g*4"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13731,30 +13884,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "16004",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Binggrae Banana Flavored Milk Drink 200ml",
-      "name_clean": "Binggrae Banana Flavored Milk Drink 200ml",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/769828221591-binggrae-banana-flavored-milk-drink-200ml-16004",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15539/image_1024/%5B769828221591%5D%20Binggrae%20Banana%20Flavored%20Milk%20Drink%20200ml?unique=954b92f",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0769828221591",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "16008",
       "source_variant_id": null,
       "variant_name": null,
@@ -13777,32 +13906,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801105117578",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "16018",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Binggrae Banana Flavored Milk Drink 6*200ml",
-      "name_clean": "Binggrae Banana Flavored Milk Drink 6*200ml",
-      "price": 29.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/binggrae-banana-milk-6x200ml-16018",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15553/image_1024/%5BGR-BEV-0149%5D%20Binggrae%20Banana%20Flavored%20Milk%20Drink%206*200ml?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "localized_names": {
-        "ko": "빙그레 멸균 바나나우유_수출용 6*200ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
@@ -17276,7 +17379,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801242651188-cj-fish-cake-square-1kg-18013",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=f01ebae",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17548/image_1024/%5B8801242651188%5D%20CJ%20Fish%20Cake%20(Square)%201kg?unique=a79319d",
       "source_categories": [
         "Frozen Food",
         "Promotion"
@@ -17445,33 +17548,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18025",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Rolled Thin-Sliced Moksal 700g (non-halal)",
-      "name_clean": "Brazilian Rolled Thin-Sliced Moksal 700g (non-halal)",
-      "price": 32.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011001-brazilian-rolled-thin-sliced-moksal-700g-non-halal-18025",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17560/image_1024/%5B2011001%5D%20Brazilian%20Rolled%20Thin-Sliced%20Moksal%20700g%20(non-halal)?unique=696342f",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "브라질산 돼지고기 롤링 대패 목살 700G (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18026",
       "source_variant_id": null,
       "variant_name": null,
@@ -17535,7 +17611,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011005-brazilian-minced-dwaeji-500g-non-halal-18029",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17564/image_1024/%5B2011005%5D%20Brazilian%20Minced%20Dwaeji%20500G%20(Non-Halal)?unique=696342f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17564/image_1024/%5B2011005%5D%20Brazilian%20Minced%20Dwaeji%20500G%20(Non-Halal)?unique=1815ecb",
       "source_categories": [
         "Frozen Food",
         "Newly Arrived Products",
@@ -17590,7 +17666,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011007-brazilian-samgyeopsal-block-skinless-1kg-non-halal-18031",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17566/image_1024/%5B2011007%5D%20Brazilian%20Samgyeopsal%20Block%20(Skinless)%201kg%20(Non-Halal)?unique=696342f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17566/image_1024/%5B2011007%5D%20Brazilian%20Samgyeopsal%20Block%20(Skinless)%201kg%20(Non-Halal)?unique=23533c8",
       "source_categories": [
         "Frozen Food",
         "Newly Arrived Products",
@@ -17629,33 +17705,6 @@
       ],
       "localized_names": {
         "ko": "신선미 방앗간 고추장삼겹살 구이 양념 1kg (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18033",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Brazilian Samgyeopsal Cubes for Stew 500g (Non-Halal)",
-      "name_clean": "Brazilian Samgyeopsal Cubes for Stew 500g (Non-Halal)",
-      "price": 27.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011009-brazilian-samgyeopsal-cubes-for-stew-500g-non-halal-18033",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17568/image_1024/%5B2011009%5D%20Brazilian%20Samgyeopsal%20Cubes%20for%20Stew%20500g%20(Non-Halal)?unique=696342f",
-      "source_categories": [
-        "Frozen Food",
-        "Newly Arrived Products",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "브라질산 삼겹살 찌개용 500G (Non-Halal)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -24423,8 +24472,8 @@
       "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/031146700110-nongshim-onion-rings-50g-18607",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18142/image_1024/%5B031146700110%5D%20NONGSHIM%20Onion%20Rings%2050g?unique=1c269e0",
+      "url": "https://shinsunmi.ae/shop/031146202119-nongshim-onion-rings-50g-18607",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18142/image_1024/%5B031146202119%5D%20NONGSHIM%20Onion%20Rings%2050g?unique=eca08f9",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -24436,7 +24485,7 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "0031146700110",
+      "gtin_candidate": "0031146202119",
       "price_status": "valid"
     },
     {
@@ -24448,8 +24497,8 @@
       "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/031146045747-nongshim-cuttlefish-snack-55g-18608",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18143/image_1024/%5B031146045747%5D%20NONGSHIM%20Cuttlefish%20Snack%2055g?unique=0471f14",
+      "url": "https://shinsunmi.ae/shop/031146215768-nongshim-cuttlefish-snack-55g-18608",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18143/image_1024/%5B031146215768%5D%20NONGSHIM%20Cuttlefish%20Snack%2055g?unique=c97c5ea",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -24461,7 +24510,7 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "0031146045747",
+      "gtin_candidate": "0031146215768",
       "price_status": "valid"
     },
     {
@@ -24473,8 +24522,8 @@
       "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/031146047857-nongshim-tako-chips-octopus-flavor-60g-18609",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18144/image_1024/%5B031146047857%5D%20NONGSHIM%20Tako%20Chips%20Octopus%20Flavor%2060g?unique=a67b57e",
+      "url": "https://shinsunmi.ae/shop/031146201105-nongshim-tako-chips-octopus-flavor-60g-18609",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18144/image_1024/%5B031146201105%5D%20NONGSHIM%20Tako%20Chips%20Octopus%20Flavor%2060g?unique=4e6315c",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -24486,7 +24535,7 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "0031146047857",
+      "gtin_candidate": "0031146201105",
       "price_status": "valid"
     },
     {
@@ -24525,7 +24574,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007830483-bibigo-wang-gyoza-dumplings-420g-non-halal-18611",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18146/image_1024/%5B8801007830483%5D%20BIBIGO%20Wang%20Gyoza%20Dumplings%20420g%20(Non-Halal)?unique=8859213",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18146/image_1024/%5B8801007830483%5D%20BIBIGO%20Wang%20Gyoza%20Dumplings%20420g%20(Non-Halal)?unique=6efa20c",
       "source_categories": [
         "Frozen Food",
         "Non-Muslim",
@@ -24644,33 +24693,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007795751",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18616",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Mini Tteokgalbi 490g (Non-Halal)",
-      "name_clean": "BIBIGO Mini Tteokgalbi 490g (Non-Halal)",
-      "price": 35.98,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007361666-bibigo-mini-tteokgalbi-490g-non-halal-18616",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18151/image_1024/%5B8801007361666%5D%20BIBIGO%20Mini%20Tteokgalbi%20490g%20(Non-Halal)?unique=9cdc8c2",
-      "source_categories": [
-        "Frozen Food",
-        "Non-Muslim",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "비비고 한입 떡갈비 490g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007361666",
       "price_status": "valid"
     },
     {
@@ -24993,6 +25015,31 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801052059549",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18633",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shrimp Flavored Crackers 75g (Import)",
+      "name_clean": "NONGSHIM Shrimp Flavored Crackers 75g (Import)",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/031146200139-nongshim-shrimp-flavored-crackers-75g-import-18633",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.template/18633/image_1024/%5B031146200139%5D%20NONGSHIM%20Shrimp%20Flavored%20Crackers%2075g%20(Import)?unique=9554872",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "농심 새우깡 75g (Import)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0031146200139",
       "price_status": "valid"
     }
   ]

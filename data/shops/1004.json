@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-26T00:38:10Z",
-    "product_count": 1876,
-    "discovered_count": 1876,
+    "fetched_at": "2026-09-27T00:38:35Z",
+    "product_count": 1879,
+    "discovered_count": 1879,
     "page_count": 8,
-    "price_success_rate": 0.999467,
-    "image_count": 1874,
-    "image_coverage_rate": 0.998934,
+    "price_success_rate": 0.999468,
+    "image_count": 1877,
+    "image_coverage_rate": 0.998936,
     "warnings": [
-      "collections 96 indexed for 1859 products",
-      "source_collection_products 1859/1876 rows 1859/1876"
+      "collections 96 indexed for 1878 products",
+      "source_collection_products 1878/1879 rows 1878/1879"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1876,
-        "canonical_rows": 1876,
-        "observed_products": 1876,
-        "applied_products": 1876,
-        "applied_rows": 1876,
+        "canonical_products": 1879,
+        "canonical_rows": 1879,
+        "observed_products": 1879,
+        "applied_products": 1879,
+        "applied_rows": 1879,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9941,
-        "last_attempt_at": "2026-09-26T00:47:26Z",
-        "last_success_at": "2026-09-26T00:47:26Z",
+        "hangul_ratio": 0.9936,
+        "last_attempt_at": "2026-09-27T00:42:49Z",
+        "last_success_at": "2026-09-27T00:42:49Z",
         "last_error": null
       }
     }
@@ -154,7 +154,7 @@
       "name_clean": "Brazil Beef Bones Sliced",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brazil-beef-bones-sliced?variant=43912366063682",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb98cfb72840ba0b3d10197a580f2caf.jpg?v=1782976423",
       "source_categories": [
@@ -408,9 +408,9 @@
       "variant_name": null,
       "name_raw": "Shimeji Mushroom Brown",
       "name_clean": "Shimeji Mushroom Brown",
-      "price": 5.5,
+      "price": 6.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shimeji-mushroom-brown?variant=43912395030594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7c5ff1649d45312f106e6e72b46c30db.jpg?v=1782976549",
       "source_categories": [
@@ -445,9 +445,9 @@
       "variant_name": null,
       "name_raw": "Shimeji Mushroom White",
       "name_clean": "Shimeji Mushroom White",
-      "price": 5.5,
+      "price": 6.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shimeji-mushroom-white?variant=43912396013634",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/92504579debc5f4335495977c57df390.jpg?v=1782976553",
       "source_categories": [
@@ -470,43 +470,6 @@
       ],
       "localized_names": {
         "ko": "표고버섯 흰색"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8289343275074",
-      "source_variant_id": "43912399126594",
-      "variant_name": null,
-      "name_raw": "Shiitake Mushroom",
-      "name_clean": "Shiitake Mushroom",
-      "price": 10.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://1004gourmet.com/products/shiitake-mushroom?variant=43912399126594",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9cb69992033b66234b225cc52f7b77b1.png?v=1782976568",
-      "source_categories": [
-        "Chilled & Fresh",
-        "Fresh Vegetables",
-        "Vegetables"
-      ],
-      "source_product_type": "Vegetables",
-      "source_tags": [
-        "Chilled & Fresh",
-        "Fresh Vegetables"
-      ],
-      "source_collections": [
-        "Chilled & Fresh",
-        "Fresh Vegetables",
-        "Fruits & Vegetables"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "localized_names": {
-        "ko": "표고버섯"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -968,7 +931,7 @@
       "name_clean": "Korean Chili, Chungyang Gochu",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-chili-chungyang-gochu?variant=43912569323586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb10cac1a6915f749e3290fa026086c0.jpg?v=1782977119",
       "source_categories": [
@@ -1079,7 +1042,7 @@
       "name_clean": "Korean Danhobak Sweet Pumpkin",
       "price": 90.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-danhobak-sweet-pumpkin?variant=43912573845570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ced037266304fe720c30e80c67dd174d.jpg?v=1782977132",
       "source_categories": [
@@ -1382,7 +1345,7 @@
       "name_clean": "Thai Hot Basil",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hot-basil?variant=43912896938050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6e862cb03f15c2c6c33e9a2fccd6e8d9.jpg?v=1782977967",
       "source_categories": [
@@ -1531,7 +1494,7 @@
       "name_clean": "Thai Galangal",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/thai-galangal?variant=43912905719874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2982551768d1219f6e7847c7545cf6d7.jpg?v=1782977988",
       "source_categories": [
@@ -2506,7 +2469,7 @@
       "name_clean": "Korean Pengy Enoki Mushroom",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-pengy-enoki-mushroom?variant=43913168257090",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/EnokiKorea.png?v=1789728323",
       "source_categories": [
@@ -3307,17 +3270,22 @@
       "url": "https://1004gourmet.com/products/animal-free-3-meal-udon-with-instant-soup?variant=43913351200834",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d3cb491eb196c0c78ba083853c1d6810.png?v=1782979249",
       "source_categories": [
-        "Instant Food",
+        "Instant & Ready Meals",
+        "Instant Meals",
         "Noodle"
       ],
       "source_product_type": "Noodle",
       "source_tags": [
-        "Instant Food",
-        "Noodle"
+        "Instant & Ready Meals",
+        "Instant Meals"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Instant Meals"
+      ],
       "category_ids": [
-        "noodles"
+        "noodles",
+        "ready-meals"
       ],
       "localized_names": {
         "ko": "동물성 재료를 사용하지 않은 3분 우동 (인스턴트 우동)"
@@ -3412,19 +3380,28 @@
       "variant_name": null,
       "name_raw": "Apple Juice",
       "name_clean": "Apple Juice",
-      "price": 13.0,
+      "price": 14.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/apple-juice?variant=43913366732866",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f55d2c1edee8047aa93c5dc666a1b427.webp?v=1782979349",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -3523,7 +3500,7 @@
       "name_clean": "Korean Assorted Ssam Vegetable",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-assorted-ssam-vegetable?variant=43913402744898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/39696c232bd2affd06d92dcaedaf8490.jpg?v=1782979570",
       "source_categories": [
@@ -5625,7 +5602,7 @@
       "name_clean": "Bibigo Snack Gim, Seasoned Seaweed (Sesame)",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bibigo-snack-gim-seasoned-seaweed-sesame?variant=43913627140162",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/86450d35b2c92247ddaa8379bfd7c5e2.png?v=1782980489",
       "source_categories": [
@@ -6705,7 +6682,7 @@
       "name_clean": "Black Rice",
       "price": 67.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/black-rice?variant=43913700769858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6bb475782df3aec5c59cd7dbad1648e9.png?v=1782980721",
       "source_categories": [
@@ -7696,7 +7673,7 @@
       "name_clean": "CJ Corn Oil",
       "price": 27.0,
       "compare_at_price": 35.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-corn-oil?variant=43913858875458",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/884d1583634dd1a5a5dbf6efeed41567.jpg?v=1782981154",
       "source_categories": [
@@ -7774,7 +7751,7 @@
       "name_clean": "CJ Cupbahn Chicken Hot Mayo with Rice",
       "price": 21.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-cupbahn-chicken-hot-mayo-with-rice?variant=43913862840386",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1c594abb99867d7450b80faea4e51cfe.jpg?v=1782981164",
       "source_categories": [
@@ -8056,7 +8033,7 @@
       "name_clean": "CJ Instant Black Rice",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-instant-black-rice?variant=43913885646914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1f286d37f0f040f113691fcae7f71268.jpg?v=1782981225",
       "source_categories": [
@@ -8943,7 +8920,7 @@
       "name_clean": "Cheeza Camembert Cheese Biscuit",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cheeza-camembert-cheese-biscuit?variant=43914056990786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8735dd8e01197e09b0b7a930c55548ed.webp?v=1782981674",
       "source_categories": [
@@ -9165,7 +9142,7 @@
       "name_clean": "Cantabile Double Mango Flavored Ade",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cantabile-double-mango-flavored-ade?variant=43914091036738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8d92695835e6d0f5a9995101a3cb270f.png?v=1782981758",
       "source_categories": [
@@ -10043,7 +10020,7 @@
       "name_clean": "Cheeza Cheddar Cheese Biscuit",
       "price": 12.0,
       "compare_at_price": 15.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cheeza-cheddar-cheese-biscuit?variant=43914185736258",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d1a4bdb8c30ce3bd6f9f27cb49049849.webp?v=1782981999",
       "source_categories": [
@@ -12303,7 +12280,7 @@
       "name_clean": "Cupban Hwangteh Gukbap",
       "price": 19.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cupban-hwangteh-gukbap?variant=43914519969858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/03711702602594e398567d4e9ade2d94.jpg?v=1782982964",
       "source_categories": [
@@ -12846,7 +12823,7 @@
       "name_clean": "Daesang Curry (Mango & Banana)",
       "price": 17.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/daesang-curry-mango-banana?variant=43915613405250",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6965ec2b425ade22d92ed2f9a307cbea.jpg?v=1782986018",
       "source_categories": [
@@ -13725,7 +13702,7 @@
       "name_clean": "Dried Anchovy (S) Jiri",
       "price": 43.99,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dried-anchovy-s-jiri?variant=43915722195010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ed52c24425eea2b776d05e8e3028303b.png?v=1782986405",
       "source_categories": [
@@ -14054,7 +14031,7 @@
       "name_clean": "Dried Seaweed (For Instant Food / Soup)",
       "price": 41.0,
       "compare_at_price": 55.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dried-seaweed-for-instant-food-soup?variant=43915747295298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7e887322afea45acf7f9f09f825e72c5.jpg?v=1782986526",
       "source_categories": [
@@ -16438,7 +16415,7 @@
       "name_clean": "Gari Shouga, Sushi Ginger (White)",
       "price": 32.55,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/gari-shouga-sushi-ginger-white-2?variant=43916106170434",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/80105d010910907e6e10c6e89398ffc0.jpg?v=1782987703",
       "source_categories": [
@@ -16556,7 +16533,7 @@
       "name_clean": "Ginger Extract",
       "price": 35.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ginger-extract?variant=43916142018626",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/59c21ec836873b7d3bfc15b90c386a5b.jpg?v=1782987799",
       "source_categories": [
@@ -16710,7 +16687,7 @@
       "name_clean": "Finest Glutinous Rice Flour",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/finest-glutinous-rice-flour?variant=43916173443138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/097e56cc52eb86bc1deec51fe52c0e60.png?v=1782987869",
       "source_categories": [
@@ -16821,14 +16798,22 @@
       "url": "https://1004gourmet.com/products/gogo-no-kocha-milk-tea?variant=43916223250498",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/49ea321b3df6efa215b0d44beb16b467.jpg?v=1782987985",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_collections": [
+        "Beverages",
         "Clearance Sale",
+        "Munch & Sip",
+        "Ready-to-Drink",
         "Sale"
       ],
       "category_ids": [
@@ -16851,7 +16836,7 @@
       "name_clean": "Gohan Desuyo Sauce",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/gohan-desuyo-sauce?variant=43916232294466",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/30a42e2a14d55c810c05aba58dc3e2bb.png?v=1782987993",
       "source_categories": [
@@ -17538,7 +17523,7 @@
       "name_clean": "Granulated Chicken Bouillon",
       "price": 45.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/granulated-chicken-bouillon?variant=43916342984770",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsApp_Image_2026-08-25_at_11.15.28_AM__1_-removebg-preview.png?v=1787642281",
       "source_categories": [
@@ -17918,17 +17903,22 @@
       "url": "https://1004gourmet.com/products/greentea-soba-noodle?variant=43916389711938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2be626cf8a7f11f410327f0a70308934.jpg?v=1782988384",
       "source_categories": [
-        "Instant Food",
-        "Noodle"
+        "Instant & Ready Meals",
+        "Noodle",
+        "Ramyun & Instant Noodles"
       ],
       "source_product_type": "Noodle",
       "source_tags": [
-        "Instant Food",
-        "Noodle"
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
       "category_ids": [
-        "noodles"
+        "noodles",
+        "ready-meals"
       ],
       "localized_names": {
         "ko": "녹차 소바면"
@@ -18169,15 +18159,22 @@
       "url": "https://1004gourmet.com/products/hajikami-shouga-m-ginger-roots?variant=43916476874818",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e93f5af6399cbb778174b16b760b9b79.jpg?v=1782988580",
       "source_categories": [
-        "Pickle"
+        "Chilled & Fresh",
+        "Pickle",
+        "Pickles"
       ],
       "source_product_type": "Pickle",
       "source_tags": [
-        "Pickle"
+        "Chilled & Fresh",
+        "Pickles"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Pickles"
+      ],
       "category_ids": [
-        "kimchi-sides"
+        "kimchi-sides",
+        "chilled"
       ],
       "localized_names": {
         "ko": "하지카미 쇼가 M (생강 뿌리)"
@@ -19059,21 +19056,26 @@
       "name_clean": "Hokkaido Yuzu Shio Ramen",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/hokkaido-yuzu-shio-ramen?variant=43916569280578",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/18a3617559c86c5995c36c4dfca276a4.png?v=1782988838",
       "source_categories": [
-        "Instant Food",
-        "Noodle"
+        "Instant & Ready Meals",
+        "Noodle",
+        "Ramyun & Instant Noodles"
       ],
       "source_product_type": "Noodle",
       "source_tags": [
-        "Instant Food",
-        "Noodle"
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
       "category_ids": [
-        "noodles"
+        "noodles",
+        "ready-meals"
       ],
       "localized_names": {
         "ko": "홋카이도 유자 시오 라멘"
@@ -20137,19 +20139,28 @@
       "variant_name": null,
       "name_raw": "Japanese White Peach Juice",
       "name_clean": "Japanese White Peach Juice",
-      "price": 12.0,
+      "price": 16.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/japanese-white-peach-juice?variant=43917355876418",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ae96ef0ddd23ccc4805f9a9a52cc1bd3.webp?v=1782989787",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -21183,17 +21194,25 @@
       "url": "https://1004gourmet.com/products/kaiso-salad-mix?variant=43917563428930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b59a2f53d8b6a335625348a848d9c48f.jpg?v=1782990201",
       "source_categories": [
-        "Seaweed"
+        "Munch & Sip",
+        "Seaweed",
+        "Seaweed Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Seaweed",
       "source_tags": [
-        "Seaweed"
+        "Munch & Sip",
+        "Seaweed Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
-        "Seaweed"
+        "Munch & Sip",
+        "Seaweed Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
-        "seaweed"
+        "seaweed",
+        "snacks"
       ],
       "localized_names": {
         "ko": "카이소 샐러드 믹스"
@@ -21387,19 +21406,25 @@
       "variant_name": null,
       "name_raw": "Katakuriko",
       "name_clean": "Katakuriko",
-      "price": 29.0,
+      "price": 32.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/katakuriko?variant=43917597081666",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e47ca47722f46934b69ac83e3bad79fb.jpg?v=1782990282",
       "source_categories": [
+        "Flour & Baking",
+        "Pantry & Food Essentials",
         "Powder"
       ],
       "source_product_type": "Powder",
       "source_tags": [
-        "Powder"
+        "Flour & Baking",
+        "Pantry & Food Essentials"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Flour & Baking",
+        "Pantry & Food Essentials"
+      ],
       "category_ids": [
         "other"
       ],
@@ -21491,7 +21516,7 @@
       "name_clean": "Kenko Creamy Goma Dressing",
       "price": 48.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kenko-creamy-goma-dressing?variant=43917611499586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8df2d5eede57db69594cc82be091a7db.png?v=1782990320",
       "source_categories": [
@@ -21666,7 +21691,7 @@
       "name_clean": "Thick Teriyaki Sauce",
       "price": 26.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thick-teriyaki-sauce?variant=43917634568258",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9e6ea01ab031d83a5abcdcc0423f5303.jpg?v=1782990379",
       "source_categories": [
@@ -21852,7 +21877,7 @@
       "name_clean": "King Dragon Rice Stick 10mm",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/king-dragon-rice-stick-10mm?variant=43917663502402",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ea44b8912667f290daa4233e3f06449b.png?v=1782990450",
       "source_categories": [
@@ -22322,7 +22347,7 @@
       "name_clean": "Knorr Granulated Chicken Bouillon 2kg",
       "price": 116.55,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/knorr-granulated-chicken-bouillon-2kg?variant=43917719863362",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c8358512b26077a451741cafbb338a18.jpg?v=1782990584",
       "source_categories": [
@@ -22403,21 +22428,18 @@
       "url": "https://1004gourmet.com/products/konnyaku-kyoei?variant=43917755285570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f36a7c3f3a76826d0926389a350f67e6.jpg?v=1782990670",
       "source_categories": [
-        "Frozen",
-        "Frozen Processed",
+        "Chilled & Fresh",
         "Processed Food"
       ],
       "source_product_type": "Processed Food",
       "source_tags": [
-        "Frozen",
-        "Frozen Processed"
+        "Chilled & Fresh"
       ],
       "source_collections": [
-        "Frozen",
-        "Frozen Processed Foods"
+        "Chilled & Fresh"
       ],
       "category_ids": [
-        "frozen"
+        "chilled"
       ],
       "localized_names": {
         "ko": "곤약(교에이)"
@@ -22507,7 +22529,7 @@
       "name_clean": "LA Galbi Gift Set",
       "price": 320.0,
       "compare_at_price": 374.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/la-galbi-gift-set?variant=43917849919554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1662d152a3e98276ce0823c2515a6e45.png?v=1782990883",
       "source_categories": [
@@ -22760,7 +22782,7 @@
       "name_clean": "Chicken Oil",
       "price": 13.65,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chicken-oil?variant=43917881049154",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/85802793c6450a577095c17cdac589c6.jpg?v=1782990962",
       "source_categories": [
@@ -23415,7 +23437,7 @@
       "name_clean": "Maesil Plum Drink",
       "price": 8.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/maesil-plum-drink?variant=43918136606786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0440e7a57814ec9e90f6a339c386a561.jpg?v=1782991646",
       "source_categories": [
@@ -23998,7 +24020,7 @@
       "name_clean": "Master Kong Green Tea 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-green-tea-500ml?variant=43918214594626",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ab96902e7bdc8a9d5bc1aa8fff4b888d.jpg?v=1782991866",
       "source_categories": [
@@ -24076,7 +24098,7 @@
       "name_clean": "Master Kong Ice Sugar Sydney 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-ice-sugar-sydney-500ml?variant=43918216626242",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/729142e2404fe5577abe2dbf6996d2a4.jpg?v=1782991874",
       "source_categories": [
@@ -24232,7 +24254,7 @@
       "name_clean": "Master Kong Plum Sour Beverage / Juice 500ml",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/master-kong-plum-sour-beverage-juice-500ml?variant=43918221279298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8852cae68f44eaabfe036afcf05eacd2.jpg?v=1782991890",
       "source_categories": [
@@ -24663,15 +24685,23 @@
       "url": "https://1004gourmet.com/products/milky-candy?variant=43918289371202",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4a8e76101498b14b4039bc0316e2401f.png?v=1782992124",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Clearance Sale",
-        "Sale"
+        "Confectionery",
+        "Munch & Sip",
+        "Sale",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -26462,7 +26492,7 @@
       "name_clean": "Nongfu Spring Grape Oolong Tea",
       "price": 6.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nongfu-spring-grape-oolong-tea?variant=43918601257026",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/30cc8d349317eb3ec57e08807e0b15ee.jpg?v=1782993023",
       "source_categories": [
@@ -26501,7 +26531,7 @@
       "name_clean": "Nongfu Spring Grapefruit Jasmine Tea",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nongfu-spring-grapefruit-jasmine-tea?variant=43918602928194",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/664617e27139de8a7453b0e38484d3fb.jpg?v=1782993027",
       "source_categories": [
@@ -26540,7 +26570,7 @@
       "name_clean": "Nongfu Spring Lemon Tea",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nongfu-spring-lemon-tea?variant=43918604369986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/90f6c33616c66dacce07b00003775bd1.jpg?v=1782993031",
       "source_categories": [
@@ -26579,7 +26609,7 @@
       "name_clean": "Nongfu Spring Peach Oolong Tea",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nongfu-spring-peach-oolong-tea?variant=43918606008386",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b2527d3cb7a059ca1522a3fd04e8115f.jpg?v=1782993035",
       "source_categories": [
@@ -26701,13 +26731,21 @@
       "url": "https://1004gourmet.com/products/noriten-snack-light-salt-flavor?variant=43918613872706",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3389f6f07dc139c5b03db44ccbe8e196.png?v=1782993055",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -26725,19 +26763,27 @@
       "variant_name": null,
       "name_raw": "Noriten Snack Soy Sauce Flavor",
       "name_clean": "Noriten Snack Soy Sauce Flavor",
-      "price": 42.0,
+      "price": 46.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/noriten-snack-soy-sauce-flavor?variant=43918615871554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/15463a95414876598636b8970863d88b.png?v=1782993059",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "sauces",
         "snacks"
@@ -26762,13 +26808,21 @@
       "url": "https://1004gourmet.com/products/noriten-snack-wasabi-flavor?variant=43918617673794",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d85fb02db11eb044b9c887ddbaa006ea.png?v=1782993064",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -27235,19 +27289,28 @@
       "variant_name": null,
       "name_raw": "Organic Ginger Ale Can",
       "name_clean": "Organic Ginger Ale Can",
-      "price": 7.0,
+      "price": 8.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/organic-ginger-ale-can?variant=43918733672514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b1b158515874c7eb2bd1b05e835b0d76.jpg?v=1782993300",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
       "category_ids": [
         "drinks"
       ],
@@ -28013,7 +28076,7 @@
       "name_clean": "Panko Bread Crumb",
       "price": 36.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/panko-bread-crumb?variant=43918870085698",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7b00a5d4dc2fa411a1b9303b78842cdb.png?v=1782993661",
       "source_categories": [
@@ -28153,7 +28216,7 @@
       "name_clean": "Pantai Red Curry Paste",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pantai-red-curry-paste?variant=43918875000898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/37967ee6845a945cbec2b674bc8c2215.png?v=1782993685",
       "source_categories": [
@@ -28188,7 +28251,7 @@
       "name_clean": "Pantai Spring Roll Sauce",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pantai-spring-roll-sauce?variant=43918877458498",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/66ac9b71bc4ad6bc5eeeb686342b3498.png?v=1782993695",
       "source_categories": [
@@ -29736,7 +29799,7 @@
       "name_clean": "Pollack Roe, Salted",
       "price": 35.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pollack-roe-salted?variant=43919131803714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6ae668ed4bd29899415c7a16d5396b0c.jpg?v=1782994483",
       "source_categories": [
@@ -31203,7 +31266,7 @@
       "name_clean": "Rice Paper (Square 22x22cm)",
       "price": 19.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/rice-paper-square-22x22cm?variant=43919438807106",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/303ee660fef28181a35b96eae87fe4e8.png?v=1782995570",
       "source_categories": [
@@ -31277,7 +31340,7 @@
       "name_clean": "Rice Syrup",
       "price": 88.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/rice-syrup?variant=43919456632898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/07a6c15dadf9b3ad77d171f8f89f7432.jpg?v=1782995630",
       "source_categories": [
@@ -32518,47 +32581,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8295568441410",
-      "source_variant_id": "43919607529538",
-      "variant_name": null,
-      "name_raw": "Sapporo Ramen Miso Flavor",
-      "name_clean": "Sapporo Ramen Miso Flavor",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/sapporo-ramen-miso-flavor?variant=43919607529538",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d217a75fc296a9ed1a7defead40e5216.jpg?v=1782996389",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Non-Halal",
-        "Noodle",
-        "Ramyun & Instant Noodles"
-      ],
-      "source_product_type": "Noodle",
-      "source_tags": [
-        "Instant & Ready Meals",
-        "Non-Halal",
-        "Ramyun & Instant Noodles"
-      ],
-      "source_collections": [
-        "Instant & Ready Meals",
-        "Instant & Ready Meals Non-Halal",
-        "Non-Halal",
-        "Ramyun & Instant Noodles"
-      ],
-      "category_ids": [
-        "noodles",
-        "ready-meals"
-      ],
-      "localized_names": {
-        "ko": "삿포로 라멘 미소맛"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8295568539714",
       "source_variant_id": "43919607627842",
       "variant_name": null,
@@ -32640,24 +32662,23 @@
       "url": "https://1004gourmet.com/products/satohs-kirimochi-rice-cake?variant=43919607726146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7a337dca87a326e1b3191507e479289f.jpg?v=1782996408",
       "source_categories": [
-        "Munch & Sip",
-        "Snacks",
-        "Snacks & Sweets"
+        "Chilled & Fresh",
+        "Rice Cake",
+        "Snacks"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Munch & Sip",
-        "Snacks",
-        "Snacks & Sweets"
+        "Chilled & Fresh",
+        "Rice Cake"
       ],
       "source_collections": [
-        "Munch & Sip",
-        "Snacks",
-        "Snacks & Sweets"
+        "Chilled & Fresh",
+        "Rice Cake"
       ],
       "category_ids": [
         "snacks",
-        "rice-grains"
+        "rice-grains",
+        "chilled"
       ],
       "localized_names": {
         "ko": "사토 키리모찌 (찹쌀떡)"
@@ -33093,7 +33114,7 @@
       "name_clean": "Seasoned Shredded Squid Wasabi",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/seasoned-shredded-squid-wasabi?variant=43919612084290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2107d7fc2d7a606d72293bea3a32f3cf.jpg?v=1782996623",
       "source_categories": [
@@ -33480,7 +33501,7 @@
       "name_clean": "Sesame Ramyun Cup",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sesame-ramyun-cup?variant=43919615393858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-15at3.47.33PM_1.jpg?v=1789472888",
       "source_categories": [
@@ -33967,7 +33988,7 @@
       "name_clean": "Shinzzang",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/shinzzang?variant=43919617654850",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8fbcdcc1f2ee9c3bd7201259fb588a6c.jpg?v=1782996902",
       "source_categories": [
@@ -36051,7 +36072,7 @@
       "name_clean": "Sweet Corn Ice Cream Bar",
       "price": 4.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sweet-corn-ice-cream-bar?variant=43919648063554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7518da0ce51b64e724201480d0a8d560.jpg?v=1782997888",
       "source_categories": [
@@ -37059,7 +37080,7 @@
       "name_clean": "Tico Dark Choco",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/tico-dark-choco?variant=43919654977602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/35d9b84d6e07c83d034f5327948e4802.webp?v=1782998322",
       "source_categories": [
@@ -37206,7 +37227,7 @@
       "name_clean": "Tokyo Ramen Shoyu Flavor",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/tokyo-ramen-shoyu-flavor?variant=43919655272514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/eb418290a33fc024922bf8584714d10b.jpg?v=1782998359",
       "source_categories": [
@@ -38488,7 +38509,7 @@
       "name_clean": "Xinghua Cooking Vinegar",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/xinghua-cooking-vinegar?variant=43919673294914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6bafcbe78119fb5462c796c0614516c5.jpg?v=1782999402",
       "source_categories": [
@@ -39015,7 +39036,7 @@
       "name_clean": "Yomamtte Plain Ice Cream Corn",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yomamtte-plain-ice-cream-corn?variant=43919675523138",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1e51e109a9fab11714ff88e1431dd402.png?v=1782999559",
       "source_categories": [
@@ -39358,7 +39379,7 @@
       "name_clean": "Yuzu Ponzu",
       "price": 36.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yuzu-ponzu?variant=43919677259842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6f74a092720d691c25884dd0752c045e.jpg?v=1782999686",
       "source_categories": [
@@ -40081,17 +40102,26 @@
       "name_clean": "Milk and Coffee Pet",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/milk-and-coffee-pet?variant=43919680372802",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a34aede77cf9d86cb883e48515b4b442.jpg?v=1782999922",
       "source_categories": [
-        "Beverage"
+        "Beverage",
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
       "source_product_type": "Beverage",
       "source_tags": [
-        "Beverage"
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Beverages",
+        "Munch & Sip",
+        "Ready-to-Drink"
+      ],
       "category_ids": [
         "drinks",
         "chilled"
@@ -40150,7 +40180,7 @@
       "name_clean": "Shin Ramyun Stir Fry",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shin-ramyun-stir-fry?variant=43919681060930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/68271a9ec666c65721aab873d02914b5.webp?v=1782999966",
       "source_categories": [
@@ -41120,7 +41150,7 @@
       "name_clean": "Brazil Pork Loin Ribs Bone-in (Pork Baby Ribs/Short Ribs) [B/S]",
       "price": 52.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/brazil-pork-loin-ribs-bone-in-pork-baby-ribs-short-ribs-b-s?variant=43919722676290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5c95aa01188971366b3b5c2181933024_1be4548c-ef7d-4412-be94-b9d1fd008637.jpg?v=1783001153",
       "source_categories": [
@@ -41239,7 +41269,7 @@
       "name_clean": "Plant-Based Okinawa Wafu Dashi Ramen (1 Serving)",
       "price": 5.0,
       "compare_at_price": 9.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/plant-based-okinawa-wafu-dashi-ramen-1-serving?variant=43919725396034",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fd31cfa315c1147d4f97e3ab59f00abb.jpg?v=1783001181",
       "source_categories": [
@@ -41362,15 +41392,22 @@
       "url": "https://1004gourmet.com/products/mintia-mint-wild-and-cool?variant=43919725789250",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f9708d0a580763ebf12a65413c73c28f.jpg?v=1783001199",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Clearance Sale",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -43455,47 +43492,12 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8295647838274",
-      "source_variant_id": "43919864856642",
-      "variant_name": null,
-      "name_raw": "Dark Brown Sugar",
-      "name_clean": "Dark Brown Sugar",
-      "price": 250.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://1004gourmet.com/products/dark-brown-sugar?variant=43919864856642",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9f4ca02d7e7a43ab95d0221e1af8b766.jpg?v=1783002757",
-      "source_categories": [
-        "Sauces & Seasonings & Oils",
-        "Seasonings & Spices"
-      ],
-      "source_product_type": "Seasonings & Spices",
-      "source_tags": [
-        "Sauces & Seasonings & Oils",
-        "Seasonings & Spices"
-      ],
-      "source_collections": [
-        "Sauces Seasonings & Oils",
-        "Seasonings & Spices"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "흑설탕"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8295647871042",
       "source_variant_id": "43919864889410",
       "variant_name": null,
       "name_raw": "S&B Chili Oil La-Yu",
       "name_clean": "S&B Chili Oil La-Yu",
-      "price": 120.0,
+      "price": 130.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/s-b-chili-oil-la-yu-1?variant=43919864889410",
@@ -43826,7 +43828,7 @@
       "name_clean": "Dried Shiitake Mushroom (Slice)",
       "price": 48.0,
       "compare_at_price": 58.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/dried-shiitake-mushroom-slice?variant=43919912009794",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/036c84c5a74de5c1a5fa565f2ca5ce6b.jpg?v=1783003919",
       "source_categories": [
@@ -44741,7 +44743,7 @@
       "name_clean": "Ice Sweet Americano",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/ice-sweet-americano?variant=43919939797058",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/00e109b2c5fe157c78d27a49585d6d89.jpg?v=1783004614",
       "source_categories": [
@@ -45689,7 +45691,7 @@
       "name_clean": "SFC Bio Sparkling Mango Soda Can",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sfc-bio-sparkling-mango-soda-can?variant=43920002875458",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0f85bc048dfbc362f848cabfc6600ff0.jpg?v=1783005592",
       "source_categories": [
@@ -45961,7 +45963,7 @@
       "name_clean": "Cantabile Hazelnut Flavor",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cantabile-hazelnut-flavor?variant=43920018145346",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/08528fd69b2dedbfe4b5f86c29a1cabc.jpg?v=1783006179",
       "source_categories": [
@@ -46683,7 +46685,7 @@
       "name_clean": "Fish Cake For Soup",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/fish-cake-for-soup?variant=43920019947586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d83528a313cf6f596a3e83ba60ccc532.jpg?v=1783006331",
       "source_categories": [
@@ -47157,7 +47159,7 @@
       "name_clean": "Yuzu Seaweed Salad",
       "price": 29.0,
       "compare_at_price": 38.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yuzu-seaweed-salad-1?variant=43920021061698",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b73198cfb275ba7a19f10ea828371279.png?v=1783006430",
       "source_categories": [
@@ -47370,6 +47372,43 @@
       ],
       "localized_names": {
         "ko": "굿서울 김치만두"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295708033090",
+      "source_variant_id": "43920024666178",
+      "variant_name": null,
+      "name_raw": "Good Seoul Chicken & Mushroom Flavor Dumplings",
+      "name_clean": "Good Seoul Chicken & Mushroom Flavor Dumplings",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/good-seoul-chicken-mushroom-flavor-dumplings?variant=43920024666178",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6eeaff5febb784ab12bca4a1800db7e2.jpg?v=1783006713",
+      "source_categories": [
+        "Dumpling",
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_product_type": "Dumpling",
+      "source_tags": [
+        "Dumplings",
+        "Frozen"
+      ],
+      "source_collections": [
+        "Dumplings",
+        "Frozen"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "굿서울 치킨&버섯맛 만두"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -47609,7 +47648,7 @@
       "name_clean": "Thai Fingerroot Grachai",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-fingerroot-grachai?variant=43920063823938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbc44b10092cf7a05b10e59895532957.jpg?v=1783007998",
       "source_categories": [
@@ -47646,18 +47685,21 @@
       "name_clean": "Kenko Creamy Kingoma Sesame Dressing",
       "price": 48.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kenko-creamy-kingoma-sesame-dressing?variant=43920064380994",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5e928a7720d578c7c40b69462deecb43.jpg?v=1783008044",
       "source_categories": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_product_type": "Sauces & Marinades",
       "source_tags": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils"
       ],
       "category_ids": [
         "sauces"
@@ -47962,44 +48004,6 @@
       ],
       "localized_names": {
         "ko": "참외"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8295730446402",
-      "source_variant_id": "43920096002114",
-      "variant_name": null,
-      "name_raw": "Korean Bam Goguma Chestnut Sweet Potato",
-      "name_clean": "Korean Bam Goguma Chestnut Sweet Potato",
-      "price": 75.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/korean-bam-goguma-chestnut-sweet-potato?variant=43920096002114",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/18f418e9e69ab675ef7590c84528962b.jpg?v=1783008592",
-      "source_categories": [
-        "Chilled & Fresh",
-        "Fresh Vegetables",
-        "Vegetables"
-      ],
-      "source_product_type": "Vegetables",
-      "source_tags": [
-        "Chilled & Fresh",
-        "Fresh Vegetables"
-      ],
-      "source_collections": [
-        "Chilled & Fresh",
-        "Fresh Vegetables",
-        "Fruits & Vegetables"
-      ],
-      "category_ids": [
-        "snacks",
-        "chilled"
-      ],
-      "localized_names": {
-        "ko": "밤고구마"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -49160,7 +49164,7 @@
       "name_clean": "Saeupyo Seasoned Laver",
       "price": 5.5,
       "compare_at_price": 9.5,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/saeupyo-seasoned-laver?variant=43920123756610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/137846053fd9412637b19b0ee9fcefca.jpg?v=1783009246",
       "source_categories": [
@@ -49577,17 +49581,21 @@
       "url": "https://1004gourmet.com/products/miso-powder-umamiso-ume-yuzu?variant=43920126312514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b3151097ba12bfcd173afa6674ef2bce.jpg?v=1783009394",
       "source_categories": [
-        "Miso"
+        "Miso",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "source_product_type": "Miso",
       "source_tags": [
-        "Miso"
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "source_collections": [
-        "Miso"
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
       ],
       "category_ids": [
-        "other"
+        "sauces"
       ],
       "localized_names": {
         "ko": "미소 가루 우마미소 매실 & 유자"
@@ -52428,7 +52436,7 @@
       "name_clean": "Wasabi Flavored Sesame Seasoning",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wasabi-flavored-sesame-seasoning?variant=43920311582786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/20cd3ccb5d17a3f25628c311d302a6b6.jpg?v=1783011794",
       "source_categories": [
@@ -53327,7 +53335,7 @@
       "name_clean": "Jeju Pork Galbi Gift Set (Ribs)",
       "price": 170.0,
       "compare_at_price": 192.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jeju-pork-galbi-gift-set-ribs?variant=43920349265986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f5b878897fd143006711b85ded694054.jpg?v=1783012225",
       "source_categories": [
@@ -54429,7 +54437,7 @@
       "name_clean": "Jeolla-do Poggi Kimchi (Whole Cabbage Kimchi) 1kg",
       "price": 49.0,
       "compare_at_price": 57.5,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jeolla-do-poggi-kimchi-whole-cabbage-kimchi-1kg?variant=43920362373186",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3599730e0f9f3661bbb7c6367b6bcd91.png?v=1783012648",
       "source_categories": [
@@ -54655,7 +54663,7 @@
       "name_clean": "Round Lab Birch Juice Moisturizing Cleanser 150Ml",
       "price": 75.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/round-lab-birch-juice-moisturizing-cleanser-150ml?variant=43920393011266",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8809738600238_front.webp?v=1785505313",
       "source_categories": [
@@ -54760,7 +54768,7 @@
       "name_clean": "Round Lab Birch Juice Moisturizing Serum 50Ml",
       "price": 99.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/round-lab-birch-juice-moisturizing-serum-50ml?variant=43920393109570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8809782553009_front_1.webp?v=1785505812",
       "source_categories": [
@@ -54830,7 +54838,7 @@
       "name_clean": "Round Lab Birch Juice Moisturizing Sunscreen 50Ml",
       "price": 99.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/round-lab-birch-juice-moisturizing-sunscreen-50ml?variant=43920393175106",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8809782551814_front.webp?v=1785505184",
       "source_categories": [
@@ -55296,7 +55304,7 @@
       "name_clean": "Japanese Beef Wagyu Shoulder Clod",
       "price": 285.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/japanese-beef-wagyu-shoulder-clod?variant=43920426106946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/af581580cee4661e2b8db1cb09dc34b9.png?v=1783013641",
       "source_categories": [
@@ -55684,7 +55692,7 @@
       "name_clean": "Ramune Strawberry Flavor",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/ramune-strawberry-flavor?variant=43920447504450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8c04a96d1723ed4ebd185746d4d2a8d7.png?v=1783014173",
       "source_categories": [
@@ -55845,15 +55853,22 @@
       "url": "https://1004gourmet.com/products/mintia-grape?variant=43920448094274",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dde4c87cac934a589eedc628358f2ed8.jpg?v=1783014197",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_collections": [
         "Clearance Sale",
-        "Sale"
+        "Munch & Sip",
+        "Sale",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
@@ -55874,18 +55889,22 @@
       "name_clean": "Yuzu Ponzu Sauce made with Transparent Soy Sauce",
       "price": 26.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yuzu-ponzu-sauce-made-with-transparent-soy-sauce?variant=43920448421954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/27315359169f434635fe1802b89df1ee.png?v=1783014210",
       "source_categories": [
-        "Seasonings & Spices"
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices",
+        "Soy Sauce"
       ],
       "source_product_type": "Seasonings & Spices",
       "source_tags": [
-        "Seasonings & Spices"
+        "Sauces & Seasonings & Oils",
+        "Soy Sauce"
       ],
       "source_collections": [
-        "Seasonings & Spices"
+        "Sauces Seasonings & Oils",
+        "Soy Sauce"
       ],
       "category_ids": [
         "sauces"
@@ -56688,7 +56707,7 @@
       "name_clean": "Fish Cake Assorted",
       "price": 38.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/fish-cake-assorted?variant=43920468049986",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3a68f3b4eb8f2c5e33cae90b1f5cea88.jpg?v=1783014939",
       "source_categories": [
@@ -57209,7 +57228,7 @@
       "name_clean": "Sanchae Bibim Namul",
       "price": 13.0,
       "compare_at_price": 20.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sanchae-bibim-namul?variant=43920486367298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e4b18ec3d58da3cd3f954d133a8879ef.png?v=1783015161",
       "source_categories": [
@@ -57252,13 +57271,19 @@
       "url": "https://1004gourmet.com/products/hot-cake-mix?variant=43920487579714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/01b37903e8702ad5de312e3f2f156ca7.jpg?v=1783015166",
       "source_categories": [
+        "Flour & Baking",
+        "Pantry & Food Essentials",
         "Powder"
       ],
       "source_product_type": "Powder",
       "source_tags": [
-        "Powder"
+        "Flour & Baking",
+        "Pantry & Food Essentials"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Flour & Baking",
+        "Pantry & Food Essentials"
+      ],
       "category_ids": [
         "other"
       ],
@@ -57434,7 +57459,7 @@
       "name_clean": "Shrimp Head Snack Salted Egg",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shrimp-head-snack-salted-egg?variant=43920499081282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/75bcfda9f2aef615230f8b2d10cd0c17.webp?v=1783015415",
       "source_categories": [
@@ -57552,13 +57577,21 @@
       "url": "https://1004gourmet.com/products/thai-tea-brownie-crisps?variant=43920499343426",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fcc883f0662544c2b8e2deb5f6244eef.jpg?v=1783015434",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks",
         "drinks"
@@ -57982,7 +58015,7 @@
       "name_clean": "Pancake Mix Gluten Free",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pancake-mix-gluten-free?variant=43920536272962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c6cea49a3210b8488b5742ad9725ca80.jpg?v=1783016187",
       "source_categories": [
@@ -58725,6 +58758,44 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295875182658",
+      "source_variant_id": "43920541286466",
+      "variant_name": null,
+      "name_raw": "Chokoh Peanut",
+      "name_clean": "Chokoh Peanut",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/chokoh-peanut?variant=43920541286466",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e6e18cefe8e592af4afaebf7464644d8.webp?v=1790416927",
+      "source_categories": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Snacks",
+      "source_tags": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "초코땅콩"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295875248194",
       "source_variant_id": "43920541352002",
       "variant_name": null,
@@ -58794,6 +58865,82 @@
       ],
       "localized_names": {
         "ko": "브루느와르 (브라우니 초코칩 쿠키)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295877771330",
+      "source_variant_id": "43920545775682",
+      "variant_name": null,
+      "name_raw": "Good Seoul Tubez Chili Lime",
+      "name_clean": "Good Seoul Tubez Chili Lime",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/good-seoul-tubez-chili-lime?variant=43920545775682",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/39a89979728b43f8e7ed6ddefed92240.webp?v=1789562530",
+      "source_categories": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Snacks",
+      "source_tags": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "굿 서울튜브즈 칠리 라임"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295877869634",
+      "source_variant_id": "43920545972290",
+      "variant_name": null,
+      "name_raw": "Good Seoul Tubez Extra Spicy",
+      "name_clean": "Good Seoul Tubez Extra Spicy",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/good-seoul-tubez-extra-spicy?variant=43920545972290",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4c30089700ce64bc7e270c1aa3545e70.webp?v=1789562651",
+      "source_categories": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Snacks",
+      "source_tags": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "굿 서울 튜브즈 엑스트라 스파이시"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -59620,7 +59767,7 @@
       "name_clean": "Tomato Pretz",
       "price": 6.0,
       "compare_at_price": 9.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tomato-pretz?variant=43920579461186",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c89022152e4ea2d4f6d82f69f42c29f2.jpg?v=1783017578",
       "source_categories": [
@@ -59745,14 +59892,17 @@
       "url": "https://1004gourmet.com/products/yakisoba-sauce?variant=43920579723330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d6ef5180bdce0d5800f1d31cc9583781.jpg?v=1783017594",
       "source_categories": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_product_type": "Sauces & Marinades",
       "source_tags": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils"
       ],
       "category_ids": [
         "sauces"
@@ -59808,7 +59958,7 @@
       "name_clean": "Apple Juice",
       "price": 7.0,
       "compare_at_price": 9.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/apple-juice-3?variant=43920579788866",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8657dd5431459ae134ccd1173a40a14c.webp?v=1783017601",
       "source_categories": [
@@ -60210,6 +60360,44 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295906639938",
+      "source_variant_id": "43920587194434",
+      "variant_name": null,
+      "name_raw": "Good Seoul Tubez Kick'n Truffle",
+      "name_clean": "Good Seoul Tubez Kick'n Truffle",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://1004gourmet.com/products/good-seoul-tubez-kickn-truffle?variant=43920587194434",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/05fd59ef8f1f2ac89097d724ad7b336a.webp?v=1789562661",
+      "source_categories": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_product_type": "Snacks",
+      "source_tags": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "굿 서울 튜브즈 킥앤트러플"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295908769858",
       "source_variant_id": "43920590667842",
       "variant_name": null,
@@ -60442,7 +60630,7 @@
       "name_clean": "Red Bean Ice Flake Cup 230ml",
       "price": 12.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/red-bean-ice-flake-cup-230ml?variant=43920599711810",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/26a4cb0d668f31167d1cc11c9ac3c9ec.jpg?v=1783018084",
       "source_categories": [
@@ -60515,7 +60703,7 @@
       "name_clean": "Koco Radish Kimchi",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/koco-radish-kimchi?variant=43920600039490",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/AECKI79969.jpg?v=1788507553",
       "source_categories": [
@@ -61107,7 +61295,7 @@
       "name_clean": "Barset2 Green",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/barset2-green?variant=43920613670978",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9528cc49f7053726b658b55e49b920ce.webp?v=1783018469",
       "source_categories": [
@@ -61770,7 +61958,7 @@
       "name_clean": "Konjac Jelly Peach 150ml",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/konjac-jelly-peach-150ml?variant=43920634249282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4be581dade56b75950d5e4644738f70d.webp?v=1783019138",
       "source_categories": [
@@ -62079,14 +62267,17 @@
       "url": "https://1004gourmet.com/products/crispy-fried-green-onion-with-savory-crunch?variant=43920647094338",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/05c300a499aa3fcb45e9294757d4b550.webp?v=1783019410",
       "source_categories": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_product_type": "Sauces & Marinades",
       "source_tags": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils"
       ],
       "category_ids": [
         "sauces"
@@ -62111,13 +62302,22 @@
       "url": "https://1004gourmet.com/products/blanchul-16pc?variant=43920647258178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/127afe1c560f2739b9bc5b4fbde30a71.webp?v=1783019414",
       "source_categories": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Confectionery",
+        "Munch & Sip",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -62220,14 +62420,17 @@
       "url": "https://1004gourmet.com/products/extra-spicy-richy-layu?variant=43920647520322",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1cbca551051de627177a6a33b3f33b47.webp?v=1783019431",
       "source_categories": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_product_type": "Sauces & Marinades",
       "source_tags": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
       ],
       "source_collections": [
-        "Sauces & Marinades"
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils"
       ],
       "category_ids": [
         "sauces"
@@ -62977,7 +63180,7 @@
       "name_clean": "Euro Strawberry Cake",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/euro-strawberry-cake?variant=43920661839938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/00f12c8936e3b8038b6818dafb02b27d.webp?v=1783019893",
       "source_categories": [
@@ -63231,6 +63434,44 @@
       ],
       "localized_names": {
         "ko": "팟타이 맛 (쌀국수)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295948943426",
+      "source_variant_id": "43920662331458",
+      "variant_name": null,
+      "name_raw": "Tom Yum Flavor (Chewing Rice Noodles)",
+      "name_clean": "Tom Yum Flavor (Chewing Rice Noodles)",
+      "price": 6.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/tom-yum-flavor-chewing-rice-noodles?variant=43920662331458",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a4fdc71fb08ba330216a12608ad8742e.webp?v=1783019918",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Instant Ramyun",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_product_type": "Instant Ramyun",
+      "source_tags": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
+      "source_collections": [
+        "Instant & Ready Meals",
+        "Ramyun & Instant Noodles"
+      ],
+      "category_ids": [
+        "noodles",
+        "rice-grains",
+        "ready-meals"
+      ],
+      "localized_names": {
+        "ko": "똠얌맛 (씹는 쌀국수)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -63789,7 +64030,7 @@
       "name_clean": "Laksa Leaf/ Phak Peaw",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/laksa-leaf-phak-peaw?variant=43920676126786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/adcc606ab79f40d85c03cadefcf59bf4.webp?v=1783020567",
       "source_categories": [
@@ -64049,7 +64290,7 @@
       "name_clean": "Conserved Mango",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/conserved-mango?variant=43920677109826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/10b0ac884fbd5531fa9f4f376a377a7b.webp?v=1785483379",
       "source_categories": [
@@ -64195,7 +64436,7 @@
       "variant_name": null,
       "name_raw": "Karen Chilli",
       "name_clean": "Karen Chilli",
-      "price": 10.0,
+      "price": 11.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/karen-chilli?variant=43920677306434",
@@ -64781,17 +65022,25 @@
       "name_clean": "Bourbon Cheese Okaki",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bourbon-cheese-okaki-1?variant=43920687595586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a72a1f74436151524cacf6b7d7366532.webp?v=1783020972",
       "source_categories": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
       "source_product_type": "Snacks",
       "source_tags": [
-        "Snacks"
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
       ],
-      "source_collections": [],
+      "source_collections": [
+        "Munch & Sip",
+        "Snacks",
+        "Snacks & Sweets"
+      ],
       "category_ids": [
         "snacks"
       ],
@@ -66064,7 +66313,7 @@
       "name_clean": "Striking Popping Candy Blueberry Flavor 15g",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/striking-popping-candy-blueberry-flavor-15g?variant=43920697983042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a363529b93fea032d3ec3d3446974409.webp?v=1785453453",
       "source_categories": [
@@ -66322,7 +66571,7 @@
       "name_clean": "Eggplant Turtle",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/eggplant-turtle?variant=43931084128322",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cfffcdbe4e812fdd71abb971d264e1b7.webp?v=1785483387",
       "source_categories": [
@@ -67484,7 +67733,7 @@
       "name_clean": "Pistachio Bar 35g",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pistachio-bar-35g?variant=43931089698882",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e9b25ab4d5257e029e6a9c7bb222ccff.webp?v=1783203038",
       "source_categories": [
@@ -67598,7 +67847,7 @@
       "name_clean": "70% Dark Chocolate Caramel Mousse 80G",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/70-dark-chocolate-caramel-mousse-80g?variant=43931089797186",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3c368e016fc3cfbb9b5bfbe89e5670f6.webp?v=1783203048",
       "source_categories": [
@@ -67636,7 +67885,7 @@
       "name_clean": "70% Dark Chocolate Hazelnut 80G",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/70-dark-chocolate-hazelnut-80g?variant=43931089829954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a6889fe5f246eafaad1808a3dd61e357.webp?v=1783203051",
       "source_categories": [
@@ -67789,7 +68038,7 @@
       "name_clean": "Milk Chocolate Toffee Almond 80G",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/milk-chocolate-toffee-almond-80g?variant=43931089961026",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d8ae437700cf9229df96690839d689aa.webp?v=1783203064",
       "source_categories": [
@@ -67940,7 +68189,7 @@
       "name_clean": "Loca Brownie Mini Ice Cream Pops (2 x  20g)",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/loca-brownie-mini-ice-cream-pops-2-x-20g?variant=43931090157634",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fe3e6cdf49cef877ff9ba9382937abb2.webp?v=1783203077",
       "source_categories": [
@@ -69837,7 +70086,7 @@
       "name_clean": "Carnation Extra (UHT)",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/carnation-extra-uht?variant=45132509347906",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/46a2d3334cbd44425dbeeaffe393038a.webp?v=1788410124",
       "source_categories": [
@@ -70544,7 +70793,7 @@
       "name_clean": "Tabchilli Kimchi - Classic Spicy",
       "price": 40.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tabchilli-kimchi-classic-spicy?variant=45169698734146",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b55d2d3f708b1a6be713a9e80e2e34b.webp?v=1789207531",
       "source_categories": [
@@ -71229,6 +71478,41 @@
       "category_ids": [
         "noodles",
         "ready-meals"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8418288369730",
+      "source_variant_id": "45275422785602",
+      "variant_name": null,
+      "name_raw": "Korean Bam Goguma Chestnut Sweet Potato (Pack)",
+      "name_clean": "Korean Bam Goguma Chestnut Sweet Potato (Pack)",
+      "price": 60.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/korean-bam-goguma-chestnut-sweet-potato-pack?variant=45275422785602",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-26at3.18.04PM.jpg?v=1790421634",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "snacks",
+        "chilled"
       ],
       "expiry_date": null,
       "promotion_label": null,
