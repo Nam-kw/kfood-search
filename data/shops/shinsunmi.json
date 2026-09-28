@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-09-27T00:38:35Z",
-    "product_count": 992,
-    "discovered_count": 992,
+    "fetched_at": "2026-09-28T00:48:09Z",
+    "product_count": 994,
+    "discovered_count": 994,
     "page_count": 50,
     "price_success_rate": 1.0,
-    "image_count": 992,
+    "image_count": 994,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 977/992 from 28 categories"
+      "source_categories 979/994 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 992,
-        "canonical_rows": 992,
-        "observed_products": 992,
-        "applied_products": 992,
-        "applied_rows": 992,
+        "canonical_products": 994,
+        "canonical_rows": 994,
+        "observed_products": 994,
+        "applied_products": 994,
+        "applied_rows": 994,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9173,
-        "last_attempt_at": "2026-09-27T00:53:03Z",
-        "last_success_at": "2026-09-27T00:53:03Z",
+        "hangul_ratio": 0.9175,
+        "last_attempt_at": "2026-09-28T01:02:09Z",
+        "last_success_at": "2026-09-28T01:02:09Z",
         "last_error": null
       }
     }
@@ -813,6 +813,31 @@
       ],
       "localized_names": {
         "ko": "일미 쫄깃무말랭이 500G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "12892",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ILMI Seasoned Black Bean 500G",
+      "name_clean": "ILMI Seasoned Black Bean 500G",
+      "price": 36.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/ch-kmchi-0032-ilmi-seasoned-black-bean-500g-12892",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12445/image_1024/%5BCH-KMCHI-0032%5D%20ILMI%20Seasoned%20Black%20Bean%20500G?unique=2385d10",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "일미 콩자반 500G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5249,6 +5274,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13251",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "EMART Sweet Biscuits Egg Snack 220G",
+      "name_clean": "EMART Sweet Biscuits Egg Snack 220G",
+      "price": 15.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0107-emart-sweet-biscuits-egg-snack-220g-13251",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12804/image_1024/%5BGR-SNACK-0107%5D%20EMART%20Sweet%20Biscuits%20Egg%20Snack%20220G?unique=365d1be",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "이마트 계란과자 220G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13253",
       "source_variant_id": null,
       "variant_name": null,
@@ -5369,32 +5419,6 @@
       ],
       "localized_names": {
         "ko": "조은 쌀강정 80G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13264",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Cham Nurungji Scorched Rice Snack 150G",
-      "name_clean": "Cham Nurungji Scorched Rice Snack 150G",
-      "price": 11.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0120-cham-nurungji-scorched-rice-snack-150g-13264",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12817/image_1024/%5BGR-SNACK-0120%5D%20Cham%20Nurungji%20Scorched%20Rice%20Snack%20150G?unique=1710fe0",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks",
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "참좋은 가마솥누룽지 150G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -7835,7 +7859,7 @@
       "name_clean": "Rubber Gloves With Hook Size M",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gm-clean-0006-rubber-gloves-with-hook-size-m-13816",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/13369/image_1024/%5BGM-CLEAN-0006%5D%20Rubber%20Gloves%20With%20Hook%20Size%20M?unique=1710fe0",
       "source_categories": [
@@ -9647,31 +9671,6 @@
       ],
       "localized_names": {
         "ko": "3M 후레쉬 스탠딩 슬라이드 지퍼백 (소) 12매입"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13894",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Clean Bag 30x45cm 150pcs",
-      "name_clean": "Clean Bag 30x45cm 150pcs",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gm-plast-0003-clean-bag-30x45cm-150pcs-13894",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13447/image_1024/%5BGM-PLAST-0003%5D%20Clean%20Bag%2030x45cm%20150pcs?unique=1710fe0",
-      "source_categories": [
-        "Household & Daily Goods"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "크린백 150매 30X45cm"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -14614,6 +14613,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17260",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
+      "name_clean": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801045509976-ottogi-pickling-sauce-for-onion-330g-non-muslim-17260",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16795/image_1024/%5B8801045509976%5D%20Ottogi%20Pickling%20Sauce%20for%20Onion%20330g%20(Non-Muslim)?unique=254f460",
+      "source_categories": [
+        "Non-Muslim",
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오뚜기 양파절임소스 330g (Non-Muslim)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801045509976",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17261",
       "source_variant_id": null,
       "variant_name": null,
@@ -16789,31 +16814,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17733",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAJO Haepyo Sunchanggung Seasoned Ssamjang 500G",
-      "name_clean": "SAJO Haepyo Sunchanggung Seasoned Ssamjang 500G",
-      "price": 15.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801075010091-sajo-haepyo-sunchanggung-seasoned-ssamjang-500g-17733",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17268/image_1024/%5B8801075010091%5D%20SAJO%20Haepyo%20Sunchanggung%20Seasoned%20Ssamjang%20500G?unique=5b29ce4",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "해표 순창궁 양념쌈장 500g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801075010091",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17734",
       "source_variant_id": null,
       "variant_name": null,
@@ -17602,6 +17602,33 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18028",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
+      "name_clean": "Brazilian Samgyeopsal Skinless 700G (Non-Halal)",
+      "price": 35.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/2011004-brazilian-samgyeopsal-skinless-700g-non-halal-18028",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17563/image_1024/%5B2011004%5D%20Brazilian%20Samgyeopsal%20Skinless%20700G%20(Non-Halal)?unique=bbd29f6",
+      "source_categories": [
+        "Frozen Food",
+        "Newly Arrived Products",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "브라질산 무피 돼지삼겹살 700G (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18029",
       "source_variant_id": null,
       "variant_name": null,
@@ -17758,6 +17785,32 @@
       ],
       "localized_names": {
         "ko": "브라질산 소고기 립아이 불고기용 700g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18036",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Brazilian Beef Slices (Shabu-Shabu) 700g",
+      "name_clean": "Brazilian Beef Slices (Shabu-Shabu) 700g",
+      "price": 38.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/2011012-brazilian-beef-slices-shabu-shabu-700g-18036",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17571/image_1024/%5B2011012%5D%20Brazilian%20Beef%20Slices%20(Shabu-Shabu)%20700g?unique=e8336e0",
+      "source_categories": [
+        "Frozen Food",
+        "Newly Arrived Products"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "브라질산 소고기 샤브샤브용 700g"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -20523,7 +20576,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176720981-bibigo-fire-roasted-seaweed-with-sesame-oil-16-pack-18371",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17906/image_1024/%5B807176720981%5D%20BIBIGO%20Fire-Roasted%20Seaweed%20with%20Sesame%20Oil%2016%20Pack?unique=93098fd",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17906/image_1024/%5B807176720981%5D%20BIBIGO%20Fire-Roasted%20Seaweed%20with%20Sesame%20Oil%2016%20Pack?unique=1cf31ac",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"

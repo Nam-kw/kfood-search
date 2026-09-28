@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-09-27T00:38:35Z",
+  "generated_at": "2026-09-28T00:48:09Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -15222,10 +15222,6 @@
         "c": "ready-meals",
         "cf": "medium"
       },
-      "15083": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15084": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -18443,10 +18439,6 @@
         "c": "noodles",
         "cf": "high"
       },
-      "1783": {
-        "c": "noodles",
-        "cf": "high"
-      },
       "1786": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -20265,6 +20257,11 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
+      "12892": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
       "12893": {
         "c": "kimchi-sides",
         "cf": "medium",
@@ -20996,6 +20993,10 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "13251": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "13253": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -21013,10 +21014,6 @@
         "cf": "high"
       },
       "13262": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13264": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -21752,11 +21749,6 @@
         "r": "broad_store_label_only"
       },
       "13893": {
-        "c": "household-kitchen",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "13894": {
         "c": "household-kitchen",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -22622,6 +22614,11 @@
         "c": "beverages",
         "cf": "high"
       },
+      "17260": {
+        "c": "sauces-seasonings",
+        "cf": "high",
+        "h": "non_halal"
+      },
       "17261": {
         "c": "sauces-seasonings",
         "cf": "high",
@@ -22989,10 +22986,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "17733": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "17734": {
         "c": "household-kitchen",
         "cf": "medium",
@@ -23136,6 +23129,12 @@
         "h": "non_halal",
         "r": "no_matching_rule"
       },
+      "18028": {
+        "c": null,
+        "cf": "review",
+        "h": "non_halal",
+        "r": "no_matching_rule"
+      },
       "18029": {
         "c": null,
         "cf": "review",
@@ -23166,6 +23165,10 @@
         "r": "no_matching_rule"
       },
       "18035": {
+        "c": "meat",
+        "cf": "low"
+      },
+      "18036": {
         "c": "meat",
         "cf": "low"
       },
