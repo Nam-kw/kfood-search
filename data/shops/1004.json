@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-09-30T01:18:30Z",
-    "product_count": 1871,
-    "discovered_count": 1871,
+    "fetched_at": "2026-10-01T01:18:33Z",
+    "product_count": 1870,
+    "discovered_count": 1870,
     "page_count": 8,
-    "price_success_rate": 0.999466,
-    "image_count": 1869,
-    "image_coverage_rate": 0.998931,
+    "price_success_rate": 0.999465,
+    "image_count": 1868,
+    "image_coverage_rate": 0.99893,
     "warnings": [
-      "collections 96 indexed for 1870 products",
-      "source_collection_products 1870/1871 rows 1870/1871"
+      "collections 96 indexed for 1869 products",
+      "source_collection_products 1869/1870 rows 1869/1870"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1871,
-        "canonical_rows": 1871,
-        "observed_products": 1871,
-        "applied_products": 1871,
-        "applied_rows": 1871,
+        "canonical_products": 1870,
+        "canonical_rows": 1870,
+        "observed_products": 1870,
+        "applied_products": 1870,
+        "applied_rows": 1870,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.992,
-        "last_attempt_at": "2026-09-30T01:22:35Z",
-        "last_success_at": "2026-09-30T01:22:35Z",
+        "last_attempt_at": "2026-10-01T01:24:29Z",
+        "last_success_at": "2026-10-01T01:24:29Z",
         "last_error": null
       }
     }
@@ -631,7 +631,7 @@
       "name_clean": "Radish White",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/radish-white?variant=43912419737666",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9d5fa6df9962b9f056224131eba116e5.jpg?v=1782976651",
       "source_categories": [
@@ -857,7 +857,7 @@
       "name_clean": "Korean Hobak Zucchini Pumpkin",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-hobak-zucchini-pumpkin?variant=43912562835522",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8dcbba66a1e64cc0b293287af31482fc.jpg?v=1782977100",
       "source_categories": [
@@ -4092,7 +4092,7 @@
       "name_clean": "Barley Tea",
       "price": 12.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/barley-tea?variant=43913494593602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/201b8cf5fc516e8ea8975fab149a5dc1.png?v=1782980054",
       "source_categories": [
@@ -5372,7 +5372,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-sesame-oil-halal-1?variant=43913619144770",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3fefd5c05d53c7b282971bdb30f62587.webp?v=1782980462",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/E_160ML.jpg?v=1790751889",
       "source_categories": [
         "Cooking Oil",
         "Sauces & Seasonings & Oils"
@@ -5532,7 +5532,7 @@
       "name_clean": "Bibigo Snack Gim, Seasoned Seaweed (Bulgogi BBQ)",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-snack-gim-seasoned-seaweed-bulgogi-bbq?variant=43913625993282",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8d8cc63e5971abb368885e11a10c127b.jpg?v=1782980485",
       "source_categories": [
@@ -5579,7 +5579,7 @@
       "name_clean": "Bibigo Snack Gim, Seasoned Seaweed (Sesame)",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bibigo-snack-gim-seasoned-seaweed-sesame?variant=43913627140162",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/86450d35b2c92247ddaa8379bfd7c5e2.png?v=1782980489",
       "source_categories": [
@@ -5870,7 +5870,7 @@
       "name_clean": "Bibigo Vegan Mushroom Dumpling",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bibigo-vegan-mushroom-dumpling?variant=43913642803266",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/073804cc03726e5b9155124b69795de5.webp?v=1786534090",
       "source_categories": [
@@ -7601,7 +7601,7 @@
       "name_clean": "CJ Chong Gak Radish Kimchi",
       "price": 29.0,
       "compare_at_price": 33.49,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-chong-gak-radish-kimchi-2?variant=43913857204290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dbd1ddab61d02a0ef71a33ef87d9bad5.png?v=1782981150",
       "source_categories": [
@@ -7678,7 +7678,7 @@
       "name_clean": "CJ Corn Syrup",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-corn-syrup?variant=43913860251714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/02d1b75287a24785b4b0eaa175f9fef0.jpg?v=1782981157",
       "source_categories": [
@@ -7881,7 +7881,7 @@
       "name_clean": "CJ Hetbahn Cooked Rice",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-hetbahn-cooked-rice-1?variant=43913877160002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-25at3.34.59PM.jpg?v=1790336348",
       "source_categories": [
@@ -7958,7 +7958,7 @@
       "name_clean": "CJ Hetbahn Everyday Cooked Multigrain Sticky Rice",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-hetbahn-everyday-cooked-multigrain-sticky-rice?variant=43913881256002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b382fa59992ab8081949f6e2c9aec5d0.jpg?v=1782981214",
       "source_categories": [
@@ -8034,7 +8034,7 @@
       "name_clean": "CJ Instant Brown Rice",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-instant-brown-rice?variant=43913887187010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7d63e3362ecf3e0f0c993fbc12d25fa8.jpg?v=1782981229",
       "source_categories": [
@@ -8078,7 +8078,7 @@
       "name_clean": "CJ Kakdugi Cubed Radish Kimchi",
       "price": 23.0,
       "compare_at_price": 26.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-kakdugi-cubed-radish-kimchi-1?variant=43913893937218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1dc97e7b8e760b8d20d85973f83777c6.jpg?v=1782981244",
       "source_categories": [
@@ -8156,7 +8156,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-memil-soba-noodles?variant=43913899835458",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e36f6e939704f9138213c48160aa7404.jpg?v=1782981263",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-30at1.24.22PM.jpg?v=1790760272",
       "source_categories": [
         "Instant & Ready Meals",
         "Noodle",
@@ -8427,7 +8427,7 @@
       "name_clean": "CJ Seasoned Seaweed Whole",
       "price": 42.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cj-seasoned-seaweed-whole?variant=43913913401410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/af9a51c36857038c95db88e51479213e.png?v=1782981313",
       "source_categories": [
@@ -8499,7 +8499,7 @@
       "name_clean": "CJ Tasty Soy Tofu Pan",
       "price": 6.01,
       "compare_at_price": 12.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-tasty-soy-tofu-pan?variant=43913931685954",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/092c0bd8703ea6e3f7571ec0887f893f.png?v=1782981357",
       "source_categories": [
@@ -8692,7 +8692,7 @@
       "name_clean": "Cabbage Kimchi (Whole)",
       "price": 135.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cabbage-kimchi-whole?variant=43914025205826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d5496770996bac36d44a1961026821c4.png?v=1782981596",
       "source_categories": [
@@ -12780,7 +12780,7 @@
       "name_clean": "Daesang Curry (Mango & Banana)",
       "price": 17.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/daesang-curry-mango-banana?variant=43915613405250",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6965ec2b425ade22d92ed2f9a307cbea.jpg?v=1782986018",
       "source_categories": [
@@ -14204,7 +14204,7 @@
       "name_clean": "Dweji Gukbap (Pork Instant Food / Soup)",
       "price": 58.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dweji-gukbap-pork-instant-food-soup?variant=43915773247554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ed619f231f0d6a1f9c85364631c9bd82.png?v=1782986662",
       "source_categories": [
@@ -15826,7 +15826,7 @@
       "name_clean": "Frozen Boiled Waxy Corn",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/frozen-boiled-waxy-corn?variant=43915989155906",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/44c62cfca10863ebfaa2020de2cc02cd.png?v=1782987426",
       "source_categories": [
@@ -16399,7 +16399,7 @@
       "name_clean": "Gat Kimchi (Mustard Leaves Kimchi) 500g",
       "price": 38.0,
       "compare_at_price": 45.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/gat-kimchi-mustard-leaves-kimchi-500g?variant=43916118556738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e46a255451647b19ef35e248cf60ce07.jpg?v=1782987738",
       "source_categories": [
@@ -17770,7 +17770,7 @@
       "name_clean": "Green Tea Maru",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/green-tea-maru?variant=43916380274754",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2c83d6d18043e736374dc655ffb2359e.jpg?v=1782988358",
       "source_categories": [
@@ -19850,7 +19850,7 @@
       "name_clean": "Instant Food / Soup Base - Soba",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/instant-food-soup-base-soba?variant=43917202849858",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/355d1613061252d8792717ea3f15cb58.png?v=1782989636",
       "source_categories": [
@@ -22123,7 +22123,7 @@
       "name_clean": "Korean Kkulbam Sweet Potato",
       "price": 94.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-kkulbam-sweet-potato?variant=43917715243074",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/56cdcfcdd682fc84793f278efc71a3ce.jpg?v=1782990573",
       "source_categories": [
@@ -22376,44 +22376,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8293927354434",
-      "source_variant_id": "43917849919554",
-      "variant_name": null,
-      "name_raw": "LA Galbi Gift Set",
-      "name_clean": "LA Galbi Gift Set",
-      "price": 374.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://1004gourmet.com/products/la-galbi-gift-set?variant=43917849919554",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1662d152a3e98276ce0823c2515a6e45.png?v=1782990883",
-      "source_categories": [
-        "Beef",
-        "Bundles & Sets",
-        "Meat & Seafood"
-      ],
-      "source_product_type": "Beef",
-      "source_tags": [
-        "Beef",
-        "Bundles & Sets",
-        "Meat & Seafood"
-      ],
-      "source_collections": [
-        "Beef",
-        "Bundles & Sets",
-        "Meat & Seafood"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "LA갈비 선물세트"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8293934891074",
       "source_variant_id": "43917857652802",
       "variant_name": null,
@@ -22528,7 +22490,7 @@
       "name_clean": "Pure Sesame Oil",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pure-sesame-oil?variant=43917863256130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dcfc7f539cb1f9671441a8b558b2e15c.png?v=1782990917",
       "source_categories": [
@@ -24316,7 +24278,7 @@
       "name_clean": "Melona Flavored Milk",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/melona-flavored-milk?variant=43918263812162",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d3f3cc9da9ae5e3b72513780227b54ad.png?v=1782992045",
       "source_categories": [
@@ -27637,7 +27599,7 @@
       "name_clean": "Oyster Sauce",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/oyster-sauce-1?variant=43918819065922",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c1130d07ea6b92aae05d2d0b240b595e.jpg?v=1782993513",
       "source_categories": [
@@ -28099,7 +28061,7 @@
       "name_clean": "Pantai Spring Roll Sauce",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pantai-spring-roll-sauce?variant=43918877458498",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/66ac9b71bc4ad6bc5eeeb686342b3498.png?v=1782993695",
       "source_categories": [
@@ -28503,7 +28465,7 @@
       "name_clean": "Pencil Sharpener - Dark Grey",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pencil-sharpener-dark-grey?variant=43918934704194",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/56ba21e39b96c8a131451124ce6c2f9c.jpg?v=1782993889",
       "source_categories": [
@@ -32958,7 +32920,7 @@
       "name_clean": "Seasoned Shredded Squid Wasabi",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/seasoned-shredded-squid-wasabi?variant=43919612084290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2107d7fc2d7a606d72293bea3a32f3cf.jpg?v=1782996623",
       "source_categories": [
@@ -33908,7 +33870,7 @@
       "name_clean": "Japanese Shishitou Pepper 100g (per pack)",
       "price": 30.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/japanese-shishitou-pepper-100g-per-pack?variant=43919618048066",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b3bc9a31e48d5343243d38ec2f00fcf0.png?v=1782996943",
       "source_categories": [
@@ -35908,7 +35870,7 @@
       "name_clean": "Sweet Corn Ice Cream Bar",
       "price": 4.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sweet-corn-ice-cream-bar?variant=43919648063554",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7518da0ce51b64e724201480d0a8d560.jpg?v=1782997888",
       "source_categories": [
@@ -36395,7 +36357,7 @@
       "name_clean": "Tasty Soy Tofu",
       "price": 8.0,
       "compare_at_price": 16.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/tasty-soy-tofu?variant=43919651733570",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8b2fa6a3316c9fa6012ac2a3e7850c14.jpg?v=1782998149",
       "source_categories": [
@@ -37522,7 +37484,7 @@
       "name_clean": "Uni, Sea Urchin",
       "price": 250.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/uni-sea-urchin?variant=43919657926722",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/edee4f521e038a5775ddc7a1c3ccc7d6.png?v=1782998558",
       "source_categories": [
@@ -38761,7 +38723,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yokimchi-cooking-kimchi?variant=43919675359298",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f458545732632903ed154c9050cf3004.jpg?v=1782999543",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-30at1.32.41PM.jpg?v=1790760787",
       "source_categories": [
         "Canned",
         "Canned Goods",
@@ -38798,7 +38760,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/yokimchi-sliced-kimchi?variant=43919675392066",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0eaa280ae5df3c8dc1245ba3b6f0a917.jpg?v=1782999547",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-30at1.32.33PM.jpg?v=1790760810",
       "source_categories": [
         "Canned",
         "Canned Goods",
@@ -43080,7 +43042,7 @@
       "name_clean": "Labeaute Choco",
       "price": 12.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/labeaute-choco?variant=43919810461762",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b112e491602096273df1b09d9c3b3195.jpg?v=1783002195",
       "source_categories": [
@@ -43187,7 +43149,7 @@
       "name_clean": "Labeaute Cookie & Cream",
       "price": 12.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/labeaute-cookie-cream?variant=43919862595650",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a81f43023c7e0ad1dfb7c6a399a492e3.webp?v=1783002661",
       "source_categories": [
@@ -45519,7 +45481,7 @@
       "name_clean": "SFC Bio Sparkling Mango Soda Can",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sfc-bio-sparkling-mango-soda-can?variant=43920002875458",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0f85bc048dfbc362f848cabfc6600ff0.jpg?v=1783005592",
       "source_categories": [
@@ -47494,7 +47456,7 @@
       "name_clean": "Korean Hobak Goguma Sweet Potato (per kg)",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-hobak-goguma-sweet-potato-per-kg?variant=43920065232962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0c132f1261d5955a9483768524869cf2.jpg?v=1783008079",
       "source_categories": [
@@ -47602,7 +47564,7 @@
       "name_clean": "Wooden Hangiri Bowl 33cm",
       "price": 300.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wooden-hangiri-bowl-33cm?variant=43920069132354",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d054fb1da4613bb1d23c0e6cb2ee32fd.jpg?v=1783008193",
       "source_categories": [
@@ -50540,7 +50502,7 @@
       "name_clean": "Cedar Wood For Smoking, Tennen Sugi Ita 3-Sum (100pcs)",
       "price": 150.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/cedar-wood-for-smoking-tennen-sugi-ita-3-sum-100pcs?variant=43920241819714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1f1dadb40e78039ac3a8e8a375b0a715.png?v=1783010565",
       "source_categories": [
@@ -53592,7 +53554,7 @@
       "name_clean": "Fermented Whole Cabbage Kimchi 1kg",
       "price": 40.01,
       "compare_at_price": 57.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/fermented-whole-cabbage-kimchi-1kg?variant=43920361095234",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a0090bf18db62377da5002e0d4cc496e.png?v=1783012593",
       "source_categories": [
@@ -53670,7 +53632,7 @@
       "name_clean": "Kaktugi Kimchi (Cut Radish Kimchi)",
       "price": 20.5,
       "compare_at_price": 24.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kaktugi-kimchi-cut-radish-kimchi?variant=43920361291842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7feba7818e27834ff1040777672dfd8c.png?v=1783012601",
       "source_categories": [
@@ -53709,7 +53671,7 @@
       "name_clean": "Chonggak Kimchi (Pony Tail Radish Kimchi)",
       "price": 49.0,
       "compare_at_price": 57.5,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chonggak-kimchi-pony-tail-radish-kimchi-1?variant=43920361357378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fc620aa6cd19e2356da8ad0eaaecb39e.png?v=1783012610",
       "source_categories": [
@@ -53748,7 +53710,7 @@
       "name_clean": "Yulmu Kimchi (Young Radish Leaves Kimchi)",
       "price": 23.5,
       "compare_at_price": 28.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yulmu-kimchi-young-radish-leaves-kimchi?variant=43920361422914",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7d34c17f4c4226cf3a889136ee45e087.jpg?v=1783012615",
       "source_categories": [
@@ -53787,7 +53749,7 @@
       "name_clean": "Poggi Kimchi (Whole Cabbage Kimchi)500g",
       "price": 26.0,
       "compare_at_price": 30.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/poggi-kimchi-whole-cabbage-kimchi500g?variant=43920361455682",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4eae524d12ebfb7b4389af7dea87fe1d.png?v=1783012619",
       "source_categories": [
@@ -55044,7 +55006,7 @@
       "name_clean": "Koco Sliced Kimchi",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/koco-sliced-kimchi?variant=43920445210690",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/87c691270a1f98de541b68316130a2d3.webp?v=1783014098",
       "source_categories": [
@@ -55080,7 +55042,7 @@
       "name_clean": "Koco Sliced Kimchi",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/koco-sliced-kimchi-1?variant=43920445308994",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/87c691270a1f98de541b68316130a2d3_512b8fcf-a099-4377-a2e0-002247ef908d.webp?v=1783014101",
       "source_categories": [
@@ -55155,7 +55117,7 @@
       "name_clean": "Ramune Strawberry Flavor",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ramune-strawberry-flavor?variant=43920447504450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8c04a96d1723ed4ebd185746d4d2a8d7.png?v=1783014173",
       "source_categories": [
@@ -57395,7 +57357,7 @@
       "name_clean": "Mat Kimchi (Cut Cabbage Kimchi)",
       "price": 46.0,
       "compare_at_price": 55.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/mat-kimchi-cut-cabbage-kimchi-3?variant=43920531521602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f7d5d1bdf2d2217cc851aea585efbcf3.jpg?v=1783015975",
       "source_categories": [
@@ -59107,7 +59069,7 @@
       "name_clean": "Wakamomo Large Baby Peach",
       "price": 90.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/wakamomo-large-baby-peach?variant=43920579100738",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9099cd458773f7f34094c02ba594ceff.jpg?v=1783017548",
       "source_categories": [
@@ -59341,7 +59303,7 @@
       "name_clean": "Yakisoba Sauce",
       "price": 23.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/yakisoba-sauce?variant=43920579723330",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d6ef5180bdce0d5800f1d31cc9583781.jpg?v=1783017594",
       "source_categories": [
@@ -64700,7 +64662,7 @@
       "name_clean": "Thai Yellow Mango (B Grade)",
       "price": 75.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/thai-yellow-mango-b-grade?variant=43920688119874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d52a4ac82b64fb465cc82ab078bdcd87.webp?v=1783021013",
       "source_categories": [
@@ -65758,7 +65720,7 @@
       "name_clean": "Striking Popping Candy Blueberry Flavor 15g",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/striking-popping-candy-blueberry-flavor-15g?variant=43920697983042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a363529b93fea032d3ec3d3446974409.webp?v=1785453453",
       "source_categories": [
@@ -67216,7 +67178,7 @@
       "name_clean": "Salted Caramel Bar 35g",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/salted-caramel-bar-35g?variant=43931089731650",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a0fc67f5480f8c3c9bf86abc05cc2b78.webp?v=1783203041",
       "source_categories": [
@@ -67561,7 +67523,7 @@
       "name_clean": "70% Dark Chocolate No sugar 35G",
       "price": 13.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/70-dark-chocolate-no-sugar-35g?variant=43931090026562",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fbf43f7a7b08d0feb0503454fc5daa82.webp?v=1783203070",
       "source_categories": [
@@ -67634,7 +67596,7 @@
       "name_clean": "Loca Brownie Mini Ice Cream Pops (2 x  20g)",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/loca-brownie-mini-ice-cream-pops-2-x-20g?variant=43931090157634",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fe3e6cdf49cef877ff9ba9382937abb2.webp?v=1783203077",
       "source_categories": [
@@ -69567,7 +69529,7 @@
       "name_clean": "Korean Pork Intestines Combo",
       "price": 100.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-pork-intestines-combo?variant=45136942858306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRFPR87575.jpg?v=1788523037",
       "source_categories": [
@@ -70674,7 +70636,7 @@
       "name_clean": "White Cabbage Kimchi (Pet)",
       "price": 17.0,
       "compare_at_price": 20.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/kimchi-cabbage-copy?variant=45265038704706",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d5a55aee506a330117b7462d20b4090c.webp?v=1790254655",
       "source_categories": [
@@ -71008,7 +70970,7 @@
       "name_clean": "Korean Bam Goguma Chestnut Sweet Potato (Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-bam-goguma-chestnut-sweet-potato-pack?variant=45275422785602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-26at3.18.04PM.jpg?v=1790421634",
       "source_categories": [

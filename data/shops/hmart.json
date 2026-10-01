@@ -5,12 +5,12 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-09-30T01:18:30Z",
-    "product_count": 211,
-    "discovered_count": 211,
-    "page_count": 37,
+    "fetched_at": "2026-10-01T01:18:33Z",
+    "product_count": 212,
+    "discovered_count": 212,
+    "page_count": 36,
     "price_success_rate": 1.0,
-    "image_count": 211,
+    "image_count": 212,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -690,24 +690,21 @@
       "source_product_id": "1640",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "(맥심)오리지날 커피믹스 100 stick Coffee Mix(Original) (VAT Price)~~1+1~~Sale Exp Date : 2026-09-30",
-      "name_clean": "(맥심)오리지날 커피믹스 100 stick Coffee Mix(Original) (VAT Price) Sale",
+      "name_raw": "(맥심)오리지날 커피믹스 100 stick Coffee Mix(Original) (VAT Price)",
+      "name_clean": "(맥심)오리지날 커피믹스 100 stick Coffee Mix(Original) (VAT Price)",
       "price": 99.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/맥심오리지날-커피믹스-100-stick-coffee-mixoriginal-vat-price11sale-exp-date-2026/1640/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "url": "https://hmart-uae.com/product/맥심오리지날-커피믹스-100-stick-coffee-mixoriginal-vat-price/1640/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202508/30c1ecfbade6e0f9172194ef5b8bee99.jpeg",
       "source_categories": [
-        "세일품목",
-        "스낵/음료",
-        "커피/차"
+        "세일품목"
       ],
       "category_ids": [
-        "snacks",
         "drinks"
       ],
-      "expiry_date": "2026-09-30",
-      "promotion_label": "1+1",
+      "expiry_date": null,
+      "promotion_label": null,
       "gtin_candidate": null,
       "price_status": "valid"
     },
@@ -1360,6 +1357,28 @@
       ],
       "category_ids": [
         "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2225",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(CHUNIL) 수타식 중화면 1.15kg (230g*5)Chinese Style Noodle (VAT Price)",
+      "name_clean": "(CHUNIL) 수타식 중화면 1.15kg (230g*5)Chinese Style Noodle (VAT Price)",
+      "price": 22.05,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/chunil-수타식-중화면-115kg-230g5chinese-style-noodle-vat-price/2225/category/51/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202602/1907500f650a1cca71460ecbe080e540.jpeg",
+      "source_categories": [
+        "면류"
+      ],
+      "category_ids": [
+        "noodles"
       ],
       "expiry_date": null,
       "promotion_label": null,
