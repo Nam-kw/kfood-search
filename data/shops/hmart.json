@@ -5,12 +5,12 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-10-01T01:18:33Z",
-    "product_count": 212,
-    "discovered_count": 212,
-    "page_count": 36,
+    "fetched_at": "2026-10-02T01:42:18Z",
+    "product_count": 213,
+    "discovered_count": 213,
+    "page_count": 37,
     "price_success_rate": 1.0,
-    "image_count": 212,
+    "image_count": 213,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -2123,6 +2123,30 @@
       ],
       "expiry_date": null,
       "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2568",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(수라상)88서울국물 떡볶이 820g Rice Cake With Hot Sauce (VAT Price)~1+1~~Sale Exp Date : 2026-10-20",
+      "name_clean": "(수라상)88서울국물 떡볶이 820g Rice Cake With Hot Sauce (VAT Price)~ Sale",
+      "price": 28.35,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/수라상88서울국물-떡볶이-820g-rice-cake-with-hot-sauce-vat-price11sale-exp-date-2/2568/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/a3b12037bc1f5a3da1310463c7f0dade.jpeg",
+      "source_categories": [
+        "냉동식품/만두류",
+        "세일품목"
+      ],
+      "category_ids": [
+        "sauces",
+        "rice-grains"
+      ],
+      "expiry_date": "2026-10-20",
+      "promotion_label": "1+1",
       "gtin_candidate": null,
       "price_status": "valid"
     },

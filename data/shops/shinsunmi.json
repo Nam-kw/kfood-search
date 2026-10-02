@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-01T01:18:33Z",
-    "product_count": 975,
-    "discovered_count": 975,
+    "fetched_at": "2026-10-02T01:42:18Z",
+    "product_count": 974,
+    "discovered_count": 974,
     "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 975,
+    "image_count": 974,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 960/975 from 28 categories"
+      "source_categories 959/974 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 975,
-        "canonical_rows": 975,
-        "observed_products": 975,
-        "applied_products": 975,
-        "applied_rows": 975,
+        "canonical_products": 974,
+        "canonical_rows": 974,
+        "observed_products": 974,
+        "applied_products": 974,
+        "applied_rows": 974,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.92,
-        "last_attempt_at": "2026-10-01T01:34:28Z",
-        "last_success_at": "2026-10-01T01:34:28Z",
+        "hangul_ratio": 0.9199,
+        "last_attempt_at": "2026-10-02T01:56:04Z",
+        "last_success_at": "2026-10-02T01:56:04Z",
         "last_error": null
       }
     }
@@ -171,7 +171,7 @@
       "name_clean": "Dried Shrimp 200G",
       "price": 36.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/chi-0009-dried-shrimp-200g-12859",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12412/image_1024/%5BCHI-0009%5D%20Dried%20Shrimp%20200G?unique=1710fe0",
       "source_categories": [
@@ -11368,6 +11368,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14495",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KOCO Sliced Kimchi 1KG",
+      "name_clean": "KOCO Sliced Kimchi 1KG",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=596e48e",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "코코 김치 1kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14519",
       "source_variant_id": null,
       "variant_name": null,
@@ -11758,7 +11783,7 @@
       "compare_at_price": null,
       "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-oil-0014-beksul-white-sugar-1kg-14544",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14097/image_1024/%5BGR-OIL-0014%5D%20BEKSUL%20White%20Sugar%201KG?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14097/image_1024/%5BGR-OIL-0014%5D%20BEKSUL%20White%20Sugar%201KG?unique=5c3130c",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -11959,7 +11984,7 @@
       "name_clean": "MAMA Rice Vermicelli 55G",
       "price": 2.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-ramen-0075-mama-rice-vermicelli-55g-14556",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14109/image_1024/%5BGR-RAMEN-0075%5D%20MAMA%20Rice%20Vermicelli%2055G?unique=3ab123c",
       "source_categories": [
@@ -12286,7 +12311,7 @@
       "variant_name": null,
       "name_raw": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
       "name_clean": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
-      "price": 13.5,
+      "price": 6.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0058-fresh-st-mayonnaise-classic-500ml-exp-6-oct-2026-14584",
@@ -13282,31 +13307,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8808024034214",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15782",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMLIP Real Soft Cheesecake Strawberry 420g (70g x 6EA)",
-      "name_clean": "SAMLIP Real Soft Cheesecake Strawberry 420g (70g x 6EA)",
-      "price": 30.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/samlip-real-soft-cheesecake-strawberry-420g-70g-x-6ea-15782",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15317/image_1024/SAMLIP%20Real%20Soft%20Cheesecake%20Strawberry%20420g%20(70g%20x%206EA)?unique=1710fe0",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "삼립 리얼 소프트 치즈케익 딸기 420g (70g × 6입)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
@@ -14489,6 +14489,31 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045799476",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17289",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ Sesame Seed Oil 500ML",
+      "name_clean": "CJ Sesame Seed Oil 500ML",
+      "price": 57.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007813738-cj-sesame-seed-oil-500ml-17289",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16824/image_1024/%5B8801007813738%5D%20CJ%20Sesame%20Seed%20Oil%20500ML?unique=7ecb188",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "CJ 참기름 500ml"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007813738",
       "price_status": "valid"
     },
     {
@@ -17360,33 +17385,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8805489000235",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18059",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SHINSUNMI Kitchen Napa Cabbage Kimchi 1kg",
-      "name_clean": "SHINSUNMI Kitchen Napa Cabbage Kimchi 1kg",
-      "price": 24.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809191730114-shinsunmi-kitchen-napa-cabbage-kimchi-1kg-18059",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17594/image_1024/%5B8809191730114%5D%20SHINSUNMI%20Kitchen%20Napa%20Cabbage%20Kimchi%201kg?unique=8edd094",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Newly Arrived Products",
-        "Promotion"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "신선미 방앗간 맛김치 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809191730114",
       "price_status": "valid"
     },
     {
@@ -23750,7 +23748,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043055048-nongshim-shin-ramyun-kimchi-multi-pack-600g-18604",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18139/image_1024/%5B8801043055048%5D%20NONGSHIM%20Shin%20Ramyun%20Kimchi%20Multi%20Pack%20600g?unique=08fd741",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18139/image_1024/%5B8801043055048%5D%20NONGSHIM%20Shin%20Ramyun%20Kimchi%20Multi%20Pack%20600g?unique=fe5a68e",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -24171,32 +24169,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801047309154",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18623",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGWON Gaeseong Crispy Fried Dumplings 700g*2EA (Non-Halal)",
-      "name_clean": "DONGWON Gaeseong Crispy Fried Dumplings 700g*2EA (Non-Halal)",
-      "price": 57.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801047313427-dongwon-gaeseong-crispy-fried-dumplings-700g2ea-non-halal-18623",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18158/image_1024/%5B8801047313427%5D%20DONGWON%20Gaeseong%20Crispy%20Fried%20Dumplings%20700g*2EA%20(Non-Halal)?unique=bb94e16",
-      "source_categories": [
-        "Frozen Food",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "frozen"
-      ],
-      "localized_names": {
-        "ko": "동원 개성 더 바삭한 군만두 700g × 2개입"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801047313427",
       "price_status": "valid"
     },
     {
