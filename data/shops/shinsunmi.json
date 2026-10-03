@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-02T01:42:18Z",
-    "product_count": 974,
-    "discovered_count": 974,
+    "fetched_at": "2026-10-03T01:12:59Z",
+    "product_count": 970,
+    "discovered_count": 970,
     "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 974,
+    "image_count": 970,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 959/974 from 28 categories"
+      "source_categories 955/970 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 974,
-        "canonical_rows": 974,
-        "observed_products": 974,
-        "applied_products": 974,
-        "applied_rows": 974,
+        "canonical_products": 970,
+        "canonical_rows": 970,
+        "observed_products": 970,
+        "applied_products": 970,
+        "applied_rows": 970,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9199,
-        "last_attempt_at": "2026-10-02T01:56:04Z",
-        "last_success_at": "2026-10-02T01:56:04Z",
+        "hangul_ratio": 0.9196,
+        "last_attempt_at": "2026-10-03T01:26:37Z",
+        "last_success_at": "2026-10-03T01:26:37Z",
         "last_error": null
       }
     }
@@ -171,7 +171,7 @@
       "name_clean": "Dried Shrimp 200G",
       "price": 36.9,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/chi-0009-dried-shrimp-200g-12859",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12412/image_1024/%5BCHI-0009%5D%20Dried%20Shrimp%20200G?unique=1710fe0",
       "source_categories": [
@@ -1935,7 +1935,7 @@
       "variant_name": null,
       "name_raw": "ILHWA Soft Cider Drink 1.5L (Exp: 3-Oct-2026)",
       "name_clean": "ILHWA Soft Cider Drink 1.5L (Exp: 3-Oct-2026)",
-      "price": 6.75,
+      "price": 13.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0075-ilhwa-soft-cider-drink-15l-exp-3-oct-2026-12982",
@@ -4223,7 +4223,7 @@
       "name_clean": "SHINSUNMI Oriental Style Rice Noodle – Original 92G",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-rice-0053-shinsunmi-oriental-style-rice-noodle-original-92g-13131",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12684/image_1024/%5BGR-RICE-0053%5D%20SHINSUNMI%20Oriental%20Style%20Rice%20Noodle%20%E2%80%93%20Original%2092G?unique=1710fe0",
       "source_categories": [
@@ -4728,11 +4728,11 @@
       "variant_name": null,
       "name_raw": "LOTTE Choco Stick – Almond 37G",
       "name_clean": "LOTTE Choco Stick – Almond 37G",
-      "price": 5.2,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0041-lotte-choco-stick-almond-37g-13185",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12738/image_1024/%5BGR-SNACK-0041%5D%20LOTTE%20Choco%20Stick%20%E2%80%93%20Almond%2037G?unique=dd910b8",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12738/image_1024/%5BGR-SNACK-0041%5D%20LOTTE%20Choco%20Stick%20%E2%80%93%20Almond%2037G?unique=3b10024",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -4741,56 +4741,6 @@
       ],
       "localized_names": {
         "ko": "롯데 아몬드빼빼로 37G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13187",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Snack – Doritos Galbi 84G",
-      "name_clean": "LOTTE Snack – Doritos Galbi 84G",
-      "price": 8.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0043-lotte-snack-doritos-galbi-84g-13187",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12740/image_1024/%5BGR-SNACK-0043%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Galbi%2084G?unique=f3b88b9",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 도리토스 양념갈비치킨맛 84G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13188",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Sweet Biscuits – Chik Choc 120G",
-      "name_clean": "LOTTE Sweet Biscuits – Chik Choc 120G",
-      "price": 14.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0044-lotte-sweet-biscuits-chik-choc-120g-13188",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12741/image_1024/%5BGR-SNACK-0044%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Chik%20Choc%20120G?unique=bb951ae",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 칙촉 120G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4853,11 +4803,11 @@
       "variant_name": null,
       "name_raw": "LOTTE Snack – Pepero Crunky 39G",
       "name_clean": "LOTTE Snack – Pepero Crunky 39G",
-      "price": 5.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0063-lotte-snack-pepero-crunky-39g-13207",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12760/image_1024/%5BGR-SNACK-0063%5D%20LOTTE%20Snack%20%E2%80%93%20Pepero%20Crunky%2039G?unique=762426b",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12760/image_1024/%5BGR-SNACK-0063%5D%20LOTTE%20Snack%20%E2%80%93%20Pepero%20Crunky%2039G?unique=287ffc8",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5353,11 +5303,11 @@
       "variant_name": null,
       "name_raw": "BASKIN Cube – Chocolate 55G",
       "name_clean": "BASKIN Cube – Chocolate 55G",
-      "price": 6.8,
+      "price": 10.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0134-baskin-cube-chocolate-55g-13278",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12831/image_1024/%5BGR-SNACK-0134%5D%20BASKIN%20Cube%20%E2%80%93%20Chocolate%2055G?unique=1283987",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12831/image_1024/%5BGR-SNACK-0134%5D%20BASKIN%20Cube%20%E2%80%93%20Chocolate%2055G?unique=5ff2dfe",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5378,11 +5328,11 @@
       "variant_name": null,
       "name_raw": "BASKIN Cube – Cheese Cake 52G",
       "name_clean": "BASKIN Cube – Cheese Cake 52G",
-      "price": 6.8,
+      "price": 10.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0135-baskin-cube-cheese-cake-52g-13279",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12832/image_1024/%5BGR-SNACK-0135%5D%20BASKIN%20Cube%20%E2%80%93%20Cheese%20Cake%2052G?unique=b1bef32",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12832/image_1024/%5BGR-SNACK-0135%5D%20BASKIN%20Cube%20%E2%80%93%20Cheese%20Cake%2052G?unique=4938f90",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -5403,11 +5353,11 @@
       "variant_name": null,
       "name_raw": "BASKIN Cube – Strawberry 52G",
       "name_clean": "BASKIN Cube – Strawberry 52G",
-      "price": 6.8,
+      "price": 10.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0136-baskin-cube-strawberry-52g-13280",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12833/image_1024/%5BGR-SNACK-0136%5D%20BASKIN%20Cube%20%E2%80%93%20Strawberry%2052G?unique=da97f1c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12833/image_1024/%5BGR-SNACK-0136%5D%20BASKIN%20Cube%20%E2%80%93%20Strawberry%2052G?unique=6595515",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -13610,11 +13560,11 @@
       "variant_name": null,
       "name_raw": "CJ Instant Cooked White Rice 210g",
       "name_clean": "CJ Instant Cooked White Rice 210g",
-      "price": 7.5,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007310572-cj-instant-cooked-white-rice-210g-17228",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16763/image_1024/%5B8801007310572%5D%20CJ%20Instant%20Cooked%20White%20Rice%20210g?unique=9f57b3f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16763/image_1024/%5B8801007310572%5D%20CJ%20Instant%20Cooked%20White%20Rice%20210g?unique=d97399a",
       "source_categories": [
         "Instant & Ready Meals",
         "Rice, Noodles & Grains"
@@ -17923,31 +17873,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18259",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Green Grape Candy 153G",
-      "name_clean": "LOTTE Green Grape Candy 153G",
-      "price": 10.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801062009527-lotte-green-grape-candy-153g-18259",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17794/image_1024/%5B8801062009527%5D%20LOTTE%20Green%20Grape%20Candy%20153G?unique=079f870",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 청포도 캔디 153G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801062009527",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18260",
       "source_variant_id": null,
       "variant_name": null,
@@ -21172,31 +21097,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18448",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Bbang Bujang Salt Bread Snack 55g",
-      "name_clean": "NONGSHIM Bbang Bujang Salt Bread Snack 55g",
-      "price": 7.8,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043070034-nongshim-bbang-bujang-salt-bread-snack-55g-18448",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17983/image_1024/%5B8801043070034%5D%20NONGSHIM%20Bbang%20Bujang%20Salt%20Bread%20Snack%2055g?unique=35522d4",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "농심 빵부장 소금빵 55g (내수용)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043070034",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18452",
       "source_variant_id": null,
       "variant_name": null,
@@ -23544,7 +23444,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809053272936-ilga-vita-whole-pickled-radish-375kg-18595",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18130/image_1024/%5B8809053272936%5D%20ILGA%20VITA%20Whole%20Pickled%20Radish%203.75kg?unique=143e9f7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18130/image_1024/%5B8809053272936%5D%20ILGA%20VITA%20Whole%20Pickled%20Radish%203.75kg?unique=5c6696f",
       "source_categories": [
         "B2B & Wholesale",
         "Kimchi & Side Dishes"
@@ -23721,7 +23621,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043021883-nongshim-shin-ramyun-multi-600g-halal-18603",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18138/image_1024/%5B8801043021883%5D%20Nongshim%20Shin%20Ramyun%20Multi%20600g%20(Halal)?unique=3694a96",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18138/image_1024/%5B8801043021883%5D%20Nongshim%20Shin%20Ramyun%20Multi%20600g%20(Halal)?unique=1147945",
       "source_categories": [
         "B2B & Wholesale",
         "Instant & Ready Meals",

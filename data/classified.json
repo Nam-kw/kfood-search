@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-10-02T01:42:18Z",
+  "generated_at": "2026-10-03T01:12:59Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -919,6 +919,12 @@
         "r": "broad_store_label_only"
       },
       "8290781462594": {
+        "c": null,
+        "cf": "review",
+        "h": "non_halal",
+        "r": "conflicting_specific"
+      },
+      "8290787295298": {
         "c": null,
         "cf": "review",
         "h": "non_halal",
@@ -8233,14 +8239,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "6660137517242": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "6660141940922": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "6660893868218": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -8249,23 +8247,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "6663993786554": {
-        "c": "noodles",
-        "cf": "high"
-      },
-      "6663995949242": {
-        "c": "noodles",
-        "cf": "high"
-      },
       "6664129118394": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
       "6664167260346": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "6664178073786": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -8283,10 +8269,6 @@
       },
       "6755669213370": {
         "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "6779596505274": {
-        "c": "noodles",
         "cf": "high"
       },
       "6799368487098": {
@@ -8405,15 +8387,7 @@
         "c": "lifestyle-stationery",
         "cf": "high"
       },
-      "6822553813178": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
       "6864479682746": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "6901095203002": {
         "c": "lifestyle-stationery",
         "cf": "high"
       },
@@ -8439,38 +8413,6 @@
       },
       "6998744137914": {
         "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "7030080078010": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030095413434": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030099902650": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030102819002": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030103507130": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030104129722": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030105309370": {
-        "c": "beauty-personal-care",
-        "cf": "high"
-      },
-      "7030107406522": {
-        "c": "beauty-personal-care",
         "cf": "high"
       },
       "7030768697530": {
@@ -8517,10 +8459,6 @@
         "c": "lifestyle-stationery",
         "cf": "high"
       },
-      "7035277803706": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
       "7037658005690": {
         "c": "lifestyle-stationery",
         "cf": "high"
@@ -8535,10 +8473,6 @@
       },
       "7041686667450": {
         "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "7041705607354": {
-        "c": "snacks-bakery-desserts",
         "cf": "high"
       },
       "7041722024122": {
@@ -8557,24 +8491,12 @@
         "c": "lifestyle-stationery",
         "cf": "high"
       },
-      "7079404077242": {
-        "c": "beverages",
-        "cf": "high"
-      },
-      "7079404208314": {
-        "c": "beverages",
-        "cf": "high"
-      },
       "7091571261626": {
         "c": "lifestyle-stationery",
         "cf": "high"
       },
       "7101555343546": {
         "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "7102140448954": {
-        "c": "noodles",
         "cf": "high"
       },
       "7112953135290": {
@@ -8638,10 +8560,6 @@
         "cf": "high"
       },
       "7162707640506": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "7171732963514": {
         "c": "lifestyle-stationery",
         "cf": "high"
       },
@@ -8720,14 +8638,6 @@
         "cf": "high"
       },
       "7220109344954": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "7220119208122": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "7220714340538": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -8843,10 +8753,6 @@
         "c": "household-kitchen",
         "cf": "high"
       },
-      "7333741396154": {
-        "c": "household-kitchen",
-        "cf": "high"
-      },
       "7337964339386": {
         "c": "household-kitchen",
         "cf": "high"
@@ -8897,10 +8803,6 @@
       },
       "7356383002810": {
         "c": "household-kitchen",
-        "cf": "high"
-      },
-      "7361023180986": {
-        "c": "beverages",
         "cf": "high"
       },
       "7362027487418": {
@@ -9919,68 +9821,10 @@
         "c": "lifestyle-stationery",
         "cf": "high"
       },
-      "7602006294714": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
       "7698625462458": {
         "c": null,
         "cf": "review",
         "r": "unresolved_name"
-      },
-      "7780937040058": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7780955521210": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7780960829626": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
-      },
-      "7780961812666": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
-      },
-      "7956713406650": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7956720844986": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7956721074362": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7956721696954": {
-        "c": "beauty-personal-care",
-        "cf": "low"
-      },
-      "7956998357178": {
-        "c": "noodles",
-        "cf": "high"
-      },
-      "7958237577402": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "7979983470778": {
-        "c": "beverages",
-        "cf": "high"
-      },
-      "7979984191674": {
-        "c": "beverages",
-        "cf": "high"
-      },
-      "7998854103226": {
-        "c": "beverages",
-        "cf": "high"
       },
       "8009159835834": {
         "c": "lifestyle-stationery",
@@ -10035,10 +9879,6 @@
         "cf": "high"
       },
       "8210384486586": {
-        "c": "lifestyle-stationery",
-        "cf": "high"
-      },
-      "8210385174714": {
         "c": "lifestyle-stationery",
         "cf": "high"
       },
@@ -10491,10 +10331,6 @@
         "cf": "high"
       },
       "8238798241978": {
-        "c": "household-kitchen",
-        "cf": "high"
-      },
-      "8238800109754": {
         "c": "household-kitchen",
         "cf": "high"
       },
@@ -12193,10 +12029,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "13171": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "13175": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -13231,10 +13063,6 @@
         "cf": "review",
         "r": "no_matching_rule"
       },
-      "13658": {
-        "c": "noodles",
-        "cf": "low"
-      },
       "13661": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -13977,6 +13805,10 @@
         "c": "produce",
         "cf": "medium"
       },
+      "14461": {
+        "c": "produce",
+        "cf": "medium"
+      },
       "14462": {
         "c": "produce",
         "cf": "medium"
@@ -14666,10 +14498,6 @@
         "c": "noodles",
         "cf": "low"
       },
-      "14792": {
-        "c": "noodles",
-        "cf": "low"
-      },
       "14796": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -15116,17 +14944,9 @@
         "h": "non_halal",
         "r": "unresolved_broad"
       },
-      "15027": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15031": {
         "c": "kimchi-sides",
         "cf": "medium"
-      },
-      "15040": {
-        "c": "sauces-seasonings",
-        "cf": "high"
       },
       "15041": {
         "c": "sauces-seasonings",
@@ -15299,10 +15119,6 @@
       "15150": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "15156": {
-        "c": "ready-meals",
-        "cf": "medium"
       },
       "15168": {
         "c": "seafood-fishcake-dried",
@@ -16831,10 +16647,6 @@
         "c": "seaweed",
         "cf": "high"
       },
-      "1932": {
-        "c": "produce",
-        "cf": "high"
-      },
       "1933": {
         "c": "produce",
         "cf": "high"
@@ -17516,14 +17328,6 @@
         "c": "produce",
         "cf": "high"
       },
-      "792": {
-        "c": "meat",
-        "cf": "high"
-      },
-      "793": {
-        "c": "meat",
-        "cf": "high"
-      },
       "794": {
         "c": "meat",
         "cf": "high"
@@ -17760,6 +17564,10 @@
         "c": "ready-meals",
         "cf": "low"
       },
+      "1234": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
       "1235": {
         "c": null,
         "cf": "review",
@@ -17779,6 +17587,10 @@
       },
       "125": {
         "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
+      "1264": {
+        "c": "ready-meals",
         "cf": "low"
       },
       "1268": {
@@ -17901,6 +17713,11 @@
       "1415": {
         "c": "seafood-fishcake-dried",
         "cf": "medium"
+      },
+      "1416": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1417": {
         "c": "ready-meals",
@@ -18054,6 +17871,10 @@
         "cf": "low",
         "h": "non_halal"
       },
+      "1649": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
       "1651": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -18065,6 +17886,11 @@
       "1655": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "1672": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1673": {
         "c": "ready-meals",
@@ -18319,6 +18145,11 @@
       "1879": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "188": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1881": {
         "c": "sauces-seasonings",
@@ -18587,6 +18418,11 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "195": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "1950": {
         "c": null,
         "cf": "review",
@@ -18627,6 +18463,11 @@
         "c": "beverages",
         "cf": "medium"
       },
+      "196": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "1960": {
         "c": "ready-meals",
         "cf": "low"
@@ -18650,6 +18491,11 @@
       "1969": {
         "c": "ready-meals",
         "cf": "medium"
+      },
+      "197": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1972": {
         "c": null,
@@ -19160,6 +19006,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "351": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "356": {
         "c": "ready-meals",
         "cf": "low"
@@ -19270,6 +19121,16 @@
         "cf": "high"
       },
       "463": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
+      "470": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
+      "477": {
         "c": null,
         "cf": "review",
         "r": "no_matching_rule"
@@ -19541,6 +19402,10 @@
         "cf": "review",
         "r": "no_matching_rule"
       },
+      "876": {
+        "c": "beauty-personal-care",
+        "cf": "low"
+      },
       "88": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -19564,10 +19429,6 @@
       },
       "925": {
         "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "927": {
-        "c": "noodles",
         "cf": "high"
       },
       "929": {
@@ -20438,14 +20299,6 @@
         "cf": "high"
       },
       "13185": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13187": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13188": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -22714,10 +22567,6 @@
         "c": "beverages",
         "cf": "high"
       },
-      "18259": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "18260": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -23260,10 +23109,6 @@
         "cf": "high"
       },
       "18447": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "18448": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },

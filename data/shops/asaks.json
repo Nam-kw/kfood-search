@@ -5,16 +5,16 @@
     "name": "ASAK Supermarket",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-10-02T01:42:18Z",
-    "product_count": 588,
-    "discovered_count": 588,
+    "fetched_at": "2026-10-03T01:12:59Z",
+    "product_count": 546,
+    "discovered_count": 546,
     "page_count": 3,
     "price_success_rate": 1.0,
-    "image_count": 588,
+    "image_count": 546,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "collections 64 indexed for 560 products",
-      "source_collection_products 560/573 rows 575/588"
+      "collections 64 indexed for 520 products",
+      "source_collection_products 520/531 rows 535/546"
     ]
   },
   "products": [
@@ -448,69 +448,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "6660137517242",
-      "source_variant_id": "39720237826234",
-      "variant_name": null,
-      "name_raw": "Samyang Buldak Hot Chicken Flavor Carbonara Sauce 200g",
-      "name_clean": "Samyang Buldak Hot Chicken Flavor Carbonara Sauce 200g",
-      "price": 25.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/samyang-buldak-hot-chicken-flavor-carbonara-sauce-200g?variant=39720237826234",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/rsz_fadsvcxzv.png?v=1621192916",
-      "source_categories": [
-        "Seasonings & Sauces"
-      ],
-      "source_product_type": "Seasonings & Sauces",
-      "source_tags": [],
-      "source_collections": [
-        "Korean Condiments",
-        "Sauces",
-        "Seasonings & Sauces"
-      ],
-      "category_ids": [
-        "sauces",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801073411432",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "6660141940922",
-      "source_variant_id": "39720249262266",
-      "variant_name": null,
-      "name_raw": "Samyang Buldak Hot Chicken Sauce 200g",
-      "name_clean": "Samyang Buldak Hot Chicken Sauce 200g",
-      "price": 25.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/samyang-buldak-hot-chicken-sauce-200g?variant=39720249262266",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/rsz_cssadc.png?v=1621193279",
-      "source_categories": [
-        "New",
-        "Seasonings & Sauces"
-      ],
-      "source_product_type": "Seasonings & Sauces",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "Korean Condiments",
-        "Sauces",
-        "Seasonings & Sauces"
-      ],
-      "category_ids": [
-        "sauces",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801073411388",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "6660893868218",
       "source_variant_id": "39723284431034",
       "variant_name": null,
@@ -565,56 +502,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "0074880030723",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "6663993786554",
-      "source_variant_id": "39735732011194",
-      "variant_name": null,
-      "name_raw": "Ottogi Jin Ramen Mild 120g",
-      "name_clean": "Ottogi Jin Ramen Mild 120g",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://asaksuae.com/products/ottogi-jin-ramen-mild-120g?variant=39735732011194",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/rsz_qgedvds.png?v=1621436555",
-      "source_categories": [
-        "Instant Noodles"
-      ],
-      "source_product_type": "Instant Noodles",
-      "source_tags": [],
-      "source_collections": [],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045999906",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "6663995949242",
-      "source_variant_id": "39735737680058",
-      "variant_name": null,
-      "name_raw": "Ottogi Jin Ramen Spicy 120g",
-      "name_clean": "Ottogi Jin Ramen Spicy 120g",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/ottogi-jin-ramen-spicy-120g?variant=39735737680058",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/rsz_armgfm.png?v=1621436659",
-      "source_categories": [
-        "Instant Noodles"
-      ],
-      "source_product_type": "Instant Noodles",
-      "source_tags": [],
-      "source_collections": [],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045999913",
       "price_status": "valid"
     },
     {
@@ -677,35 +564,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "6664178073786",
-      "source_variant_id": "39736393597114",
-      "variant_name": null,
-      "name_raw": "Vegetarian Oyster Flavoured Sauce 510g",
-      "name_clean": "Vegetarian Oyster Flavoured Sauce 510g",
-      "price": 18.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/vegetarian-oyster-flavoured-sauce-510g?variant=39736393597114",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/rsz_sfndfn.png?v=1621445855",
-      "source_categories": [
-        "Seasonings & Sauces"
-      ],
-      "source_product_type": "Seasonings & Sauces",
-      "source_tags": [],
-      "source_collections": [
-        "Cooking Ingredients",
-        "Seasonings & Sauces",
-        "Thai Condiments"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0078895100822",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "6664284176570",
       "source_variant_id": "39736727077050",
       "variant_name": null,
@@ -765,7 +623,7 @@
       "variant_name": null,
       "name_raw": "Samyang Buldak Hot Chicken Flavor Ramen Carbo Big Bowl 105g",
       "name_clean": "Samyang Buldak Hot Chicken Flavor Ramen Carbo Big Bowl 105g",
-      "price": 13.0,
+      "price": 13.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://asaksuae.com/products/samyang-buldak-hot-chicken-flavor-ramen-carbo-big-bowl-105g?variant=39896495161530",
@@ -813,33 +671,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8805194008274",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "6779596505274",
-      "source_variant_id": "40186778681530",
-      "variant_name": null,
-      "name_raw": "Shin Ramyun 120g",
-      "name_clean": "Shin Ramyun 120g",
-      "price": 8.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/shin-ramyun-120g?variant=40186778681530",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/81PWUPAU5jL._SX425__700x700_8168adbc-52d8-4a8b-930e-6501f76ab8d3.jpg?v=1628081366",
-      "source_categories": [
-        "Instant Noodles"
-      ],
-      "source_product_type": "Instant Noodles",
-      "source_tags": [],
-      "source_collections": [
-        "Korean"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0031146150601",
       "price_status": "valid"
     },
     {
@@ -1726,33 +1557,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "6822553813178",
-      "source_variant_id": "40338480627898",
-      "variant_name": null,
-      "name_raw": "ITZY - Guess Who Album",
-      "name_clean": "ITZY - Guess Who Album",
-      "price": 99.0,
-      "compare_at_price": 160.0,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/itzy-guess-who-album?variant=40338480627898",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/guesswho_1.png?v=1630051433",
-      "source_categories": [
-        "KPOP Album"
-      ],
-      "source_product_type": "KPOP Album",
-      "source_tags": [],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809633189661",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "6864479682746",
       "source_variant_id": "40476403630266",
       "variant_name": null,
@@ -1777,33 +1581,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809634387516",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "6901095203002",
-      "source_variant_id": "40611565240506",
-      "variant_name": null,
-      "name_raw": "TWICE - EYES WIDE OPEN ALBUM",
-      "name_clean": "TWICE - EYES WIDE OPEN ALBUM",
-      "price": 160.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/twice-eyes-wide-open-album?variant=40611565240506",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/twiceeyeswideopen_600x_1.jpg?v=1634322208",
-      "source_categories": [
-        "KPOP Album"
-      ],
-      "source_product_type": "KPOP Album",
-      "source_tags": [],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809633189166",
       "price_status": "valid"
     },
     {
@@ -1968,246 +1745,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809755509637",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030080078010",
-      "source_variant_id": "41168608624826",
-      "variant_name": null,
-      "name_raw": "Premium Gold Collagen Hydrogel Eye Patch 60EA 90g",
-      "name_clean": "Premium Gold Collagen Hydrogel Eye Patch 60EA 90g",
-      "price": 89.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/premium-gold-collagen-hydrogel-eye-patch-60ea-90g?variant=41168608624826",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/PremiumGoldCollagenHydrogelEyePatch60EA.jpg?v=1646332675",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809389033911",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030095413434",
-      "source_variant_id": "41168742842554",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheett Mask - Aloe 23g",
-      "name_clean": "Total Solution Essential Sheett Mask - Aloe 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-aloe-23g?variant=41168742842554",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-Aloe23g.png?v=1646420568",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210227",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030099902650",
-      "source_variant_id": "41168760668346",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Pearl 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Pearl 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-pearl-23g?variant=41168760668346",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-Pearl23g.png?v=1646420656",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210241",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030102819002",
-      "source_variant_id": "41168773251258",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Charcoal 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Charcoal 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-charcoal-23g?variant=41168773251258",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-Charcoal23g.png?v=1646420786",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210265",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030103507130",
-      "source_variant_id": "41168777314490",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Rose 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Rose 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-rose-23g?variant=41168777314490",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-Rose23g.png?v=1646420456",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210333",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030104129722",
-      "source_variant_id": "41168780427450",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Tea Tree 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Tea Tree 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-tea-tree-23g?variant=41168780427450",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-TeaTree23g.png?v=1646419913",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210371",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030105309370",
-      "source_variant_id": "41168786915514",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Honey 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Honey 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-honey-23g?variant=41168786915514",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-Honey23g.png?v=1646419971",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210258",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7030107406522",
-      "source_variant_id": "41168796647610",
-      "variant_name": null,
-      "name_raw": "Total Solution Essential Sheet Mask - Green Tea 23g",
-      "name_clean": "Total Solution Essential Sheet Mask - Green Tea 23g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/total-solution-essential-seat-mask-green-tea-23g?variant=41168796647610",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/TotalSolutionEssentialSeatMask-GreenTea23g.png?v=1646420333",
-      "source_categories": [
-        "Cosmetics",
-        "New"
-      ],
-      "source_product_type": "Cosmetics",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210296",
       "price_status": "valid"
     },
     {
@@ -2539,33 +2076,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "7035277803706",
-      "source_variant_id": "41194405134522",
-      "variant_name": null,
-      "name_raw": "BTS - The Most Beautiful Moment in Life Part 1  3rd Mini Album",
-      "name_clean": "BTS - The Most Beautiful Moment in Life Part 1  3rd Mini Album",
-      "price": 160.0,
-      "compare_at_price": 99.0,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/bts-the-most-beautiful-moment-in-life-part-1-album?variant=41194405134522",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/bts3rdminialbum.jpg?v=1646939391",
-      "source_categories": [
-        "KPOP Album"
-      ],
-      "source_product_type": "KPOP Album",
-      "source_tags": [],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8804775062179",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "7037658005690",
       "source_variant_id": "41205937209530",
       "variant_name": null,
@@ -2674,36 +2184,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8804775164408",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7041705607354",
-      "source_variant_id": "41224110506170",
-      "variant_name": null,
-      "name_raw": "Chocolate Wafer Roll 115g",
-      "name_clean": "Chocolate Wafer Roll 115g",
-      "price": 10.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/chocolate-wafer-roll-115g?variant=41224110506170",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/WhatsAppImage2022-03-18at8.40.56PM.jpg?v=1647621811",
-      "source_categories": [
-        "New",
-        "Snacks"
-      ],
-      "source_product_type": "Snacks",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "Korean Snacks"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "2000000398792",
       "price_status": "valid"
     },
     {
@@ -2827,68 +2307,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "7079404077242",
-      "source_variant_id": "41382624559290",
-      "variant_name": null,
-      "name_raw": "Binggrae Strawberry Flavored Milk Drink 200ml",
-      "name_clean": "Binggrae Strawberry Flavored Milk Drink 200ml",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/binggrae-strawberry-flavored-milk-drink-200ml?variant=41382624559290",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/Capture234.jpg?v=1761157787",
-      "source_categories": [
-        "Beverages",
-        "New"
-      ],
-      "source_product_type": "Beverages",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "Drinks"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801104940023",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7079404208314",
-      "source_variant_id": "41382625509562",
-      "variant_name": null,
-      "name_raw": "Binggrae Banana Flavored Milk Drink 200ml",
-      "name_clean": "Binggrae Banana Flavored Milk Drink 200ml",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/binggrae-banana-flavored-milk-drink-200ml?variant=41382625509562",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/153878-1-1.webp?v=1761156867",
-      "source_categories": [
-        "Beverages",
-        "New"
-      ],
-      "source_product_type": "Beverages",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "Drinks"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0769828221591",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "7091571261626",
       "source_variant_id": "41430411280570",
       "variant_name": null,
@@ -2946,33 +2364,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809848755019",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7102140448954",
-      "source_variant_id": "41474217115834",
-      "variant_name": null,
-      "name_raw": "Shin Ramyun 5 packet 500g",
-      "name_clean": "Shin Ramyun 5 packet 500g",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/shin-ramyun-5-packet-500g?variant=41474217115834",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/Capture_2a05b0fd-bf5e-4643-85b8-b7f17842c102.png?v=1653927731",
-      "source_categories": [
-        "Instant Noodles"
-      ],
-      "source_product_type": "Instant Noodles",
-      "source_tags": [],
-      "source_collections": [
-        "Noodles & Rice"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0031146017744",
       "price_status": "valid"
     },
     {
@@ -3414,36 +2805,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7171732963514",
-      "source_variant_id": "41744374497466",
-      "variant_name": null,
-      "name_raw": "LE SSERAFIM - FEARLESS ALBUM",
-      "name_clean": "LE SSERAFIM - FEARLESS ALBUM",
-      "price": 99.0,
-      "compare_at_price": 160.0,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/im-fearless-vol-1?variant=41744374497466",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/WhatsAppImage2022-08-18at3.55.22PM.jpg?v=1660824300",
-      "source_categories": [
-        "KPOP Album",
-        "New"
-      ],
-      "source_product_type": "KPOP Album",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809848755163",
       "price_status": "valid"
     },
     {
@@ -3946,63 +3307,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "0078895720051",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7220119208122",
-      "source_variant_id": "41872055730362",
-      "variant_name": null,
-      "name_raw": "Satay Sauce LKK 220g",
-      "name_clean": "Satay Sauce LKK 220g",
-      "price": 16.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/satay-sauce-lkk-220g?variant=41872055730362",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/WhatsAppImage2022-09-28at6.22.54PM.jpg?v=1664390151",
-      "source_categories": [
-        "Condiments & Sauces"
-      ],
-      "source_product_type": "Condiments & Sauces",
-      "source_tags": [],
-      "source_collections": [
-        "Sauces",
-        "Seasonings & Sauces",
-        "Thai Condiments"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0078895941623",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7220714340538",
-      "source_variant_id": "41874188402874",
-      "variant_name": null,
-      "name_raw": "BBQ Sauce LKK 240g",
-      "name_clean": "BBQ Sauce LKK 240g",
-      "price": 17.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/bbq-sauce-lkk-240g?variant=41874188402874",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/WhatsAppImage2022-09-28at6.22.58PM.jpg?v=1664434345",
-      "source_categories": [
-        "Condiments & Sauces"
-      ],
-      "source_product_type": "Condiments & Sauces",
-      "source_tags": [],
-      "source_collections": [
-        "Sauces",
-        "Seasonings & Sauces"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0078895740042",
       "price_status": "valid"
     },
     {
@@ -4718,32 +4022,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "7333741396154",
-      "source_variant_id": "42230875553978",
-      "variant_name": null,
-      "name_raw": "Japanese Cup & Saucer",
-      "name_clean": "Japanese Cup & Saucer",
-      "price": 30.0,
-      "compare_at_price": 30.0,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/japanese-cup-saucer?variant=42230875553978",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/3a25a24b-4bb2-44c9-9ec6-ba28a2517d10.jpg?v=1676554865",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Dishware & Utensils",
-        "Lifestyle"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "7337964339386",
       "source_variant_id": "42260152418490",
       "variant_name": null,
@@ -5068,32 +4346,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7361023180986",
-      "source_variant_id": "42384565829818",
-      "variant_name": null,
-      "name_raw": "Ice Café Americano Black 190ML",
-      "name_clean": "Ice Café Americano Black 190ML",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/ice-cafe-americano-black-190ml?variant=42384565829818",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/products/WhatsAppImage2023-04-11at7.55.32PM.jpg?v=1681229840",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Drinks",
-        "Korean Drinks"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809603450340",
       "price_status": "valid"
     },
     {
@@ -11980,31 +11232,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "7602006294714",
-      "source_variant_id": "43225358926010",
-      "variant_name": null,
-      "name_raw": "TWICE With YOU-th: 13th Mini Album",
-      "name_clean": "TWICE With YOU-th: 13th Mini Album",
-      "price": 99.0,
-      "compare_at_price": 160.0,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/twice-with-you-th-13th-mini-album?variant=43225358926010",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/1a38c8_041c16880f844863b56189962a8b54e6_mv2.webp?v=1710275220",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809954229015",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "7698625462458",
       "source_variant_id": "43497942712506",
       "variant_name": null,
@@ -12025,334 +11252,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801073113312",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7780937040058",
-      "source_variant_id": "43662979137722",
-      "variant_name": null,
-      "name_raw": "Retinol Wrinkle Eraser Roll On Eye Cream",
-      "name_clean": "Retinol Wrinkle Eraser Roll On Eye Cream",
-      "price": 67.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/retinol-wrinkle-eraser-roll-on-eye-cream?variant=43662979137722",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/e70e18a7c9514fabf282047147e91e48.jpg?v=1715261135",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733216076",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7780955521210",
-      "source_variant_id": "43663040184506",
-      "variant_name": null,
-      "name_raw": "Premium Mela Whitening Cream",
-      "name_clean": "Premium Mela Whitening Cream",
-      "price": 103.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/premium-mela-whitening-cream?variant=43663040184506",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/a69e3487b183e66612048ed0edea960d.jpg?v=1715262341",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733214713",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7780960829626",
-      "source_variant_id": "43663055847610",
-      "variant_name": null,
-      "name_raw": "Brightening Black Hydrogel Eye Patch",
-      "name_clean": "Brightening Black Hydrogel Eye Patch",
-      "price": 89.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/brightening-black-hydrogel-eye-patch?variant=43663055847610",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/97ee7eb8b557ebd3be9d53d58e3eae88.jpg?v=1715262714",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809389033928",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7780961812666",
-      "source_variant_id": "43663057322170",
-      "variant_name": null,
-      "name_raw": "Premium Gold Collagen Hydrogel Eye Patch",
-      "name_clean": "Premium Gold Collagen Hydrogel Eye Patch",
-      "price": 89.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/premium-gold-collagen-hydrogel-eye-patch?variant=43663057322170",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/1226689897dd06db9faf5578e6bcafe9.jpg?v=1715262779",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809389033911",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7956713406650",
-      "source_variant_id": "44097645772986",
-      "variant_name": null,
-      "name_raw": "The Pure Jeju Cica 40 Ceramide Cream 52ml",
-      "name_clean": "The Pure Jeju Cica 40 Ceramide Cream 52ml",
-      "price": 76.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/the-pure-jeju-cica-40-ceramide-cream-52ml?variant=44097645772986",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/a1c5ed460c3f42a5b0148f228f1c71a3_79657effac6144ffb7b86c10af7bb731.webp?v=1723741162",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733216434",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7956720844986",
-      "source_variant_id": "44097692139706",
-      "variant_name": null,
-      "name_raw": "PrettySkin Pomegranate Mask",
-      "name_clean": "PrettySkin Pomegranate Mask",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/prettyskin-pomegranate-mask?variant=44097692139706",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/Maska-dlya-litsa-tkanevaya-Granat-PrettySkin.-Beautybox.uz-internet-magazin-kosmetiki-V-Tashkente-s-dostavkoj-po-Uzbekistanu.jpg?v=1723742806",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210401",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7956721074362",
-      "source_variant_id": "44097694367930",
-      "variant_name": null,
-      "name_raw": "PrettySkin Aqua Mask",
-      "name_clean": "PrettySkin Aqua Mask",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/prettyskin-aqua-mask?variant=44097694367930",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/1684918109428-mat-na-giay-prettyskin-total-solution-essential-seat-mask-aqua-1.jpg?v=1723742894",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210357",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7956721696954",
-      "source_variant_id": "44097698037946",
-      "variant_name": null,
-      "name_raw": "PrettySkin Olive Mask",
-      "name_clean": "PrettySkin Olive Mask",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/prettyskin-olive-mask?variant=44097698037946",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/41W7fx2GH6L.jpg?v=1723743037",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "PRETTYSKIN."
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809733210302",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7956998357178",
-      "source_variant_id": "44099921281210",
-      "variant_name": null,
-      "name_raw": "Nongshim Shin Cup 68g",
-      "name_clean": "Nongshim Shin Cup 68g",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/nongshim-shin-cup-68g?variant=44099921281210",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/63432a8433fdab15a0198964-nongshim-shin-original-ramyun-cup-2-64.jpg?v=1750696147",
-      "source_categories": [
-        "Cup Noodles"
-      ],
-      "source_product_type": "Cup Noodles",
-      "source_tags": [],
-      "source_collections": [
-        "Noodles & Rice"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0031146016792",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7958237577402",
-      "source_variant_id": "44105616982202",
-      "variant_name": null,
-      "name_raw": "ENHYPEN ROMANCE UNTOLD",
-      "name_clean": "ENHYPEN ROMANCE UNTOLD",
-      "price": 160.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/enhypen-romance-untold?variant=44105616982202",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/EN_Romance-Untold_0_grande_3c2a257b-5501-4888-92de-3641c6cfd744.webp?v=1724071587",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809704428149",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7979983470778",
-      "source_variant_id": "44175902507194",
-      "variant_name": null,
-      "name_raw": "Kanu Espresso Matcha Latte 138g",
-      "name_clean": "Kanu Espresso Matcha Latte 138g",
-      "price": 27.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/kanu-espresso-matcha-latte-138g?variant=44175902507194",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/EspressoMatchaLatte_1_2048x_7652008c-8a02-42c5-86fa-faa8630ba655.webp?v=1725793523",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Drinks"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7979984191674",
-      "source_variant_id": "44175921348794",
-      "variant_name": null,
-      "name_raw": "Kanu Espresso Milk Tea Latte 138g",
-      "name_clean": "Kanu Espresso Milk Tea Latte 138g",
-      "price": 30.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/kanu-espresso-matcha-latte-138g-1?variant=44175921348794",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/EspressoMilkTeaLatte_1_2048x_ac852a11-6288-4151-8a62-b94460c0e9a7.webp?v=1725794642",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Drinks"
-      ],
-      "category_ids": [
-        "drinks",
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801037009705",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "7998854103226",
-      "source_variant_id": "44258531999930",
-      "variant_name": null,
-      "name_raw": "Maxim White Gold Coffee Mix",
-      "name_clean": "Maxim White Gold Coffee Mix",
-      "price": 110.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/maxim-white-gold-coffee-mix?variant=44258531999930",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/9299c2cb-6abe-4a0a-a5a0-be0ef111110b.jpg?v=1728208219",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Drinks"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801037050738",
       "price_status": "valid"
     },
     {
@@ -12705,35 +11604,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8800296365867",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8210385174714",
-      "source_variant_id": "45167429025978",
-      "variant_name": null,
-      "name_raw": "Illit I'll Like You Album",
-      "name_clean": "Illit I'll Like You Album",
-      "price": 160.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/illit-ill-like-you-album?variant=45167429025978",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/638626860269900000.jpg?v=1758359218",
-      "source_categories": [
-        "New"
-      ],
-      "source_product_type": "",
-      "source_tags": [
-        "New"
-      ],
-      "source_collections": [
-        "KPOP Albums"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8809704428866",
       "price_status": "valid"
     },
     {
@@ -15604,31 +14474,6 @@
       "availability": "in_stock",
       "url": "https://asaksuae.com/products/sanrio-bowl-kuromi?variant=45239751868602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/WhatsAppImage2025-10-16at4.55.40PM_2.jpg?v=1760634468",
-      "source_categories": [],
-      "source_product_type": "",
-      "source_tags": [],
-      "source_collections": [
-        "Dishware & Utensils"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "8238800109754",
-      "source_variant_id": "45239753932986",
-      "variant_name": null,
-      "name_raw": "SANRIO BOWL- CINNAMOROLL",
-      "name_clean": "SANRIO BOWL- CINNAMOROLL",
-      "price": 39.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://asaksuae.com/products/sanrio-bowl-cinnamoroll?variant=45239753932986",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/WhatsAppImage2025-10-16at4.55.40PM_1.jpg?v=1760634597",
       "source_categories": [],
       "source_product_type": "",
       "source_tags": [],
