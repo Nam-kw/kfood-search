@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-03T01:12:59Z",
-    "product_count": 970,
-    "discovered_count": 970,
+    "fetched_at": "2026-10-04T00:39:02Z",
+    "product_count": 969,
+    "discovered_count": 969,
     "page_count": 49,
     "price_success_rate": 1.0,
-    "image_count": 970,
+    "image_count": 969,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 955/970 from 28 categories"
+      "source_categories 954/969 from 28 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 970,
-        "canonical_rows": 970,
-        "observed_products": 970,
-        "applied_products": 970,
-        "applied_rows": 970,
+        "canonical_products": 969,
+        "canonical_rows": 969,
+        "observed_products": 969,
+        "applied_products": 969,
+        "applied_rows": 969,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9196,
-        "last_attempt_at": "2026-10-03T01:26:37Z",
-        "last_success_at": "2026-10-03T01:26:37Z",
+        "hangul_ratio": 0.9195,
+        "last_attempt_at": "2026-10-04T00:52:48Z",
+        "last_success_at": "2026-10-04T00:52:48Z",
         "last_error": null
       }
     }
@@ -5144,31 +5144,6 @@
       ],
       "localized_names": {
         "ko": "넛츠홀릭 딸기아몬드-KMF HALAL 180G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13262",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JOEUN Crunchy Korean Rice Rolls 80G",
-      "name_clean": "JOEUN Crunchy Korean Rice Rolls 80G",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0118-joeun-crunchy-korean-rice-rolls-80g-13262",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12815/image_1024/%5BGR-SNACK-0118%5D%20JOEUN%20Crunchy%20Korean%20Rice%20Rolls%2080G?unique=0886ead",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "조은 쌀강정 80G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -18485,13 +18460,13 @@
       "source_product_id": "18291",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "MONGGO Red Snow Crab White Soy Sauce 500ml",
-      "name_clean": "MONGGO Red Snow Crab White Soy Sauce 500ml",
+      "name_raw": "MONGGO Red Snow Crab Soy Sauce 500mL",
+      "name_clean": "MONGGO Red Snow Crab Soy Sauce 500mL",
       "price": 24.0,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801301351233-monggo-red-snow-crab-white-soy-sauce-500ml-18291",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17826/image_1024/%5B8801301351233%5D%20MONGGO%20Red%20Snow%20Crab%20White%20Soy%20Sauce%20500ml?unique=079f870",
+      "url": "https://shinsunmi.ae/shop/8801301351233-monggo-red-snow-crab-soy-sauce-500ml-18291",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17826/image_1024/%5B8801301351233%5D%20MONGGO%20Red%20Snow%20Crab%20Soy%20Sauce%20500mL?unique=4db754f",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -18499,7 +18474,7 @@
         "sauces"
       ],
       "localized_names": {
-        "ko": "몽고 깊은맛 홍게백간장 840ml"
+        "ko": "몽고 깊은맛 홍게간장소스 500mL"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -23723,8 +23698,8 @@
       "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/031146700119-nongshim-onion-rings-50g-18607",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18142/image_1024/%5B031146700119%5D%20NONGSHIM%20Onion%20Rings%2050g?unique=08fd741",
+      "url": "https://shinsunmi.ae/shop/031146202119-nongshim-onion-rings-50g-18607",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18142/image_1024/%5B031146202119%5D%20NONGSHIM%20Onion%20Rings%2050g?unique=410a448",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -23736,7 +23711,7 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": null,
+      "gtin_candidate": "0031146202119",
       "price_status": "valid"
     },
     {
