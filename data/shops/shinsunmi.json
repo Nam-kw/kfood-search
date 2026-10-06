@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-05T00:57:00Z",
-    "product_count": 965,
-    "discovered_count": 965,
-    "page_count": 49,
+    "fetched_at": "2026-10-06T02:18:59Z",
+    "product_count": 959,
+    "discovered_count": 959,
+    "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 965,
+    "image_count": 959,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 950/965 from 27 categories"
+      "source_categories 944/959 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 965,
-        "canonical_rows": 965,
-        "observed_products": 965,
-        "applied_products": 965,
-        "applied_rows": 965,
+        "canonical_products": 959,
+        "canonical_rows": 959,
+        "observed_products": 959,
+        "applied_products": 959,
+        "applied_rows": 959,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9192,
-        "last_attempt_at": "2026-10-05T01:10:45Z",
-        "last_success_at": "2026-10-05T01:10:45Z",
+        "hangul_ratio": 0.9187,
+        "last_attempt_at": "2026-10-06T02:33:02Z",
+        "last_success_at": "2026-10-06T02:33:02Z",
         "last_error": null
       }
     }
@@ -9945,31 +9945,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13919",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Traditional Design Envelope Yellow 2pcs",
-      "name_clean": "Traditional Design Envelope Yellow 2pcs",
-      "price": 9.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gm-stat-0025-traditional-design-envelope-yellow-2pcs-13919",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13472/image_1024/%5BGM-STAT-0025%5D%20Traditional%20Design%20Envelope%20Yellow%202pcs?unique=dee1842",
-      "source_categories": [
-        "Stationery"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "전통 디자인 봉투 2매입 옐로우"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13920",
       "source_variant_id": null,
       "variant_name": null,
@@ -12107,7 +12082,7 @@
       "variant_name": null,
       "name_raw": "FRESH ST. Burger Sauce 500ML (Exp:6-Oct-2026)",
       "name_clean": "FRESH ST. Burger Sauce 500ML (Exp:6-Oct-2026)",
-      "price": 6.75,
+      "price": 13.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0055-fresh-st-burger-sauce-500ml-exp6-oct-2026-14581",
@@ -12183,7 +12158,7 @@
       "variant_name": null,
       "name_raw": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
       "name_clean": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
-      "price": 6.75,
+      "price": 13.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0058-fresh-st-mayonnaise-classic-500ml-exp-6-oct-2026-14584",
@@ -12817,32 +12792,6 @@
       "category_ids": [
         "drinks"
       ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15687",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HIMALAYAN Pink Salt 350G",
-      "name_clean": "HIMALAYAN Pink Salt 350G",
-      "price": 8.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-oil-0015-himalayan-pink-salt-350g-15687",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15222/image_1024/%5BGR-OIL-0015%5D%20HIMALAYAN%20Pink%20Salt%20350G?unique=dee1842",
-      "source_categories": [
-        "Salt & Seasoning",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "히말라야 핑크 소금 350g"
-      },
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
@@ -14794,31 +14743,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "0087703001398",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17315",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BULLDOG Worcester Sauce 500ml",
-      "name_clean": "BULLDOG Worcester Sauce 500ml",
-      "price": 24.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/4902551011152-bulldog-worcester-sauce-500ml-17315",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16850/image_1024/%5B4902551011152%5D%20BULLDOG%20Worcester%20Sauce%20500ml?unique=1df26d3",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "우스터 소스 500ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "4902551011152",
       "price_status": "valid"
     },
     {
@@ -19906,31 +19830,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18373",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Korean-Style Seasoned Seaweed 80g (20g*4EA)",
-      "name_clean": "BIBIGO Korean-Style Seasoned Seaweed 80g (20g*4EA)",
-      "price": 37.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/807176703779-bibigo-korean-style-seasoned-seaweed-80g-20g4ea-18373",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17908/image_1024/%5B807176703779%5D%20BIBIGO%20Korean-Style%20Seasoned%20Seaweed%2080g%20(20g*4EA)?unique=6d78d01",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "localized_names": {
-        "ko": "비비고 햇바삭김 재래김 80g (20g*4팩)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0807176703779",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18375",
       "source_variant_id": null,
       "variant_name": null,
@@ -20542,31 +20441,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18421",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BEKSUL DADAM Budae Jjigae (Korean Army Stew) Seasoning 130g",
-      "name_clean": "BEKSUL DADAM Budae Jjigae (Korean Army Stew) Seasoning 130g",
-      "price": 9.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007709499-beksul-dadam-budae-jjigae-korean-army-stew-seasoning-130g-18421",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17956/image_1024/%5B8801007709499%5D%20BEKSUL%20DADAM%20Budae%20Jjigae%20(Korean%20Army%20Stew)%20Seasoning%20130g?unique=a38de62",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "백설 다담 부대찌개 양념 130g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007709499",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18422",
       "source_variant_id": null,
       "variant_name": null,
@@ -20790,31 +20664,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007402291",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18433",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ HETBAHN Cooked Sprouted Brown Rice 210g",
-      "name_clean": "CJ HETBAHN Cooked Sprouted Brown Rice 210g",
-      "price": 9.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007010410-cj-hetbahn-cooked-sprouted-brown-rice-210g-18433",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17968/image_1024/%5B8801007010410%5D%20CJ%20HETBAHN%20Cooked%20Sprouted%20Brown%20Rice%20210g?unique=22b6aca",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "CJ 햇반 부드러운 발아현미밥 210g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007010410",
       "price_status": "valid"
     },
     {
@@ -21612,7 +21461,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801128503051-paldo-bibim-myun-multi-pack-650g-18484",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18019/image_1024/%5B8801128503051%5D%20PALDO%20Bibim%20Myun%20Multi%20Pack%20650g?unique=08fd741",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18019/image_1024/%5B8801128503051%5D%20PALDO%20Bibim%20Myun%20Multi%20Pack%20650g?unique=5902eea",
       "source_categories": [
         "Instant & Ready Meals",
         "Newly Arrived Products"

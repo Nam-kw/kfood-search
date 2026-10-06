@@ -5,19 +5,48 @@
     "name": "ASAK Supermarket",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-10-05T00:57:00Z",
-    "product_count": 546,
-    "discovered_count": 546,
+    "fetched_at": "2026-10-06T02:18:59Z",
+    "product_count": 547,
+    "discovered_count": 547,
     "page_count": 3,
     "price_success_rate": 1.0,
-    "image_count": 546,
+    "image_count": 547,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "collections 64 indexed for 520 products",
-      "source_collection_products 520/531 rows 535/546"
+      "collections 64 indexed for 521 products",
+      "source_collection_products 521/532 rows 536/547"
     ]
   },
   "products": [
+    {
+      "source_product_id": "10359888281786",
+      "source_variant_id": "50649140265146",
+      "variant_name": null,
+      "name_raw": "Stray Kids This & That Album",
+      "name_clean": "Stray Kids This & That Album",
+      "price": 160.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://asaksuae.com/products/stray-kids-this-that-album?variant=50649140265146",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0552/5893/9578/files/9408-4_stray-kids-this-that.webp?v=1791206411",
+      "source_categories": [
+        "New"
+      ],
+      "source_product_type": "",
+      "source_tags": [
+        "New"
+      ],
+      "source_collections": [
+        "KPOP Albums"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809954226519",
+      "price_status": "valid"
+    },
     {
       "source_product_id": "6559220662458",
       "source_variant_id": "39344088940730",
