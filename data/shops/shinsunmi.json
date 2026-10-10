@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-09T02:11:20Z",
-    "product_count": 952,
-    "discovered_count": 952,
+    "fetched_at": "2026-10-10T01:46:02Z",
+    "product_count": 948,
+    "discovered_count": 948,
     "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 952,
+    "image_count": 948,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 937/952 from 26 categories"
+      "source_categories 933/948 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 952,
-        "canonical_rows": 952,
-        "observed_products": 952,
-        "applied_products": 952,
-        "applied_rows": 952,
+        "canonical_products": 948,
+        "canonical_rows": 948,
+        "observed_products": 948,
+        "applied_products": 948,
+        "applied_rows": 948,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9181,
-        "last_attempt_at": "2026-10-09T02:25:26Z",
-        "last_success_at": "2026-10-09T02:25:26Z",
+        "hangul_ratio": 0.9177,
+        "last_attempt_at": "2026-10-10T02:00:03Z",
+        "last_success_at": "2026-10-10T02:00:03Z",
         "last_error": null
       }
     }
@@ -3384,7 +3384,7 @@
       "variant_name": null,
       "name_raw": "DANGJIN Sangnoksu Korean Rice 4kg (Milling Date:2026.07.15)",
       "name_clean": "DANGJIN Sangnoksu Korean Rice 4kg (Milling Date:2026.07.15)",
-      "price": 117.0,
+      "price": 130.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0016-dangjin-sangnoksu-korean-rice-4kg-milling-date20260715-13094",
@@ -11106,31 +11106,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14495",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KOCO Sliced Kimchi 1KG",
-      "name_clean": "KOCO Sliced Kimchi 1KG",
-      "price": 30.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=596e48e",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "코코 김치 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14519",
       "source_variant_id": null,
       "variant_name": null,
@@ -11817,6 +11792,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14568",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shin Ramyun Big Cup 114G",
+      "name_clean": "NONGSHIM Shin Ramyun Big Cup 114G",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-ramen-0097-nongshim-shin-ramyun-big-cup-114g-14568",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14121/image_1024/%5BGR-RAMEN-0097%5D%20NONGSHIM%20Shin%20Ramyun%20Big%20Cup%20114G%20?unique=5fb4f52",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Promotion"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "농심 신라면볼 114G (Exp:15-Oct-2026)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14570",
       "source_variant_id": null,
       "variant_name": null,
@@ -11968,58 +11969,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14580",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FRESH ST. Cheezy Sauce 500ML  (Exp: 31-Nov-2026)",
-      "name_clean": "FRESH ST. Cheezy Sauce 500ML  (Exp: 31-Nov-2026)",
-      "price": 9.45,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0054-fresh-st-cheezy-sauce-500ml-exp-31-nov-2026-14580",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14133/image_1024/%5BGR-SAUCE-0054%5D%20FRESH%20ST.%20Cheezy%20Sauce%20500ML%20%20(Exp:%2031-Nov-2026)?unique=40658aa",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "프레시스트리트 치즈 소스 500ml (Exp: 31-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14581",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FRESH ST. Burger Sauce 500ML (Exp:6-Oct-2026)",
-      "name_clean": "FRESH ST. Burger Sauce 500ML (Exp:6-Oct-2026)",
-      "price": 13.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0055-fresh-st-burger-sauce-500ml-exp6-oct-2026-14581",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14134/image_1024/%5BGR-SAUCE-0055%5D%20FRESH%20ST.%20Burger%20Sauce%20500ML%20(Exp:6-Oct-2026)?unique=3db5d29",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "프레시스트리트 버거 소스 500ml (Exp:6-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14582",
       "source_variant_id": null,
       "variant_name": null,
@@ -12065,32 +12014,6 @@
       ],
       "localized_names": {
         "ko": "프레시스트리트 갈릭 소스 500ml (Exp: 30-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14584",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
-      "name_clean": "FRESH ST. Mayonnaise Classic 500ML (Exp: 6-Oct-2026)",
-      "price": 13.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0058-fresh-st-mayonnaise-classic-500ml-exp-6-oct-2026-14584",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14137/image_1024/%5BGR-SAUCE-0058%5D%20FRESH%20ST.%20Mayonnaise%20Classic%20500ML%20(Exp:%206-Oct-2026)?unique=ec8467b",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "프레시스트리트 마요네즈 클래식 500ml (Exp: 6-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13139,7 +13062,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/6297000246529-aqua-blue-ice-cup-16024",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15559/image_1024/%5B6297000246529%5D%20Aqua%20Blue%20-%20Ice%20Cup?unique=dee4292",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15559/image_1024/%5B6297000246529%5D%20Aqua%20Blue%20-%20Ice%20Cup?unique=2aac2be",
       "source_categories": [
         "Frozen Food"
       ],
@@ -13644,7 +13567,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706404-bibigo-crispy-seaweed-snacks-wasabi-flavour-3p-15g-17251",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16786/image_1024/%5B807176706404%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Wasabi%20Flavour%20(3P)%2015g?unique=b3c4924",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16786/image_1024/%5B807176706404%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Wasabi%20Flavour%20(3P)%2015g?unique=9ad9ee5",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -13667,7 +13590,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/807176706107-bibigo-crispy-seaweed-snacks-sesame-flavour-3p-15g-17252",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16787/image_1024/%5B807176706107%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Sesame%20Flavour%20(3P)%2015g?unique=b3c4924",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16787/image_1024/%5B807176706107%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Sesame%20Flavour%20(3P)%2015g?unique=9ad9ee5",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -14401,13 +14324,13 @@
       "source_product_id": "17302",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "DASUN Fresh Kalguksu Noodles 1KG",
-      "name_clean": "DASUN Fresh Kalguksu Noodles 1KG",
+      "name_raw": "DASUN Fresh Kalguksu Noodles 1KG (Exp: 19-Oct-2026)",
+      "name_clean": "DASUN Fresh Kalguksu Noodles 1KG (Exp: 19-Oct-2026)",
       "price": 26.9,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8804588000269-dasun-fresh-kalguksu-noodles-1kg-17302",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16837/image_1024/%5B8804588000269%5D%20DASUN%20Fresh%20Kalguksu%20Noodles%201KG?unique=5926de2",
+      "url": "https://shinsunmi.ae/shop/8804588000269-dasun-fresh-kalguksu-noodles-1kg-exp-19-oct-2026-17302",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16837/image_1024/%5B8804588000269%5D%20DASUN%20Fresh%20Kalguksu%20Noodles%201KG%20(Exp:%2019-Oct-2026)?unique=ac0f252",
       "source_categories": [
         "Frozen Food",
         "Promotion"
@@ -14767,7 +14690,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007943626-cj-red-pepper-paste-gochujang-1kg-17324",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16859/image_1024/%5B8801007943626%5D%20CJ%20Red%20Pepper%20Paste%20Gochujang%201kg?unique=5b29ce4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16859/image_1024/%5B8801007943626%5D%20CJ%20Red%20Pepper%20Paste%20Gochujang%201kg?unique=9ad9ee5",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -14973,7 +14896,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007052793-cj-haechandle-seasoned-soybean-paste-ssamjang-14kg-17676",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17211/image_1024/%5B8801007052793%5D%20CJ%20HAECHANDLE%20Seasoned%20Soybean%20Paste%20(Ssamjang)%2014kg?unique=b6cc120",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17211/image_1024/%5B8801007052793%5D%20CJ%20HAECHANDLE%20Seasoned%20Soybean%20Paste%20(Ssamjang)%2014kg?unique=9ad9ee5",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -15606,13 +15529,13 @@
       "source_product_id": "17710",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "WOOYANG Spicy Black Bean Noodles 285g",
-      "name_clean": "WOOYANG Spicy Black Bean Noodles 285g",
+      "name_raw": "WOOYANG Spicy Black Bean Noodles 285g (Exp: 26-Oct-2026)",
+      "name_clean": "WOOYANG Spicy Black Bean Noodles 285g (Exp: 26-Oct-2026)",
       "price": 10.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8805489001515-wooyang-spicy-black-bean-noodles-285g-17710",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17245/image_1024/%5B8805489001515%5D%20WOOYANG%20Spicy%20Black%20Bean%20Noodles%20285g?unique=b6afde4",
+      "url": "https://shinsunmi.ae/shop/8805489001515-wooyang-spicy-black-bean-noodles-285g-exp-26-oct-2026-17710",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17245/image_1024/%5B8805489001515%5D%20WOOYANG%20Spicy%20Black%20Bean%20Noodles%20285g%20(Exp:%2026-Oct-2026)?unique=be0ddba",
       "source_categories": [
         "Frozen Food",
         "Instant & Ready Meals",
@@ -15622,7 +15545,7 @@
         "noodles"
       ],
       "localized_names": {
-        "ko": "우양 짜장떡볶이 285g"
+        "ko": "우양 짜장떡볶이 285g (Exp: 26-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -23300,7 +23223,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/031146215768-nongshim-cuttlefish-snack-55g-18608",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18143/image_1024/%5B031146215768%5D%20NONGSHIM%20Cuttlefish%20Snack%2055g?unique=08fd741",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18143/image_1024/%5B031146215768%5D%20NONGSHIM%20Cuttlefish%20Snack%2055g?unique=9ad9ee5",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -23414,31 +23337,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007433394",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18613",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ GOURMET Crispy Meat Cutlet 450g (Non-Halal)",
-      "name_clean": "CJ GOURMET Crispy Meat Cutlet 450g (Non-Halal)",
-      "price": 52.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007795737-cj-gourmet-crispy-meat-cutlet-450g-non-halal-18613",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18148/image_1024/%5B8801007795737%5D%20CJ%20GOURMET%20Crispy%20Meat%20Cutlet%20450g%20(Non-Halal)?unique=6ef520e",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "CJ 고메 바삭튀겨낸 돈카츠 통등심 450g (Non-Halal)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007795737",
       "price_status": "valid"
     },
     {
@@ -23759,13 +23657,13 @@
       "source_product_id": "18629",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "O'FOOD Cold Noodles with Spicy Sauce 680g",
-      "name_clean": "O'FOOD Cold Noodles with Spicy Sauce 680g",
+      "name_raw": "O'FOOD Cold Noodles with Spicy Sauce 370g",
+      "name_clean": "O'FOOD Cold Noodles with Spicy Sauce 370g",
       "price": 30.0,
       "compare_at_price": null,
       "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/8801052059549-ofood-cold-noodles-with-spicy-sauce-680g-18629",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18164/image_1024/%5B8801052059549%5D%20O'FOOD%20Cold%20Noodles%20with%20Spicy%20Sauce%20680g?unique=c8648da",
+      "url": "https://shinsunmi.ae/shop/8801052059549-ofood-cold-noodles-with-spicy-sauce-370g-18629",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18164/image_1024/%5B8801052059549%5D%20O'FOOD%20Cold%20Noodles%20with%20Spicy%20Sauce%20370g?unique=0b9820a",
       "source_categories": [
         "Chilled Food",
         "Instant & Ready Meals"
@@ -23775,7 +23673,7 @@
         "sauces"
       ],
       "localized_names": {
-        "ko": "오푸드 매콤달콤 비빔냉면 680g"
+        "ko": "오푸드 매콤달콤 비빔냉면 370g"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -23888,7 +23786,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011022-well-being-red-ginseng-korean-samgyeobsal-700g-18676",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18211/image_1024/%5B2011022%5D%20WELL-BEING%20Red%20Ginseng%20Korean%20Samgyeobsal%20700g%20?unique=dd01ac1",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18211/image_1024/%5B2011022%5D%20WELL-BEING%20Red%20Ginseng%20Korean%20Samgyeobsal%20700g%20?unique=57e5ea4",
       "source_categories": [
         "Frozen Food",
         "Non-Muslim"
