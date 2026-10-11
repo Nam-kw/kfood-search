@@ -5,12 +5,12 @@
     "name": "Dubai One Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-10-10T01:46:02Z",
-    "product_count": 543,
-    "discovered_count": 543,
+    "fetched_at": "2026-10-11T01:01:10Z",
+    "product_count": 539,
+    "discovered_count": 539,
     "page_count": 64,
     "price_success_rate": 1.0,
-    "image_count": 543,
+    "image_count": 539,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -519,7 +519,7 @@
       "variant_name": null,
       "name_raw": "Clearance Sale] 농심 새우탕 컵  67gm_유통기한 2026. 10. 19 [8801043015776]",
       "name_clean": "Clearance Sale] 농심 새우탕 컵 67gm",
-      "price": 4.41,
+      "price": 4.2,
       "compare_at_price": 8.4,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-농심-새우탕-컵-67gm유통기한-2026-10-19-8801043015776/109/category/23/display/1/",
@@ -2477,30 +2477,6 @@
       "expiry_date": "2027-01-08",
       "promotion_label": null,
       "gtin_candidate": "8809184805591",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "1494",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Weekend Big Sale] 혼합 음료 블루베리 에이드 230ml*10_유통기한 2027. 01. 01 [8809184808868]",
-      "name_clean": "Weekend Big Sale] 혼합 음료 블루베리 에이드 230ml*10",
-      "price": 16.8,
-      "compare_at_price": 33.6,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/weekend-big-sale-혼합-음료-블루베리-에이드-230ml10유통기한-2027-01-01-8809184808868/1494/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250906/059020fe527251d4984d5404ccfa6ca7.jpg",
-      "source_categories": [
-        "★특가★",
-        "간식/음료"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": "2027-01-01",
-      "promotion_label": null,
-      "gtin_candidate": "8809184808868",
       "price_status": "valid"
     },
     {
@@ -4956,7 +4932,7 @@
       "variant_name": null,
       "name_raw": "Weekend Big Sale] 오뚜기 참깨라면_컵 65gm x 6pk_유통기한 2026. 11. 15 [8801045572857]",
       "name_clean": "Weekend Big Sale] 오뚜기 참깨라면 컵 65gm x 6pk",
-      "price": 31.5,
+      "price": 25.2,
       "compare_at_price": 42.0,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/weekend-big-sale-오뚜기-참깨라면컵-65gm-x-6pk유통기한-2026-11-15-8801045572857/1892/category/23/display/1/",
@@ -5070,7 +5046,7 @@
       "name_clean": "대림선 쫄깃한 부산어묵 야채 사각 220gm",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/대림선-쫄깃한-부산어묵-야채-사각-220gm유통기한-2027-05-16-8801066054752/1899/category/49/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260630/44ee8664f67a4b98195b724973be05b5.jpg",
       "source_categories": [
@@ -5610,12 +5586,12 @@
       "source_product_id": "191",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Clearance Sale] 오뚜기 스파게티 라면 600gm_유통기한 2026. 10. 13 [8801045526355]",
-      "name_clean": "Clearance Sale] 오뚜기 스파게티 라면 600gm",
-      "price": 8.4,
+      "name_raw": "Free] 오뚜기 스파게티 라면 600gm_유통기한 2026. 10. 13 [8801045526355]",
+      "name_clean": "오뚜기 스파게티 라면 600gm",
+      "price": null,
       "compare_at_price": 31.5,
       "availability": "in_stock",
-      "url": "https://dubaionemart.com/product/clearance-sale-오뚜기-스파게티-라면-600gm유통기한-2026-10-13-8801045526355/191/category/23/display/1/",
+      "url": "https://dubaionemart.com/product/free-오뚜기-스파게티-라면-600gm유통기한-2026-10-13-8801045526355/191/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251103/950057f7ee4e248ccefea6aaa960e0bb.jpg",
       "source_categories": [
         "★특가★",
@@ -5625,9 +5601,9 @@
         "noodles"
       ],
       "expiry_date": "2026-10-13",
-      "promotion_label": null,
+      "promotion_label": "Free",
       "gtin_candidate": "8801045526355",
-      "price_status": "valid"
+      "price_status": "explicit_free_promotion"
     },
     {
       "source_product_id": "1920",
@@ -9986,29 +9962,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "446",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "농심 올리브 짜파게티 700gm_유통기한 2026. 10. 15 [8801043015264]",
-      "name_clean": "농심 올리브 짜파게티 700gm",
-      "price": 21.0,
-      "compare_at_price": 37.8,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/농심-올리브-짜파게티-700gm유통기한-2026-10-15-8801043015264/446/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250214/38d20b3d9db6d6492159c8798e7700d5.jpg",
-      "source_categories": [
-        "★특가★",
-        "면류"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": "2026-10-15",
-      "promotion_label": null,
-      "gtin_candidate": "8801043015264",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "457",
       "source_variant_id": null,
       "variant_name": null,
@@ -10028,29 +9981,6 @@
       "expiry_date": "2026-12-09",
       "promotion_label": null,
       "gtin_candidate": "8801045522982",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "458",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Clearance Sale] 오뚜기 참깨라면 460gm_유통기한 2026. 10. 14 [8801045526201]",
-      "name_clean": "Clearance Sale] 오뚜기 참깨라면 460gm",
-      "price": 6.3,
-      "compare_at_price": 31.5,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/clearance-sale-오뚜기-참깨라면-460gm유통기한-2026-10-14-8801045526201/458/category/23/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250312/469d430596904b26855a8bec80cd2ff5.jpg",
-      "source_categories": [
-        "★특가★",
-        "면류"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": "2026-10-14",
-      "promotion_label": null,
-      "gtin_candidate": "8801045526201",
       "price_status": "valid"
     },
     {
@@ -11129,7 +11059,7 @@
       "name_clean": "Clearance Sale] 농심 매운 새우깡 90gm",
       "price": 5.25,
       "compare_at_price": 9.87,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-농심-매운-새우깡-90gm유통기한-2026-10-19-8801043036078/709/category/23/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250511/1a4d4024e36a40ec431efd4e3ae3a3dd.jpg",
       "source_categories": [
@@ -11151,7 +11081,7 @@
       "variant_name": null,
       "name_raw": "Clearance Sale] 농심 신라면 컵 65gm_유통기한 2026. 10. 19 [8801043015714]",
       "name_clean": "Clearance Sale] 농심 신라면 컵 65gm",
-      "price": 4.41,
+      "price": 4.2,
       "compare_at_price": 8.4,
       "availability": "in_stock",
       "url": "https://dubaionemart.com/product/clearance-sale-농심-신라면-컵-65gm유통기한-2026-10-19-8801043015714/715/category/23/display/1/",
@@ -11214,29 +11144,6 @@
       "expiry_date": "2027-01-12",
       "promotion_label": null,
       "gtin_candidate": "8801117139001",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "720",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "롯데 마가렛트 176 GM_유통기한 2026. 12. 25 [8801062873418]",
-      "name_clean": "롯데 마가렛트 176 GM",
-      "price": 25.2,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dubaionemart.com/product/롯데-마가렛트-176-gm유통기한-2026-12-25-8801062873418/720/category/47/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250707/c56e11fce926e657464a7987e823d078.jpg",
-      "source_categories": [
-        "간식/음료"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": "2026-12-25",
-      "promotion_label": null,
-      "gtin_candidate": "8801062873418",
       "price_status": "valid"
     },
     {

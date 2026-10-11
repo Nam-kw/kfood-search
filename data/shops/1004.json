@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-10-10T01:46:02Z",
-    "product_count": 1872,
-    "discovered_count": 1872,
+    "fetched_at": "2026-10-11T01:01:10Z",
+    "product_count": 1875,
+    "discovered_count": 1875,
     "page_count": 8,
-    "price_success_rate": 0.999466,
-    "image_count": 1870,
-    "image_coverage_rate": 0.998932,
+    "price_success_rate": 0.999467,
+    "image_count": 1873,
+    "image_coverage_rate": 0.998933,
     "warnings": [
-      "collections 96 indexed for 1871 products",
-      "source_collection_products 1871/1872 rows 1871/1872"
+      "collections 96 indexed for 1874 products",
+      "source_collection_products 1874/1875 rows 1874/1875"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1872,
-        "canonical_rows": 1872,
-        "observed_products": 1872,
-        "applied_products": 1872,
-        "applied_rows": 1872,
+        "canonical_products": 1875,
+        "canonical_rows": 1875,
+        "observed_products": 1875,
+        "applied_products": 1875,
+        "applied_rows": 1875,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.992,
-        "last_attempt_at": "2026-10-10T01:50:13Z",
-        "last_success_at": "2026-10-10T01:50:13Z",
+        "last_attempt_at": "2026-10-11T01:05:28Z",
+        "last_success_at": "2026-10-11T01:05:28Z",
         "last_error": null
       }
     }
@@ -631,7 +631,7 @@
       "name_clean": "Radish White",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/radish-white?variant=43912419737666",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9d5fa6df9962b9f056224131eba116e5.jpg?v=1782976651",
       "source_categories": [
@@ -1345,7 +1345,7 @@
       "name_clean": "Thai Hot Basil",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hot-basil?variant=43912896938050",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6e862cb03f15c2c6c33e9a2fccd6e8d9.jpg?v=1782977967",
       "source_categories": [
@@ -1382,7 +1382,7 @@
       "name_clean": "Thai Sweet Basil",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-sweet-basil?variant=43912898609218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2b3220211bd2a01ddb1e85bf4a528d2f.jpg?v=1782977971",
       "source_categories": [
@@ -1420,7 +1420,7 @@
       "name_clean": "Thai Pandan Leaves",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-pandan-leaves?variant=43912900214850",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/89258937c8c60fe72cdab76888e62c10.jpg?v=1782977974",
       "source_categories": [
@@ -1457,7 +1457,7 @@
       "name_clean": "Thai Red Chili Small",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-red-chili-small?variant=43912904212546",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d2ec7d1bb6ca3e42d1f9a09241d3ba79.jpg?v=1782977985",
       "source_categories": [
@@ -1494,7 +1494,7 @@
       "name_clean": "Thai Galangal",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-galangal?variant=43912905719874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/2982551768d1219f6e7847c7545cf6d7.jpg?v=1782977988",
       "source_categories": [
@@ -1531,7 +1531,7 @@
       "name_clean": "Thai Lemongrass (per pack)",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-lemongrass-per-pack?variant=43912907030594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4e4a1dc518f41e66e398a379eb7be077.jpg?v=1782977992",
       "source_categories": [
@@ -1566,9 +1566,9 @@
       "variant_name": null,
       "name_raw": "Thai Hairy Basil",
       "name_clean": "Thai Hairy Basil",
-      "price": 7.5,
+      "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-hairy-basil?variant=43912909783106",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7309fca05cec9ba13da4bd0b9dfa742f.jpg?v=1782977999",
       "source_categories": [
@@ -1642,7 +1642,7 @@
       "name_clean": "Thai Chives",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-chives?variant=43912917614658",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb39ab62eae023c8f194fd650d865fc4.jpg?v=1782978018",
       "source_categories": [
@@ -1679,7 +1679,7 @@
       "name_clean": "Thai Parsley",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-parsley?variant=43912919318594",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c4d803cee37edb5335dde1695f397d37.jpg?v=1782978022",
       "source_categories": [
@@ -1751,7 +1751,7 @@
       "name_clean": "Eggplant Pea",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/eggplant-pea?variant=43912947564610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/34e2b86da468ada50928825515f57c74.jpg?v=1782978091",
       "source_categories": [
@@ -1899,7 +1899,7 @@
       "name_clean": "Thai Fresh Green Mango Sour",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-fresh-green-mango-sour?variant=43912982593602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9238fdc85752487ae5d2098fa1374be1.jpg?v=1782978174",
       "source_categories": [
@@ -2080,6 +2080,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8289970847810",
+      "source_variant_id": "43913035907138",
+      "variant_name": null,
+      "name_raw": "Thai Papaya (per kg)",
+      "name_clean": "Thai Papaya (per kg)",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/thai-papaya-per-kg?variant=43913035907138",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/365d5fda829bd4875a2f2bd0d78a6048.webp?v=1782978305",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits"
+      ],
+      "source_product_type": "Fruits",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Fruits"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Fruits",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "태국 파파야 (1kg당)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8289987592258",
       "source_variant_id": "43913052880962",
       "variant_name": null,
@@ -2087,7 +2124,7 @@
       "name_clean": "Eggplant Baby Green Round",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/eggplant-baby-green-round?variant=43913052880962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/585dfd4a3d8e8fbcecc2642f0f30450b.jpg?v=1782978347",
       "source_categories": [
@@ -3817,7 +3854,7 @@
       "name_clean": "Baek Kimchi 500g",
       "price": 22.5,
       "compare_at_price": 26.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/baek-kimchi-500g?variant=43913467428930",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4018cbfd14d38ed542c006ce70ca669a.jpg?v=1782979929",
       "source_categories": [
@@ -5448,7 +5485,7 @@
       "name_clean": "Bibigo Mat Kimchi (Sliced)(PET)",
       "price": 19.01,
       "compare_at_price": 23.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/bibigo-mat-kimchi-slicedpet?variant=43913620979778",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a1e5689cb9ae949b83e12f71a926ccf6.jpg?v=1782980470",
       "source_categories": [
@@ -7358,7 +7395,7 @@
       "name_clean": "Busan Square Fish Cake",
       "price": 32.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/busan-square-fish-cake-2?variant=43913824272450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/685ffeae569f7e4ede15a9cc1d7d48cc.jpg?v=1782981061",
       "source_categories": [
@@ -7603,7 +7640,7 @@
       "name_clean": "CJ Chong Gak Radish Kimchi",
       "price": 29.0,
       "compare_at_price": 33.49,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cj-chong-gak-radish-kimchi-2?variant=43913857204290",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dbd1ddab61d02a0ef71a33ef87d9bad5.png?v=1782981150",
       "source_categories": [
@@ -10338,7 +10375,7 @@
       "name_clean": "Chili Bean Sauce (Toban Djan)",
       "price": 14.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chili-bean-sauce-toban-djan?variant=43914226106434",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c6326b5ddd799e1d04705c1d94580956.png?v=1782982118",
       "source_categories": [
@@ -10543,6 +10580,41 @@
       ],
       "localized_names": {
         "ko": "중국식 넓은 당면"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8291154788418",
+      "source_variant_id": "43914250747970",
+      "variant_name": null,
+      "name_raw": "Chiu Chow Chili Oil",
+      "name_clean": "Chiu Chow Chili Oil",
+      "price": 16.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/chiu-chow-chili-oil?variant=43914250747970",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a87f864f5d04137fe459ef67687dfd90.jpg?v=1782982195",
+      "source_categories": [
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils"
+      ],
+      "source_collections": [
+        "Sauces & Marinades",
+        "Sauces Seasonings & Oils"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "조주 고추기름"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -15383,7 +15455,7 @@
       "name_clean": "Fresh Kaffir Lime Leave",
       "price": 7.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-kaffir-lime-leave?variant=43915931091010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-10-03at1.54.47PM.jpg?v=1791021471",
       "source_categories": [
@@ -16908,7 +16980,7 @@
       "name_clean": "Golden Curry (Mild)",
       "price": 26.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/golden-curry-mild?variant=43916256378946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c31ff50dab0c7d23bcefa3185ce73419.webp?v=1782988041",
       "source_categories": [
@@ -17905,7 +17977,7 @@
       "name_clean": "Guilin Chili Sauce",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/guilin-chili-sauce-1?variant=43916397183042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0117f46865b796060725e316a785b1a0.webp?v=1782988406",
       "source_categories": [
@@ -20187,7 +20259,7 @@
       "name_clean": "Japonica Komi Rice (5kg)",
       "price": 50.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/japonica-komi-rice-5kg?variant=43917365870658",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a0ff83d0e50e448c76f45fe2f981bd94.png?v=1782989795",
       "source_categories": [
@@ -22519,7 +22591,7 @@
       "name_clean": "Pure Sesame Oil",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pure-sesame-oil?variant=43917863256130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dcfc7f539cb1f9671441a8b558b2e15c.png?v=1782990917",
       "source_categories": [
@@ -24569,7 +24641,7 @@
       "name_clean": "Mini Yakgwa",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/mini-yakgwa?variant=43918311161922",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/df30de94cb4b2ce8206c4fbb7092aa28.jpg?v=1782992184",
       "source_categories": [
@@ -27991,7 +28063,7 @@
       "name_clean": "Pantai Green Curry Paste",
       "price": 19.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pantai-green-curry-paste?variant=43918872772674",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f58acf0f638cd0ff54980b53d8b928e7.png?v=1782993673",
       "source_categories": [
@@ -28061,7 +28133,7 @@
       "name_clean": "Pantai Red Curry Paste",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pantai-red-curry-paste?variant=43918875000898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/37967ee6845a945cbec2b674bc8c2215.png?v=1782993685",
       "source_categories": [
@@ -32323,7 +32395,7 @@
       "name_clean": "Sansugol Oak Smoked Seasoned Gopchang",
       "price": 50.0,
       "compare_at_price": 95.0,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sansugol-oak-smoked-seasoned-gopchang?variant=43919606906946",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e93b3cd3936ff94c3a96ed88423c9711.png?v=1782996372",
       "source_categories": [
@@ -36555,7 +36627,7 @@
       "name_clean": "Thai Bird Chili",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-bird-chili?variant=43919652618306",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/f4d9d8275df3f6f28bc939a5c0e13de9.jpg?v=1782998218",
       "source_categories": [
@@ -36628,7 +36700,7 @@
       "name_clean": "Thai Celery",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-celery?variant=43919652716610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/xrpqncertrz17x29sdyo-removebg-preview.png?v=1791026206",
       "source_categories": [
@@ -39733,7 +39805,7 @@
       "name_clean": "Red Bean Bread",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/red-bean-bread?variant=43919678963778",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/59a94a2456077ceac3fd0c65483b9a92.jpg?v=1782999803",
       "source_categories": [
@@ -43859,7 +43931,7 @@
       "name_clean": "Carnation Condensed",
       "price": 42.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/carnation-condensed?variant=43919929868354",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3d1e9c2f67db12a0e90f940b0a7c0893.png?v=1783004403",
       "source_categories": [
@@ -45459,7 +45531,7 @@
       "name_clean": "Fresh Thai Taro",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-thai-taro?variant=43919998124098",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/18933e720e4000d817b67ff6e539a0fa.png?v=1783005336",
       "source_categories": [
@@ -47438,7 +47510,7 @@
       "name_clean": "Thai Fingerroot Grachai",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-fingerroot-grachai?variant=43920063823938",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bbc44b10092cf7a05b10e59895532957.jpg?v=1783007998",
       "source_categories": [
@@ -49684,7 +49756,7 @@
       "name_clean": "Coconut Jelly",
       "price": 29.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/coconut-jelly?variant=43920130932802",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-08-25at1.19.02PM.jpg?v=1787745369",
       "source_categories": [
@@ -49758,7 +49830,7 @@
       "name_clean": "Pepper Corn Young",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pepper-corn-young?variant=43920131031106",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a712ccc3ee2d9487e810da7b42563f9b.png?v=1783009652",
       "source_categories": [
@@ -49795,7 +49867,7 @@
       "name_clean": "Morning Glory Chinese",
       "price": 6.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/morning-glory-chinese?variant=43920131063874",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5ce2bc6c9601feb9d2cc93546f2a02a0_855156db-54fe-4e4a-9fa4-91d42b5a3f47.png?v=1783009655",
       "source_categories": [
@@ -49832,7 +49904,7 @@
       "name_clean": "Morning Glory (Thai)",
       "price": 6.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/morning-glory-thai?variant=43920131129410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/15399979769834e0d793ab1db4975711.jpg?v=1783009660",
       "source_categories": [
@@ -49869,7 +49941,7 @@
       "name_clean": "Coriander Root",
       "price": 14.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/coriander-root?variant=43920131162178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bb41ec2eab54f44906d9087bcbed5f89.png?v=1783009664",
       "source_categories": [
@@ -49906,7 +49978,7 @@
       "name_clean": "Baby Kailan Leaves",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/baby-kailan-leaves?variant=43920131424322",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4c8bb99a4fef32b5379e5e05b047cc87.webp?v=1783009682",
       "source_categories": [
@@ -50345,7 +50417,7 @@
       "name_clean": "Palm Heart (Fresh)",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/palm-heart-fresh?variant=43920164651074",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3470813d561634de32d6c3b69ab26aa6.webp?v=1783010098",
       "source_categories": [
@@ -50439,6 +50511,43 @@
       ],
       "localized_names": {
         "ko": "비비빅"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295750369346",
+      "source_variant_id": "43920169435202",
+      "variant_name": null,
+      "name_raw": "Winged Bean",
+      "name_clean": "Winged Bean",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/winged-bean?variant=43920169435202",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/074e17aa2f0756a1b1a0b1563b133caa.jpg?v=1783010210",
+      "source_categories": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Vegetables"
+      ],
+      "source_product_type": "Vegetables",
+      "source_tags": [
+        "Chilled & Fresh",
+        "Fresh Vegetables"
+      ],
+      "source_collections": [
+        "Chilled & Fresh",
+        "Fresh Vegetables",
+        "Fruits & Vegetables"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "사두오이콩"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -51793,7 +51902,7 @@
       "name_clean": "Thai Fresh Rice Noodle 1mm",
       "price": 28.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-fresh-rice-noodle-1mm?variant=43920305913922",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/23b8235d76e4729c9e0e1ab732084d69.webp?v=1786343733",
       "source_categories": [
@@ -52094,7 +52203,7 @@
       "name_clean": "Wasabi Flavored Sesame Seasoning",
       "price": 40.01,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wasabi-flavored-sesame-seasoning?variant=43920311582786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/20cd3ccb5d17a3f25628c311d302a6b6.jpg?v=1783011794",
       "source_categories": [
@@ -52678,7 +52787,7 @@
       "name_clean": "Premium Dark Soy Sauce",
       "price": 27.9,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/premium-dark-soy-sauce-2?variant=43920328589378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/14270bfd54e9a847917501de0915d94a.webp?v=1783012135",
       "source_categories": [
@@ -52752,7 +52861,7 @@
       "name_clean": "Sparkling Tea Jasmine",
       "price": 26.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sparkling-tea-jasmine?variant=43920340222018",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/cb9d14ee3e9ab18a03f8da92de7232cd.jpg?v=1783012178",
       "source_categories": [
@@ -53176,7 +53285,7 @@
       "name_clean": "Oyster & Tuna Sauce",
       "price": 32.0,
       "compare_at_price": 40.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/oyster-tuna-sauce?variant=43920357687362",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/93f006b428913a1147d653e3bef49d40.jpg?v=1783012353",
       "source_categories": [
@@ -56097,7 +56206,7 @@
       "name_clean": "Spoon & Chopsticks Set",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/spoon-chopsticks-set?variant=43920461004866",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/316567e0d8af06226ae93af6cc7e3476.jpg?v=1783014600",
       "source_categories": [
@@ -59690,7 +59799,7 @@
       "name_clean": "Golden Curry - Medium Hot",
       "price": 26.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/golden-curry-medium-hot-1?variant=43920582279234",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/795c37d0ec23a37237104ff8bf34faca.jpg?v=1783017737",
       "source_categories": [
@@ -63435,9 +63544,9 @@
       "variant_name": null,
       "name_raw": "Acacia Pennata / Cha-Om",
       "name_clean": "Acacia Pennata / Cha-Om",
-      "price": 9.0,
+      "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/acacia-pennata-cha-om?variant=43920675930178",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c0f06466a83bc420b8be1aa7f998330b.webp?v=1785483375",
       "source_categories": [
@@ -63511,7 +63620,7 @@
       "name_clean": "Bitter Bean / Stink Bean Peeled",
       "price": 17.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/bitter-bean-stink-bean-peeled?variant=43920675995714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1bd6b8f27b88e1c968148a8151f1b937.webp?v=1783020557",
       "source_categories": [
@@ -63548,7 +63657,7 @@
       "name_clean": "Pak Waan",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pak-waan?variant=43920676028482",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/a1a25eccc656b56539ccabb03450bc2e.webp?v=1785483623",
       "source_categories": [
@@ -63585,7 +63694,7 @@
       "name_clean": "Laksa Leaf/ Phak Peaw",
       "price": 8.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/laksa-leaf-phak-peaw?variant=43920676126786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/adcc606ab79f40d85c03cadefcf59bf4.webp?v=1783020567",
       "source_categories": [
@@ -63660,7 +63769,7 @@
       "name_clean": "Thai Coriander",
       "price": 10.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/thai-coriander?variant=43920676225090",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0ddf06dca2380d1cf404d5d7b48a22d8.webp?v=1783020575",
       "source_categories": [
@@ -63697,7 +63806,7 @@
       "name_clean": "Fresh Bamboo Shoots",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/fresh-bamboo-shoots?variant=43920676683842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ec59ad89ee9035c35260707cdb1d1c41.webp?v=1785483505",
       "source_categories": [
@@ -63771,7 +63880,7 @@
       "name_clean": "Jelly Mushroom",
       "price": 16.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/jelly-mushroom?variant=43920676880450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1638e887d2e006c926df31d53bc5d7be.webp?v=1783020593",
       "source_categories": [
@@ -63845,7 +63954,7 @@
       "name_clean": "Conserved Mango",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/conserved-mango?variant=43920677109826",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/10b0ac884fbd5531fa9f4f376a377a7b.webp?v=1785483379",
       "source_categories": [
@@ -63993,7 +64102,7 @@
       "name_clean": "Karen Chilli",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/karen-chilli?variant=43920677306434",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b864c1e2fa95d0500ad6c2615ead3d82.webp?v=1785483514",
       "source_categories": [
@@ -65794,7 +65903,7 @@
       "name_clean": "Corn Silk Tea",
       "price": 5.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/corn-silk-tea?variant=43920697360450",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/887894333a5887a8746dc2b91d648688.webp?v=1785453420",
       "source_categories": [
@@ -66163,7 +66272,7 @@
       "name_clean": "Durian Monthong (Peeled)",
       "price": 95.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/durian-monthong-peeled?variant=43931087077442",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bca1114dbda9e299de288cd9ad5ca0d2.webp?v=1785484096",
       "source_categories": [
