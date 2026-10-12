@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-11T01:01:10Z",
-    "product_count": 952,
-    "discovered_count": 952,
+    "fetched_at": "2026-10-12T01:20:51Z",
+    "product_count": 946,
+    "discovered_count": 946,
     "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 952,
+    "image_count": 946,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 939/952 from 26 categories"
+      "source_categories 933/946 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 952,
-        "canonical_rows": 952,
-        "observed_products": 952,
-        "applied_products": 952,
-        "applied_rows": 952,
+        "canonical_products": 946,
+        "canonical_rows": 946,
+        "observed_products": 946,
+        "applied_products": 946,
+        "applied_rows": 946,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9191,
-        "last_attempt_at": "2026-10-11T01:15:12Z",
-        "last_success_at": "2026-10-11T01:15:12Z",
+        "hangul_ratio": 0.9186,
+        "last_attempt_at": "2026-10-12T01:34:22Z",
+        "last_success_at": "2026-10-12T01:34:22Z",
         "last_error": null
       }
     }
@@ -11614,32 +11614,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14550",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Jin Ramen Spicy Multi 120G*5",
-      "name_clean": "OTTOGI Jin Ramen Spicy Multi 120G*5",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0069-ottogi-jin-ramen-spicy-multi-120g5-14550",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14103/image_1024/%5BGR-RAMEN-0069%5D%20OTTOGI%20Jin%20Ramen%20Spicy%20Multi%20120G*5?unique=ca9c2e0",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 진라면 매운맛 120*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14551",
       "source_variant_id": null,
       "variant_name": null,
@@ -11660,32 +11634,6 @@
       ],
       "localized_names": {
         "ko": "오뚜기 치즈라면 111g*4 (Exp: 18-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14552",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramen Kimchi Multi 120G*5",
-      "name_clean": "OTTOGI Ramen Kimchi Multi 120G*5",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0071-ottogi-ramen-kimchi-multi-120g5-14552",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14105/image_1024/%5BGR-RAMEN-0071%5D%20OTTOGI%20Ramen%20Kimchi%20Multi%20120G*5?unique=ab29322",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 김치라면 120g*5"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -12422,32 +12370,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14808",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Spicy Chicken Bundle 120G",
-      "name_clean": "NONGSHIM Shin Ramyun Spicy Chicken Bundle 120G",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043068826-nongshim-shin-ramyun-spicy-chicken-bundle-120g-14808",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14361/image_1024/%5B8801043068826%5D%20NONGSHIM%20Shin%20Ramyun%20Spicy%20Chicken%20Bundle%20120G?unique=55a5a8c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 매운치킨 번들 120g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043068826",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14810",
       "source_variant_id": null,
       "variant_name": null,
@@ -12497,32 +12419,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045524672",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14813",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Jin Ramen Spicy 120G (Exp: 13-Nov-2026)",
-      "name_clean": "OTTOGI Jin Ramen Spicy 120G (Exp: 13-Nov-2026)",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801045999913-ottogi-jin-ramen-spicy-120g-exp-13-nov-2026-14813",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14366/image_1024/%5B8801045999913%5D%20OTTOGI%20Jin%20Ramen%20Spicy%20120G%20(Exp:%2013-Nov-2026)?unique=eb4136c",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 진라면 매운맛 120g (Exp: 13-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045999913",
       "price_status": "valid"
     },
     {
@@ -13710,32 +13606,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17260",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
-      "name_clean": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
-      "price": 9.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801045509976-ottogi-pickling-sauce-for-onion-330g-non-muslim-17260",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16795/image_1024/%5B8801045509976%5D%20Ottogi%20Pickling%20Sauce%20for%20Onion%20330g%20(Non-Muslim)?unique=254f460",
-      "source_categories": [
-        "Non-Muslim",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 양파절임소스 330g (Non-Muslim)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045509976",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17261",
       "source_variant_id": null,
       "variant_name": null,
@@ -14167,31 +14037,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801389031034",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17293",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SEMPIO Topokki Sauce 150G",
-      "name_clean": "SEMPIO Topokki Sauce 150G",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801005198325-sempio-topokki-sauce-150g-17293",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16828/image_1024/%5B8801005198325%5D%20SEMPIO%20Topokki%20Sauce%20150G?unique=193b839",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "샘표 떡볶이 소스 150g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801005198325",
       "price_status": "valid"
     },
     {
@@ -17632,7 +17477,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801117550813-orion-cham-bungeoppang-fish-shaped-cake-348g-18266",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17801/image_1024/%5B8801117550813%5D%20ORION%20Cham%20Bungeoppang%20Fish-Shaped%20Cake%20348g?unique=079f870",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17801/image_1024/%5B8801117550813%5D%20ORION%20Cham%20Bungeoppang%20Fish-Shaped%20Cake%20348g?unique=1a7ba6b",
       "source_categories": [],
       "category_ids": [
         "meat-seafood"
