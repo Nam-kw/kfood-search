@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-12T01:20:51Z",
-    "product_count": 946,
-    "discovered_count": 946,
+    "fetched_at": "2026-10-13T03:03:57Z",
+    "product_count": 941,
+    "discovered_count": 941,
     "page_count": 48,
     "price_success_rate": 1.0,
-    "image_count": 946,
+    "image_count": 941,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 933/946 from 26 categories"
+      "source_categories 928/941 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 946,
-        "canonical_rows": 946,
-        "observed_products": 946,
-        "applied_products": 946,
-        "applied_rows": 946,
+        "canonical_products": 941,
+        "canonical_rows": 941,
+        "observed_products": 941,
+        "applied_products": 941,
+        "applied_rows": 941,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9186,
-        "last_attempt_at": "2026-10-12T01:34:22Z",
-        "last_success_at": "2026-10-12T01:34:22Z",
+        "hangul_ratio": 0.9214,
+        "last_attempt_at": "2026-10-13T03:17:58Z",
+        "last_success_at": "2026-10-13T03:17:58Z",
         "last_error": null
       }
     }
@@ -1721,7 +1721,7 @@
       "compare_at_price": null,
       "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-bev-0054-donga-soft-sports-drink-pocari-sweat-240ml-12961",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12514/image_1024/%5BGR-BEV-0054%5D%20DONGA%20Soft%20Sports%20Drink%20%E2%80%93%20Pocari%20Sweat%20240ML?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12514/image_1024/%5BGR-BEV-0054%5D%20DONGA%20Soft%20Sports%20Drink%20%E2%80%93%20Pocari%20Sweat%20240ML?unique=cb94872",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -2120,7 +2120,7 @@
       "variant_name": null,
       "name_raw": "WOONGJIN Soft Corn Silk Drink 500ML (Exp: 13-Oct-2026)",
       "name_clean": "WOONGJIN Soft Corn Silk Drink 500ML (Exp: 13-Oct-2026)",
-      "price": 3.75,
+      "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0091-woongjin-soft-corn-silk-drink-500ml-exp-13-oct-2026-12998",
@@ -2134,32 +2134,6 @@
       ],
       "localized_names": {
         "ko": "웅진 자색옥수수 500ml (Exp: 13-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12999",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOONGJIN Soft Corn Silk Drink 1.5L (Exp: 14-Oct-2026)",
-      "name_clean": "WOONGJIN Soft Corn Silk Drink 1.5L (Exp: 14-Oct-2026)",
-      "price": 5.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0092-woongjin-soft-corn-silk-drink-15l-exp-14-oct-2026-12999",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12552/image_1024/%5BGR-BEV-0092%5D%20WOONGJIN%20Soft%20Corn%20Silk%20Drink%201.5L%20(Exp:%2014-Oct-2026)?unique=516bb54",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "웅진 자색옥수수 1.5L (Exp: 14-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4688,31 +4662,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13204",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Sweet Biscuits – Butter Coconut 300G",
-      "name_clean": "LOTTE Sweet Biscuits – Butter Coconut 300G",
-      "price": 21.4,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0060-lotte-sweet-biscuits-butter-coconut-300g-13204",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12757/image_1024/%5BGR-SNACK-0060%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Butter%20Coconut%20300G?unique=1710fe0",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 빠다코코넛 100G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13207",
       "source_variant_id": null,
       "variant_name": null,
@@ -6352,7 +6301,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0021-sempio-soy-sauce-jin-s-15l-13412",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12965/image_1024/%5BGR-SAUCE-0021%5D%20SEMPIO%20Soy%20Sauce%20Jin%20S%2015L?unique=7ec29e7",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12965/image_1024/%5BGR-SAUCE-0021%5D%20SEMPIO%20Soy%20Sauce%20Jin%20S%2015L?unique=fd050a4",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -11131,29 +11080,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14520",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Frozen Soft Cheesecake Mocha 50G",
-      "name_clean": "Frozen Soft Cheesecake Mocha 50G",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-snack-0007-frozen-soft-cheesecake-mocha-50g-14520",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14073/image_1024/%5BFR-SNACK-0007%5D%20Frozen%20Soft%20Cheesecake%20Mocha%2050G?unique=dee1842",
-      "source_categories": [
-        "Cheesecake",
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14521",
       "source_variant_id": null,
       "variant_name": null,
@@ -11170,30 +11096,6 @@
       ],
       "category_ids": [
         "frozen"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14522",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Frozen Soft Cheesecake Sweet Potato 50G",
-      "name_clean": "Frozen Soft Cheesecake Sweet Potato 50G",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/fr-snack-0009-frozen-soft-cheesecake-sweet-potato-50g-14522",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14075/image_1024/%5BFR-SNACK-0009%5D%20Frozen%20Soft%20Cheesecake%20Sweet%20Potato%2050G?unique=9111fc5",
-      "source_categories": [
-        "Cheesecake",
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "frozen",
-        "snacks"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -11356,28 +11258,6 @@
         "Noodles & Grains",
         "Rice",
         "Wraps"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14539",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FRESH ST. Tortilla Wraps 30CM",
-      "name_clean": "FRESH ST. Tortilla Wraps 30CM",
-      "price": 11.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-break-0009-fresh-st-tortilla-wraps-30cm-14539",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14092/image_1024/%5BGR-BREAK-0009%5D%20FRESH%20ST.%20Tortilla%20Wraps%2030CM?unique=dee1842",
-      "source_categories": [
-        "Rice, Noodles & Grains"
       ],
       "category_ids": [
         "other"
@@ -11811,31 +11691,6 @@
       ],
       "localized_names": {
         "ko": "농심 신라면 레드 120G*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14575",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Neoguri Spicy Seafood Bundle 120G*5 (Halal)",
-      "name_clean": "NONGSHIM Neoguri Spicy Seafood Bundle 120G*5 (Halal)",
-      "price": 27.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0104-nongshim-neoguri-spicy-seafood-bundle-120g5-halal-14575",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14128/image_1024/%5BGR-RAMEN-0104%5D%20NONGSHIM%20Neoguri%20Spicy%20Seafood%20Bundle%20120G*5%20(Halal)?unique=1c1e1ef",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "농심 너구리 120g*5 (Halal)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13603,6 +13458,32 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8803937311124",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17260",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
+      "name_clean": "Ottogi Pickling Sauce for Onion 330g (Non-Muslim)",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801045509976-ottogi-pickling-sauce-for-onion-330g-non-muslim-17260",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16795/image_1024/%5B8801045509976%5D%20Ottogi%20Pickling%20Sauce%20for%20Onion%20330g%20(Non-Muslim)?unique=b978c39",
+      "source_categories": [
+        "Non-Muslim",
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오뚜기 양파절임소스 330g (Non-Muslim)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801045509976",
       "price_status": "valid"
     },
     {
@@ -19201,31 +19082,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18351",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "LOTTE Throat Candy Herb Mint 38g",
-      "name_clean": "LOTTE Throat Candy Herb Mint 38g",
-      "price": 6.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801062331673-lotte-throat-candy-herb-mint-38g-18351",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17886/image_1024/%5B8801062331673%5D%20LOTTE%20Throat%20Candy%20Herb%20Mint%2038g?unique=079f870",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "롯데 목캔디 허브민트 38g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801062331673",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18353",
       "source_variant_id": null,
       "variant_name": null,
@@ -22402,6 +22258,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18559",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LF FOOD HAKOYA Corn & Cheese Tonkatsu 280g (Non-Halal)",
+      "name_clean": "LF FOOD HAKOYA Corn & Cheese Tonkatsu 280g (Non-Halal)",
+      "price": 40.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8809621373478-lf-food-hakoya-corn-cheese-tonkatsu-280g-non-halal-18559",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18094/image_1024/%5B8809621373478%5D%20LF%20FOOD%20HAKOYA%20Corn%20%26%20Cheese%20Tonkatsu%20280g%20(Non-Halal)?unique=ba686cd",
+      "source_categories": [
+        "Frozen Food",
+        "Non-Muslim"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "LF FOOD 하코야 통 콘치즈돈까스 280g (Non-Halal)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8809621373478",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18563",
       "source_variant_id": null,
       "variant_name": null,
@@ -22487,7 +22369,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144032-jongga-whole-cabbage-kimchi-500g-18581",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18116/image_1024/%5B808248144032%5D%20JONGGA%20Whole%20Cabbage%20Kimchi%20500g?unique=4a51971",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18116/image_1024/%5B808248144032%5D%20JONGGA%20Whole%20Cabbage%20Kimchi%20500g?unique=21c7e74",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Newly Arrived Products"
@@ -22666,7 +22548,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/808248144049-jongga-cut-cabbage-kimchi-1kg-18589",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=cd97bbc",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=05a7ea1",
       "source_categories": [
         "Kimchi & Side Dishes"
       ],
