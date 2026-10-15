@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-10-14T01:14:18Z",
-    "product_count": 1891,
-    "discovered_count": 1891,
+    "fetched_at": "2026-10-15T00:32:52Z",
+    "product_count": 1924,
+    "discovered_count": 1924,
     "page_count": 8,
-    "price_success_rate": 0.999471,
-    "image_count": 1889,
-    "image_coverage_rate": 0.998942,
+    "price_success_rate": 0.99948,
+    "image_count": 1922,
+    "image_coverage_rate": 0.99896,
     "warnings": [
-      "collections 96 indexed for 1890 products",
-      "source_collection_products 1890/1891 rows 1890/1891"
+      "collections 96 indexed for 1923 products",
+      "source_collection_products 1923/1924 rows 1923/1924"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 1891,
-        "canonical_rows": 1891,
-        "observed_products": 1891,
-        "applied_products": 1891,
-        "applied_rows": 1891,
+        "canonical_products": 1924,
+        "canonical_rows": 1924,
+        "observed_products": 1924,
+        "applied_products": 1924,
+        "applied_rows": 1924,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9915,
-        "last_attempt_at": "2026-10-14T01:18:29Z",
-        "last_success_at": "2026-10-14T01:18:29Z",
+        "hangul_ratio": 0.9912,
+        "last_attempt_at": "2026-10-15T00:37:11Z",
+        "last_success_at": "2026-10-15T00:37:11Z",
         "last_error": null
       }
     }
@@ -931,7 +931,7 @@
       "name_clean": "Korean Chili, Chungyang Gochu",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-chili-chungyang-gochu?variant=43912569323586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb10cac1a6915f749e3290fa026086c0.jpg?v=1782977119",
       "source_categories": [
@@ -1080,7 +1080,7 @@
       "name_clean": "Korean Ketnip Sesame Leaf",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-ketnip-sesame-leaf?variant=43912578924610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/43dca386dc269018cbd179b1d1134337.png?v=1782977148",
       "source_categories": [
@@ -1155,7 +1155,7 @@
       "name_clean": "Daepa Welsh Onion",
       "price": 34.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/daepa-welsh-onion?variant=43912582201410",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5c833983c1a9b222ca72c1fc57d3a8be.jpg?v=1782977157",
       "source_categories": [
@@ -4086,7 +4086,7 @@
       "name_clean": "Banana Milk",
       "price": 18.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/banana-milk-1?variant=43913488433218",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/9f3db4fbef71a3dcdbfea0340e2addd4.png?v=1782980029",
       "source_categories": [
@@ -7369,42 +7369,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8290728771650",
-      "source_variant_id": "43913815851074",
-      "variant_name": null,
-      "name_raw": "Buri Fillet M (1.8-2.1kg/pc)",
-      "name_clean": "Buri Fillet M (1.8-2.1kg/pc)",
-      "price": 210.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://1004gourmet.com/products/buri-fillet-m-1-8-2-1kg-pc?variant=43913815851074",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d191131e84a73354962dad4851164255.jpg?v=1782981039",
-      "source_categories": [
-        "Meat & Seafood",
-        "Sea food",
-        "Seafood"
-      ],
-      "source_product_type": "Sea food",
-      "source_tags": [
-        "Meat & Seafood",
-        "Seafood"
-      ],
-      "source_collections": [
-        "Meat & Seafood",
-        "Seafood"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "방어 필렛 M (1.8-2.1kg/개)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8290737291330",
       "source_variant_id": "43913824272450",
       "variant_name": null,
@@ -10268,7 +10232,7 @@
       "variant_name": null,
       "name_raw": "Chic Choc",
       "name_clean": "Chic Choc",
-      "price": 17.0,
+      "price": 15.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/chic-choc?variant=43914209624130",
@@ -11251,7 +11215,7 @@
       "name_clean": "Coconut Cream",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/coconut-cream?variant=43914407903298",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4f403737573a42ac39efced70611cd64.webp?v=1782982577",
       "source_categories": [
@@ -11685,7 +11649,7 @@
       "name_clean": "Corn Snack",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/corn-snack?variant=43914462888002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1a9ccdf752de27fa6d9ee4463d9a8b53.png?v=1782982751",
       "source_categories": [
@@ -12881,7 +12845,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/daesang-curry-mango-banana?variant=43915613405250",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6965ec2b425ade22d92ed2f9a307cbea.jpg?v=1782986018",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-10-14at8.47.03AM.jpg?v=1791953262",
       "source_categories": [
         "Cooking Ingredients & Spreads",
         "Non-Halal",
@@ -16147,6 +16111,46 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8292771561538",
+      "source_variant_id": "43916027560002",
+      "variant_name": null,
+      "name_raw": "Frozen Nama Wasabi 505 (Kaneku)",
+      "name_clean": "Frozen Nama Wasabi 505 (Kaneku)",
+      "price": 85.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/frozen-nama-wasabi-505-kaneku?variant=43916027560002",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3c0af0c03f85df444baee06f8faaf2a2.jpg?v=1782987528",
+      "source_categories": [
+        "Frozen",
+        "Sauces & Marinades",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Sauces & Marinades",
+      "source_tags": [
+        "Frozen",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "냉동 나마 와사비 505 (카네쿠)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8292774543426",
       "source_variant_id": "43916030574658",
       "variant_name": null,
@@ -16216,6 +16220,43 @@
       ],
       "localized_names": {
         "ko": "냉동 염장 문어"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8292783259714",
+      "source_variant_id": "43916039258178",
+      "variant_name": null,
+      "name_raw": "Frozen Sanuki Udon (5x220g)",
+      "name_clean": "Frozen Sanuki Udon (5x220g)",
+      "price": 23.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/frozen-sanuki-udon-5x220g?variant=43916039258178",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1edccae1e5a9d30575284c05ba7b6512.png?v=1782987559",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Noodle"
+      ],
+      "source_product_type": "Noodle",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "noodles",
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "냉동 사누키 우동 (5개입, 220g)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -16895,6 +16936,76 @@
       ],
       "localized_names": {
         "ko": "고한 데스요 소스"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8292950409282",
+      "source_variant_id": "43916240617538",
+      "variant_name": null,
+      "name_raw": "Gold Azuki Bar",
+      "name_clean": "Gold Azuki Bar",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/gold-azuki-bar?variant=43916240617538",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3820dcdd494621826b84c9c44802a9a6.jpg?v=1782988016",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "골드 아즈키 바"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8292954538050",
+      "source_variant_id": "43916244746306",
+      "variant_name": null,
+      "name_raw": "Gold Azuki Matcha Bar",
+      "name_clean": "Gold Azuki Matcha Bar",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/gold-azuki-matcha-bar?variant=43916244746306",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/eed6e82a0ab6971c192a5d453c4c8dfb.jpg?v=1782988027",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "골드 아즈키 말차 바"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -17963,6 +18074,42 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8293100879938",
+      "source_variant_id": "43916407144514",
+      "variant_name": null,
+      "name_raw": "Gyoza No Kawa, Dumpling Wrappers (50pcs)",
+      "name_clean": "Gyoza No Kawa, Dumpling Wrappers (50pcs)",
+      "price": 12.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/gyoza-no-kawa-dumpling-wrappers-50pcs?variant=43916407144514",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/330fe445659e65ffb35de63423e83bc1.png?v=1782988432",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Wrapper"
+      ],
+      "source_product_type": "Wrapper",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "교자 노 카와, 만두피 (50개)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8293107007554",
       "source_variant_id": "43916413304898",
       "variant_name": null,
@@ -18177,6 +18324,43 @@
       ],
       "localized_names": {
         "ko": "하지카미 쇼가 M (생강 뿌리)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8293159534658",
+      "source_variant_id": "43916484771906",
+      "variant_name": null,
+      "name_raw": "Halal Miso Ramen",
+      "name_clean": "Halal Miso Ramen",
+      "price": 22.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/halal-miso-ramen?variant=43916484771906",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d10b0882c6a23b13bb836168a3ce7161.jpg?v=1782988603",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Noodle"
+      ],
+      "source_product_type": "Noodle",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "noodles",
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "할랄 미소 라멘"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -21182,9 +21366,9 @@
       "variant_name": null,
       "name_raw": "Kabosu Beverage / Juice",
       "name_clean": "Kabosu Beverage / Juice",
-      "price": 66.0,
+      "price": 75.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kabosu-beverage-juice?variant=43917560152130",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b2e3df6accbabbaa34e24ef85eab651.jpg?v=1782990192",
       "source_categories": [
@@ -22259,7 +22443,7 @@
       "variant_name": null,
       "name_raw": "Kkotgaerang Snack",
       "name_clean": "Kkotgaerang Snack",
-      "price": 9.5,
+      "price": 8.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kkotgaerang-snack?variant=43917713637442",
@@ -22546,6 +22730,44 @@
       ],
       "localized_names": {
         "ko": "칡냉면"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8293916540994",
+      "source_variant_id": "43917839106114",
+      "variant_name": null,
+      "name_raw": "Natto Kyusyu Honsikomi",
+      "name_clean": "Natto Kyusyu Honsikomi",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/natto-kyusyu-honsikomi?variant=43917839106114",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/dab4d94d77f41cdfddb9030661709b2b.jpg?v=1782990856",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Side Dish"
+      ],
+      "source_product_type": "Side Dish",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Best Seller",
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "낫또 규슈 혼시코미"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -23816,6 +24038,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8294244515906",
+      "source_variant_id": "43918200799298",
+      "variant_name": null,
+      "name_raw": "Natto Genki Tsuyudaku",
+      "name_clean": "Natto Genki Tsuyudaku",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/natto-genki-tsuyudaku?variant=43918200799298",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5c23d533c1ffbee83e94b0ebcc008c30.jpg?v=1782991817",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Side Dish"
+      ],
+      "source_product_type": "Side Dish",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "낫토 겡키 츠유다쿠"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8294245728322",
       "source_variant_id": "43918202011714",
       "variant_name": null,
@@ -24670,7 +24929,7 @@
       "name_clean": "Milky Candy",
       "price": 8.0,
       "compare_at_price": 11.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/milky-candy?variant=43918289371202",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4a8e76101498b14b4039bc0316e2401f.png?v=1782992124",
       "source_categories": [
@@ -26053,6 +26312,44 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8294525567042",
+      "source_variant_id": "43918510915650",
+      "variant_name": null,
+      "name_raw": "Natto Goku Kotsubu (Very Small Grain)",
+      "name_clean": "Natto Goku Kotsubu (Very Small Grain)",
+      "price": 7.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/natto-goku-kotsubu-very-small-grain?variant=43918510915650",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6cde67635098944d39fbe97520491201.jpg?v=1782992794",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Side Dish"
+      ],
+      "source_product_type": "Side Dish",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "frozen",
+        "kimchi-sides",
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "낫또 고쿠 코츠부 (아주 작은 콩알)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8294530187330",
       "source_variant_id": "43918515568706",
       "variant_name": null,
@@ -26361,7 +26658,7 @@
       "name_clean": "Nobashi Shrimp (Black Tiger) 13-15lb",
       "price": 70.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/nobashi-shrimp-black-tiger-13-15lb?variant=43918557544514",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4bb72ba0862f69fcf8fd5fb2ea192c58.jpg?v=1782992913",
       "source_categories": [
@@ -26383,6 +26680,80 @@
       ],
       "localized_names": {
         "ko": "노바시 새우(블랙 타이거) 13-15lb"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8294572785730",
+      "source_variant_id": "43918559019074",
+      "variant_name": null,
+      "name_raw": "Nobashi Shrimp (Black Tiger) 16-20lb",
+      "name_clean": "Nobashi Shrimp (Black Tiger) 16-20lb",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/nobashi-shrimp-black-tiger-16-20lb?variant=43918559019074",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b528025f0f9527f33afd3ebfc36f7b1a.png?v=1782992918",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "노바시 새우 (블랙타이거) 16-20lb"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8294574719042",
+      "source_variant_id": "43918560919618",
+      "variant_name": null,
+      "name_raw": "Nobashi Shrimp, (Black Tiger) 8-­12/lb",
+      "name_clean": "Nobashi Shrimp, (Black Tiger) 8-­12/lb",
+      "price": 70.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/nobashi-shrimp-black-tiger-8-12-lb?variant=43918560919618",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/bcc3a42e3fd27663b18f765a58f56faf.jpg?v=1782992921",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "노바시 새우 (블랙 타이거) 8-12마리/lb"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -27263,6 +27634,47 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8294717685826",
+      "source_variant_id": "43918725349442",
+      "variant_name": null,
+      "name_raw": "Organic Brown Rice Miso",
+      "name_clean": "Organic Brown Rice Miso",
+      "price": 34.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/organic-brown-rice-miso?variant=43918725349442",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/41c2b34331d29805b0761966e6d96eaa.jpg?v=1782993284",
+      "source_categories": [
+        "Frozen",
+        "Miso",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Miso",
+      "source_tags": [
+        "Frozen",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces",
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "유기농 현미 미소"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8294724829250",
       "source_variant_id": "43918733672514",
       "variant_name": null,
@@ -27295,6 +27707,46 @@
       ],
       "localized_names": {
         "ko": "유기농 진저 에일 캔"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8294736101442",
+      "source_variant_id": "43918747369538",
+      "variant_name": null,
+      "name_raw": "Organic Mild Sodium Miso",
+      "name_clean": "Organic Mild Sodium Miso",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/organic-mild-sodium-miso?variant=43918747369538",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/6a2bb88e8727fe05dda6dbdb95cc1e66.jpg?v=1782993327",
+      "source_categories": [
+        "Frozen",
+        "Miso",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Miso",
+      "source_tags": [
+        "Frozen",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "유기농 순한 나트륨 미소"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -28186,7 +28638,7 @@
       "name_clean": "Pantai Red Curry Paste",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/pantai-red-curry-paste?variant=43918875000898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/37967ee6845a945cbec2b674bc8c2215.png?v=1782993685",
       "source_categories": [
@@ -31006,7 +31458,7 @@
       "variant_name": null,
       "name_raw": "Daeju Red Pepper Powder (Coarse)",
       "name_clean": "Daeju Red Pepper Powder (Coarse)",
-      "price": 56.0,
+      "price": 50.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/daeju-red-pepper-powder-coarse?variant=43919394963522",
@@ -31042,7 +31494,7 @@
       "variant_name": null,
       "name_raw": "Daeju Red Pepper Powder (Fine)",
       "name_clean": "Daeju Red Pepper Powder (Fine)",
-      "price": 56.0,
+      "price": 52.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/daeju-red-pepper-powder-fine?variant=43919399845954",
@@ -33584,7 +34036,7 @@
       "variant_name": null,
       "name_raw": "Sewoo Kkang Black, Shrimp Flavor Snack",
       "name_clean": "Sewoo Kkang Black, Shrimp Flavor Snack",
-      "price": 11.0,
+      "price": 10.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/sewoo-kkang-black-shrimp-flavor-snack?variant=43919615459394",
@@ -35949,6 +36401,41 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295589052482",
+      "source_variant_id": "43919647146050",
+      "variant_name": null,
+      "name_raw": "Sun Dried Salt Gelato",
+      "name_clean": "Sun Dried Salt Gelato",
+      "price": 14.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/sun-dried-salt-gelato?variant=43919647146050",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/530c3cae6a2e0ec7b9f7637d1173d552.jpg?v=1782997794",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "천일염 젤라또"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295589085250",
       "source_variant_id": "43919647178818",
       "variant_name": null,
@@ -37223,6 +37710,43 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295594197058",
+      "source_variant_id": "43919655108674",
+      "variant_name": null,
+      "name_raw": "Tobikko Flying Fish Roe Orange",
+      "name_clean": "Tobikko Flying Fish Roe Orange",
+      "price": 150.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/tobikko-flying-fish-roe-orange?variant=43919655108674",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3af6a9ba21a888d8932db44b5d183224.png?v=1782998338",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "토비코 날치알 오렌지"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295594229826",
       "source_variant_id": "43919655141442",
       "variant_name": null,
@@ -37789,6 +38313,43 @@
       ],
       "localized_names": {
         "ko": "엄마손파이"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295595900994",
+      "source_variant_id": "43919657664578",
+      "variant_name": null,
+      "name_raw": "Unagi Kabayaki",
+      "name_clean": "Unagi Kabayaki",
+      "price": 55.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/unagi-kabayaki?variant=43919657664578",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3eb5c661e82a6363eac4a6581f720f5c.jpg?v=1782998535",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "장어덮밥"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -38398,7 +38959,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/wheat-noodle-wild-round?variant=43919669395522",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c0a1f671bee393200b5b2b71d12f052e.jpg?v=1782999172",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-10-14at4.30.57PM.jpg?v=1791981361",
       "source_categories": [
         "Instant & Ready Meals",
         "Noodle",
@@ -39550,6 +40111,42 @@
       ],
       "localized_names": {
         "ko": "유자 셔벗"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295608320066",
+      "source_variant_id": "43919677554754",
+      "variant_name": null,
+      "name_raw": "Zeitaku Monaka Ice Cream (Green Tea & Dainagon)",
+      "name_clean": "Zeitaku Monaka Ice Cream (Green Tea & Dainagon)",
+      "price": 12.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/zeitaku-monaka-ice-cream-green-tea-dainagon?variant=43919677554754",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-10-14at3.23.23PM.jpg?v=1791977092",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "사치스러운 모나카 아이스크림 (녹차 & 다이나곤)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -41529,7 +42126,7 @@
       "variant_name": null,
       "name_raw": "Pear Bellflower Root Juice",
       "name_clean": "Pear Bellflower Root Juice",
-      "price": 7.5,
+      "price": 6.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/pear-bellflower-root-juice?variant=43919726444610",
@@ -42053,7 +42650,7 @@
       "variant_name": null,
       "name_raw": "Salted Sea Grapes",
       "name_clean": "Salted Sea Grapes",
-      "price": 11.0,
+      "price": 9.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/salted-sea-grapes?variant=43919737651266",
@@ -44057,6 +44654,79 @@
       ],
       "localized_names": {
         "ko": "건표고버섯가루"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295662518338",
+      "source_variant_id": "43919914041410",
+      "variant_name": null,
+      "name_raw": "Hobokani Tray/Imitation Crabmeat (9 Pcs)",
+      "name_clean": "Hobokani Tray/Imitation Crabmeat (9 Pcs)",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/hobokani-tray-imitation-crabmeat-9-pcs?variant=43919914041410",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8545d22a3ec6bb1df4a7ac27f34b57e3.png?v=1783003973",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "호보카니 트레이/맛살 (9개)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295662714946",
+      "source_variant_id": "43919914631234",
+      "variant_name": null,
+      "name_raw": "Ryorisozai Goboten",
+      "name_clean": "Ryorisozai Goboten",
+      "price": 7.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/ryorisozai-goboten?variant=43919914631234",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7aeb5068f8e7e8c87ef48c82495697ca.png?v=1783003991",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Processed Food"
+      ],
+      "source_product_type": "Processed Food",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "료리소자이 고보텐"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -47558,6 +48228,289 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295711113282",
+      "source_variant_id": "43920028336194",
+      "variant_name": null,
+      "name_raw": "Morinaga Pinot Ice Cream",
+      "name_clean": "Morinaga Pinot Ice Cream",
+      "price": 10.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/morinaga-pinot-ice-cream?variant=43920028336194",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0541812cdd5b1ec32e6f8ef79974a8ed.jpg?v=1783007002",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "모리나가 피노 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711408194",
+      "source_variant_id": "43920028762178",
+      "variant_name": null,
+      "name_raw": "Morinaga Ita Chocolate Ice Cream",
+      "name_clean": "Morinaga Ita Chocolate Ice Cream",
+      "price": 11.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/morinaga-ita-chocolate-ice-cream?variant=43920028762178",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e9d3e5bce213ef5a1c29d355a87a633c.png?v=1783007026",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "모리나가 이타 초코 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711670338",
+      "source_variant_id": "43920029024322",
+      "variant_name": null,
+      "name_raw": "Ohayo Jersey Caffe Latte Soft Ice Cream",
+      "name_clean": "Ohayo Jersey Caffe Latte Soft Ice Cream",
+      "price": 14.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/ohayo-jersey-caffe-latte-soft-ice-cream?variant=43920029024322",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/312c4f4f793db43497014352a524dc59.png?v=1783007054",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "오하요 저지 카페라떼 소프트 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711768642",
+      "source_variant_id": "43920029122626",
+      "variant_name": null,
+      "name_raw": "Lotte Coolish Vanilla Ice Cream",
+      "name_clean": "Lotte Coolish Vanilla Ice Cream",
+      "price": 9.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/lotte-coolish-vanilla-ice-cream?variant=43920029122626",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fe7d1460e56f8475a8662930ea38da52.jpg?v=1783007066",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "롯데 쿨리쉬 바닐라 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711866946",
+      "source_variant_id": "43920029253698",
+      "variant_name": null,
+      "name_raw": "Lotte Mochi Yukimi Daifuku Ice Cream",
+      "name_clean": "Lotte Mochi Yukimi Daifuku Ice Cream",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/lotte-mochi-yukimi-daifuku-ice-cream?variant=43920029253698",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c50a942b4a9714cdf0cd9b6eb146bbb2.jpg?v=1783007077",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "롯데 모찌 유키미 다이후쿠 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711932482",
+      "source_variant_id": "43920029319234",
+      "variant_name": null,
+      "name_raw": "Lotte Zero Ice Cake",
+      "name_clean": "Lotte Zero Ice Cake",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/lotte-zero-ice-cake?variant=43920029319234",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5576a426e2f61fa73a450d551191db0a.png?v=1783007086",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "롯데 제로 아이스 케이크"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295711998018",
+      "source_variant_id": "43920029384770",
+      "variant_name": null,
+      "name_raw": "Meiji Essel Super Cup Green Tea Ice Cream",
+      "name_clean": "Meiji Essel Super Cup Green Tea Ice Cream",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/meiji-essel-super-cup-green-tea-ice-cream?variant=43920029384770",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d7e3b83def4651f4cd3583ff75206099.jpg?v=1783007093",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "메이지 에셀 슈퍼컵 녹차 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295712030786",
+      "source_variant_id": "43920029417538",
+      "variant_name": null,
+      "name_raw": "Meiji Chocolate Cookie Super Cup Ice Cream",
+      "name_clean": "Meiji Chocolate Cookie Super Cup Ice Cream",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/meiji-chocolate-cookie-super-cup-ice-cream?variant=43920029417538",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/7c7f63e07fd5f2fdf5bc5d4d3f7cf950.png?v=1783007098",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "메이지 초콜릿 쿠키 슈퍼컵 아이스크림"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295722057794",
       "source_variant_id": "43920062087234",
       "variant_name": null,
@@ -49109,7 +50062,7 @@
       "name_clean": "Crispy Shrimp Snack",
       "price": 6.0,
       "compare_at_price": 8.51,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/crispy-shrimp-snack-1?variant=43920123166786",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/550b6008825f991acd794a47f8fda046.png?v=1783009192",
       "source_categories": [
@@ -49746,6 +50699,41 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295740375106",
+      "source_variant_id": "43920127098946",
+      "variant_name": null,
+      "name_raw": "Monao Crunky",
+      "name_clean": "Monao Crunky",
+      "price": 9.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/monao-crunky?variant=43920127098946",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/284114a3beb91ac6901b2bdd33b51e49.webp?v=1783009435",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "모나오 크런키"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295740801090",
       "source_variant_id": "43920127852610",
       "variant_name": null,
@@ -49998,6 +50986,43 @@
       ],
       "localized_names": {
         "ko": "미니 아스파라거스 (태국산)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295741685826",
+      "source_variant_id": "43920129065026",
+      "variant_name": null,
+      "name_raw": "Hobokani/Imitation Crabmeat",
+      "name_clean": "Hobokani/Imitation Crabmeat",
+      "price": 85.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/hobokani-imitation-crabmeat?variant=43920129065026",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5292ab26ce0a048b6bd798ee38f5b949.jpg?v=1783009538",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "호보카니/크랩맛살"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -50666,6 +51691,46 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295746601026",
+      "source_variant_id": "43920149479490",
+      "variant_name": null,
+      "name_raw": "Craft Miso (Nama-Koji)",
+      "name_clean": "Craft Miso (Nama-Koji)",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/craft-miso-nama-koji?variant=43920149479490",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/02857793633b12fc2cb6b475ced4a7f8.png?v=1783009943",
+      "source_categories": [
+        "Frozen",
+        "Miso",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_product_type": "Miso",
+      "source_tags": [
+        "Frozen",
+        "Sauces & Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Sauces Seasonings & Oils",
+        "Seasonings & Spices"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "수제 미소 (생 누룩)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295747092546",
       "source_variant_id": "43920150003778",
       "variant_name": null,
@@ -51258,7 +52323,7 @@
       "variant_name": null,
       "name_raw": "Kaki Fry",
       "name_clean": "Kaki Fry",
-      "price": 37.0,
+      "price": 42.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kaki-fry?variant=43920276783170",
@@ -51412,7 +52477,7 @@
       "compare_at_price": 30.5,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/beef-ugeoji-tang?variant=43920297230402",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/75578880bfa6cdd87fabd00d0203ea15.png?v=1783011114",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-10-14at10.46.06AM.jpg?v=1791961294",
       "source_categories": [
         "Frozen",
         "Instant & Ready Meals",
@@ -52001,6 +53066,43 @@
       ],
       "localized_names": {
         "ko": "Lo.5 바다 소금"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295777697858",
+      "source_variant_id": "43920302309442",
+      "variant_name": null,
+      "name_raw": "Frozen Hoso Ramen noodle",
+      "name_clean": "Frozen Hoso Ramen noodle",
+      "price": 32.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/frozen-hoso-ramen-noodle?variant=43920302309442",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3075750b62d762c4995df891874581be.png?v=1783011373",
+      "source_categories": [
+        "Frozen",
+        "Frozen Processed",
+        "Noodle"
+      ],
+      "source_product_type": "Noodle",
+      "source_tags": [
+        "Frozen",
+        "Frozen Processed"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Frozen Processed Foods"
+      ],
+      "category_ids": [
+        "noodles",
+        "frozen"
+      ],
+      "localized_names": {
+        "ko": "냉동 호소 라면 면"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -56611,6 +57713,79 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "8295849984066",
+      "source_variant_id": "43920466247746",
+      "variant_name": null,
+      "name_raw": "Premium Monaka Ice Cream Mascarpone Cheese & Coffee Sauce",
+      "name_clean": "Premium Monaka Ice Cream Mascarpone Cheese & Coffee Sauce",
+      "price": 12.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/premium-monaka-ice-cream-mascarpone-cheese-coffee-sauce?variant=43920466247746",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5f860b4738274fe8a2b885d60080035c.jpg?v=1783014818",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "sauces",
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "프리미엄 모나카 아이스크림 마스카포네 치즈 & 커피 소스"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8295850016834",
+      "source_variant_id": "43920466280514",
+      "variant_name": null,
+      "name_raw": "Premium Monaka Ice Cream & Butter(Sweet Red Beans & Butter)",
+      "name_clean": "Premium Monaka Ice Cream & Butter(Sweet Red Beans & Butter)",
+      "price": 12.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/premium-monaka-ice-cream-buttersweet-red-beans-butter?variant=43920466280514",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fd1f044da7f2c68af991a51e4dd9e763.png?v=1783014822",
+      "source_categories": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_product_type": "Ice Cream",
+      "source_tags": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Ice Cream"
+      ],
+      "category_ids": [
+        "frozen",
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "프리미엄 모나카 아이스크림 & 버터(달콤한 팥 & 버터)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "8295850639426",
       "source_variant_id": "43920466935874",
       "variant_name": null,
@@ -56934,7 +58109,7 @@
       "name_clean": "Dried Korean Goldenrod",
       "price": 15.0,
       "compare_at_price": 26.5,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dried-korean-goldenrod?variant=43920485777474",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c07ac5445ba5280a14db8496eb2f21fa.png?v=1783015114",
       "source_categories": [
@@ -56973,7 +58148,7 @@
       "name_clean": "Dried Thistle",
       "price": 15.0,
       "compare_at_price": 32.0,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dried-thistle-1?variant=43920485843010",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/201443849e4094a6b6153c1bdaffc1aa.png?v=1783015119",
       "source_categories": [
@@ -59390,7 +60565,7 @@
       "variant_name": null,
       "name_raw": "Cheese Biscuit",
       "name_clean": "Cheese Biscuit",
-      "price": 25.0,
+      "price": 23.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cheese-biscuit?variant=43920566747202",
@@ -59428,7 +60603,7 @@
       "variant_name": null,
       "name_raw": "Milk Biscuit",
       "name_clean": "Milk Biscuit",
-      "price": 25.0,
+      "price": 23.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/milk-biscuit?variant=43920566779970",
@@ -60674,7 +61849,7 @@
       "variant_name": null,
       "name_raw": "Melon Kick Snack",
       "name_clean": "Melon Kick Snack",
-      "price": 11.5,
+      "price": 9.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/melon-kick-snack?variant=43920599908418",
@@ -60712,7 +61887,7 @@
       "variant_name": null,
       "name_raw": "Cham Sauce 300g",
       "name_clean": "Cham Sauce 300g",
-      "price": 17.0,
+      "price": 14.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/cham-sauce-300g?variant=43920599941186",
@@ -60783,7 +61958,7 @@
       "variant_name": null,
       "name_raw": "Ottogi Plum Syrup 1.19kg",
       "name_clean": "Ottogi Plum Syrup 1.19kg",
-      "price": 42.0,
+      "price": 35.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/ottogi-plum-syrup-1-19kg?variant=43920600137794",
@@ -69365,7 +70540,7 @@
       "name_clean": "Banana Milk (4-Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/banana-milk-4-pack?variant=44548745101378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4b257724d4731675cb5f1cbf91e499df.webp?v=1785454078",
       "source_categories": [
@@ -71657,7 +72832,7 @@
       "name_clean": "Korean Bam Goguma Chestnut Sweet Potato (Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/korean-bam-goguma-chestnut-sweet-potato-pack?variant=45275422785602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-26at3.18.04PM.jpg?v=1790421634",
       "source_categories": [
@@ -71678,6 +72853,40 @@
       "category_ids": [
         "snacks",
         "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "8457401466946",
+      "source_variant_id": "45552415899714",
+      "variant_name": null,
+      "name_raw": "Seasoned Ikura (Matatsu)",
+      "name_clean": "Seasoned Ikura (Matatsu)",
+      "price": 700.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://1004gourmet.com/products/seasoned-ikura-matatsu?variant=45552415899714",
+      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/e3f285c265a44934b124636068389e6c.webp?v=1791969609",
+      "source_categories": [
+        "Frozen",
+        "Meat & Seafood",
+        "Sea food"
+      ],
+      "source_product_type": "Sea food",
+      "source_tags": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "source_collections": [
+        "Frozen",
+        "Meat & Seafood"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,

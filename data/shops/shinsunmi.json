@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-14T01:14:18Z",
-    "product_count": 933,
-    "discovered_count": 933,
+    "fetched_at": "2026-10-15T00:32:52Z",
+    "product_count": 923,
+    "discovered_count": 923,
     "page_count": 47,
     "price_success_rate": 1.0,
-    "image_count": 933,
+    "image_count": 923,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 921/933 from 26 categories"
+      "source_categories 911/923 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 933,
-        "canonical_rows": 933,
-        "observed_products": 933,
-        "applied_products": 933,
-        "applied_rows": 933,
+        "canonical_products": 923,
+        "canonical_rows": 923,
+        "observed_products": 923,
+        "applied_products": 923,
+        "applied_rows": 923,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9207,
-        "last_attempt_at": "2026-10-14T01:27:50Z",
-        "last_success_at": "2026-10-14T01:27:50Z",
+        "hangul_ratio": 0.9198,
+        "last_attempt_at": "2026-10-15T00:46:33Z",
+        "last_success_at": "2026-10-15T00:46:33Z",
         "last_error": null
       }
     }
@@ -1150,31 +1150,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12924",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Instant Mixed Coffee – Original (11.8G*20T)",
-      "name_clean": "DONGSUH Instant Mixed Coffee – Original (11.8G*20T)",
-      "price": 24.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0017-dongsuh-instant-mixed-coffee-original-118g20t-12924",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12477/image_1024/%5BGR-BEV-0017%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20(11.8G*20T)?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "동서 맥심오리지날커피믹스(20T)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12925",
       "source_variant_id": null,
       "variant_name": null,
@@ -1297,31 +1272,6 @@
       ],
       "localized_names": {
         "ko": "동서 맥심카누 다크로스트 아메리카노 1.6G*10T (Exp: 22-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12930",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Instant Mixed Coffee – White Gold (11.7G*20T)",
-      "name_clean": "DONGSUH Instant Mixed Coffee – White Gold (11.7G*20T)",
-      "price": 24.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0023-dongsuh-instant-mixed-coffee-white-gold-117g20t-12930",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12483/image_1024/%5BGR-BEV-0023%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20White%20Gold%20(11.7G*20T)?unique=a92c48a",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "동서 맥심화이트골드커피믹스(20T)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4233,32 +4183,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13146",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Sweet Pie – French Pie Strawberry 192G (Exp:19-Nov-2026)",
-      "name_clean": "HAITAI Sweet Pie – French Pie Strawberry 192G (Exp:19-Nov-2026)",
-      "price": 9.1,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0002-haitai-sweet-pie-french-pie-strawberry-192g-exp19-nov-2026-13146",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12699/image_1024/%5BGR-SNACK-0002%5D%20HAITAI%20Sweet%20Pie%20%E2%80%93%20French%20Pie%20Strawberry%20192G%20(Exp:19-Nov-2026)?unique=769be13",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 후렌치파이(딸기) 192G (Exp:19-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13154",
       "source_variant_id": null,
       "variant_name": null,
@@ -7119,31 +7043,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13605",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Big Cup Noodle Carbonara 105G",
-      "name_clean": "SAMYANG Big Cup Noodle Carbonara 105G",
-      "price": 10.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0040-samyang-big-cup-noodle-carbonara-105g-13605",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13158/image_1024/%5BGR-RAMEN-0040%5D%20SAMYANG%20Big%20Cup%20Noodle%20Carbonara%20105G?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "삼양 까르보 불닭볶음면 큰컵 105g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13606",
       "source_variant_id": null,
       "variant_name": null,
@@ -7187,31 +7086,6 @@
       ],
       "localized_names": {
         "ko": "삼양 치즈 불닭볶음면 큰컵 105g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13608",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Big Cup Noodle Cream Carbonara 120G",
-      "name_clean": "SAMYANG Big Cup Noodle Cream Carbonara 120G",
-      "price": 10.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0043-samyang-big-cup-noodle-cream-carbonara-120g-13608",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13161/image_1024/%5BGR-RAMEN-0043%5D%20SAMYANG%20Big%20Cup%20Noodle%20Cream%20Carbonara%20120G?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "삼양 크림 까르보 불닭볶음면 큰컵 120g"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -7682,32 +7556,6 @@
       ],
       "localized_names": {
         "ko": "제로 스크래치 수세미 5개입"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13832",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "3M Fresh Hygiene Gloves 70pcs",
-      "name_clean": "3M Fresh Hygiene Gloves 70pcs",
-      "price": 14.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gm-clean-0022-3m-fresh-hygiene-gloves-70pcs-13832",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13385/image_1024/%5BGM-CLEAN-0022%5D%203M%20Fresh%20Hygiene%20Gloves%2070pcs?unique=9044e96",
-      "source_categories": [
-        "Household & Daily Goods",
-        "Kitchenware"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "3M 후레쉬 위생장갑 70매입"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -11468,33 +11316,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14551",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramen Cheese Multi 111G*4 (Exp: 18-Nov-2026)",
-      "name_clean": "OTTOGI Ramen Cheese Multi 111G*4 (Exp: 18-Nov-2026)",
-      "price": 14.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0070-ottogi-ramen-cheese-multi-111g4-exp-18-nov-2026-14551",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14104/image_1024/%5BGR-RAMEN-0070%5D%20OTTOGI%20Ramen%20Cheese%20Multi%20111G*4%20(Exp:%2018-Nov-2026)?unique=03ed462",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 치즈라면 111g*4 (Exp: 18-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14556",
       "source_variant_id": null,
       "variant_name": null,
@@ -13359,31 +13180,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8802783200576",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17256",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "KOREAN ONE GINSENG TEA 150g",
-      "name_clean": "KOREAN ONE GINSENG TEA 150g",
-      "price": 49.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8803937011123-korean-one-ginseng-tea-150g-17256",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16791/image_1024/%5B8803937011123%5D%20KOREAN%20ONE%20GINSENG%20TEA%20150g?unique=dee1842",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "고려원 인삼차 150g (3g × 50포)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8803937011123",
       "price_status": "valid"
     },
     {
@@ -19416,6 +19212,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18391",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BEKSUL Spicy Chicken Frying Mix 5kg",
+      "name_clean": "BEKSUL Spicy Chicken Frying Mix 5kg",
+      "price": 87.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007374239-beksul-spicy-chicken-frying-mix-5kg-18391",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17926/image_1024/%5B8801007374239%5D%20BEKSUL%20Spicy%20Chicken%20Frying%20Mix%205kg?unique=d4eda8b",
+      "source_categories": [
+        "B2B & Wholesale",
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "백설 치킨전용 믹스 (매운맛) 5kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007374239",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18392",
       "source_variant_id": null,
       "variant_name": null,
@@ -20125,6 +19947,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18442",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BEKSUL Mild Chicken Frying Mix 5kg",
+      "name_clean": "BEKSUL Mild Chicken Frying Mix 5kg",
+      "price": 90.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007374215-beksul-mild-chicken-frying-mix-5kg-18442",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17977/image_1024/%5B8801007374215%5D%20BEKSUL%20Mild%20Chicken%20Frying%20Mix%205kg?unique=6fa8c5a",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "백설 치킨전용믹스 순한맛 5kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007374215",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18444",
       "source_variant_id": null,
       "variant_name": null,
@@ -20275,31 +20122,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043036597",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18458",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
-      "name_clean": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043031417-nongshim-jjolbyeong-snack-bbq-flavor-82g-18458",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17993/image_1024/%5B8801043031417%5D%20NONGSHIM%20Jjolbyeong%20Snack%20BBQ%20Flavor%2082g?unique=6770668",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "농심 쫄병스낵 바베큐맛 82g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043031417",
       "price_status": "valid"
     },
     {
@@ -21443,32 +21265,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18528",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Spicy Seafood Stir-Fried Noodles Big Cup 105g",
-      "name_clean": "SAMYANG Spicy Seafood Stir-Fried Noodles Big Cup 105g",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801073210233-samyang-spicy-seafood-stir-fried-noodles-big-cup-105g-18528",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18063/image_1024/%5B8801073210233%5D%20SAMYANG%20Spicy%20Seafood%20Stir-Fried%20Noodles%20Big%20Cup%20105g?unique=35522d4",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "삼양 간짬뽕 큰컵 105g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801073210233",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18529",
       "source_variant_id": null,
       "variant_name": null,
@@ -22211,32 +22007,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18582",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JONGGA Whole Radish Kimchi 1kg",
-      "name_clean": "JONGGA Whole Radish Kimchi 1kg",
-      "price": 80.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/808248144063-jongga-whole-radish-kimchi-1kg-18582",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18117/image_1024/%5B808248144063%5D%20JONGGA%20Whole%20Radish%20Kimchi%201kg?unique=4b64676",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Newly Arrived Products"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "종가 총각김치 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0808248144063",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18583",
       "source_variant_id": null,
       "variant_name": null,
@@ -22336,31 +22106,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "0887267000031",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18589",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JONGGA Cut Cabbage Kimchi 1kg",
-      "name_clean": "JONGGA Cut Cabbage Kimchi 1kg",
-      "price": 51.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/808248144049-jongga-cut-cabbage-kimchi-1kg-18589",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18124/image_1024/%5B808248144049%5D%20JONGGA%20Cut%20Cabbage%20Kimchi%201kg?unique=05a7ea1",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "종가 맛김치 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0808248144049",
       "price_status": "valid"
     },
     {
