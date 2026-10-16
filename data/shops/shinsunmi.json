@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-15T00:32:52Z",
-    "product_count": 923,
-    "discovered_count": 923,
+    "fetched_at": "2026-10-16T00:25:41Z",
+    "product_count": 924,
+    "discovered_count": 924,
     "page_count": 47,
     "price_success_rate": 1.0,
-    "image_count": 923,
+    "image_count": 924,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 911/923 from 26 categories"
+      "source_categories 912/924 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 923,
-        "canonical_rows": 923,
-        "observed_products": 923,
-        "applied_products": 923,
-        "applied_rows": 923,
+        "canonical_products": 924,
+        "canonical_rows": 924,
+        "observed_products": 924,
+        "applied_products": 924,
+        "applied_rows": 924,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9198,
-        "last_attempt_at": "2026-10-15T00:46:33Z",
-        "last_success_at": "2026-10-15T00:46:33Z",
+        "hangul_ratio": 0.9199,
+        "last_attempt_at": "2026-10-16T00:44:06Z",
+        "last_success_at": "2026-10-16T00:44:06Z",
         "last_error": null
       }
     }
@@ -6349,7 +6349,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0027-monggo-soy-sauce-gukbpjph-halal-product-13l-13418",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12971/image_1024/%5BGR-SAUCE-0027%5D%20Monggo%20Soy%20Sauce,%20Guk(BPJPH%20Halal%20Product)%2013L?unique=c6c5827",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12971/image_1024/%5BGR-SAUCE-0027%5D%20Monggo%20Soy%20Sauce,%20Guk(BPJPH%20Halal%20Product)%2013L?unique=e10d006",
       "source_categories": [
         "B2B & Wholesale",
         "Sauces & Cooking Ingredients"
@@ -10879,6 +10879,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14495",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "KOCO Sliced Kimchi 1KG",
+      "name_clean": "KOCO Sliced Kimchi 1KG",
+      "price": 30.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/ch-kmchi-0047-koco-sliced-kimchi-1kg-14495",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14048/image_1024/%5BCH-KMCHI-0047%5D%20KOCO%20Sliced%20Kimchi%201KG?unique=ffc21ff",
+      "source_categories": [
+        "Kimchi & Side Dishes"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "localized_names": {
+        "ko": "코코 김치 1kg"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14519",
       "source_variant_id": null,
       "variant_name": null,
@@ -12861,7 +12886,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007761541-cj-bibigo-seaweed-chips-potato-flavor-40g-17238",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16773/image_1024/%5B8801007761541%5D%20CJ%20BIBIGO%20Seaweed%20Chips%20Potato%20Flavor%2040g?unique=e2cd1f4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16773/image_1024/%5B8801007761541%5D%20CJ%20BIBIGO%20Seaweed%20Chips%20Potato%20Flavor%2040g?unique=bb6c054",
       "source_categories": [
         "Snacks & Sweets"
       ],
@@ -22752,8 +22777,8 @@
       "price": 62.3,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007323541-bibigo-king-size-mandu-420g2ea-non-halal-18617",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18152/image_1024/%5B8801007323541%5D%20BIBIGO%20King-Size%20Mandu%20420g*2EA%20(Non-Halal)?unique=74377ac",
+      "url": "https://shinsunmi.ae/shop/8801007325248-bibigo-king-size-mandu-420g2ea-non-halal-18617",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18152/image_1024/%5B8801007325248%5D%20BIBIGO%20King-Size%20Mandu%20420g*2EA%20(Non-Halal)?unique=9485c46",
       "source_categories": [
         "Frozen Food",
         "Non-Muslim"
@@ -22766,7 +22791,7 @@
       },
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": "8801007323541",
+      "gtin_candidate": "8801007325248",
       "price_status": "valid"
     },
     {
