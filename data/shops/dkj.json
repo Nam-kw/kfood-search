@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-10-16T00:25:41Z",
-    "product_count": 1357,
-    "discovered_count": 1357,
+    "fetched_at": "2026-10-17T00:30:19Z",
+    "product_count": 1359,
+    "discovered_count": 1359,
     "page_count": 73,
     "price_success_rate": 1.0,
-    "image_count": 1357,
+    "image_count": 1359,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -4133,7 +4133,7 @@
       "name_clean": "[S.Korea] 깻잎 50g",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/skorea-깻잎-50g/12670/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/깻잎.jpg",
       "source_categories": [
@@ -4451,7 +4451,7 @@
       "name_clean": "[UAE] 부탄가스 220Gram 4Pcs",
       "price": 33.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/uae-부탄가스-220gram-4pcs/12701/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/a46c37a1ef4d4645d63e123ac0555cf9.jpg",
       "source_categories": [
@@ -5664,7 +5664,7 @@
       "name_clean": "[동성제약] 정로환 에프정 99mg *36T (성인용 생약 지사제/체함,설사,토사,소화불량)",
       "price": 29.4,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/동성제약-정로환-에프정-99mg-36t-성인용-생약-지사제체함설사토사소화불량/12824/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/bdd61848a1c7b4d0b23df424e0ab2004.jpg",
       "source_categories": [
@@ -6161,32 +6161,9 @@
       "name_clean": "[롯데] 몽쉘 /오리지널 204g (내수용)",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/롯데-몽쉘-오리지널-204g-내수용/12883/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/11/5139979.png",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12884",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[롯데] 몽쉘 /카카오 204g (34g*6)(내수용)",
-      "name_clean": "[롯데] 몽쉘 /카카오 204g (34g*6)(내수용)",
-      "price": 20.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/롯데-몽쉘-카카오-204g-34g6내수용/12884/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/08/몽쉘-생크림-카카오.jpg",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -9710,6 +9687,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13320",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[정식품] 베지밀 검은콩두유/고칼슘(내수용) 190ml",
+      "name_clean": "[정식품] 베지밀 검은콩두유/고칼슘(내수용) 190ml",
+      "price": 6.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/정식품-베지밀-검은콩두유고칼슘내수용-190ml/13320/category/52/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/베지밀검은콩두유-1-1.jpg",
+      "source_categories": [
+        "과자/빵/차/음료/아이스크림"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13322",
       "source_variant_id": null,
       "variant_name": null,
@@ -9720,6 +9720,29 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/정식품-달콤한-베지밀-b내수용-190ml-16pcs/13322/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/09/베지밀-B-1.jpg",
+      "source_categories": [
+        "과자/빵/차/음료/아이스크림"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13324",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[정식품] 달콤한 베지밀 B(내수용) 190ml",
+      "name_clean": "[정식품] 달콤한 베지밀 B(내수용) 190ml",
+      "price": 5.78,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/정식품-달콤한-베지밀-b내수용-190ml/13324/category/52/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/베지밀b.png",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -9808,7 +9831,7 @@
       "name_clean": "[진미가] 오징어채(진미채) 200g",
       "price": 34.65,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/진미가-오징어채진미채-200g/13332/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/오징어채.jpg",
       "source_categories": [
@@ -22391,7 +22414,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/광천김-삼각김밥김조미-60g50매/15103/category/49/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202407/f0c3602fd8e5525528a8ff1a462df9d3.png",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202610/039c016953c60ea0149ca308c3852a27.jpg",
       "source_categories": [
         "수산/어묵/맛살/햄"
       ],
@@ -26442,6 +26465,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "15567",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[청정원] 링귀니스파게티면 500g",
+      "name_clean": "[청정원] 링귀니스파게티면 500g",
+      "price": 17.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/청정원-링귀니스파게티면-500g/15567/category/47/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202507/59e5b2a889711b50fe71b517a83831b0.jpg",
+      "source_categories": [
+        "라면 / 면류"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "15572",
       "source_variant_id": null,
       "variant_name": null,
@@ -30130,7 +30175,7 @@
       "name_clean": "[곰표] 후라이드오징어튀김 80g",
       "price": 20.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/곰표-후라이드오징어튀김-80g/15893/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202610/da731d5ba10f22aeaa84e8238578cd73.jpg",
       "source_categories": [

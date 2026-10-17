@@ -5,33 +5,33 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-16T00:25:41Z",
-    "product_count": 924,
-    "discovered_count": 924,
-    "page_count": 47,
+    "fetched_at": "2026-10-17T00:30:19Z",
+    "product_count": 920,
+    "discovered_count": 920,
+    "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 924,
+    "image_count": 920,
     "image_coverage_rate": 1.0,
     "warnings": [
       "1 category pages failed: /shop/category/fruits-vegetables-21: HTTPError",
-      "source_categories 912/924 from 26 categories"
+      "source_categories 908/920 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 924,
-        "canonical_rows": 924,
-        "observed_products": 924,
-        "applied_products": 924,
-        "applied_rows": 924,
+        "canonical_products": 920,
+        "canonical_rows": 920,
+        "observed_products": 920,
+        "applied_products": 920,
+        "applied_rows": 920,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9199,
-        "last_attempt_at": "2026-10-16T00:44:06Z",
-        "last_success_at": "2026-10-16T00:44:06Z",
+        "hangul_ratio": 0.9196,
+        "last_attempt_at": "2026-10-17T00:43:44Z",
+        "last_success_at": "2026-10-17T00:43:44Z",
         "last_error": null
       }
     }
@@ -1297,31 +1297,6 @@
       ],
       "localized_names": {
         "ko": "동서 맥심카누 다크로스트 아메리카노 (미니) 90G (0.9G*100T)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12934",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DONGSUH Instant Coffee – Kanu Latte Double Shot (13.5G*10T)",
-      "name_clean": "DONGSUH Instant Coffee – Kanu Latte Double Shot (13.5G*10T)",
-      "price": 24.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0027-dongsuh-instant-coffee-kanu-latte-double-shot-135g10t-12934",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12487/image_1024/%5BGR-BEV-0027%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Latte%20Double%20Shot%20(13.5G*10T)?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "동서 맥심 카누라떼/더블샷 135G 10stk"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -10934,7 +10909,7 @@
       "name_clean": "Frozen Soft Cheesecake Original 50G",
       "price": 6.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/fr-snack-0008-frozen-soft-cheesecake-original-50g-14521",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14074/image_1024/%5BFR-SNACK-0008%5D%20Frozen%20Soft%20Cheesecake%20Original%2050G?unique=dee1842",
       "source_categories": [
@@ -13156,33 +13131,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17253",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Crispy Seaweed Snacks Hot Chicken Flavour (3P) 15g",
-      "name_clean": "BIBIGO Crispy Seaweed Snacks Hot Chicken Flavour (3P) 15g",
-      "price": 9.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007783604-bibigo-crispy-seaweed-snacks-hot-chicken-flavour-3p-15g-17253",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16788/image_1024/%5B8801007783604%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Hot%20Chicken%20Flavour%20(3P)%2015g?unique=b3c4924",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed",
-        "snacks",
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "비비고 바삭한 김스낵 핫치킨맛 15g (3입)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007783604",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17254",
       "source_variant_id": null,
       "variant_name": null,
@@ -13614,31 +13562,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045394121",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17288",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Light Tuna Vegetable 135G",
-      "name_clean": "OTTOGI Light Tuna Vegetable 135G",
-      "price": 11.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801045799476-ottogi-light-tuna-vegetable-135g-17288",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16823/image_1024/%5B8801045799476%5D%20OTTOGI%20Light%20Tuna%20Vegetable%20135G?unique=b98a1ea",
-      "source_categories": [
-        "Canned Seafood"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 라이트 참치 야채맛 135g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045799476",
       "price_status": "valid"
     },
     {
@@ -19083,31 +19006,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007140605",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18378",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ BIBIGO Korean-Style Seasoned Seaweed 40g (4g*10EA)",
-      "name_clean": "CJ BIBIGO Korean-Style Seasoned Seaweed 40g (4g*10EA)",
-      "price": 22.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801392022975-cj-bibigo-korean-style-seasoned-seaweed-40g-4g10ea-18378",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17913/image_1024/%5B8801392022975%5D%20CJ%20BIBIGO%20Korean-Style%20Seasoned%20Seaweed%2040g%20(4g*10EA)?unique=0b08de9",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed"
-      ],
-      "localized_names": {
-        "ko": "CJ 비비고 햇바삭김 재래김 40g (4g*10팩)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801392022975",
       "price_status": "valid"
     },
     {
