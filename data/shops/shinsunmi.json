@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-18T00:04:00Z",
-    "product_count": 933,
-    "discovered_count": 933,
+    "fetched_at": "2026-10-19T00:13:24Z",
+    "product_count": 930,
+    "discovered_count": 930,
     "page_count": 47,
     "price_success_rate": 1.0,
-    "image_count": 933,
+    "image_count": 930,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 921/933 from 26 categories"
+      "source_categories 918/930 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 933,
-        "canonical_rows": 933,
-        "observed_products": 933,
-        "applied_products": 933,
-        "applied_rows": 933,
+        "canonical_products": 930,
+        "canonical_rows": 930,
+        "observed_products": 930,
+        "applied_products": 930,
+        "applied_rows": 930,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9218,
-        "last_attempt_at": "2026-10-18T00:17:33Z",
-        "last_success_at": "2026-10-18T00:17:33Z",
+        "hangul_ratio": 0.9226,
+        "last_attempt_at": "2026-10-19T00:27:39Z",
+        "last_success_at": "2026-10-19T00:27:39Z",
         "last_error": null
       }
     }
@@ -6156,7 +6156,7 @@
       "name_clean": "DAESANG Wasabi Powder 200g",
       "price": 15.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0020-daesang-wasabi-powder-200g-13411",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12964/image_1024/%5BGR-SAUCE-0020%5D%20DAESANG%20Wasabi%20Powder%20200g?unique=1710fe0",
       "source_categories": [
@@ -17190,31 +17190,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18268",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ORION Cheese Chicken Pop 65g",
-      "name_clean": "ORION Cheese Chicken Pop 65g",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801117689704-orion-cheese-chicken-pop-65g-18268",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17803/image_1024/%5B8801117689704%5D%20ORION%20Cheese%20Chicken%20Pop%2065g?unique=079f870",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "meat-seafood"
-      ],
-      "localized_names": {
-        "ko": "오리온 치즈뿌린 치킨팝 65g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801117689704",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18269",
       "source_variant_id": null,
       "variant_name": null,
@@ -20782,28 +20757,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18497",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g",
-      "name_clean": "NONGSHIM Shrimp Tang Cup Noodle Soup 67g",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043015776-nongshim-shrimp-tang-cup-noodle-soup-67g-18497",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18032/image_1024/%5B8801043015776%5D%20NONGSHIM%20Shrimp%20Tang%20Cup%20Noodle%20Soup%2067g?unique=1c73f3e",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043015776",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18504",
       "source_variant_id": null,
       "variant_name": null,
@@ -22080,32 +22033,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007319520",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18581",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JONGGA Whole Cabbage Kimchi 500g",
-      "name_clean": "JONGGA Whole Cabbage Kimchi 500g",
-      "price": 43.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/808248144032-jongga-whole-cabbage-kimchi-500g-18581",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18116/image_1024/%5B808248144032%5D%20JONGGA%20Whole%20Cabbage%20Kimchi%20500g?unique=21c7e74",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Newly Arrived Products"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "종가 포기김치 500g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0808248144032",
       "price_status": "valid"
     },
     {
