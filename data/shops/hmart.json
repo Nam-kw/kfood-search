@@ -5,10 +5,10 @@
     "name": "Hanarum Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-10-20T01:06:12Z",
+    "fetched_at": "2026-10-21T00:38:15Z",
     "product_count": 198,
     "discovered_count": 198,
-    "page_count": 36,
+    "page_count": 34,
     "price_success_rate": 1.0,
     "image_count": 198,
     "image_coverage_rate": 1.0,
@@ -633,6 +633,28 @@
       ],
       "category_ids": [
         "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "1733",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(koco) 배추김치 1kg Cabbage Kimchi (VAT Price)",
+      "name_clean": "(koco) 배추김치 1kg Cabbage Kimchi (VAT Price)",
+      "price": 31.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/koco-배추김치-1kg-cabbage-kimchi-vat-price/1733/category/45/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202604/4d7081c74ac422f795f9678c400ac807.jpeg",
+      "source_categories": [
+        "세일품목"
+      ],
+      "category_ids": [
+        "kimchi-sides"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -1842,7 +1864,7 @@
       "price": 15.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/청가랑화권-꽃빵-530g-steamed-roll-vat-price/2489/category/65/display/1/",
+      "url": "https://hmart-uae.com/product/청가랑화권-꽃빵-530g-steamed-roll-vat-price/2489/category/65/display/3/?icid=PRODUCT_LIST.product_listnew",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202601/d153fc83fd4037b3c4f7ad761b7b9f00.jpeg",
       "source_categories": [
         "냉동식품/만두류"
@@ -1944,30 +1966,6 @@
       ],
       "expiry_date": null,
       "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "2568",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(수라상)88서울국물 떡볶이 820g Rice Cake With Hot Sauce (VAT Price)~1+1~~Sale Exp Date : 2026-10-20",
-      "name_clean": "(수라상)88서울국물 떡볶이 820g Rice Cake With Hot Sauce (VAT Price)~ Sale",
-      "price": 28.35,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/수라상88서울국물-떡볶이-820g-rice-cake-with-hot-sauce-vat-price11sale-exp-date-2/2568/category/45/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/a3b12037bc1f5a3da1310463c7f0dade.jpeg",
-      "source_categories": [
-        "냉동식품/만두류",
-        "세일품목"
-      ],
-      "category_ids": [
-        "sauces",
-        "rice-grains"
-      ],
-      "expiry_date": "2026-10-20",
-      "promotion_label": "1+1",
       "gtin_candidate": null,
       "price_status": "valid"
     },
@@ -2365,6 +2363,52 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "2680",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(koco)배추김치 2kg Cabbage Kimchi (VAT Price)",
+      "name_clean": "(koco)배추김치 2kg Cabbage Kimchi (VAT Price)",
+      "price": 63.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/koco배추김치-2kg-cabbage-kimchi-vat-price/2680/category/25/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202602/c963d4fe7fe49dfe5ad5517b843ba893.jpeg",
+      "source_categories": [
+        "김치",
+        "김치/반찬류"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "2681",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "(koco)배추김치 4kg Cabbage Kimchi (VAT Price)",
+      "name_clean": "(koco)배추김치 4kg Cabbage Kimchi (VAT Price)",
+      "price": 126.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://hmart-uae.com/product/koco배추김치-4kg-cabbage-kimchi-vat-price/2681/category/25/display/1/",
+      "source_image_url": "https://hmart-uae.com/web/product/medium/202605/65b48ad4c4e4170e92600b9d766e37b3.jpeg",
+      "source_categories": [
+        "김치",
+        "김치/반찬류"
+      ],
+      "category_ids": [
+        "kimchi-sides"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "2682",
       "source_variant_id": null,
       "variant_name": null,
@@ -2591,30 +2635,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "2846",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "(움트리)강겨자분 200g Strong Mustard Powder (VAT Price)",
-      "name_clean": "(움트리)강겨자분 200g Strong Mustard Powder (VAT Price)",
-      "price": 15.75,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/움트리강겨자분-200g-strong-mustard-powder-vat-price/2846/category/44/display/3/?icid=PRODUCT_LIST.product_listnew",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/202601/4311c0b1e83031b71bc39a839e30e52e.jpeg",
-      "source_categories": [
-        "가루/믹스류",
-        "양념/소스/장류",
-        "조미료/설탕/소금"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "2851",
       "source_variant_id": null,
       "variant_name": null,
@@ -2812,7 +2832,7 @@
       "price": 47.25,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/cj멸치-다시다-instant-soup-stock-anchovy-powder500g-vat-price/2906/category/44/display/1/",
+      "url": "https://hmart-uae.com/product/cj멸치-다시다-instant-soup-stock-anchovy-powder500g-vat-price/2906/category/44/display/3/?icid=PRODUCT_LIST.product_listnew",
       "source_image_url": "https://hmart-uae.com/web/product/medium/202609/6403219814968722220f3768fc412f56.jpeg",
       "source_categories": [
         "양념/소스/장류",
@@ -4323,28 +4343,6 @@
       ],
       "category_ids": [
         "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "794",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "샤브샤브,소불고기 Slice Beef(Sabu sabu)(VAT price)",
-      "name_clean": "샤브샤브,소불고기 Slice Beef(Sabu sabu)(VAT price)",
-      "price": 73.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://hmart-uae.com/product/샤브샤브소불고기-slice-beefsabu-sabuvat-price/794/category/47/display/2/?icid=PRODUCT_LIST.product_listrecommend",
-      "source_image_url": "https://hmart-uae.com/web/product/medium/../Images/0/SFSELFAA0000784/detail_1336093892526e3208d0778.jpg",
-      "source_categories": [
-        "정육"
-      ],
-      "category_ids": [
-        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,
