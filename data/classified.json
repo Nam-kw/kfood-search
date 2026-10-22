@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-10-21T00:38:15Z",
+  "generated_at": "2026-10-22T00:42:16Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -5281,10 +5281,6 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
-      },
-      "8295665008706": {
-        "c": "rice-grains-flour",
-        "cf": "high"
       },
       "8295667138626": {
         "c": "noodles",
@@ -11455,6 +11451,11 @@
         "c": "produce",
         "cf": "medium"
       },
+      "12628": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "12635": {
         "c": "produce",
         "cf": "medium"
@@ -13452,16 +13453,6 @@
       "14014": {
         "c": "household-kitchen",
         "cf": "high"
-      },
-      "14080": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
-      },
-      "14083": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
       },
       "14200": {
         "c": "household-kitchen",
@@ -19829,11 +19820,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "12906": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "12920": {
         "c": "beverages",
         "cf": "high"
@@ -20388,10 +20374,6 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
-      "13204": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "13207": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -20441,10 +20423,6 @@
         "cf": "high"
       },
       "13266": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13267": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -20900,11 +20878,6 @@
       "13834": {
         "c": "household-kitchen",
         "cf": "high"
-      },
-      "13835": {
-        "c": "household-kitchen",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "13836": {
         "c": "household-kitchen",
@@ -21553,11 +21526,6 @@
         "c": null,
         "cf": "review",
         "r": "conflicting_specific"
-      },
-      "14563": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "14565": {
         "c": "ready-meals",
