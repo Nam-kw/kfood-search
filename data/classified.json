@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-10-22T00:42:16Z",
+  "generated_at": "2026-10-23T00:41:21Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -7546,6 +7546,10 @@
         "cf": "medium",
         "r": "parent_child_precedence"
       },
+      "8295949041730": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "8295949074498": {
         "c": null,
         "cf": "review",
@@ -12178,10 +12182,6 @@
         "c": "kimchi-sides",
         "cf": "medium"
       },
-      "13076": {
-        "c": "kimchi-sides",
-        "cf": "medium"
-      },
       "13077": {
         "c": "kimchi-sides",
         "cf": "medium"
@@ -12403,6 +12403,11 @@
       "13242": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "13244": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
       },
       "13245": {
         "c": "snacks-bakery-desserts",
@@ -15031,10 +15036,6 @@
         "c": "kimchi-sides",
         "cf": "medium"
       },
-      "15041": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15059": {
         "c": "ready-meals",
         "cf": "medium"
@@ -16854,6 +16855,10 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "2317": {
+        "c": "rice-grains-flour",
+        "cf": "high"
+      },
       "2319": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -17322,6 +17327,10 @@
       },
       "685": {
         "c": "ready-meals",
+        "cf": "high"
+      },
+      "70": {
+        "c": "noodles",
         "cf": "high"
       },
       "72": {
@@ -18547,10 +18556,6 @@
         "c": "noodles",
         "cf": "high"
       },
-      "1958": {
-        "c": "ready-meals",
-        "cf": "medium"
-      },
       "1959": {
         "c": "beverages",
         "cf": "medium"
@@ -19289,10 +19294,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "529": {
-        "c": "noodles",
-        "cf": "high"
-      },
       "542": {
         "c": "noodles",
         "cf": "high"
@@ -19330,10 +19331,6 @@
         "cf": "high"
       },
       "623": {
-        "c": "meat",
-        "cf": "high"
-      },
-      "624": {
         "c": "meat",
         "cf": "high"
       },
@@ -19640,11 +19637,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "12859": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "12862": {
         "c": "kimchi-sides",
         "cf": "medium",
@@ -19859,10 +19851,6 @@
         "cf": "high"
       },
       "12936": {
-        "c": "beverages",
-        "cf": "high"
-      },
-      "12941": {
         "c": "beverages",
         "cf": "high"
       },
@@ -20096,6 +20084,11 @@
         "cf": "high"
       },
       "13071": {
+        "c": "ready-meals",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
+      "13075": {
         "c": "ready-meals",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -20407,10 +20400,6 @@
         "cf": "high"
       },
       "13251": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13253": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -21595,10 +21584,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "14590": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "14592": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -21919,6 +21904,10 @@
         "c": null,
         "cf": "review",
         "r": "conflicting_specific"
+      },
+      "17293": {
+        "c": "sauces-seasonings",
+        "cf": "high"
       },
       "17294": {
         "c": "rice-grains-flour",
@@ -22597,10 +22586,6 @@
       },
       "18288": {
         "c": "beverages",
-        "cf": "high"
-      },
-      "18289": {
-        "c": "sauces-seasonings",
         "cf": "high"
       },
       "18290": {
