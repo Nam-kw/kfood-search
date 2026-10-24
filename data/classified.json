@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-10-23T00:41:21Z",
+  "generated_at": "2026-10-24T00:43:56Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -589,6 +589,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "8290485895234": {
+        "c": "noodles",
+        "cf": "medium",
+        "r": "parent_child_precedence"
+      },
       "8290488713282": {
         "c": "rice-grains-flour",
         "cf": "high"
@@ -825,6 +830,12 @@
         "c": "ready-meals",
         "cf": "high"
       },
+      "8290668478530": {
+        "c": null,
+        "cf": "review",
+        "h": "non_halal",
+        "r": "conflicting_specific"
+      },
       "8290674016322": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -1031,6 +1042,11 @@
         "c": "seaweed",
         "cf": "medium",
         "r": "noisy_collection_ignored"
+      },
+      "8290834481218": {
+        "c": "noodles",
+        "cf": "medium",
+        "r": "parent_child_precedence"
       },
       "8290837692482": {
         "c": "sauces-seasonings",
@@ -3469,6 +3485,10 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "8295018496066": {
+        "c": "beverages",
+        "cf": "high"
+      },
       "8295020068930": {
         "c": "beverages",
         "cf": "high"
@@ -5859,6 +5879,18 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "8295736442946": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8295736475714": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8295736541250": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "8295736639554": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -6229,6 +6261,16 @@
       },
       "8295777140802": {
         "c": "sauces-seasonings",
+        "cf": "high",
+        "h": "non_halal"
+      },
+      "8295777239106": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high",
+        "h": "non_halal"
+      },
+      "8295777271874": {
+        "c": "snacks-bakery-desserts",
         "cf": "high",
         "h": "non_halal"
       },
@@ -6889,6 +6931,10 @@
         "cf": "medium",
         "r": "parent_child_precedence"
       },
+      "8295863451714": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "8295863681090": {
         "c": "noodles",
         "cf": "medium",
@@ -7230,6 +7276,11 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "8295913062466": {
+        "c": "tofu-dairy-eggs",
+        "cf": "medium",
+        "r": "parent_child_precedence"
+      },
       "8295913226306": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -7266,6 +7317,11 @@
         "c": "sauces-seasonings",
         "cf": "high",
         "h": "non_halal"
+      },
+      "8295917584450": {
+        "c": "tofu-dairy-eggs",
+        "cf": "medium",
+        "r": "parent_child_precedence"
       },
       "8295917715522": {
         "c": "tofu-dairy-eggs",
@@ -8503,6 +8559,39 @@
       },
       "8457492594754": {
         "c": "beverages",
+        "cf": "high"
+      },
+      "8482264711234": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8482272772162": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8482330312770": {
+        "c": "seaweed",
+        "cf": "medium",
+        "r": "noisy_collection_ignored"
+      },
+      "8482402795586": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8482403057730": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8482458533954": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8482459025474": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8484554145858": {
+        "c": "snacks-bakery-desserts",
         "cf": "high"
       }
     },
@@ -12515,10 +12604,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "13300": {
-        "c": "kimchi-sides",
-        "cf": "medium"
-      },
       "13301": {
         "c": "kimchi-sides",
         "cf": "medium"
@@ -13570,10 +13655,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "14288": {
-        "c": "snacks-bakery-desserts",
-        "cf": "medium"
-      },
       "14292": {
         "c": null,
         "cf": "review",
@@ -13939,10 +14020,6 @@
         "cf": "high"
       },
       "14453": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "14454": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -15896,10 +15973,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "15575": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15577": {
         "c": "household-kitchen",
         "cf": "high"
@@ -16092,10 +16165,6 @@
         "cf": "high"
       },
       "15673": {
-        "c": "household-kitchen",
-        "cf": "high"
-      },
-      "15674": {
         "c": "household-kitchen",
         "cf": "high"
       },
@@ -17501,10 +17570,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "1075": {
-        "c": "seaweed",
-        "cf": "low"
-      },
       "1098": {
         "c": "ready-meals",
         "cf": "medium"
@@ -17631,6 +17696,16 @@
         "c": "ready-meals",
         "cf": "low"
       },
+      "1232": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
+      "1235": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "1241": {
         "c": "noodles",
         "cf": "high"
@@ -17641,6 +17716,10 @@
       },
       "125": {
         "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
+      "1264": {
+        "c": "ready-meals",
         "cf": "low"
       },
       "1268": {
@@ -17854,6 +17933,11 @@
         "cf": "review",
         "r": "no_matching_rule"
       },
+      "1474": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "1476": {
         "c": "meat",
         "cf": "high"
@@ -17861,6 +17945,11 @@
       "148": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "149": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1491": {
         "c": "beverages",
@@ -17939,6 +18028,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "1523": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "1527": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -18013,6 +18107,10 @@
         "c": "ready-meals",
         "cf": "low",
         "h": "non_halal"
+      },
+      "1649": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
       },
       "1651": {
         "c": "sauces-seasonings",
@@ -18272,6 +18370,11 @@
       "1873": {
         "c": "noodles",
         "cf": "high"
+      },
+      "1876": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_name"
       },
       "1877": {
         "c": "sauces-seasonings",
@@ -18973,6 +19076,11 @@
         "c": "sauces-seasonings",
         "cf": "low"
       },
+      "2052": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
+      },
       "2053": {
         "c": null,
         "cf": "review",
@@ -19294,6 +19402,10 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "540": {
+        "c": "rice-grains-flour",
+        "cf": "low"
+      },
       "542": {
         "c": "noodles",
         "cf": "high"
@@ -19309,6 +19421,10 @@
       "554": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "559": {
+        "c": "rice-grains-flour",
+        "cf": "low"
       },
       "565": {
         "c": "sauces-seasonings",
@@ -19378,6 +19494,10 @@
       },
       "702": {
         "c": "ready-meals",
+        "cf": "low"
+      },
+      "705": {
+        "c": "rice-grains-flour",
         "cf": "low"
       },
       "718": {
@@ -20403,10 +20523,6 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
-      "13256": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "13257": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -20612,10 +20728,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "13411": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "13412": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -20682,19 +20794,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "13432": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "13434": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
       "13436": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13437": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -21580,10 +21684,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "14589": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "14592": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -21677,10 +21777,6 @@
         "r": "no_signal"
       },
       "15692": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "15693": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -22058,6 +22154,10 @@
         "cf": "medium"
       },
       "17690": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "17691": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
