@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-24T00:43:56Z",
-    "product_count": 913,
-    "discovered_count": 913,
+    "fetched_at": "2026-10-25T00:21:12Z",
+    "product_count": 912,
+    "discovered_count": 912,
     "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 913,
+    "image_count": 912,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 901/913 from 26 categories"
+      "source_categories 900/912 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 913,
-        "canonical_rows": 913,
-        "observed_products": 913,
-        "applied_products": 913,
-        "applied_rows": 913,
+        "canonical_products": 912,
+        "canonical_rows": 912,
+        "observed_products": 912,
+        "applied_products": 912,
+        "applied_rows": 912,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9244,
-        "last_attempt_at": "2026-10-24T00:57:27Z",
-        "last_success_at": "2026-10-24T00:57:27Z",
+        "hangul_ratio": 0.9221,
+        "last_attempt_at": "2026-10-25T00:35:08Z",
+        "last_success_at": "2026-10-25T00:35:08Z",
         "last_error": null
       }
     }
@@ -4020,7 +4020,7 @@
       "name_clean": "SHINSUNMI Red Pepper Powder (Kimchi) – KMF Halal 1.362KG(3LBS)",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0004-shinsunmi-red-pepper-powder-kimchi-kmf-halal-1362kg3lbs-13140",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12693/image_1024/%5BGR-SAUCE-0004%5D%20SHINSUNMI%20Red%20Pepper%20Powder%20(Kimchi)%20%E2%80%93%20KMF%20Halal%201.362KG(3LBS)?unique=dc0d113",
       "source_categories": [
@@ -4493,31 +4493,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13233",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ORION Snack – Miz 60G",
-      "name_clean": "ORION Snack – Miz 60G",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0089-orion-snack-miz-60g-13233",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12786/image_1024/%5BGR-SNACK-0089%5D%20ORION%20Snack%20%E2%80%93%20Miz%2060G?unique=feb28f5",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "오리온 미쯔 60G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13235",
       "source_variant_id": null,
       "variant_name": null,
@@ -4600,7 +4575,7 @@
       "variant_name": null,
       "name_raw": "ORION Swingchip Gochujang 60G (Exp: 25-Oct-2026)",
       "name_clean": "ORION Swingchip Gochujang 60G (Exp: 25-Oct-2026)",
-      "price": 4.5,
+      "price": 9.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0102-orion-swingchip-gochujang-60g-exp-25-oct-2026-13246",
@@ -12690,32 +12665,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17250",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Crispy Seaweed Snacks Korean BBQ Flavour (3P) 15g",
-      "name_clean": "BIBIGO Crispy Seaweed Snacks Korean BBQ Flavour (3P) 15g",
-      "price": 9.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/807176706428-bibigo-crispy-seaweed-snacks-korean-bbq-flavour-3p-15g-17250",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16785/image_1024/%5B807176706428%5D%20BIBIGO%20Crispy%20Seaweed%20Snacks%20Korean%20BBQ%20Flavour%20(3P)%2015g?unique=08bf5b6",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed",
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "비비고 스낵김 불고기맛 15g (5g*3봉)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "0807176706428",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17251",
       "source_variant_id": null,
       "variant_name": null,
@@ -13786,32 +13735,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809803850032",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17331",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "JONGGA Stir-Fried Kimchi 160g",
-      "name_clean": "JONGGA Stir-Fried Kimchi 160g",
-      "price": 10.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801052040530-jongga-stir-fried-kimchi-160g-17331",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16866/image_1024/%5B8801052040530%5D%20JONGGA%20Stir-Fried%20Kimchi%20160g?unique=dee1842",
-      "source_categories": [
-        "Canned Seafood",
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "종가 볶음김치 160g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801052040530",
       "price_status": "valid"
     },
     {
@@ -19268,31 +19191,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18424",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BEKSUL DADAM Tteokbokki Sauce 150g",
-      "name_clean": "BEKSUL DADAM Tteokbokki Sauce 150g",
-      "price": 9.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007434681-beksul-dadam-tteokbokki-sauce-150g-18424",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17959/image_1024/%5B8801007434681%5D%20BEKSUL%20DADAM%20Tteokbokki%20Sauce%20150g?unique=0b08de9",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "백설 다담 떡볶이 양념 150g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007434681",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18425",
       "source_variant_id": null,
       "variant_name": null,
@@ -20274,6 +20172,34 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043043939",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18481",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Neoguri Spicy Seafood Ramyun Multi Pack 600g (Domestic Pack)",
+      "name_clean": "NONGSHIM Neoguri Spicy Seafood Ramyun Multi Pack 600g (Domestic Pack)",
+      "price": 24.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015011-nongshim-neoguri-spicy-seafood-ramyun-multi-pack-600g-domestic-pack-18481",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18016/image_1024/%5B8801043015011%5D%20NONGSHIM%20Neoguri%20Spicy%20Seafood%20Ramyun%20Multi%20Pack%20600g%20(Domestic%20Pack)?unique=b99bf26",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Newly Arrived Products",
+        "Promotion"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "농심 얼큰한 너구리 멀티팩 600g (내수용)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015011",
       "price_status": "valid"
     },
     {
@@ -22640,6 +22566,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18644",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DAESANG Spicy Sausage Stew Sauce 150g",
+      "name_clean": "DAESANG Spicy Sausage Stew Sauce 150g",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801052057521-daesang-spicy-sausage-stew-sauce-150g-18644",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18179/image_1024/%5B8801052057521%5D%20DAESANG%20Spicy%20Sausage%20Stew%20Sauce%20150g?unique=6b224e9",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801052057521",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18645",
       "source_variant_id": null,
       "variant_name": null,
@@ -22649,7 +22597,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809664640667-shinsunmi-kitchen-mustard-leaf-kimchi-1kg-18645",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18180/image_1024/%5B8809664640667%5D%20SHINSUNMI%20Kitchen%20Mustard%20Leaf%20Kimchi%201kg?unique=dad314a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18180/image_1024/%5B8809664640667%5D%20SHINSUNMI%20Kitchen%20Mustard%20Leaf%20Kimchi%201kg?unique=318d6f8",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Promotion"
@@ -22675,7 +22623,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809664640568-shinsunmi-kitchen-green-onion-kimchi-700g-18646",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18181/image_1024/%5B8809664640568%5D%20SHINSUNMI%20Kitchen%20Green%20Onion%20Kimchi%20700G?unique=db01f20",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18181/image_1024/%5B8809664640568%5D%20SHINSUNMI%20Kitchen%20Green%20Onion%20Kimchi%20700G?unique=93c2537",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Promotion"
@@ -22742,6 +22690,28 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809045087562",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18667",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DAESANG Stir-Fried Squid Seasoning 140g",
+      "name_clean": "DAESANG Stir-Fried Squid Seasoning 140g",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801052057583-daesang-stir-fried-squid-seasoning-140g-18667",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18202/image_1024/%5B8801052057583%5D%20DAESANG%20Stir-Fried%20Squid%20Seasoning%20140g?unique=7d174b7",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801052057583",
       "price_status": "valid"
     },
     {
@@ -23022,7 +22992,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809664640550-shinsunmi-kitchen-diced-radish-kimchi-1kg-18715",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18250/image_1024/%5B8809664640550%5D%20SHINSUNMI%20Kitchen%20Diced%20Radish%20Kimchi%201kg?unique=d3e115e",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18250/image_1024/%5B8809664640550%5D%20SHINSUNMI%20Kitchen%20Diced%20Radish%20Kimchi%201kg?unique=6cd2709",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Promotion"
@@ -23048,7 +23018,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8809664640544-shinsunmi-kitchen-white-kimchi-800g-18716",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18251/image_1024/%5B8809664640544%5D%20SHINSUNMI%20Kitchen%20White%20Kimchi%20800G?unique=bfe2240",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18251/image_1024/%5B8809664640544%5D%20SHINSUNMI%20Kitchen%20White%20Kimchi%20800G?unique=ec85474",
       "source_categories": [
         "Kimchi & Side Dishes",
         "Promotion"
