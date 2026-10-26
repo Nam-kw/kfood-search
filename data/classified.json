@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-10-25T00:21:12Z",
+  "generated_at": "2026-10-26T00:24:16Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -18066,6 +18066,10 @@
         "cf": "low",
         "h": "non_halal"
       },
+      "1649": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
       "1651": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -19037,11 +19041,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "220": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
-      },
       "221": {
         "c": null,
         "cf": "review",
@@ -19387,10 +19386,6 @@
         "c": null,
         "cf": "review",
         "r": "no_matching_rule"
-      },
-      "651": {
-        "c": "seafood-fishcake-dried",
-        "cf": "low"
       },
       "655": {
         "c": "seafood-fishcake-dried",
@@ -20010,10 +20005,6 @@
         "c": "beverages",
         "cf": "high"
       },
-      "13005": {
-        "c": "beverages",
-        "cf": "high"
-      },
       "13018": {
         "c": "beverages",
         "cf": "high"
@@ -20363,10 +20354,6 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
-      "13163": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "13164": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -20420,10 +20407,6 @@
         "cf": "high"
       },
       "13241": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13246": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -23563,16 +23546,6 @@
       "18644": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "18645": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "18646": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "18660": {
         "c": "snacks-bakery-desserts",
