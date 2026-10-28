@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-10-27T01:29:38Z",
-    "product_count": 1333,
-    "discovered_count": 1333,
+    "fetched_at": "2026-10-28T01:24:10Z",
+    "product_count": 1331,
+    "discovered_count": 1331,
     "page_count": 71,
     "price_success_rate": 1.0,
-    "image_count": 1333,
+    "image_count": 1331,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -419,7 +419,7 @@
       "name_clean": "[CJ] 비비고 설렁탕 500g",
       "price": 21.56,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/cj-비비고-설렁탕-500g/12355/category/26/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/설렁탕.jpg",
       "source_categories": [
@@ -2921,7 +2921,7 @@
       "name_clean": "[DKJ] 등갈비김치찜 1kg (2인분)",
       "price": 73.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-등갈비김치찜-1kg-2인분/12530/category/46/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/08/돈육갈비-1.jpg",
       "source_categories": [
@@ -7375,29 +7375,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13048",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[비락] 수정과(내수용) 238ml",
-      "name_clean": "[비락] 수정과(내수용) 238ml",
-      "price": 6.3,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/비락-수정과내수용-238ml/13048/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/비락수정과.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13059",
       "source_variant_id": null,
       "variant_name": null,
@@ -7682,6 +7659,29 @@
       ],
       "category_ids": [
         "noodles"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13107",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[수라상]  찬바다 가자미 400g",
+      "name_clean": "[수라상] 찬바다 가자미 400g",
+      "price": 32.55,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/수라상-찬바다-가자미-400g/13107/category/49/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/12/찬바다.jpg",
+      "source_categories": [
+        "수산/어묵/맛살/햄"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -8919,29 +8919,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/오리온-촉촉한초코칩-160g-내수용/13257/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/08/촉촉한초코칩.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13258",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[오리온] 스윙칩 /볶음고추장맛 60g (내수용)",
-      "name_clean": "[오리온] 스윙칩 /볶음고추장맛 60g (내수용)",
-      "price": 10.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/오리온-스윙칩-볶음고추장맛-60g-내수용/13258/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/bb395cfae7a90e4c5aca01d3098e1ec7.jpeg",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -11712,7 +11689,7 @@
       "name_clean": "[해찬들] 사계절쌈장 500g",
       "price": 16.8,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/해찬들-사계절쌈장-500g/13516/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2021/01/사계절-쌈장.jpg",
       "source_categories": [
@@ -18786,29 +18763,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14694",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[대림선]  게맛살 큰잔치 300g",
-      "name_clean": "[대림선] 게맛살 큰잔치 300g",
-      "price": 15.75,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/대림선-게맛살-큰잔치-300g/14694/category/49/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/b35327d10f3f071cd203841b2cbd904d.jpg",
-      "source_categories": [
-        "수산/어묵/맛살/햄"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14699",
       "source_variant_id": null,
       "variant_name": null,
@@ -22896,7 +22850,7 @@
       "name_clean": "[빙그레] 바나나맛우유 200ml",
       "price": 5.25,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/빙그레-바나나맛우유-200ml/15223/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202411/ff39597c7766f545c24fe08276af2807.png",
       "source_categories": [
@@ -29592,7 +29546,7 @@
       "name_clean": "[곰표] 김치볶음밥맛나쵸 190g",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/곰표-김치볶음밥맛나쵸-190g/15891/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202610/21e8bc217838dbeeaa092a6207d90425.jpg",
       "source_categories": [
