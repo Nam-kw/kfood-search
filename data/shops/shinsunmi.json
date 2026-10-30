@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-29T01:49:04Z",
-    "product_count": 906,
-    "discovered_count": 906,
+    "fetched_at": "2026-10-30T01:58:22Z",
+    "product_count": 904,
+    "discovered_count": 904,
     "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 906,
+    "image_count": 904,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 894/906 from 26 categories"
+      "source_categories 891/904 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 906,
-        "canonical_rows": 906,
-        "observed_products": 906,
-        "applied_products": 906,
-        "applied_rows": 906,
+        "canonical_products": 904,
+        "canonical_rows": 904,
+        "observed_products": 904,
+        "applied_products": 904,
+        "applied_rows": 904,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9227,
-        "last_attempt_at": "2026-10-29T02:02:41Z",
-        "last_success_at": "2026-10-29T02:02:41Z",
+        "hangul_ratio": 0.9181,
+        "last_attempt_at": "2026-10-30T02:11:18Z",
+        "last_success_at": "2026-10-30T02:11:18Z",
         "last_error": null
       }
     }
@@ -55,31 +55,6 @@
       ],
       "localized_names": {
         "ko": "건멸치(다시) B급 1.5KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12854",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Dried Anchovy – Jiri 150G",
-      "name_clean": "Dried Anchovy – Jiri 150G",
-      "price": 25.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/chi-0004-dried-anchovy-jiri-150g-12854",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12407/image_1024/%5BCHI-0004%5D%20Dried%20Anchovy%20%E2%80%93%20Jiri%20150G?unique=9dc8ebb",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "건멸치(지리) 150G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -798,7 +773,7 @@
       "name_clean": "ILMI Korean Pickled Vegetables 500G (Exp:30-Oct-2026)",
       "price": 11.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/ilmi-korean-pickled-vegetables-500g-uae-12893",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/12446/image_1024/%5BCH-KMCHI-0033%5D%20ILMI%20Korean%20Pickled%20Vegetables%20500G%20(Exp:30-Oct-2026)?unique=d2ab945",
       "source_categories": [
@@ -1031,7 +1006,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0013-dongsuh-instant-mixed-coffee-original-100g-12920",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12473/image_1024/%5BGR-BEV-0013%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20100G?unique=a92c48a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12473/image_1024/%5BGR-BEV-0013%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20100G?unique=25f19bc",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1056,7 +1031,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0014-dongsuh-instant-coffee-mocha-mild-100g-12921",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12474/image_1024/%5BGR-BEV-0014%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Mocha%20Mild%20100G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12474/image_1024/%5BGR-BEV-0014%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Mocha%20Mild%20100G?unique=cf4bb68",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1132,7 +1107,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0020-instant-coffee-arabica-118g20t-12927",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12480/image_1024/%5BGR-BEV-0020%5D%20Instant%20Coffee%20%E2%80%93%20Arabica%20(11.8G*20T)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12480/image_1024/%5BGR-BEV-0020%5D%20Instant%20Coffee%20%E2%80%93%20Arabica%20(11.8G*20T)?unique=f8b9f19",
       "source_categories": [
         "Drinks & Beverages",
         "Snacks & Sweets"
@@ -1158,7 +1133,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0021-instant-coffee-arabica-100g-12928",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12481/image_1024/%5BGR-BEV-0021%5D%20Instant%20Coffee%20%E2%80%93%20Arabica%20100G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12481/image_1024/%5BGR-BEV-0021%5D%20Instant%20Coffee%20%E2%80%93%20Arabica%20100G?unique=4188d36",
       "source_categories": [
         "Drinks & Beverages",
         "Snacks & Sweets"
@@ -1225,6 +1200,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "12934",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGSUH Instant Coffee – Kanu Latte Double Shot (13.5G*10T)",
+      "name_clean": "DONGSUH Instant Coffee – Kanu Latte Double Shot (13.5G*10T)",
+      "price": 24.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0027-dongsuh-instant-coffee-kanu-latte-double-shot-135g10t-12934",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12487/image_1024/%5BGR-BEV-0027%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Latte%20Double%20Shot%20(13.5G*10T)?unique=30c114c",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "동서 맥심 카누라떼/더블샷 135G 10stk"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "12935",
       "source_variant_id": null,
       "variant_name": null,
@@ -1234,7 +1234,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0028-dongsuh-instant-coffee-kanu-tiramisu-latte-173g24t-12935",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12488/image_1024/%5BGR-BEV-0028%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Tiramisu%20Latte%2017.3G*24T?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12488/image_1024/%5BGR-BEV-0028%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Tiramisu%20Latte%2017.3G*24T?unique=65d76b6",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1259,7 +1259,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0029-dongsuh-instant-coffee-kanu-dolce-latte-173g24t-12936",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12489/image_1024/%5BGR-BEV-0029%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Dolce%20Latte%20(17.3G*24T)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12489/image_1024/%5BGR-BEV-0029%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Dolce%20Latte%20(17.3G*24T)?unique=3eb86d4",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1466,7 +1466,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0052-namyang-coffee-mix-french-cafe-109g20t-12959",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12512/image_1024/%5BGR-BEV-0052%5D%20NAMYANG%20Coffee%20Mix%20%E2%80%93%20French%20Caf%C3%A9%20(10.9G*20T)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12512/image_1024/%5BGR-BEV-0052%5D%20NAMYANG%20Coffee%20Mix%20%E2%80%93%20French%20Caf%C3%A9%20(10.9G*20T)?unique=b1fd919",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1491,7 +1491,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0053-namyang-lucas-nine-latte-double-shot-149g30t-12960",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12513/image_1024/%5BGR-BEV-0053%5D%20NAMYANG%20Lucas%20Nine%20Latte%20%E2%80%93%20Double%20Shot%2014.9G*30T?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12513/image_1024/%5BGR-BEV-0053%5D%20NAMYANG%20Lucas%20Nine%20Latte%20%E2%80%93%20Double%20Shot%2014.9G*30T?unique=3f8867b",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1817,7 +1817,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0086-woongjin-soft-grape-drink-180ml-12993",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12546/image_1024/%5BGR-BEV-0086%5D%20WOONGJIN%20Soft%20Grape%20Drink%20180ML?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12546/image_1024/%5BGR-BEV-0086%5D%20WOONGJIN%20Soft%20Grape%20Drink%20180ML?unique=f0d5f65",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1889,11 +1889,11 @@
       "variant_name": null,
       "name_raw": "WOONGJIN Soft Mandarin Drink 1.5L (Exp: 2-Nov-2026)",
       "name_clean": "WOONGJIN Soft Mandarin Drink 1.5L (Exp: 2-Nov-2026)",
-      "price": 10.5,
+      "price": 7.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0093-woongjin-soft-mandarin-drink-15l-exp-2-nov-2026-13000",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12553/image_1024/%5BGR-BEV-0093%5D%20WOONGJIN%20Soft%20Mandarin%20Drink%201.5L%20(Exp:%202-Nov-2026)?unique=86a692d",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12553/image_1024/%5BGR-BEV-0093%5D%20WOONGJIN%20Soft%20Mandarin%20Drink%201.5L%20(Exp:%202-Nov-2026)?unique=845f360",
       "source_categories": [
         "Drinks & Beverages",
         "Promotion"
@@ -1919,7 +1919,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0095-dajung-grapefruit-tea-1kg-13002",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12555/image_1024/%5BGR-BEV-0095%5D%20DAJUNG%20Grapefruit%20Tea%201KG?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12555/image_1024/%5BGR-BEV-0095%5D%20DAJUNG%20Grapefruit%20Tea%201KG?unique=475a422",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1944,7 +1944,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0096-dajung-green-tangerine-tea-1kg-13003",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12556/image_1024/%5BGR-BEV-0096%5D%20DAJUNG%20Green%20Tangerine%20Tea%201KG?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12556/image_1024/%5BGR-BEV-0096%5D%20DAJUNG%20Green%20Tangerine%20Tea%201KG?unique=4a76dd5",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1994,7 +1994,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0111-nokchawon-organic-green-tea-tea-bag-25t12g-13018",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12571/image_1024/%5BGR-BEV-0111%5D%20NOKCHAWON%20Organic%20Green%20Tea%20%E2%80%93%20Tea%20Bag%2025T*1.2G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12571/image_1024/%5BGR-BEV-0111%5D%20NOKCHAWON%20Organic%20Green%20Tea%20%E2%80%93%20Tea%20Bag%2025T*1.2G?unique=ce33f4e",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -2019,7 +2019,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0112-nokchawon-organic-green-tea-powder-50g-13019",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12572/image_1024/%5BGR-BEV-0112%5D%20NOKCHAWON%20Organic%20Green%20Tea%20Powder%2050G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12572/image_1024/%5BGR-BEV-0112%5D%20NOKCHAWON%20Organic%20Green%20Tea%20Powder%2050G?unique=f1cbcb0",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -2195,7 +2195,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0128-shinsunmi-instant-tall-gastrodia-tea-cornflakes-90t20g-13035",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12588/image_1024/%5BGR-BEV-0128%5D%20SHINSUNMI%20Instant%20Tall%20Gastrodia%20Tea%20%E2%80%93%20Cornflakes%2090T*20G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12588/image_1024/%5BGR-BEV-0128%5D%20SHINSUNMI%20Instant%20Tall%20Gastrodia%20Tea%20%E2%80%93%20Cornflakes%2090T*20G?unique=afc501a",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -2448,7 +2448,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-canned-0013-renguin-boiled-mackerel-400g-13054",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12607/image_1024/%5BGR-CANNED-0013%5D%20RENGUIN%20Boiled%20Mackerel%20400G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12607/image_1024/%5BGR-CANNED-0013%5D%20RENGUIN%20Boiled%20Mackerel%20400G?unique=d23cfcc",
       "source_categories": [
         "Canned Seafood"
       ],
@@ -3170,81 +3170,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13102",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOORI Glutinous Rice 2KG",
-      "name_clean": "WOORI Glutinous Rice 2KG",
-      "price": 95.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0024-woori-glutinous-rice-2kg-13102",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12655/image_1024/%5BGR-RICE-0024%5D%20WOORI%20Glutinous%20Rice%202KG?unique=3383d4c",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "우리 찹쌀 2KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13104",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOORI Glutinous Brown Rice 2KG",
-      "name_clean": "WOORI Glutinous Brown Rice 2KG",
-      "price": 90.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0026-woori-glutinous-brown-rice-2kg-13104",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12657/image_1024/%5BGR-RICE-0026%5D%20WOORI%20Glutinous%20Brown%20Rice%202KG?unique=d363a36",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "우리 찰현미 2KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13105",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOORI Brown Rice 800G",
-      "name_clean": "WOORI Brown Rice 800G",
-      "price": 35.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0027-woori-brown-rice-800g-13105",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12658/image_1024/%5BGR-RICE-0027%5D%20WOORI%20Brown%20Rice%20800G?unique=7428b1d",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "우리 현미 800G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13106",
       "source_variant_id": null,
       "variant_name": null,
@@ -3327,9 +3252,9 @@
       "name_clean": "WOORI Glutinous Black Rice 2KG",
       "price": 70.9,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0031-woori-glutinous-black-rice-2kg-13109",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12662/image_1024/%5BGR-RICE-0031%5D%20WOORI%20Glutinous%20Black%20Rice%202KG?unique=d363a36",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12662/image_1024/%5BGR-RICE-0031%5D%20WOORI%20Glutinous%20Black%20Rice%202KG?unique=d8f5b06",
       "source_categories": [
         "Rice, Noodles & Grains"
       ],
@@ -3520,31 +3445,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13117",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOORI Sprouted Black Rice 1KG",
-      "name_clean": "WOORI Sprouted Black Rice 1KG",
-      "price": 40.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0039-woori-sprouted-black-rice-1kg-13117",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12670/image_1024/%5BGR-RICE-0039%5D%20WOORI%20Sprouted%20Black%20Rice%201KG?unique=d363a36",
-      "source_categories": [
-        "Rice, Noodles & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "우리 발아흑미 1KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13119",
       "source_variant_id": null,
       "variant_name": null,
@@ -3629,7 +3529,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0044-shinsunmi-dried-seaweed-142g5-oz-13122",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12675/image_1024/%5BGR-RICE-0044%5D%20SHINSUNMI%20Dried%20Seaweed%20142G(5%20OZ)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12675/image_1024/%5BGR-RICE-0044%5D%20SHINSUNMI%20Dried%20Seaweed%20142G(5%20OZ)?unique=989af7a",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -3804,7 +3704,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0054-shinsunmi-oriental-style-rice-noodle-seafood-92g-13132",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12685/image_1024/%5BGR-RICE-0054%5D%20SHINSUNMI%20Oriental%20Style%20Rice%20Noodle%20%E2%80%93%20Seafood%2092G?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12685/image_1024/%5BGR-RICE-0054%5D%20SHINSUNMI%20Oriental%20Style%20Rice%20Noodle%20%E2%80%93%20Seafood%2092G?unique=c6cd447",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -4001,31 +3901,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13155",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Snack – Sindangdong Tteokbokki 110G",
-      "name_clean": "HAITAI Snack – Sindangdong Tteokbokki 110G",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0011-haitai-snack-sindangdong-tteokbokki-110g-13155",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12708/image_1024/%5BGR-SNACK-0011%5D%20HAITAI%20Snack%20%E2%80%93%20Sindangdong%20Tteokbokki%20110G?unique=62810cb",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 신당동떡볶이 110G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13157",
       "source_variant_id": null,
       "variant_name": null,
@@ -4051,42 +3926,16 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13158",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "EMART Snack – Gamjachip Salt 110G (Exp: 12-Nov-2026)",
-      "name_clean": "EMART Snack – Gamjachip Salt 110G (Exp: 12-Nov-2026)",
-      "price": 9.45,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0014-emart-snack-gamjachip-salt-110g-exp-12-nov-2026-13158",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12711/image_1024/%5BGR-SNACK-0014%5D%20EMART%20Snack%20%E2%80%93%20Gamjachip%20Salt%20110G%20(Exp:%2012-Nov-2026)?unique=52c58e9",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "이마트 감자칩 게랑드소금맛 110G (Exp: 12-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13159",
       "source_variant_id": null,
       "variant_name": null,
       "name_raw": "EMART Snack – Gamjachip Ketchup 110G (Exp:14-Nov-2026)",
       "name_clean": "EMART Snack – Gamjachip Ketchup 110G (Exp:14-Nov-2026)",
-      "price": 9.45,
+      "price": 6.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0015-emart-snack-gamjachip-ketchup-110g-exp14-nov-2026-13159",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12712/image_1024/%5BGR-SNACK-0015%5D%20EMART%20Snack%20%E2%80%93%20Gamjachip%20Ketchup%20110G%20(Exp:14-Nov-2026)?unique=1fda286",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12712/image_1024/%5BGR-SNACK-0015%5D%20EMART%20Snack%20%E2%80%93%20Gamjachip%20Ketchup%20110G%20(Exp:14-Nov-2026)?unique=be6b663",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"
@@ -4358,11 +4207,11 @@
       "variant_name": null,
       "name_raw": "ORION Snack – Turtle Chip Corn 120G (Exp: 1-Nov-2026)",
       "name_clean": "ORION Snack – Turtle Chip Corn 120G (Exp: 1-Nov-2026)",
-      "price": 9.8,
+      "price": 7.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0091-orion-snack-turtle-chip-corn-120g-exp-1-nov-2026-13235",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12788/image_1024/%5BGR-SNACK-0091%5D%20ORION%20Snack%20%E2%80%93%20Turtle%20Chip%20Corn%20120G%20(Exp:%201-Nov-2026)?unique=36dd441",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12788/image_1024/%5BGR-SNACK-0091%5D%20ORION%20Snack%20%E2%80%93%20Turtle%20Chip%20Corn%20120G%20(Exp:%201-Nov-2026)?unique=e37a844",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"
@@ -4384,11 +4233,11 @@
       "variant_name": null,
       "name_raw": "ORION Snack – Turtle Chip Choco 120G (Exp: 2-Nov-2026)",
       "name_clean": "ORION Snack – Turtle Chip Choco 120G (Exp: 2-Nov-2026)",
-      "price": 9.8,
+      "price": 7.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0092-orion-snack-turtle-chip-choco-120g-exp-2-nov-2026-13236",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12789/image_1024/%5BGR-SNACK-0092%5D%20ORION%20Snack%20%E2%80%93%20Turtle%20Chip%20Choco%20120G%20(Exp:%202-Nov-2026)?unique=5e16eb4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12789/image_1024/%5BGR-SNACK-0092%5D%20ORION%20Snack%20%E2%80%93%20Turtle%20Chip%20Choco%20120G%20(Exp:%202-Nov-2026)?unique=152d230",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"
@@ -4734,9 +4583,9 @@
       "name_clean": "BASKIN Chocolate Mousse Corn Snack 54G (Exp:11-Nov-2026)",
       "price": 7.7,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-snack-0140-baskin-chocolate-mousse-corn-snack-54g-exp11-nov-2026-13284",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12837/image_1024/%5BGR-SNACK-0140%5D%20BASKIN%20Chocolate%20Mousse%20Corn%20Snack%2054G%20(Exp:11-Nov-2026)?unique=fadf29c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12837/image_1024/%5BGR-SNACK-0140%5D%20BASKIN%20Chocolate%20Mousse%20Corn%20Snack%2054G%20(Exp:11-Nov-2026)?unique=75f5fb0",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"
@@ -5203,6 +5052,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13384",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Strawberry Flavored Milk Drink 6*200ml",
+      "name_clean": "Binggrae Strawberry Flavored Milk Drink 6*200ml",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0150-binggrae-strawberry-flavored-milk-drink-6200ml-13384",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12937/image_1024/%5BGR-BEV-0150%5D%20Binggrae%20Strawberry%20Flavored%20Milk%20Drink%206*200ml?unique=1fe37ed",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "빙그레 딸기맛 우유 6*200ml"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13385",
       "source_variant_id": null,
       "variant_name": null,
@@ -5212,7 +5087,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0151-binggrae-melon-flavored-milk-drink-6200ml-13385",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12938/image_1024/%5BGR-BEV-0151%5D%20Binggrae%20Melon%20Flavored%20Milk%20Drink%206*200ml?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12938/image_1024/%5BGR-BEV-0151%5D%20Binggrae%20Melon%20Flavored%20Milk%20Drink%206*200ml?unique=83218d9",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -5816,7 +5691,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0023-monggo-soy-sauce-jinbpjph-halal-product-500ml-13414",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12967/image_1024/%5BGR-SAUCE-0023%5D%20Monggo%20Soy%20Sauce,%20Jin(BPJPH%20Halal%20Product)%20500ml?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12967/image_1024/%5BGR-SAUCE-0023%5D%20Monggo%20Soy%20Sauce,%20Jin(BPJPH%20Halal%20Product)%20500ml?unique=971b9dd",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -11214,31 +11089,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14586",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Ssamjang Soybean Paste 500G",
-      "name_clean": "CJ Ssamjang Soybean Paste 500G",
-      "price": 17.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0060-cj-ssamjang-soybean-paste-500g-14586",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14139/image_1024/%5BGR-SAUCE-0060%5D%20CJ%20Ssamjang%20Soybean%20Paste%20500G?unique=7320e76",
-      "source_categories": [
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "CJ 해찬들 쌈장 500g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14587",
       "source_variant_id": null,
       "variant_name": null,
@@ -11298,9 +11148,9 @@
       "name_clean": "BIBIGO Bulgogi Sauce Hot & Spicy 500G",
       "price": 16.5,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0066-bibigo-bulgogi-sauce-hot-spicy-500g-14592",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14145/image_1024/%5BGR-SAUCE-0066%5D%20BIBIGO%20Bulgogi%20Sauce%20Hot%20%26%20Spicy%20500G?unique=eef5e70",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14145/image_1024/%5BGR-SAUCE-0066%5D%20BIBIGO%20Bulgogi%20Sauce%20Hot%20%26%20Spicy%20500G?unique=05f3025",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -11313,32 +11163,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14669",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G (Exp: 29-Oct-2026)",
-      "name_clean": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G (Exp: 29-Oct-2026)",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043070409-nongshim-shin-ramyun-stir-fry-tom-yum-130g-exp-29-oct-2026-14669",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14222/image_1024/%5B8801043070409%5D%20NONGSHIM%20Shin%20Ramyun%20Stir%20Fry%20Tom%20Yum%20130G%20(Exp:%2029-Oct-2026)?unique=8c1880e",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 볶음면 똠얌맛 130g (Exp: 29-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043070409",
       "price_status": "valid"
     },
     {
@@ -11401,7 +11225,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801073113312-samyang-buldak-ramen-cheese-140g-14677",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14230/image_1024/%5B8801073113312%5D%20SAMYANG%20Buldak%20Ramen%20Cheese%20140G?unique=3ab123c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14230/image_1024/%5B8801073113312%5D%20SAMYANG%20Buldak%20Ramen%20Cheese%20140G?unique=544d4b5",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -11450,7 +11274,7 @@
       "name_clean": "SAMYANG Buldak Ramen Carbonara 130G",
       "price": 7.2,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801073113893-samyang-buldak-ramen-carbonara-130g-14681",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14234/image_1024/%5B8801073113893%5D%20SAMYANG%20Buldak%20Ramen%20Carbonara%20130G?unique=3ab123c",
       "source_categories": [
@@ -11537,32 +11361,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043022705",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14810",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "OTTOGI Ramen Kimchi Multi 120G",
-      "name_clean": "OTTOGI Ramen Kimchi Multi 120G",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801045521312-ottogi-ramen-kimchi-multi-120g-14810",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14363/image_1024/%5B8801045521312%5D%20OTTOGI%20Ramen%20Kimchi%20Multi%20120G?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "오뚜기 김치라면 멀티 120g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801045521312",
       "price_status": "valid"
     },
     {
@@ -11677,7 +11475,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801073115514-samyang-buldak-ramen-habanero-lime-135g-14817",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14370/image_1024/%5B8801073115514%5D%20SAMYANG%20Buldak%20Ramen%20Habanero%20Lime%20135G?unique=3ab123c",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14370/image_1024/%5B8801073115514%5D%20SAMYANG%20Buldak%20Ramen%20Habanero%20Lime%20135G?unique=722dcdd",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -11793,7 +11591,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0071-lee-kum-kee-choy-sun-ouster-sauce-907g-15694",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15229/image_1024/%5BGR-SAUCE-0071%5D%20LEE%20KUM%20KEE%20-%20Choy%20Sun%20Ouster%20Sauce%20907g?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15229/image_1024/%5BGR-SAUCE-0071%5D%20LEE%20KUM%20KEE%20-%20Choy%20Sun%20Ouster%20Sauce%20907g?unique=6712968",
       "source_categories": [
         "Sauce",
         "Sauces & Cooking Ingredients"
@@ -11816,7 +11614,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0074-hong-99-hotpot-soup-base-15697",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15232/image_1024/%5BGR-SAUCE-0074%5D%20HONG%2099%20Hotpot%20Soup%20Base?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15232/image_1024/%5BGR-SAUCE-0074%5D%20HONG%2099%20Hotpot%20Soup%20Base?unique=1810b8c",
       "source_categories": [
         "Sauce",
         "Sauces & Cooking Ingredients"
@@ -11891,7 +11689,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0079-heinz-tomato-ketchup-295g-15702",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15237/image_1024/%5BGR-SAUCE-0079%5D%20HEINZ%20Tomato%20Ketchup%20-%20295g?unique=dee1842",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15237/image_1024/%5BGR-SAUCE-0079%5D%20HEINZ%20Tomato%20Ketchup%20-%20295g?unique=ea4f0a4",
       "source_categories": [
         "Sauce",
         "Sauces & Cooking Ingredients"
@@ -12048,6 +11846,30 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "16002",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Strawberry Flavored Milk Drink 200ml",
+      "name_clean": "Binggrae Strawberry Flavored Milk Drink 200ml",
+      "price": 5.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801104940023-binggrae-strawberry-flavored-milk-drink-200ml-16002",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15537/image_1024/%5B8801104940023%5D%20Binggrae%20Strawberry%20Flavored%20Milk%20Drink%20200ml?unique=0701489",
+      "source_categories": [
+        "Drinks & Beverages",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801104940023",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "16003",
       "source_variant_id": null,
       "variant_name": null,
@@ -12069,6 +11891,30 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801104940146",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "16004",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Banana Flavored Milk Drink 200ml",
+      "name_clean": "Binggrae Banana Flavored Milk Drink 200ml",
+      "price": 5.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/769828221591-binggrae-banana-flavored-milk-drink-200ml-16004",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15539/image_1024/%5B769828221591%5D%20Binggrae%20Banana%20Flavored%20Milk%20Drink%20200ml?unique=649687e",
+      "source_categories": [
+        "Drinks & Beverages",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "0769828221591",
       "price_status": "valid"
     },
     {
@@ -12094,6 +11940,32 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801105117578",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "16018",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Banana Flavored Milk Drink 6*200ml",
+      "name_clean": "Binggrae Banana Flavored Milk Drink 6*200ml",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/binggrae-banana-milk-6x200ml-16018",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15553/image_1024/%5BGR-BEV-0149%5D%20Binggrae%20Banana%20Flavored%20Milk%20Drink%206*200ml?unique=5b819fd",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "빙그레 멸균 바나나우유_수출용 6*200ml"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
@@ -12454,11 +12326,11 @@
       "variant_name": null,
       "name_raw": "Chupa Chups Drink - Sour Coco Green Apple 240ml (Exp: 8-Nov-2026)",
       "name_clean": "Chupa Chups Drink - Sour Coco Green Apple 240ml (Exp: 8-Nov-2026)",
-      "price": 6.23,
+      "price": 4.45,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043030434-chupa-chups-drink-sour-coco-green-apple-240ml-exp-8-nov-2026-17243",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16778/image_1024/%5B8801043030434%5D%20Chupa%20Chups%20Drink%20-%20Sour%20Coco%20Green%20Apple%20240ml%20(Exp:%208-Nov-2026)?unique=3a8a900",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16778/image_1024/%5B8801043030434%5D%20Chupa%20Chups%20Drink%20-%20Sour%20Coco%20Green%20Apple%20240ml%20(Exp:%208-Nov-2026)?unique=f0b0e2e",
       "source_categories": [
         "Promotion",
         "Snacks & Sweets"
@@ -12472,6 +12344,32 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043030434",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17244",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Coffee Flavored Milk Drink 6*200ml",
+      "name_clean": "Binggrae Coffee Flavored Milk Drink 6*200ml",
+      "price": 29.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801104940245-binggrae-coffee-flavored-milk-drink-6200ml-17244",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16779/image_1024/%5B8801104940245%5D%20Binggrae%20Coffee%20Flavored%20Milk%20Drink%206*200ml?unique=409ce91",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "localized_names": {
+        "ko": "빙그레 멸균 커피우유 6*200ml"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801104940245",
       "price_status": "valid"
     },
     {
@@ -12839,7 +12737,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801007642925-beksul-corn-syrup-12kg-17273",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16808/image_1024/%5B8801007642925%5D%20BEKSUL%20Corn%20Syrup%201.2kg?unique=9f57b3f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16808/image_1024/%5B8801007642925%5D%20BEKSUL%20Corn%20Syrup%201.2kg?unique=4b47a3a",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -13648,6 +13546,30 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "17327",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Binggrae Coffee Flavored Milk Drink 200ml",
+      "name_clean": "Binggrae Coffee Flavored Milk Drink 200ml",
+      "price": 5.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801104940238-binggrae-coffee-flavored-milk-drink-200ml-17327",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16862/image_1024/%5B8801104940238%5D%20Binggrae%20Coffee%20Flavored%20Milk%20Drink%20200ml?unique=bca637a",
+      "source_categories": [
+        "Drinks & Beverages",
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "drinks",
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801104940238",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "17335",
       "source_variant_id": null,
       "variant_name": null,
@@ -13697,6 +13619,26 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809977390013",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17342",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "Haday Soy Sauce ( Classic) 500ml",
+      "name_clean": "Haday Soy Sauce ( Classic) 500ml",
+      "price": 1.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/6902265005575-haday-soy-sauce-classic-500ml-17342",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16877/image_1024/%5B6902265005575%5D%20Haday%20Soy%20Sauce%20(%20Classic)%20500ml%20?unique=911465c",
+      "source_categories": [],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "6902265005575",
       "price_status": "valid"
     },
     {
@@ -14157,32 +14099,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801045052502",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17697",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Daesang Bidan Red pepper Powder (Kimchi) 1kg",
-      "name_clean": "Daesang Bidan Red pepper Powder (Kimchi) 1kg",
-      "price": 48.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/6935036411664-daesang-bidan-red-pepper-powder-kimchi-1kg-17697",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17232/image_1024/%5B6935036411664%5D%20Daesang%20Bidan%20Red%20pepper%20Powder%20(Kimchi)%201kg?unique=f926054",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "kimchi-sides"
-      ],
-      "localized_names": {
-        "ko": "대상 비단 고춧가루 김치용 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "6935036411664",
       "price_status": "valid"
     },
     {
@@ -20108,6 +20024,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18499",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Saengsaeng Udon Bowl 276g",
+      "name_clean": "NONGSHIM Saengsaeng Udon Bowl 276g",
+      "price": 13.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043015523-nongshim-saengsaeng-udon-bowl-276g-18499",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18034/image_1024/%5B8801043015523%5D%20NONGSHIM%20Saengsaeng%20Udon%20Bowl%20276g?unique=b9f3ee4",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "농심 생생우동 용기 276g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043015523",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18504",
       "source_variant_id": null,
       "variant_name": null,
@@ -21677,7 +21618,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/648436100859-paldo-ilpoom-jjajang-noodles-190g-18600",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18135/image_1024/%5B648436100859%5D%20PALDO%20Ilpoom%20Jjajang%20Noodles%20190g?unique=08fd741",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18135/image_1024/%5B648436100859%5D%20PALDO%20Ilpoom%20Jjajang%20Noodles%20190g?unique=fb0872c",
       "source_categories": [
         "Instant & Ready Meals"
       ],
