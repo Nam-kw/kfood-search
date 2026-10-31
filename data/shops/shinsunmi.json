@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-10-30T01:58:22Z",
-    "product_count": 904,
-    "discovered_count": 904,
+    "fetched_at": "2026-10-31T01:36:25Z",
+    "product_count": 902,
+    "discovered_count": 902,
     "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 904,
+    "image_count": 902,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 891/904 from 26 categories"
+      "source_categories 889/902 from 26 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 904,
-        "canonical_rows": 904,
-        "observed_products": 904,
-        "applied_products": 904,
-        "applied_rows": 904,
+        "canonical_products": 902,
+        "canonical_rows": 902,
+        "observed_products": 902,
+        "applied_products": 902,
+        "applied_rows": 902,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9181,
-        "last_attempt_at": "2026-10-30T02:11:18Z",
-        "last_success_at": "2026-10-30T02:11:18Z",
+        "hangul_ratio": 0.918,
+        "last_attempt_at": "2026-10-31T01:50:08Z",
+        "last_success_at": "2026-10-31T01:50:08Z",
         "last_error": null
       }
     }
@@ -287,32 +287,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12870",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Peeled Garlic 250G (Exp: 30-Oct-2026)",
-      "name_clean": "ILMI Peeled Garlic 250G (Exp: 30-Oct-2026)",
-      "price": 18.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0010-ilmi-peeled-garlic-250g-exp-30-oct-2026-12870",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12423/image_1024/%5BCH-KMCHI-0010%5D%20ILMI%20Peeled%20Garlic%20250G%20(Exp:%2030-Oct-2026)?unique=761ba93",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 깐마늘 250g (Exp: 30-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12871",
       "source_variant_id": null,
       "variant_name": null,
@@ -509,33 +483,6 @@
       ],
       "localized_names": {
         "ko": "일미 쫄깃치자 200G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12881",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Seasoned Lotus Root 1kg (Exp:30-Oct-2026)",
-      "name_clean": "ILMI Seasoned Lotus Root 1kg (Exp:30-Oct-2026)",
-      "price": 40.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0021-ilmi-seasoned-lotus-root-1kg-exp30-oct-2026-12881",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12434/image_1024/%5BCH-KMCHI-0021%5D%20ILMI%20Seasoned%20Lotus%20Root%201kg%20(Exp:30-Oct-2026)?unique=d363a36",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Kimchi & Side Dishes",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 연근조림 1kg (Exp:30-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -766,32 +713,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12893",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Korean Pickled Vegetables 500G (Exp:30-Oct-2026)",
-      "name_clean": "ILMI Korean Pickled Vegetables 500G (Exp:30-Oct-2026)",
-      "price": 11.75,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/ilmi-korean-pickled-vegetables-500g-uae-12893",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12446/image_1024/%5BCH-KMCHI-0033%5D%20ILMI%20Korean%20Pickled%20Vegetables%20500G%20(Exp:30-Oct-2026)?unique=d2ab945",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 장아찌 500G (Exp:30-Oct-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12894",
       "source_variant_id": null,
       "variant_name": null,
@@ -964,32 +885,6 @@
       ],
       "localized_names": {
         "ko": "일미 무말랭이 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12903",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Spicy Marinated Garlic Scapes 150G (Exp: 30-Oct-2026)",
-      "name_clean": "ILMI Spicy Marinated Garlic Scapes 150G (Exp: 30-Oct-2026)",
-      "price": 16.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0043-ilmi-spicy-marinated-garlic-scapes-150g-exp-30-oct-2026-12903",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12456/image_1024/%5BCH-KMCHI-0043%5D%20ILMI%20Spicy%20Marinated%20Garlic%20Scapes%20150G%20(Exp:%2030-Oct-2026)?unique=41d321c",
-      "source_categories": [
-        "Kimchi & Side Dishes",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 마늘쫑무침 150G (Exp: 30-Oct-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1674,31 +1569,6 @@
       ],
       "localized_names": {
         "ko": "팔도음료 뽀로로(딸기/PET) 235ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12983",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILHWA Soft Cider Drink 500ML",
-      "name_clean": "ILHWA Soft Cider Drink 500ML",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0076-ilhwa-soft-cider-drink-500ml-12983",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12536/image_1024/%5BGR-BEV-0076%5D%20ILHWA%20Soft%20Cider%20Drink%20500ML?unique=1710fe0",
-      "source_categories": [
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "일화 천연사이다(PET) 500ML"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4077,6 +3947,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13181",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Goso 67G",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Goso 67G",
+      "price": 8.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0037-lotte-snack-kkokkalcorn-goso-67g-13181",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12734/image_1024/%5BGR-SNACK-0037%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Goso%2067G?unique=0213775",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 꼬깔콘(고소한맛) 67G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13182",
       "source_variant_id": null,
       "variant_name": null,
@@ -4152,6 +4047,131 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13187",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Doritos Galbi 84G",
+      "name_clean": "LOTTE Snack – Doritos Galbi 84G",
+      "price": 8.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0043-lotte-snack-doritos-galbi-84g-13187",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12740/image_1024/%5BGR-SNACK-0043%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Galbi%2084G?unique=ea14b71",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 도리토스 양념갈비치킨맛 84G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13189",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
+      "name_clean": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0045-lotte-cheetos-smoky-barbecue-flavor-82g-13189",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12742/image_1024/%5BGR-SNACK-0045%5D%20LOTTE%20Cheetos%20Smoky%20Barbecue%20Flavor%2082g?unique=21c1895",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "롯데 치토스 스모키바베큐맛 82G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13190",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Cheetos (Spicy & Sweet) 82G",
+      "name_clean": "LOTTE Cheetos (Spicy & Sweet) 82G",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0046-lotte-cheetos-spicy-sweet-82g-13190",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12743/image_1024/%5BGR-SNACK-0046%5D%20LOTTE%20Cheetos%20(Spicy%20%26%20Sweet)%2082G?unique=bc925bb",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 치토스(매콤달콤한맛) 82G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13192",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Oksusu 67G",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Oksusu 67G",
+      "price": 8.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0048-lotte-snack-kkokkalcorn-oksusu-67g-13192",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12745/image_1024/%5BGR-SNACK-0048%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Oksusu%2067G?unique=d861684",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 꼬깔콘(군옥수수) 67G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13193",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Doritos Cheese 84G",
+      "name_clean": "LOTTE Snack – Doritos Cheese 84G",
+      "price": 8.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0049-lotte-snack-doritos-cheese-84g-13193",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12746/image_1024/%5BGR-SNACK-0049%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Cheese%2084G?unique=f1ce1b7",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 도리토스(나쵸치즈) 84G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13194",
       "source_variant_id": null,
       "variant_name": null,
@@ -4177,6 +4197,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13196",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Snack – Rice Star Original 78G",
+      "name_clean": "LOTTE Snack – Rice Star Original 78G",
+      "price": 8.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0052-lotte-snack-rice-star-original-78g-13196",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12749/image_1024/%5BGR-SNACK-0052%5D%20LOTTE%20Snack%20%E2%80%93%20Rice%20Star%20Original%2078G?unique=f70c3b4",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks",
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "롯데 쌀로별(오리지날) 78G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13199",
       "source_variant_id": null,
       "variant_name": null,
@@ -4195,6 +4241,31 @@
       ],
       "localized_names": {
         "ko": "롯데 빈츠초코 102G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13205",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "LOTTE Sweet Biscuits – Butter Coconut 100G",
+      "name_clean": "LOTTE Sweet Biscuits – Butter Coconut 100G",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0061-lotte-sweet-biscuits-butter-coconut-100g-13205",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12758/image_1024/%5BGR-SNACK-0061%5D%20LOTTE%20Sweet%20Biscuits%20%E2%80%93%20Butter%20Coconut%20100G?unique=89ac6f5",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "롯데 빠다코코넛 클래식 300G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4569,32 +4640,6 @@
       ],
       "localized_names": {
         "ko": "베리베리 스트로베리 콘스낵 54G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13284",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BASKIN Chocolate Mousse Corn Snack 54G (Exp:11-Nov-2026)",
-      "name_clean": "BASKIN Chocolate Mousse Corn Snack 54G (Exp:11-Nov-2026)",
-      "price": 7.7,
-      "compare_at_price": null,
-      "availability": "unknown",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0140-baskin-chocolate-mousse-corn-snack-54g-exp11-nov-2026-13284",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12837/image_1024/%5BGR-SNACK-0140%5D%20BASKIN%20Chocolate%20Mousse%20Corn%20Snack%2054G%20(Exp:11-Nov-2026)?unique=75f5fb0",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "초콜릿 무스 콘스낵 54G (Exp:11-Nov-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5027,31 +5072,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13381",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Donga Otsuka Demisoda Apple 250ml",
-      "name_clean": "Donga Otsuka Demisoda Apple 250ml",
-      "price": 4.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0147-donga-otsuka-demisoda-apple-250ml-13381",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12934/image_1024/%5BGR-BEV-0147%5D%20Donga%20Otsuka%20Demisoda%20Apple%20250ml?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "동아오츠카 데미소다 애플 250ml"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13384",
       "source_variant_id": null,
       "variant_name": null,
@@ -5347,32 +5367,6 @@
       ],
       "localized_names": {
         "ko": "동막골 순밀떡볶이(실온)1.5KG"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13400",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Freshway Gochujang, Hot Pepper Paste 14kg",
-      "name_clean": "CJ Freshway Gochujang, Hot Pepper Paste 14kg",
-      "price": 170.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0009-cj-freshway-gochujang-hot-pepper-paste-14kg-13400",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12953/image_1024/%5BGR-SAUCE-0009%5D%20CJ%20Freshway%20Gochujang,%20Hot%20Pepper%20Paste%2014kg?unique=77d0ec9",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "CJ 프레시웨이 고추장 14kg"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -5969,9 +5963,9 @@
       "name_clean": "DaeJoo Red pepper powder (Rough) 1kg",
       "price": 50.0,
       "compare_at_price": null,
-      "availability": "unknown",
+      "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0036-daejoo-red-pepper-powder-rough-1kg-13427",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12980/image_1024/%5BGR-SAUCE-0036%5D%20DaeJoo%20Red%20pepper%20powder%20(Rough)%201kg?unique=5dcb1b1",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12980/image_1024/%5BGR-SAUCE-0036%5D%20DaeJoo%20Red%20pepper%20powder%20(Rough)%201kg?unique=da26da5",
       "source_categories": [
         "Sauces & Cooking Ingredients"
       ],
@@ -11612,7 +11606,7 @@
       "name_clean": "HONG 99 Hotpot Soup Base",
       "price": 11.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0074-hong-99-hotpot-soup-base-15697",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/15232/image_1024/%5BGR-SAUCE-0074%5D%20HONG%2099%20Hotpot%20Soup%20Base?unique=1810b8c",
       "source_categories": [
@@ -15023,32 +15017,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007649238",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17753",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAJO Hot Pepper Paste Gochujang 14kg",
-      "name_clean": "SAJO Hot Pepper Paste Gochujang 14kg",
-      "price": 200.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801075010978-sajo-hot-pepper-paste-gochujang-14kg-17753",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17288/image_1024/%5B8801075010978%5D%20SAJO%20Hot%20Pepper%20Paste%20Gochujang%2014kg?unique=143e9f7",
-      "source_categories": [
-        "B2B & Wholesale",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "사조 해표 고추장 14kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801075010978",
       "price_status": "valid"
     },
     {
@@ -21200,31 +21168,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18563",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CHUNG JUNG ONE Sunchang Gochujang14kg",
-      "name_clean": "CHUNG JUNG ONE Sunchang Gochujang14kg",
-      "price": 250.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801052739045-chung-jung-one-sunchang-gochujang14kg-18563",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18098/image_1024/%5B8801052739045%5D%20CHUNG%20JUNG%20ONE%20Sunchang%20Gochujang14kg?unique=143e9f7",
-      "source_categories": [
-        "B2B & Wholesale"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "청정원 순창 태양초 찰고추장 14kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801052739045",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18564",
       "source_variant_id": null,
       "variant_name": null,
@@ -22790,7 +22733,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/2011024-proan-mexican-dwaeji-jowl-400g-non-halal-18728",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18263/image_1024/%5B2011024%5D%20PROAN%20Mexican%20Dwaeji%20Jowl%20400g%20(NON-HALAL)?unique=24aed3a",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18263/image_1024/%5B2011024%5D%20PROAN%20Mexican%20Dwaeji%20Jowl%20400g%20(NON-HALAL)?unique=0609606",
       "source_categories": [
         "Frozen Food"
       ],
