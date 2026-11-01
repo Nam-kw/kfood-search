@@ -3343,17 +3343,17 @@
       "width": 0
     },
     "1004:8291018211394:43914107453506": {
-      "content_hash": "14edb64da7cb3ed69d0ffa43e5db64ff74d6f9f9f5f31ae1a456fc9541f467ec",
+      "content_hash": "ac050201cab933a3f038efa36505f080e934e664bce442701c5eb6815dba506b",
       "etag": null,
-      "height": 0,
+      "height": 559,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sun, 01 Nov 2026 01:33:12 GMT",
       "missing_since": null,
-      "object_key": "images/1004/14edb64da7cb3ed69d0ffa43e5db64ff74d6f9f9f5f31ae1a456fc9541f467ec.webp",
+      "object_key": "images/1004/ac050201cab933a3f038efa36505f080e934e664bce442701c5eb6815dba506b.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5563c48fc7775d7c71a415baeff1c3b8.png",
-      "width": 0
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDSN04143.png",
+      "width": 560
     },
     "1004:8291023126594:43914112401474": {
       "content_hash": "8cdc71dff06d19ef07978d674012ccd2c56b418b69607808690edcee981a085f",
@@ -3759,17 +3759,17 @@
       "width": 0
     },
     "1004:8291152822338:43914248781890": {
-      "content_hash": "e42114bfff4fc02773dd061fcf8107ee6653583cfd5d472c04b2979310000f51",
+      "content_hash": "1df2bd875599821e5dc2b61673473a7dd5869a1a26866cf037555d8c9d5660c3",
       "etag": null,
-      "height": 560,
+      "height": 447,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Fri, 11 Sep 2026 00:32:57 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:15 GMT",
       "missing_since": null,
-      "object_key": "images/1004/e42114bfff4fc02773dd061fcf8107ee6653583cfd5d472c04b2979310000f51.webp",
+      "object_key": "images/1004/1df2bd875599821e5dc2b61673473a7dd5869a1a26866cf037555d8c9d5660c3.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/75065fac7f51537bb42d5adb8246d4f4.jpg",
-      "width": 560
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDNO25207.jpg",
+      "width": 447
     },
     "1004:8291154788418:43914250747970": {
       "content_hash": "3709ffb341dd8f7795bbfd9b9cf258da25fc31629c9f63547180bda87a7a54e0",
@@ -4643,17 +4643,17 @@
       "width": 0
     },
     "1004:8292400201794:43915632640066": {
-      "content_hash": "85d1c86e0e04c7346a69d90086f424efdb743bb908a55bb59a73d95cd01e5075",
+      "content_hash": "83983997d93ab4a9491e79c228ce02f6bd52e150e5350be2a188f1624a925420",
       "etag": null,
-      "height": 0,
+      "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sun, 01 Nov 2026 01:33:18 GMT",
       "missing_since": null,
-      "object_key": "images/1004/85d1c86e0e04c7346a69d90086f424efdb743bb908a55bb59a73d95cd01e5075.webp",
+      "object_key": "images/1004/83983997d93ab4a9491e79c228ce02f6bd52e150e5350be2a188f1624a925420.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/af783d9eaa34e92c0f7b3eefefc64881.webp",
-      "width": 0
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDNO03383.jpg",
+      "width": 500
     },
     "1004:8292401840194:43915634311234": {
       "content_hash": "82b956e47ff68a373df97c18090b3a9c62f049f4c8c73e688b07ad3b99cf2611",
@@ -11861,8 +11861,8 @@
       "content_hash": "a05532a07c5c970164bc0a70ad725485a693377711a63a8a3f3dee32d6c83281",
       "etag": null,
       "height": 500,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "RuntimeError: 업로드 실패 images/1004/b94150d22c464db68fa21d3f82d46aee6c2305dcc40a0ef21f9e648eb0b907f0.webp: ss\":false,\"errors\":[{\"code\":10043,\"message\":\"Please look at \u001b[4mhttps://www.cloudflarestatus.com\u001b[0m for issues or contact customer support.\"}],\"messages\":[],\"result\":null}\n  \n  If you think this is a bug, please open an issue at: \u001b[4mhttps://github.com/cloudflare/workers-sdk/issues/new/choose\u001b[0m\n\n\n🪵  Logs were written to \"/home/runner/.config/.wrangler/logs/wrangler-2026-11-01_01-33-21_715.log\"\n",
+      "last_fetch_status": "error",
       "last_modified": "Fri, 11 Sep 2026 00:33:42 GMT",
       "missing_since": null,
       "object_key": "images/1004/a05532a07c5c970164bc0a70ad725485a693377711a63a8a3f3dee32d6c83281.webp",
@@ -14978,81 +14978,81 @@
       "width": 0
     },
     "1004:8295623786562:43919726673986": {
-      "content_hash": "e06321652ae962a30bb3c216631dd0ebe69d658bb2423c30c90927a573e8245c",
+      "content_hash": "06840c12968311dfe4c1136208dc8d0d75a8217c327261bc970e357a840650c0",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Tue, 15 Sep 2026 01:02:23 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:22 GMT",
       "missing_since": null,
-      "object_key": "images/1004/e06321652ae962a30bb3c216631dd0ebe69d658bb2423c30c90927a573e8245c.webp",
+      "object_key": "images/1004/06840c12968311dfe4c1136208dc8d0d75a8217c327261bc970e357a840650c0.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/62752560f9a8013903fade0092902e63.png",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32980-removebg-preview.png",
       "width": 500
     },
     "1004:8295623819330:43919726706754": {
-      "content_hash": "b556fbbc9e00fddc1fddfb7074404bbeecc2d019647a986d2a1ce23ffca608a2",
-      "etag": null,
-      "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
-      "last_modified": null,
-      "missing_since": null,
-      "object_key": "images/1004/b556fbbc9e00fddc1fddfb7074404bbeecc2d019647a986d2a1ce23ffca608a2.webp",
-      "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/5bc49d43b9112558ba0f6df57a5d2156.png",
-      "width": 0
-    },
-    "1004:8295624048706:43919731621954": {
-      "content_hash": "060d522b4c7b6f18ad19e1e0d41fab9d60214863c183e8f692a3878f6798d81a",
+      "content_hash": "87b86a5ae1fbac76b9ba06847c86a310f001b4592ec62e40b60b8be48e1b3b37",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sun, 01 Nov 2026 01:33:25 GMT",
       "missing_since": null,
-      "object_key": "images/1004/060d522b4c7b6f18ad19e1e0d41fab9d60214863c183e8f692a3878f6798d81a.webp",
+      "object_key": "images/1004/87b86a5ae1fbac76b9ba06847c86a310f001b4592ec62e40b60b8be48e1b3b37.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d51cfd4b6a7d22da20cea712dc39c29f.jpg",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32982-removebg-preview.png",
+      "width": 500
+    },
+    "1004:8295624048706:43919731621954": {
+      "content_hash": "35314830d3756846634198880996737b5068ad11ddd19826b9b2b8583729e51f",
+      "etag": null,
+      "height": 500,
+      "last_error": null,
+      "last_fetch_status": "success",
+      "last_modified": "Sun, 01 Nov 2026 01:33:28 GMT",
+      "missing_since": null,
+      "object_key": "images/1004/35314830d3756846634198880996737b5068ad11ddd19826b9b2b8583729e51f.webp",
+      "publication_status": "active",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32986-removebg-preview.png",
       "width": 500
     },
     "1004:8295624114242:43919731687490": {
-      "content_hash": "4212394bb7ea2f33b54739ff81e8e1c7bde93df9ebe46b1bb53a4d2d2e31be66",
+      "content_hash": "19490f267955c3b9aea2b31d3e959768e1b55a68e848d9f68b8a2844a413d81b",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Tue, 15 Sep 2026 01:02:26 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:30 GMT",
       "missing_since": null,
-      "object_key": "images/1004/4212394bb7ea2f33b54739ff81e8e1c7bde93df9ebe46b1bb53a4d2d2e31be66.webp",
+      "object_key": "images/1004/19490f267955c3b9aea2b31d3e959768e1b55a68e848d9f68b8a2844a413d81b.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/512cf183a415f4f63232428262485c0d.png",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32988-removebg-preview.png",
       "width": 500
     },
     "1004:8295624147010:43919731720258": {
-      "content_hash": "38d7fb0ba78bd1a921ff806553d814148e586df7b37785cc5f392ee57bff0423",
+      "content_hash": "e84c5b4c8927a733fe2e8700dce7990c3a538955d4c2c674f763854371984875",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Tue, 15 Sep 2026 01:02:29 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:32 GMT",
       "missing_since": null,
-      "object_key": "images/1004/38d7fb0ba78bd1a921ff806553d814148e586df7b37785cc5f392ee57bff0423.webp",
+      "object_key": "images/1004/e84c5b4c8927a733fe2e8700dce7990c3a538955d4c2c674f763854371984875.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/72b3233c3c4b7803780358b4a0d1f1ea.png",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32989-removebg-preview.png",
       "width": 500
     },
     "1004:8295624179778:43919731785794": {
-      "content_hash": "3c9a1ef09171719955d6f01fe1b608e4f3ce1b9400fb4cc058aa17a44f7c01e9",
+      "content_hash": "06a8e82e3936f052b0b998824ea7309e9631493074b06ffb01c909aa54289ec5",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Tue, 15 Sep 2026 01:02:32 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:35 GMT",
       "missing_since": null,
-      "object_key": "images/1004/3c9a1ef09171719955d6f01fe1b608e4f3ce1b9400fb4cc058aa17a44f7c01e9.webp",
+      "object_key": "images/1004/06a8e82e3936f052b0b998824ea7309e9631493074b06ffb01c909aa54289ec5.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/20aab939d4ed21a73a5f4ac83c29c3b5.png",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDIN32991-removebg-preview.png",
       "width": 500
     },
     "1004:8295624605762:43919732441154": {
@@ -15238,56 +15238,56 @@
       "width": 0
     },
     "1004:8295629258818:43919780773954": {
-      "content_hash": "914ca98152b5a8aae26fd6b6c35cd5543030f55dcb4277a37715341af2cda4ce",
+      "content_hash": "774cd7df2992c98179d993da3b5caffc6a87f629846d43649fcc53f79c9d04e8",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Fri, 25 Sep 2026 00:56:18 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:38 GMT",
       "missing_since": null,
-      "object_key": "images/1004/914ca98152b5a8aae26fd6b6c35cd5543030f55dcb4277a37715341af2cda4ce.webp",
+      "object_key": "images/1004/774cd7df2992c98179d993da3b5caffc6a87f629846d43649fcc53f79c9d04e8.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/469a686d40347ec0963954c4190862a9.webp",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRCBV33255.jpg",
       "width": 500
     },
     "1004:8295629291586:43919780806722": {
-      "content_hash": "46c3791c72c8a52d187b43298075b6c115f880bf6435eb7875c7747e1fd49fff",
+      "content_hash": "3caeddac53483f9839e5352273c89b67dede2119f88dfce0945736ae52ff26cf",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Fri, 25 Sep 2026 00:56:20 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:41 GMT",
       "missing_since": null,
-      "object_key": "images/1004/46c3791c72c8a52d187b43298075b6c115f880bf6435eb7875c7747e1fd49fff.webp",
+      "object_key": "images/1004/3caeddac53483f9839e5352273c89b67dede2119f88dfce0945736ae52ff26cf.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/56de678c1fe032d7af27cc35ade98bd6.jpg",
-      "width": 500
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRCBV33256-removebg-preview.png",
+      "width": 499
     },
     "1004:8295629324354:43919780839490": {
-      "content_hash": "eea2094e19c01656122c3d4e595583227276a1c7b76c31fda4b006397aa921b2",
+      "content_hash": "833a766f8b4d491401d34fc25117556644a793afb39b17a52de7e001fdb135db",
       "etag": null,
       "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Fri, 25 Sep 2026 00:56:23 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:43 GMT",
       "missing_since": null,
-      "object_key": "images/1004/eea2094e19c01656122c3d4e595583227276a1c7b76c31fda4b006397aa921b2.webp",
+      "object_key": "images/1004/833a766f8b4d491401d34fc25117556644a793afb39b17a52de7e001fdb135db.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/69aa5afd38449155f36d958a34d0d718.jpg",
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRCBV33259.png",
       "width": 500
     },
     "1004:8295629357122:43919780872258": {
-      "content_hash": "1e533e704e264b938f7f7049d60375dd1a03e6494e5f94137834a827c159397e",
+      "content_hash": "b70896f20f57647c700b9d9762bb158a76a425228a64a786f17b3c13af459aea",
       "etag": null,
-      "height": 0,
+      "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sun, 01 Nov 2026 01:33:45 GMT",
       "missing_since": null,
-      "object_key": "images/1004/1e533e704e264b938f7f7049d60375dd1a03e6494e5f94137834a827c159397e.webp",
+      "object_key": "images/1004/b70896f20f57647c700b9d9762bb158a76a425228a64a786f17b3c13af459aea.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/636e038136c6be8dc85e2b6e1ea0b63d.jpg",
-      "width": 0
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRCCF33257.jpg",
+      "width": 500
     },
     "1004:8295630209090:43919784050754": {
       "content_hash": "87de864eff4c15dc7b66396e089ae4ea384b3955557af4f5e7fe3edd5468b6a7",
@@ -17227,17 +17227,17 @@
       "width": 560
     },
     "1004:8295711998018:43920029384770": {
-      "content_hash": "ec067abf5328843970df5696a2773dc3663982d2f82e2cac16e01ac57846ac87",
+      "content_hash": "f33ff8bfc9e00a2632c3dfae4e4d79103fe84ae7182853e8031cddc5f67498f3",
       "etag": null,
-      "height": 320,
+      "height": 560,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Thu, 15 Oct 2026 00:54:42 GMT",
+      "last_modified": "Sun, 01 Nov 2026 01:33:48 GMT",
       "missing_since": null,
-      "object_key": "images/1004/ec067abf5328843970df5696a2773dc3663982d2f82e2cac16e01ac57846ac87.webp",
+      "object_key": "images/1004/f33ff8bfc9e00a2632c3dfae4e4d79103fe84ae7182853e8031cddc5f67498f3.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/d7e3b83def4651f4cd3583ff75206099.jpg",
-      "width": 320
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/JPFIC67710.jpg",
+      "width": 560
     },
     "1004:8295712030786:43920029417538": {
       "content_hash": "49b13409c4b9e66c0cc4eaea49974788286b9f289acc69ac1e1c788114c1ee65",
@@ -19177,17 +19177,17 @@
       "width": 0
     },
     "1004:8295784644674:43920310960194": {
-      "content_hash": "7d7bda03b5be3446def13114352199f13029c8c5fa83f43c024609a88c41c7d8",
+      "content_hash": "e7fb7fc46732b6973260106a7bee3c016831ce9b7854141af3a5176318564f8e",
       "etag": null,
-      "height": 0,
+      "height": 500,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sun, 01 Nov 2026 01:33:50 GMT",
       "missing_since": null,
-      "object_key": "images/1004/7d7bda03b5be3446def13114352199f13029c8c5fa83f43c024609a88c41c7d8.webp",
+      "object_key": "images/1004/e7fb7fc46732b6973260106a7bee3c016831ce9b7854141af3a5176318564f8e.webp",
       "publication_status": "active",
-      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/723598544bb7e97142a91912462d4475.jpg",
-      "width": 0
+      "source_key": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRDTE72650.jpg",
+      "width": 500
     },
     "1004:8295785136194:43920311550018": {
       "content_hash": "9994fd90e0aebfa5b3703122f6864628ef24e068d6defbe3e263f5c4a0bea9e3",
@@ -44819,9 +44819,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Mon, 20 Feb 2023 04:53:11 GMT",
-      "missing_since": null,
+      "missing_since": "2026-11-01T01:33:53Z",
       "object_key": "images/dkj/dfc8e6be5d81a0835a72ee338965f9575d6da266283944a9e055c2ef768e6c1d.webp",
-      "publication_status": "active",
+      "publication_status": "stale",
       "source_key": "https://dkjfooduae.ae/web/product/big/2021/11/꼬북칩.jpg",
       "width": 560
     },
@@ -54670,8 +54670,8 @@
       "content_hash": "4a2aa09e3d341958c5e2acb29e77ee66bd9139798c74ad88d8ba71076bec970a",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/4a2aa09e3d341958c5e2acb29e77ee66bd9139798c74ad88d8ba71076bec970a.webp",
@@ -54787,8 +54787,8 @@
       "content_hash": "383d91024f202f134825590144456a4c772991ff72f2855a779005817cabc8f4",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/383d91024f202f134825590144456a4c772991ff72f2855a779005817cabc8f4.webp",
@@ -55323,9 +55323,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Thu, 07 Aug 2025 08:45:14 GMT",
-      "missing_since": null,
+      "missing_since": "2026-11-01T01:33:53Z",
       "object_key": "images/hmart/5b17d742e487eb927df61ba5c89a2be40ebc37c2b92e83b0bb9aa2ae233cf6f9.webp",
-      "publication_status": "active",
+      "publication_status": "stale",
       "source_key": "https://hmart-uae.com/web/product/medium/202508/0489f6087f015240061f71ad5229f898.jpeg",
       "width": 208
     },
@@ -55840,8 +55840,8 @@
       "content_hash": "366f443d4b4607a30f5047044b75424239cf02913ef5525ae79d8f05a6db280f",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/366f443d4b4607a30f5047044b75424239cf02913ef5525ae79d8f05a6db280f.webp",
@@ -56155,9 +56155,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Sun, 04 Jan 2026 10:08:06 GMT",
-      "missing_since": "2026-10-21T01:00:13Z",
+      "missing_since": null,
       "object_key": "images/hmart/83bf9881318cd1d8106a1e01a6a53e010ec7c46a41ea61be2ace6fdb0554ea95.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://hmart-uae.com/web/product/medium/202601/a3b12037bc1f5a3da1310463c7f0dade.jpeg",
       "width": 226
     },
@@ -56168,9 +56168,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": null,
+      "missing_since": "2026-11-01T01:33:53Z",
       "object_key": "images/hmart/d488fc48de315d483ca013acc5a40348eef25f3dd89f09d2bf897bad8cf52b90.webp",
-      "publication_status": "active",
+      "publication_status": "stale",
       "source_key": "https://hmart-uae.com/web/product/medium/202601/5e9f81a5a2af5acb1e8eb5f9249653f8.jpeg",
       "width": 0
     },
@@ -56191,8 +56191,8 @@
       "content_hash": "65c62ec4664ff191bc84e1be7eb9ee49f9f1d093e27f2d2b27185cd88f0b5e78",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/65c62ec4664ff191bc84e1be7eb9ee49f9f1d093e27f2d2b27185cd88f0b5e78.webp",
@@ -56282,8 +56282,8 @@
       "content_hash": "0bb5f4ea9fd09cc4e5faf04623b972896c39ef7b372e22a697348a8b799c6e39",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/0bb5f4ea9fd09cc4e5faf04623b972896c39ef7b372e22a697348a8b799c6e39.webp",
@@ -56321,8 +56321,8 @@
       "content_hash": "20a130b0923bbac9777a360ce3add951de66331fe028afd84c9ba63f6485827d",
       "etag": null,
       "height": 300,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": "Fri, 14 Nov 2025 05:43:30 GMT",
       "missing_since": null,
       "object_key": "images/hmart/20a130b0923bbac9777a360ce3add951de66331fe028afd84c9ba63f6485827d.webp",
@@ -56334,8 +56334,8 @@
       "content_hash": "e8f630052ff4a4d5558307c5aa5cbdea674295d54195b1166eee9b6ee4016301",
       "etag": null,
       "height": 300,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": "Fri, 14 Nov 2025 05:36:19 GMT",
       "missing_since": null,
       "object_key": "images/hmart/e8f630052ff4a4d5558307c5aa5cbdea674295d54195b1166eee9b6ee4016301.webp",
@@ -56347,8 +56347,8 @@
       "content_hash": "bd9e9bcaecf53801dbc01d2c3e3b92403622a1e85f0be9a80c9df1967b8942cf",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/bd9e9bcaecf53801dbc01d2c3e3b92403622a1e85f0be9a80c9df1967b8942cf.webp",
@@ -56360,8 +56360,8 @@
       "content_hash": "aad2a962ced5fd18a522da685a86f491cd3323565b5ad38f663d221d174965ee",
       "etag": null,
       "height": 300,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": "Fri, 14 Nov 2025 05:40:14 GMT",
       "missing_since": null,
       "object_key": "images/hmart/aad2a962ced5fd18a522da685a86f491cd3323565b5ad38f663d221d174965ee.webp",
@@ -56386,8 +56386,8 @@
       "content_hash": "c79f1976b4f6520444199f9a79efaf40fe75129b637e5e7f79ae1fb0bbdbacfe",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/c79f1976b4f6520444199f9a79efaf40fe75129b637e5e7f79ae1fb0bbdbacfe.webp",
@@ -56815,8 +56815,8 @@
       "content_hash": "feb2489c24c5de69ee28760d4b1aa9d3ba8bae25dbbfcdfeb538978156d549b5",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/feb2489c24c5de69ee28760d4b1aa9d3ba8bae25dbbfcdfeb538978156d549b5.webp",
@@ -56870,9 +56870,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Mon, 07 Sep 2026 12:07:10 GMT",
-      "missing_since": null,
+      "missing_since": "2026-11-01T01:33:53Z",
       "object_key": "images/hmart/3bee9fd7f333d25e53e5f706899b35e6e3b426aff4226853030d7445bf1f507b.webp",
-      "publication_status": "active",
+      "publication_status": "stale",
       "source_key": "https://hmart-uae.com/web/product/medium/202609/ca89b5d9dfc2391df58a53d7d5c1e49b.jpeg",
       "width": 203
     },
@@ -56880,8 +56880,8 @@
       "content_hash": "d0c9453dac45e94c3c9eb9b69e4975357fb8a21cecdfd3b203285d3063fe1ed2",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/d0c9453dac45e94c3c9eb9b69e4975357fb8a21cecdfd3b203285d3063fe1ed2.webp",
@@ -57478,8 +57478,8 @@
       "content_hash": "d5abcffd34507da5701fdefadee515c57698d05c0a68407a0145c496739b6f5e",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/d5abcffd34507da5701fdefadee515c57698d05c0a68407a0145c496739b6f5e.webp",
@@ -57517,8 +57517,8 @@
       "content_hash": "0aac082f86c620ee90b865d86d5230072f9ceb2c9311f3cdba191429196c34bb",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/0aac082f86c620ee90b865d86d5230072f9ceb2c9311f3cdba191429196c34bb.webp",
@@ -57530,8 +57530,8 @@
       "content_hash": "44823e9c891a3e98a4abe991041e7d94b8ae437f2f8c513adbbc20e9bbc4d68c",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/44823e9c891a3e98a4abe991041e7d94b8ae437f2f8c513adbbc20e9bbc4d68c.webp",
@@ -57543,8 +57543,8 @@
       "content_hash": "cdb0aa8a2dc5226243749d9a18d64a4c1e1f4b65485536c80bfd8ae2cf0ca607",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/cdb0aa8a2dc5226243749d9a18d64a4c1e1f4b65485536c80bfd8ae2cf0ca607.webp",
@@ -57556,8 +57556,8 @@
       "content_hash": "31a020744668a97e0021a2815020672057580257f4e3e144d4cb646dbedc96b8",
       "etag": null,
       "height": 0,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": null,
       "missing_since": null,
       "object_key": "images/hmart/31a020744668a97e0021a2815020672057580257f4e3e144d4cb646dbedc96b8.webp",
@@ -57595,8 +57595,8 @@
       "content_hash": "f93049110e5b04ffc999b9624a7d6fe5e9d1be64fa3bc31e612e4257cc695bd5",
       "etag": null,
       "height": 215,
-      "last_error": null,
-      "last_fetch_status": "success",
+      "last_error": "host_not_allowed: www.hmart-uae.com",
+      "last_fetch_status": "error",
       "last_modified": "Mon, 09 Feb 2026 06:09:51 GMT",
       "missing_since": null,
       "object_key": "images/hmart/f93049110e5b04ffc999b9624a7d6fe5e9d1be64fa3bc31e612e4257cc695bd5.webp",
@@ -67192,9 +67192,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": "2026-10-30T02:18:05Z",
+      "missing_since": null,
       "object_key": "images/shinsunmi/1146301eda480ed4de5d199d788a80b20902f3fbf114ca45cd4215b4ef2d54a0.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://shinsunmi.ae/web/image/product.product/12407/image_1024/%5BCHI-0004%5D%20Dried%20Anchovy%20%E2%80%93%20Jiri%20150G",
       "width": 0
     },
@@ -67503,11 +67503,11 @@
       "height": 560,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Thu, 08 Oct 2026 12:45:46 GMT",
-      "missing_since": "2026-10-31T01:57:15Z",
+      "last_modified": "Sat, 31 Oct 2026 13:40:47 GMT",
+      "missing_since": null,
       "object_key": "images/shinsunmi/164faa168b3d557c44f552ad506aeee38fbdc8dcd340059b3df21a8b0b5d56c7.webp",
-      "publication_status": "stale",
-      "source_key": "https://shinsunmi.ae/web/image/product.product/12434/image_1024/%5BCH-KMCHI-0021%5D%20ILMI%20Seasoned%20Lotus%20Root%201kg%20(Exp:30-Oct-2026)",
+      "publication_status": "active",
+      "source_key": "https://shinsunmi.ae/web/image/product.product/12434/image_1024/%5BCH-KMCHI-0021%5D%20ILMI%20Seasoned%20Lotus%20Root%201kg%20",
       "width": 560
     },
     "shinsunmi:12882:_": {
@@ -67647,9 +67647,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": "2026-10-11T01:22:58Z",
+      "missing_since": null,
       "object_key": "images/shinsunmi/202ad90f307a467feb0618a8e801da3d3ebff48c048590f54d9e3b73c56d31fa.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://shinsunmi.ae/web/image/product.product/12445/image_1024/%5BCH-KMCHI-0032%5D%20ILMI%20Seasoned%20Black%20Bean%20500G",
       "width": 0
     },
@@ -67887,6 +67887,19 @@
       "source_key": "https://shinsunmi.ae/web/image/product.product/12474/image_1024/%5BGR-BEV-0014%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Mocha%20Mild%20100G",
       "width": 0
     },
+    "shinsunmi:12922:_": {
+      "content_hash": "6e452e87c066005949f34827d3946eddb9a4645f63063f4c0af9375f463218aa",
+      "etag": "\"c00c5bba7734d69f981ad608265e7e86e40db770-1024x1024-crop=False-quality=0\"",
+      "height": 560,
+      "last_error": null,
+      "last_fetch_status": "success",
+      "last_modified": "Sat, 31 Oct 2026 15:16:52 GMT",
+      "missing_since": null,
+      "object_key": "images/shinsunmi/6e452e87c066005949f34827d3946eddb9a4645f63063f4c0af9375f463218aa.webp",
+      "publication_status": "active",
+      "source_key": "https://shinsunmi.ae/web/image/product.product/12475/image_1024/%5BGR-BEV-0015%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20Mocha%20Mild%2012G*20T",
+      "width": 560
+    },
     "shinsunmi:12924:_": {
       "content_hash": "df4cc464c96ddb8eb3d9b2bd56bea183731c0d43a2eddb0e2e20780029611ac5",
       "etag": null,
@@ -67894,9 +67907,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": "2026-10-15T00:55:10Z",
+      "missing_since": null,
       "object_key": "images/shinsunmi/df4cc464c96ddb8eb3d9b2bd56bea183731c0d43a2eddb0e2e20780029611ac5.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://shinsunmi.ae/web/image/product.product/12477/image_1024/%5BGR-BEV-0017%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20Original%20(11.8G*20T)",
       "width": 0
     },
@@ -67972,9 +67985,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": "2026-10-15T00:55:10Z",
+      "missing_since": null,
       "object_key": "images/shinsunmi/4ee8ff9ced51ffa588e6966d4ffe4b1a84379b553d8d51edf58bc8967f14ec3d.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://shinsunmi.ae/web/image/product.product/12483/image_1024/%5BGR-BEV-0023%5D%20DONGSUH%20Instant%20Mixed%20Coffee%20%E2%80%93%20White%20Gold%20(11.7G*20T)",
       "width": 0
     },
@@ -75303,11 +75316,11 @@
       "height": 560,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Thu, 08 Oct 2026 12:31:55 GMT",
-      "missing_since": "2026-10-30T02:18:05Z",
+      "last_modified": "Sat, 31 Oct 2026 13:48:06 GMT",
+      "missing_since": null,
       "object_key": "images/shinsunmi/7e669d89ae3da4af2026d0860283c1c59d5d20d6d831de38278069002c1bac2b.webp",
-      "publication_status": "stale",
-      "source_key": "https://shinsunmi.ae/web/image/product.product/14222/image_1024/%5B8801043070409%5D%20NONGSHIM%20Shin%20Ramyun%20Stir%20Fry%20Tom%20Yum%20130G%20(Exp:%2029-Oct-2026)",
+      "publication_status": "active",
+      "source_key": "https://shinsunmi.ae/web/image/product.product/14222/image_1024/%5B8801043070409%5D%20NONGSHIM%20Shin%20Ramyun%20Stir%20Fry%20Tom%20Yum%20130G%20(Exp:%205-Nov-2026)",
       "width": 560
     },
     "shinsunmi:14670:_": {
@@ -78248,6 +78261,19 @@
       "source_key": "https://shinsunmi.ae/web/image/product.product/17552/image_1024/%5B8801039903490%5D%20SAJO%20Premium%20Mineral%20Salt%203KG",
       "width": 0
     },
+    "shinsunmi:18018:_": {
+      "content_hash": "4a3e9a317ecf6d94a433667d971ce5458ff57dd7ee90610fec08bba9dcae0712",
+      "etag": "\"e0d68b6dfcf79873b05b3a7944374b8ec00c41c7-1024x1024-crop=False-quality=0\"",
+      "height": 560,
+      "last_error": null,
+      "last_fetch_status": "success",
+      "last_modified": "Sat, 31 Oct 2026 15:45:35 GMT",
+      "missing_since": null,
+      "object_key": "images/shinsunmi/4a3e9a317ecf6d94a433667d971ce5458ff57dd7ee90610fec08bba9dcae0712.webp",
+      "publication_status": "active",
+      "source_key": "https://shinsunmi.ae/web/image/product.product/17553/image_1024/%5B8801007150352%5D%20BEKSUL%20Frying%20Mix%20(Korea%20Pack)%201KG",
+      "width": 560
+    },
     "shinsunmi:18019:_": {
       "content_hash": "80141fb18f9f52cee47267dd048fddb7db7d045ba3f5ae5f9e28ae4de438a348",
       "etag": null,
@@ -78874,16 +78900,16 @@
     },
     "shinsunmi:18264:_": {
       "content_hash": "458ebd2100407a47c3bf9e5fef341614b0f9d8413b357d5cef482d7260615dfa",
-      "etag": null,
-      "height": 0,
+      "etag": "\"00333bbfd3127bda56b204726f64afd2e0bd2779-1024x1024-crop=False-quality=0\"",
+      "height": 559,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": null,
+      "last_modified": "Sat, 31 Oct 2026 13:44:43 GMT",
       "missing_since": null,
       "object_key": "images/shinsunmi/458ebd2100407a47c3bf9e5fef341614b0f9d8413b357d5cef482d7260615dfa.webp",
       "publication_status": "active",
-      "source_key": "https://shinsunmi.ae/web/image/product.product/17799/image_1024/%5B8801117180409%5D%20ORION%20Gamja%20Potato%20Gratin%20Flavor%2095g",
-      "width": 0
+      "source_key": "https://shinsunmi.ae/web/image/product.product/17799/image_1024/%5B8801117180409%5D%20ORION%20Gamja%20Potato%20Gratin%20Flavor%2095g%20(Exp:2-Nov-2026)",
+      "width": 560
     },
     "shinsunmi:18265:_": {
       "content_hash": "a98228c828412f1cdcd7be79e53e4704e63312b8179e5961d2f1188b5756d7a6",
@@ -78944,9 +78970,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": null,
-      "missing_since": null,
+      "missing_since": "2026-11-01T01:33:57Z",
       "object_key": "images/shinsunmi/5fc19968aadcfac3d19a0192ea63d2fb5d0a3496a2eb4ddbcccfe2bff0f77c6c.webp",
-      "publication_status": "active",
+      "publication_status": "stale",
       "source_key": "https://shinsunmi.ae/web/image/product.product/17804/image_1024/%5B8801117674601%5D%20ORION%20Chicken%20Pop%20Dakgangjeong%20Flavor%2065g",
       "width": 0
     },
@@ -78982,11 +79008,11 @@
       "height": 560,
       "last_error": null,
       "last_fetch_status": "success",
-      "last_modified": "Sat, 17 Oct 2026 10:20:59 GMT",
+      "last_modified": "Sat, 31 Oct 2026 10:57:17 GMT",
       "missing_since": null,
       "object_key": "images/shinsunmi/0c68d90dbb002558f034edad6655035c6fdd7297ffd9c9f9638fe839e89cdd6f.webp",
       "publication_status": "active",
-      "source_key": "https://shinsunmi.ae/web/image/product.product/17808/image_1024/%5B8801019611049%5D%20HAITAI%20Calbee%20Baked%20Onion%20Snack%2060g",
+      "source_key": "https://shinsunmi.ae/web/image/product.product/17808/image_1024/%5B8801019611049%5D%20HAITAI%20Calbee%20Baked%20Onion%20Snack%2060g%20(Exp:%206-Nov-2026)",
       "width": 560
     },
     "shinsunmi:18276:_": {
@@ -82929,6 +82955,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-01T01:41:57Z"
     },
+    "images/1004/060d522b4c7b6f18ad19e1e0d41fab9d60214863c183e8f692a3878f6798d81a.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:30Z"
+    },
     "images/1004/076753e127ff53410324e78f582052718a81ead42c14008c3d53e567eb873cf5.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-28T01:45:12Z"
@@ -82965,6 +82995,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-16T00:43:13Z"
     },
+    "images/1004/14edb64da7cb3ed69d0ffa43e5db64ff74d6f9f9f5f31ae1a456fc9541f467ec.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:15Z"
+    },
     "images/1004/16f4e9a8f7a7a61911d1b4b1163d1f23e693908b5b2bd70864868aac3232af3b.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-23T01:03:29Z"
@@ -83000,6 +83034,10 @@
     "images/1004/1e340859d775c2392bd723572f5d670d1ab013958c9f9a01f5826c9f788da06c.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-01T01:42:00Z"
+    },
+    "images/1004/1e533e704e264b938f7f7049d60375dd1a03e6494e5f94137834a827c159397e.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:47Z"
     },
     "images/1004/1e6b38cd3e9e5fd78b36a856d94d4c3a20ff7588d1df87a044dbb80c8836d9e0.webp": {
       "reason": "image_replaced",
@@ -83069,13 +83107,25 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-09T00:38:10Z"
     },
+    "images/1004/38d7fb0ba78bd1a921ff806553d814148e586df7b37785cc5f392ee57bff0423.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:35Z"
+    },
     "images/1004/39955b78f45a6fe644d74b6fbe311065269a2ff8d25ac2492cec4deed5e0face.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-16T00:42:41Z"
     },
+    "images/1004/3c9a1ef09171719955d6f01fe1b608e4f3ce1b9400fb4cc058aa17a44f7c01e9.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:37Z"
+    },
     "images/1004/3e7d4bbc73a661aaf22c6a196b0abf001aa7cd0248b72eb55da02a3914bf2f71.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-12T00:40:20Z"
+    },
+    "images/1004/4212394bb7ea2f33b54739ff81e8e1c7bde93df9ebe46b1bb53a4d2d2e31be66.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:32Z"
     },
     "images/1004/429bd6009a1e2d0369708be54973f59d9d2a0a4d4a40d7bfbff5911e888462cc.webp": {
       "reason": "image_replaced",
@@ -83092,6 +83142,10 @@
     "images/1004/458b20d796ea6137ca248b50e28f011f72896bf35129b2044778a683745a2ffa.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-10T02:07:50Z"
+    },
+    "images/1004/46c3791c72c8a52d187b43298075b6c115f880bf6435eb7875c7747e1fd49fff.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:43Z"
     },
     "images/1004/47fe4c3910a2e10c2b707d6845a704715a208bcee403891d01a93bcd0489fe08.webp": {
       "reason": "image_replaced",
@@ -83201,6 +83255,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-16T00:42:43Z"
     },
+    "images/1004/7d7bda03b5be3446def13114352199f13029c8c5fa83f43c024609a88c41c7d8.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:52Z"
+    },
     "images/1004/7ef2ad1fad16f4d192db459eb0cbbe2ddd2fd26a13749d11c2420a2b977bb11b.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-17T00:50:51Z"
@@ -83233,6 +83291,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-29T02:10:10Z"
     },
+    "images/1004/85d1c86e0e04c7346a69d90086f424efdb743bb908a55bb59a73d95cd01e5075.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:20Z"
+    },
     "images/1004/86aaf162dbbbecb8330e456bf9da474c4f239d15c63d6448334cc9904c382228.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-03T04:43:50Z"
@@ -83244,6 +83306,10 @@
     "images/1004/90d7b7e45ad21dafd7e3aca9f1d6090abfadf6b22d21b8e1223ab1f469086d65.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-16T00:52:17Z"
+    },
+    "images/1004/914ca98152b5a8aae26fd6b6c35cd5543030f55dcb4277a37715341af2cda4ce.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:40Z"
     },
     "images/1004/916cf5b7785a501aea52e9b93ee4270375738e8375c9308058786801b3318dbd.webp": {
       "reason": "image_replaced",
@@ -83312,6 +83378,10 @@
     "images/1004/b47e07d97fcb848ae6482dda944bb79d451b65a673f59cd11a1ff95c14570bbd.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-01T01:42:02Z"
+    },
+    "images/1004/b556fbbc9e00fddc1fddfb7074404bbeecc2d019647a986d2a1ce23ffca608a2.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:27Z"
     },
     "images/1004/b58c544ab01cc26a47f4c50b719f38e4ede8805071c90998eca9bd5a8bda566f.webp": {
       "reason": "image_replaced",
@@ -83405,6 +83475,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-23T01:03:21Z"
     },
+    "images/1004/e06321652ae962a30bb3c216631dd0ebe69d658bb2423c30c90927a573e8245c.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:24Z"
+    },
     "images/1004/e1969a6557109be1d9fabcbc1e0acecfaa44a5945ce956b00da096fe9dd547bc.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-09-09T00:38:48Z"
@@ -83417,6 +83491,10 @@
       "reason": "image_replaced",
       "unreferenced_since": "2026-08-28T21:27:50Z"
     },
+    "images/1004/e42114bfff4fc02773dd061fcf8107ee6653583cfd5d472c04b2979310000f51.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:18Z"
+    },
     "images/1004/e6d77fb552c14624bdead1638c5fde93b6abc7742f620f170df43641589fe80b.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-23T01:03:24Z"
@@ -83424,6 +83502,14 @@
     "images/1004/e8ddc7c08e42cfbbb7fc0a272bac2f82501281b3141d5a821b22cc9d06b5eb95.webp": {
       "reason": "image_replaced",
       "unreferenced_since": "2026-10-29T02:10:07Z"
+    },
+    "images/1004/ec067abf5328843970df5696a2773dc3663982d2f82e2cac16e01ac57846ac87.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:50Z"
+    },
+    "images/1004/eea2094e19c01656122c3d4e595583227276a1c7b76c31fda4b006397aa921b2.webp": {
+      "reason": "image_replaced",
+      "unreferenced_since": "2026-11-01T01:33:45Z"
     },
     "images/1004/f1485b8eba10bb8681b23dd7c48ea96374097aa743706a747583f29aec6c4bda.webp": {
       "reason": "image_replaced",
@@ -83593,39 +83679,39 @@
   "schema_version": 1,
   "shops": {
     "1004": {
-      "last_attempt_at": "2026-10-31T01:57:01Z",
-      "last_error": null,
+      "last_attempt_at": "2026-11-01T01:33:53Z",
+      "last_error": "1 fetch/upload errors; 0 HEAD failures; 0 conflicts",
       "last_success_at": "2026-10-31T01:57:01Z",
-      "status": "fresh"
+      "status": "stale"
     },
     "asaks": {
-      "last_attempt_at": "2026-10-31T01:57:01Z",
+      "last_attempt_at": "2026-11-01T01:33:53Z",
       "last_error": null,
-      "last_success_at": "2026-10-31T01:57:01Z",
+      "last_success_at": "2026-11-01T01:33:53Z",
       "status": "fresh"
     },
     "dkj": {
-      "last_attempt_at": "2026-10-31T01:57:14Z",
+      "last_attempt_at": "2026-11-01T01:33:53Z",
       "last_error": null,
-      "last_success_at": "2026-10-31T01:57:14Z",
+      "last_success_at": "2026-11-01T01:33:53Z",
       "status": "fresh"
     },
     "hmart": {
-      "last_attempt_at": "2026-10-31T01:57:14Z",
-      "last_error": null,
+      "last_attempt_at": "2026-11-01T01:33:56Z",
+      "last_error": "18 fetch/upload errors; 0 HEAD failures; 0 conflicts",
       "last_success_at": "2026-10-31T01:57:14Z",
-      "status": "fresh"
+      "status": "stale"
     },
     "onemart": {
-      "last_attempt_at": "2026-10-31T01:57:14Z",
+      "last_attempt_at": "2026-11-01T01:33:57Z",
       "last_error": null,
-      "last_success_at": "2026-10-31T01:57:14Z",
+      "last_success_at": "2026-11-01T01:33:57Z",
       "status": "fresh"
     },
     "shinsunmi": {
-      "last_attempt_at": "2026-10-31T01:57:18Z",
+      "last_attempt_at": "2026-11-01T01:34:10Z",
       "last_error": null,
-      "last_success_at": "2026-10-31T01:57:18Z",
+      "last_success_at": "2026-11-01T01:34:10Z",
       "status": "fresh"
     }
   }
