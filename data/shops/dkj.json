@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-11-02T01:30:31Z",
-    "product_count": 1325,
-    "discovered_count": 1325,
+    "fetched_at": "2026-11-03T03:28:43Z",
+    "product_count": 1316,
+    "discovered_count": 1316,
     "page_count": 70,
     "price_success_rate": 1.0,
-    "image_count": 1325,
+    "image_count": 1316,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -243,7 +243,7 @@
       "name_clean": "[CJ] 컵반철판제육덮밥 256g",
       "price": 22.1,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/cj-컵반철판제육덮밥-256g/12321/category/26/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/06/unnameddfdfdf.jpg",
       "source_categories": [
@@ -434,22 +434,21 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12372",
+      "source_product_id": "12365",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "[크라운]  콘초코/초코가나슈 66g (내수용)",
-      "name_clean": "[크라운] 콘초코/초코가나슈 66g (내수용)",
-      "price": 6.45,
+      "name_raw": "[CJ]  비비고 갈비탕 400g",
+      "name_clean": "[CJ] 비비고 갈비탕 400g",
+      "price": 37.7,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/크라운-콘초코초코가나슈-66g-내수용/12372/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2021/11/콘초.jpg",
+      "url": "https://dkjfooduae.ae/product/cj-비비고-갈비탕-400g/12365/category/26/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2021/01/비비고갈비탕.jpg",
       "source_categories": [
-        "과자/빵/차/음료/아이스크림"
+        "간편식/통조림"
       ],
       "category_ids": [
-        "snacks",
-        "drinks"
+        "ready-meals"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -4156,7 +4155,7 @@
       "name_clean": "[Sarang Bakery] 카스테라 400g",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/sarang-bakery-카스테라-400g/12676/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/Sarang-BakeryCastella-카스테라.png",
       "source_categories": [
@@ -4248,7 +4247,7 @@
       "name_clean": "[Sarang Bakery] 모카빵 125g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/sarang-bakery-모카빵-125g/12684/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/09/모카빵.jpg",
       "source_categories": [
@@ -4566,29 +4565,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/광천-소문난광천김재래전장-25g/12725/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2022/02/3734563_1.jpg",
-      "source_categories": [
-        "수산/어묵/맛살/햄"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12727",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[광천] 곱창김(도시락) 80g(4g*16)",
-      "name_clean": "[광천] 곱창김(도시락) 80g(4g*16)",
-      "price": 49.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/광천-곱창김도시락-80g4g16/12727/category/49/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202408/5a0bcf5c6103b0f251fc678fa7370afe.jpg",
       "source_categories": [
         "수산/어묵/맛살/햄"
       ],
@@ -5081,7 +5057,7 @@
       "name_clean": "[농심] 오징어짬뽕컵 67g (내수용)",
       "price": 7.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/농심-오징어짬뽕컵-67g-내수용/12764/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/오징어짬뽕컵.jpg",
       "source_categories": [
@@ -5980,7 +5956,7 @@
       "name_clean": "[롯데] 롤리팝아이스 막대사탕 132g (내수용)",
       "price": 15.1,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/롯데-롤리팝아이스-막대사탕-132g-내수용/12877/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/롤리팝아이스봉투.jpg",
       "source_categories": [
@@ -6635,28 +6611,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/반찬단지-깻잎무침-120g/12965/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2022/02/깻잎무침.jpg",
-      "source_categories": [
-        "채소/과일/절임류/두부/묵"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12967",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[반찬단지]  무말랭이무침(내수용) 120g",
-      "name_clean": "[반찬단지] 무말랭이무침(내수용) 120g",
-      "price": 14.9,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/반찬단지-무말랭이무침내수용-120g/12967/category/28/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2022/02/무말랭이-120g.jpg",
       "source_categories": [
         "채소/과일/절임류/두부/묵"
       ],
@@ -9631,29 +9585,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/정식품-달콤한-베지밀-b내수용-190ml/13324/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/베지밀b.png",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13326",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[제주특별자치도개발공사]  제주 삼다수 2L",
-      "name_clean": "[제주특별자치도개발공사] 제주 삼다수 2L",
-      "price": 8.93,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/제주특별자치도개발공사-제주-삼다수-2l/13326/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2021/06/삼다수-2리터-임.jpg",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -14207,28 +14138,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14218",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[DKJ] 부추김치 500g & 1kg",
-      "name_clean": "[DKJ] 부추김치 500g & 1kg",
-      "price": 5.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/dkj-부추김치-500g-1kg/14218/category/46/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/6af7db48dbff42ece2301be39e69f89f.jpg",
-      "source_categories": [
-        "김치/반찬/국/전/튀김/김밥/죽"
-      ],
-      "category_ids": [
-        "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14221",
       "source_variant_id": null,
       "variant_name": null,
@@ -15720,28 +15629,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-라면사리110g-내수용/14371/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202608/262ed9ea3b57921b5375dc5dbf62749d.jpg",
-      "source_categories": [
-        "라면 / 면류"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14374",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심] 앵그리짜파구리컵 108g (내수용)",
-      "name_clean": "[농심] 앵그리짜파구리컵 108g (내수용)",
-      "price": 11.76,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/농심-앵그리짜파구리컵-108g-내수용/14374/category/47/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/a1d7b473b97791d64fcece33736ea47f.jpg",
       "source_categories": [
         "라면 / 면류"
       ],
@@ -19496,29 +19383,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14782",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심] 감자깡 75g (내수용)",
-      "name_clean": "[농심] 감자깡 75g (내수용)",
-      "price": 8.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/농심-감자깡-75g-내수용/14782/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202401/5f49ce72501ce1fb04d06ecedc9ad63d.jpeg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14783",
       "source_variant_id": null,
       "variant_name": null,
@@ -19623,28 +19487,6 @@
       ],
       "category_ids": [
         "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14803",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[LG생활건강] 자연퐁 찌든때 걱정없는 베이킹소다 레몬 용기 980ml",
-      "name_clean": "[LG생활건강] 자연퐁 찌든때 걱정없는 베이킹소다 레몬 용기 980ml",
-      "price": 53.5,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/lg생활건강-자연퐁-찌든때-걱정없는-베이킹소다-레몬-용기-980ml/14803/category/53/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202401/ded71c5b5943c22b0e1d389fe0913bc4.jpeg",
-      "source_categories": [
-        "생활용품"
-      ],
-      "category_ids": [
-        "household"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -22105,29 +21947,6 @@
       ],
       "category_ids": [
         "household"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15127",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[해태] 탱크보이(청포도) 아이스크림 120ml",
-      "name_clean": "[해태] 탱크보이(청포도) 아이스크림 120ml",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/해태-탱크보이청포도-아이스크림-120ml/15127/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202407/c1ed6a9d6e26a118ba81d72c7f90c560.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -26069,7 +25888,7 @@
       "name_clean": "[신성산업] 멜라민 식판(4찬 수저형 식판)/화이트 (41.5*29.0cm)",
       "price": 26.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/신성산업-멜라민-식판4찬-수저형-식판화이트-415290cm/15612/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202509/4802a00428313e8baf6e1893fa1a93ac.png",
       "source_categories": [
@@ -27896,29 +27715,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "15800",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[CJ] 비비고 한식간장김자반 50g",
-      "name_clean": "[CJ] 비비고 한식간장김자반 50g",
-      "price": 17.85,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/cj-비비고-한식간장김자반-50g/15800/category/49/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202607/1c9ccc64c255e6d4e2797d47f93f5e7c.jpeg",
-      "source_categories": [
-        "수산/어묵/맛살/햄"
-      ],
-      "category_ids": [
-        "frozen",
-        "meat-seafood"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "15801",
       "source_variant_id": null,
       "variant_name": null,
@@ -28531,7 +28327,7 @@
       "name_clean": "[농심] 새우탕면 멀티 488g(122g/4)(내수용)",
       "price": 29.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/농심-새우탕면-멀티-488g122g4내수용/15843/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202609/127674ddd9af2f01c3008b042a748be9.jpg",
       "source_categories": [
