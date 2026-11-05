@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-11-04T02:21:23Z",
-    "product_count": 1316,
-    "discovered_count": 1316,
-    "page_count": 70,
+    "fetched_at": "2026-11-05T02:29:13Z",
+    "product_count": 1306,
+    "discovered_count": 1306,
+    "page_count": 68,
     "price_success_rate": 1.0,
-    "image_count": 1316,
+    "image_count": 1306,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -236,28 +236,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12321",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[CJ]  컵반철판제육덮밥 256g",
-      "name_clean": "[CJ] 컵반철판제육덮밥 256g",
-      "price": 22.1,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/cj-컵반철판제육덮밥-256g/12321/category/26/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2020/06/unnameddfdfdf.jpg",
-      "source_categories": [
-        "간편식/통조림"
-      ],
-      "category_ids": [
-        "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12323",
       "source_variant_id": null,
       "variant_name": null,
@@ -334,28 +312,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/cj-컵반불닭마요덮밥-219g/12327/category/26/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/불닭마요덮밥.jpg",
-      "source_categories": [
-        "간편식/통조림"
-      ],
-      "category_ids": [
-        "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12345",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[CJ]  햇반흑미밥 210g",
-      "name_clean": "[CJ] 햇반흑미밥 210g",
-      "price": 9.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/cj-햇반흑미밥-210g/12345/category/26/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/햇반-흑미밥.jpg",
       "source_categories": [
         "간편식/통조림"
       ],
@@ -1348,7 +1304,7 @@
       "name_clean": "[DKJ] 청국장찌개 1.2kg(3-4인분)",
       "price": 49.35,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-청국장찌개-12kg3-4인분/12427/category/46/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202605/2eb428de3df879ec614701d1353ecbca.jpg",
       "source_categories": [
@@ -2876,7 +2832,7 @@
       "name_clean": "[DKJ] 등갈비김치찜 1kg (2인분)",
       "price": 73.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-등갈비김치찜-1kg-2인분/12530/category/46/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/08/돈육갈비-1.jpg",
       "source_categories": [
@@ -4890,28 +4846,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12753",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심]  튀김우동 62g (내수용)",
-      "name_clean": "[농심] 튀김우동 62g (내수용)",
-      "price": 7.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/농심-튀김우동-62g-내수용/12753/category/47/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/11/튀김우동.jpg",
-      "source_categories": [
-        "라면 / 면류"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12754",
       "source_variant_id": null,
       "variant_name": null,
@@ -5020,28 +4954,6 @@
       "category_ids": [
         "snacks",
         "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12764",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심]   오징어짬뽕컵 67g (내수용)",
-      "name_clean": "[농심] 오징어짬뽕컵 67g (내수용)",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/농심-오징어짬뽕컵-67g-내수용/12764/category/47/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/오징어짬뽕컵.jpg",
-      "source_categories": [
-        "라면 / 면류"
-      ],
-      "category_ids": [
-        "noodles"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -5798,29 +5710,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/롯데-설레임-커피쉐이크-160ml/12866/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202405/d535058bf43a36601f4aafbf01e534f2.jpeg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12869",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[롯데]  청포도캔디 153g (내수용)",
-      "name_clean": "[롯데] 청포도캔디 153g (내수용)",
-      "price": 15.0,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/롯데-청포도캔디-153g-내수용/12869/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/청포도캔디.jpg",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -7269,7 +7158,7 @@
       "name_clean": "[삼립] 치즈케잌50g",
       "price": 5.25,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/삼립-치즈케잌50g/13060/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/02/치즈케잌.jpg",
       "source_categories": [
@@ -9152,28 +9041,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13301",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[일가집] 통통단무지(내수용) 500g",
-      "name_clean": "[일가집] 통통단무지(내수용) 500g",
-      "price": 27.84,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/일가집-통통단무지내수용-500g/13301/category/28/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/4c8c29fc8ed29ea10a609d1ff0ff4272.jpg",
-      "source_categories": [
-        "채소/과일/절임류/두부/묵"
-      ],
-      "category_ids": [
-        "chilled"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13303",
       "source_variant_id": null,
       "variant_name": null,
@@ -9964,29 +9831,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/크라운-콘칩-70g-내수용/13389/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/콘칩.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13391",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[크라운]  쿠크다스 /화이트토르테 72g (내수용)",
-      "name_clean": "[크라운] 쿠크다스 /화이트토르테 72g (내수용)",
-      "price": 7.87,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/크라운-쿠크다스-화이트토르테-72g-내수용/13391/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/쿠크다스-화이트토르테.jpg",
       "source_categories": [
         "과자/빵/차/음료/아이스크림"
       ],
@@ -15707,52 +15551,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14392",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[롯데] 빈츠 102g (내수용)",
-      "name_clean": "[롯데] 빈츠 102g (내수용)",
-      "price": 17.84,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/롯데-빈츠-102g-내수용/14392/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/d92c9f3ef95d02fde599340d671b3658.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14395",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[삼립] 모카 치즈케잌 50g",
-      "name_clean": "[삼립] 모카 치즈케잌 50g",
-      "price": 5.25,
-      "compare_at_price": null,
-      "availability": "out_of_stock",
-      "url": "https://dkjfooduae.ae/product/삼립-모카-치즈케잌-50g/14395/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/6a6042c18593045915ca3f2ba3325b8f.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14396",
       "source_variant_id": null,
       "variant_name": null,
@@ -17177,12 +16975,12 @@
       "source_product_id": "14532",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "[Australia] 돈육 목뼈+등뼈 1kg(감자탕)",
-      "name_clean": "[Australia] 돈육 목뼈+등뼈 1kg(감자탕)",
+      "name_raw": "[Brazil] 돈육 목뼈+등뼈 1kg(감자탕)",
+      "name_clean": "[Brazil] 돈육 목뼈+등뼈 1kg(감자탕)",
       "price": 25.66,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/australia-돈육-목뼈등뼈-1kg감자탕/14532/category/51/display/1/",
+      "url": "https://dkjfooduae.ae/product/brazil-돈육-목뼈등뼈-1kg감자탕/14532/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/bc1d25722c4590c05e89a525eec0d40a.png",
       "source_categories": [
         "정육"
@@ -17338,28 +17136,6 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/for-good-구연산-800g/14556/category/53/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/f13862c32c673d73403df53bc160da6f.jpg",
-      "source_categories": [
-        "생활용품"
-      ],
-      "category_ids": [
-        "household"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14557",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[크린랲] 깨끗한베이킹소다(용기) 500g",
-      "name_clean": "[크린랲] 깨끗한베이킹소다(용기) 500g",
-      "price": 16.28,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/크린랲-깨끗한베이킹소다용기-500g/14557/category/53/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/cf5d6849f3221042cc79fb474f0ddea6.jpg",
       "source_categories": [
         "생활용품"
       ],
@@ -18689,29 +18465,6 @@
       ],
       "category_ids": [
         "household"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14705",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심] 포테토칩 /오리지널 72g(내수용)",
-      "name_clean": "[농심] 포테토칩 /오리지널 72g(내수용)",
-      "price": 9.25,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/농심-포테토칩-오리지널-72g내수용/14705/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202402/7cb3083468f1546574384bd426087afe.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -21183,7 +20936,7 @@
       "name_clean": "[농심] 사리곰탕컵 61g (내수용)",
       "price": 7.3,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/농심-사리곰탕컵-61g-내수용/14982/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/73bbced65a529dfb6f1982d16db4fa29.jpg",
       "source_categories": [
@@ -23066,6 +22819,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "15322",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[해찬들] 사계절쌈장 170g",
+      "name_clean": "[해찬들] 사계절쌈장 170g",
+      "price": 8.8,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/해찬들-사계절쌈장-170g/15322/category/50/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202412/62c4580f9f8365d461f311cede64f78e.jpg",
+      "source_categories": [
+        "장류/소스/양념/분말/기름"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "15324",
       "source_variant_id": null,
       "variant_name": null,
@@ -24168,7 +23943,7 @@
       "name_clean": "[Russia] 절단동태 800g",
       "price": 27.97,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/russia-절단동태-800g/15473/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/697f89a7b1643fc4b005b4c239b8475a.png",
       "source_categories": [
