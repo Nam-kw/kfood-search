@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-11-05T02:29:13Z",
+  "generated_at": "2026-11-06T02:27:45Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -1090,6 +1090,10 @@
       },
       "8290959360066": {
         "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "8290964439106": {
+        "c": "beverages",
         "cf": "high"
       },
       "8290968600642": {
@@ -2402,6 +2406,12 @@
       "8293428461634": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
+      },
+      "8293430788162": {
+        "c": null,
+        "cf": "review",
+        "h": "non_halal",
+        "r": "conflicting_specific"
       },
       "8293432000578": {
         "c": null,
@@ -5297,6 +5307,10 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "8295665008706": {
+        "c": "rice-grains-flour",
+        "cf": "high"
       },
       "8295667138626": {
         "c": "noodles",
@@ -8570,6 +8584,27 @@
       "8484554145858": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
+      },
+      "8513011613762": {
+        "c": "noodles",
+        "cf": "medium",
+        "h": "non_halal",
+        "r": "parent_child_precedence"
+      },
+      "8513658683458": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high",
+        "h": "non_halal"
+      },
+      "8513744207938": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high",
+        "h": "non_halal"
+      },
+      "8513798012994": {
+        "c": "ready-meals",
+        "cf": "high",
+        "h": "non_halal"
       }
     },
     "asaks": {
@@ -12174,11 +12209,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "13073": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "h": "non_halal"
-      },
       "13075": {
         "c": "kimchi-sides",
         "cf": "medium"
@@ -12186,6 +12216,10 @@
       "13077": {
         "c": "kimchi-sides",
         "cf": "medium"
+      },
+      "13079": {
+        "c": "sauces-seasonings",
+        "cf": "high"
       },
       "13089": {
         "c": null,
@@ -12524,6 +12558,10 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "13301": {
+        "c": "kimchi-sides",
+        "cf": "medium"
       },
       "13303": {
         "c": "household-kitchen",
@@ -13494,6 +13532,10 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "14218": {
+        "c": "kimchi-sides",
+        "cf": "medium"
+      },
       "14221": {
         "c": null,
         "cf": "review",
@@ -13819,6 +13861,11 @@
         "r": "unresolved_broad"
       },
       "14391": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "14392": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -16021,10 +16068,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "15693": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "15695": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -16158,6 +16201,11 @@
       "15766": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "15769": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "15771": {
         "c": "sauces-seasonings",
@@ -17341,6 +17389,10 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "101": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
       "1015": {
         "c": "ready-meals",
         "cf": "low"
@@ -17397,10 +17449,26 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "107": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "1071": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "108": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "109": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "110": {
+        "c": "noodles",
+        "cf": "high"
       },
       "1102": {
         "c": null,
@@ -17437,6 +17505,11 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "116": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "1166": {
         "c": null,
         "cf": "review",
@@ -17446,7 +17519,17 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "117": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "1178": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "118": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -17527,6 +17610,11 @@
       "1241": {
         "c": "noodles",
         "cf": "high"
+      },
+      "1244": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
       },
       "1248": {
         "c": "sauces-seasonings",
@@ -17813,8 +17901,40 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "1529": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1531": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1532": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
       "1539": {
         "c": "noodles",
+        "cf": "high"
+      },
+      "1540": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1541": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1542": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1544": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1545": {
+        "c": "sauces-seasonings",
         "cf": "high"
       },
       "1546": {
@@ -17883,9 +18003,46 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "1652": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "1653": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "1654": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "1655": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1657": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1658": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1659": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1660": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1663": {
+        "c": "ready-meals",
+        "cf": "low"
+      },
+      "1664": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "1672": {
         "c": null,
@@ -18001,6 +18158,10 @@
         "c": "seafood-fishcake-dried",
         "cf": "medium"
       },
+      "174": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "1740": {
         "c": null,
         "cf": "review",
@@ -18030,7 +18191,17 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "1791": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "1794": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "1795": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -18118,6 +18289,10 @@
         "cf": "high"
       },
       "1879": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "1880": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -18276,10 +18451,6 @@
         "cf": "high"
       },
       "1928": {
-        "c": "meat",
-        "cf": "high"
-      },
-      "1929": {
         "c": "meat",
         "cf": "high"
       },
@@ -18788,6 +18959,140 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "2055": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2056": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2057": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2058": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2059": {
+        "c": "snacks-bakery-desserts",
+        "cf": "medium"
+      },
+      "2061": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2062": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2063": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2064": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2065": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2066": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2067": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2068": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_name"
+      },
+      "2069": {
+        "c": "kimchi-sides",
+        "cf": "low"
+      },
+      "2070": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2071": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2072": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2073": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2074": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2079": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2080": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2081": {
+        "c": "snacks-bakery-desserts",
+        "cf": "medium"
+      },
+      "2082": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2086": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2087": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2088": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "2091": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "2092": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "2093": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "2094": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "2095": {
+        "c": "beverages",
+        "cf": "medium"
+      },
       "215": {
         "c": "noodles",
         "cf": "high"
@@ -18805,6 +19110,11 @@
       "223": {
         "c": "ready-meals",
         "cf": "low"
+      },
+      "229": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
       },
       "234": {
         "c": "noodles",
@@ -18873,14 +19183,81 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "315": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "319": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "32": {
         "c": "kimchi-sides",
         "cf": "medium"
+      },
+      "320": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "321": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "323": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "324": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "325": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "326": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "327": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "328": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "329": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
       },
       "33": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "330": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "331": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "332": {
+        "c": "noodles",
+        "cf": "high"
       },
       "334": {
         "c": "sauces-seasonings",
@@ -18895,9 +19272,17 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "343": {
+        "c": "beverages",
+        "cf": "medium"
+      },
       "344": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "345": {
+        "c": "snacks-bakery-desserts",
+        "cf": "medium"
       },
       "347": {
         "c": null,
@@ -18914,11 +19299,40 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "352": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "353": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "354": {
         "c": "snacks-bakery-desserts",
         "cf": "medium"
       },
       "355": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "356": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "359": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "362": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "365": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -18932,11 +19346,20 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "383": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "391": {
         "c": "ready-meals",
         "cf": "medium"
       },
       "40": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "405": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -18992,7 +19415,27 @@
         "c": "ready-meals",
         "cf": "low"
       },
+      "441": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "442": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "443": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "444": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "445": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "446": {
         "c": "noodles",
         "cf": "high"
       },
@@ -19004,7 +19447,21 @@
         "c": "noodles",
         "cf": "high"
       },
+      "461": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "467": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "470": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "473": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -19027,6 +19484,10 @@
         "cf": "low"
       },
       "482": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "483": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -19056,6 +19517,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "503": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "505": {
         "c": null,
         "cf": "review",
@@ -19072,6 +19538,11 @@
       "515": {
         "c": "kimchi-sides",
         "cf": "low"
+      },
+      "522": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
       },
       "526": {
         "c": "sauces-seasonings",
@@ -19090,6 +19561,10 @@
         "cf": "high"
       },
       "565": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "575": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -19118,6 +19593,11 @@
         "cf": "review",
         "r": "no_matching_rule"
       },
+      "647": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "655": {
         "c": "seafood-fishcake-dried",
         "cf": "low"
@@ -19143,6 +19623,10 @@
         "c": "noodles",
         "cf": "high"
       },
+      "682": {
+        "c": "snacks-bakery-desserts",
+        "cf": "medium"
+      },
       "700": {
         "c": "ready-meals",
         "cf": "low"
@@ -19151,11 +19635,86 @@
         "c": "ready-meals",
         "cf": "low"
       },
+      "708": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "709": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "710": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "712": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "713": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "715": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "716": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "717": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "718": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "719": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "720": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "723": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "727": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "731": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
       "732": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "733": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "737": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "76": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -19283,6 +19842,10 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "927": {
+        "c": "noodles",
+        "cf": "high"
+      },
       "929": {
         "c": null,
         "cf": "review",
@@ -19292,12 +19855,34 @@
         "c": "noodles",
         "cf": "high"
       },
+      "936": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "937": {
+        "c": "noodles",
+        "cf": "high"
+      },
+      "939": {
+        "c": "snacks-bakery-desserts",
+        "cf": "medium"
+      },
       "944": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
       },
       "945": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "946": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_broad"
+      },
+      "948": {
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
@@ -19330,6 +19915,10 @@
       "97": {
         "c": "ready-meals",
         "cf": "low"
+      },
+      "98": {
+        "c": "sauces-seasonings",
+        "cf": "high"
       },
       "99": {
         "c": "ready-meals",
@@ -19587,6 +20176,10 @@
         "c": "beverages",
         "cf": "high"
       },
+      "12932": {
+        "c": "beverages",
+        "cf": "high"
+      },
       "12934": {
         "c": "beverages",
         "cf": "high"
@@ -19660,10 +20253,6 @@
         "cf": "high"
       },
       "12987": {
-        "c": "beverages",
-        "cf": "high"
-      },
-      "12988": {
         "c": "beverages",
         "cf": "high"
       },
@@ -19799,11 +20388,6 @@
       "13064": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "13071": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
       },
       "13075": {
         "c": "ready-meals",
@@ -20020,6 +20604,10 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "13167": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "13168": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -20084,7 +20672,31 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "13236": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "13237": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "13238": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "13241": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "13242": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "13245": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "13246": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -21258,11 +21870,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "14669": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "14670": {
         "c": "ready-meals",
         "cf": "medium",
@@ -21527,6 +22134,10 @@
         "cf": "high"
       },
       "17273": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "17274": {
         "c": "sauces-seasonings",
         "cf": "high"
       },
@@ -22162,6 +22773,14 @@
         "cf": "review",
         "r": "no_signal"
       },
+      "18264": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "18265": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "18266": {
         "c": null,
         "cf": "review",
@@ -22422,6 +23041,10 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "18346": {
+        "c": "beverages",
+        "cf": "high"
+      },
       "18347": {
         "c": "beverages",
         "cf": "high"
@@ -22648,6 +23271,10 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "18458": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "18460": {
         "c": "ready-meals",
         "cf": "medium",
@@ -22708,6 +23335,11 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
+      "18472": {
+        "c": "ready-meals",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
       "18473": {
         "c": "ready-meals",
         "cf": "medium",
@@ -22749,6 +23381,17 @@
         "r": "broad_store_label_only"
       },
       "18481": {
+        "c": "ready-meals",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
+      "18482": {
+        "c": "ready-meals",
+        "cf": "medium",
+        "h": "non_halal",
+        "r": "broad_store_label_only"
+      },
+      "18483": {
         "c": "ready-meals",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -22804,6 +23447,11 @@
         "c": "ready-meals",
         "cf": "medium",
         "h": "non_halal",
+        "r": "broad_store_label_only"
+      },
+      "18513": {
+        "c": "ready-meals",
+        "cf": "medium",
         "r": "broad_store_label_only"
       },
       "18514": {

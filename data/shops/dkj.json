@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-11-05T02:29:13Z",
-    "product_count": 1306,
-    "discovered_count": 1306,
-    "page_count": 68,
+    "fetched_at": "2026-11-06T02:27:45Z",
+    "product_count": 1309,
+    "discovered_count": 1309,
+    "page_count": 70,
     "price_success_rate": 1.0,
-    "image_count": 1306,
+    "image_count": 1309,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -199,7 +199,7 @@
       "name_clean": "[China] 새송이 버섯 200g",
       "price": 10.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/china-새송이-버섯-200g/12304/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/5cd2aa06af268fe3097ef77ee5c9e9b8.jpg",
       "source_categories": [
@@ -2832,7 +2832,7 @@
       "name_clean": "[DKJ] 등갈비김치찜 1kg (2인분)",
       "price": 73.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/dkj-등갈비김치찜-1kg-2인분/12530/category/46/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/08/돈육갈비-1.jpg",
       "source_categories": [
@@ -3779,7 +3779,7 @@
       "name_clean": "[local] 부추 200g",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local-부추-200g/12627/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/부추.png",
       "source_categories": [
@@ -7241,28 +7241,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13073",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[샘표]  우리엄마돈육장조림 110g",
-      "name_clean": "[샘표] 우리엄마돈육장조림 110g",
-      "price": 20.3,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/샘표-우리엄마돈육장조림-110g/13073/category/26/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/우리엄마-고기장조림.jpg",
-      "source_categories": [
-        "간편식/통조림"
-      ],
-      "category_ids": [
-        "ready-meals"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13075",
       "source_variant_id": null,
       "variant_name": null,
@@ -7300,6 +7278,28 @@
       ],
       "category_ids": [
         "ready-meals"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13079",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[샘표] 진간장 15L",
+      "name_clean": "[샘표] 진간장 15L",
+      "price": 169.05,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/샘표-진간장-15l/13079/category/50/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/2018/10/샘표진간장-1.jpg",
+      "source_categories": [
+        "장류/소스/양념/분말/기름"
+      ],
+      "category_ids": [
+        "sauces"
       ],
       "expiry_date": null,
       "promotion_label": null,
@@ -9029,6 +9029,28 @@
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/일가집-김밥용양념우엉내수용-1kg/13299/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202608/aa907e2d6fd0a4e4a29121774fe8be07.jpg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13301",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[일가집] 통통단무지(내수용) 500g",
+      "name_clean": "[일가집] 통통단무지(내수용) 500g",
+      "price": 27.84,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/일가집-통통단무지내수용-500g/13301/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202505/4c8c29fc8ed29ea10a609d1ff0ff4272.jpg",
       "source_categories": [
         "채소/과일/절임류/두부/묵"
       ],
@@ -11420,7 +11442,7 @@
       "name_clean": "[해태] 홈런볼 /초코맛 46g (내수용)",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/해태-홈런볼-초코맛-46g-내수용/13526/category/52/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/홈런볼.jpg",
       "source_categories": [
@@ -13958,6 +13980,28 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14218",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 부추김치 500g & 1kg",
+      "name_clean": "[DKJ] 부추김치 500g & 1kg",
+      "price": 5.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-부추김치-500g-1kg/14218/category/46/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/6af7db48dbff42ece2301be39e69f89f.jpg",
+      "source_categories": [
+        "김치/반찬/국/전/튀김/김밥/죽"
+      ],
+      "category_ids": [
+        "ready-meals"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14221",
       "source_variant_id": null,
       "variant_name": null,
@@ -15551,6 +15595,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "14392",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[롯데] 빈츠 102g (내수용)",
+      "name_clean": "[롯데] 빈츠 102g (내수용)",
+      "price": 17.84,
+      "compare_at_price": null,
+      "availability": "out_of_stock",
+      "url": "https://dkjfooduae.ae/product/롯데-빈츠-102g-내수용/14392/category/52/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/d92c9f3ef95d02fde599340d671b3658.jpg",
+      "source_categories": [
+        "과자/빵/차/음료/아이스크림"
+      ],
+      "category_ids": [
+        "snacks",
+        "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "14396",
       "source_variant_id": null,
       "variant_name": null,
@@ -16074,7 +16141,7 @@
       "name_clean": "[China] 시금치 200g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/china-시금치-200g/14462/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/896071e2fa002b4b07412f12e2a12e15.jpg",
       "source_categories": [
@@ -16869,7 +16936,7 @@
       "name_clean": "[Brazil] 돈육등심 500g(탕수육)",
       "price": 22.5,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/brazil-돈육등심-500g탕수육/14526/category/51/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/4b7aef93db82e11d32e12ddb52aa2433.jpg",
       "source_categories": [
@@ -19253,7 +19320,7 @@
       "name_clean": "[청정원] 햇살담은 씨간장 양조간장 840ml",
       "price": 19.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/청정원-햇살담은-씨간장-양조간장-840ml/14804/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202401/1d139b662760868edc6a8b1f60acab7f.jpg",
       "source_categories": [
@@ -20247,7 +20314,7 @@
       "name_clean": "[사조]주부초밥짱 480g",
       "price": 36.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/사조주부초밥짱-480g/14894/category/49/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202403/95640f738d1d9a0686b3ed5d070695f7.jpg",
       "source_categories": [
@@ -26667,28 +26734,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "15693",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[매일] 맛있는진간장 15L",
-      "name_clean": "[매일] 맛있는진간장 15L",
-      "price": 146.64,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/매일-맛있는진간장-15l/15693/category/50/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202510/470b161531a43a62b25f4e38843d7d50.jpg",
-      "source_categories": [
-        "장류/소스/양념/분말/기름"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "15695",
       "source_variant_id": null,
       "variant_name": null,
@@ -27393,6 +27438,28 @@
       ],
       "category_ids": [
         "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15769",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[해나루] 당진해나루쌀조합 삼광 10kg",
+      "name_clean": "[해나루] 당진해나루쌀조합 삼광 10kg",
+      "price": 228.81,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/해나루-당진해나루쌀조합-삼광-10kg/15769/category/27/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202604/bb40b6135cd9a50518505eaafa8c600b.jpg",
+      "source_categories": [
+        "쌀/잡곡/떡"
+      ],
+      "category_ids": [
+        "rice-grains"
       ],
       "expiry_date": null,
       "promotion_label": null,

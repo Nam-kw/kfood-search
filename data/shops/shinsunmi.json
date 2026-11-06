@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-11-05T02:29:13Z",
-    "product_count": 889,
-    "discovered_count": 889,
-    "page_count": 45,
+    "fetched_at": "2026-11-06T02:27:45Z",
+    "product_count": 903,
+    "discovered_count": 903,
+    "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 889,
+    "image_count": 903,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 875/889 from 25 categories"
+      "source_categories 889/903 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 889,
-        "canonical_rows": 889,
-        "observed_products": 889,
-        "applied_products": 889,
-        "applied_rows": 889,
+        "canonical_products": 903,
+        "canonical_rows": 903,
+        "observed_products": 903,
+        "applied_products": 903,
+        "applied_rows": 903,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.964,
-        "last_attempt_at": "2026-11-05T02:42:31Z",
-        "last_success_at": "2026-11-05T02:42:31Z",
+        "hangul_ratio": 0.9646,
+        "last_attempt_at": "2026-11-06T02:41:04Z",
+        "last_success_at": "2026-11-06T02:41:04Z",
         "last_error": null
       }
     }
@@ -1102,7 +1102,7 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0019-dongsuh-brown-rice-green-tea-hyunmi-nokcha-15g50t-12926",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12479/image_1024/%5BGR-BEV-0019%5D%20DONGSUH%20Brown%20Rice%20Green%20Tea%20%E2%80%93%20Hyunmi%20Nokcha%20(1.5G*50T)?unique=1710fe0",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12479/image_1024/%5BGR-BEV-0019%5D%20DONGSUH%20Brown%20Rice%20Green%20Tea%20%E2%80%93%20Hyunmi%20Nokcha%20(1.5G*50T)?unique=0c62e3b",
       "source_categories": [
         "Drinks & Beverages"
       ],
@@ -1239,6 +1239,31 @@
       ],
       "localized_names": {
         "ko": "동서 맥심카누 다크로스트 아메리카노 (미니) 90G (0.9G*100T)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "12932",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGSUH Instant Coffee – Kanu Mild 90G",
+      "name_clean": "DONGSUH Instant Coffee – Kanu Mild 90G",
+      "price": 120.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0025-dongsuh-instant-coffee-kanu-mild-90g-12932",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12485/image_1024/%5BGR-BEV-0025%5D%20DONGSUH%20Instant%20Coffee%20%E2%80%93%20Kanu%20Mild%2090G?unique=432e639",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "동서 맥심카누 마일드로스트 아메리카노(미니) 90G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1719,32 +1744,6 @@
       ],
       "localized_names": {
         "ko": "웅진 하늘보리 500ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12988",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "WOONGJIN Soft Plum Drink 180ML (Exp: 5-Nov-2026)",
-      "name_clean": "WOONGJIN Soft Plum Drink 180ML (Exp: 5-Nov-2026)",
-      "price": 6.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0081-woongjin-soft-plum-drink-180ml-exp-5-nov-2026-12988",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12541/image_1024/%5BGR-BEV-0081%5D%20WOONGJIN%20Soft%20Plum%20Drink%20180ML%20(Exp:%205-Nov-2026)?unique=772c562",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "웅진 초록매실 180ml (Exp: 5-Nov-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2554,32 +2553,6 @@
       ],
       "localized_names": {
         "ko": "오대감 진한참기름(PET/깨분100%) 1.8L"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13071",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HY Instant Cup Teokpokki – Cheese Rose 140G (Exp :5-Nov-2026)",
-      "name_clean": "HY Instant Cup Teokpokki – Cheese Rose 140G (Exp :5-Nov-2026)",
-      "price": 14.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0007-hy-instant-cup-teokpokki-cheese-rose-140g-exp-5-nov-2026-13071",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12624/image_1024/%5BGR-RAMEN-0007%5D%20HY%20Instant%20Cup%20Teokpokki%20%E2%80%93%20Cheese%20Rose%20140G%20(Exp%20:5-Nov-2026)?unique=7ca826e",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "hy-세븐틴 컵떡볶이(치즈로제) 140G (Exp:5-Nov-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3902,6 +3875,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13167",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Sweet Potato Snack 83G (Domestic)",
+      "name_clean": "NONGSHIM Sweet Potato Snack 83G (Domestic)",
+      "price": 8.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0023-nongshim-sweet-potato-snack-83g-domestic-13167",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12720/image_1024/%5BGR-SNACK-0023%5D%20NONGSHIM%20Sweet%20Potato%20Snack%2083G%20(Domestic)?unique=3c64c24",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "농심 고구마깡 83G (내수용)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13168",
       "source_variant_id": null,
       "variant_name": null,
@@ -4303,6 +4301,81 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "13236",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Snack – Turtle Chip Choco 120G",
+      "name_clean": "ORION Snack – Turtle Chip Choco 120G",
+      "price": 14.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0092-orion-snack-turtle-chip-choco-120g-13236",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12789/image_1024/%5BGR-SNACK-0092%5D%20ORION%20Snack%20%E2%80%93%20Turtle%20Chip%20Choco%20120G%20?unique=3d0354d",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "오리온 꼬북칩(초코츄러스) 120G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13237",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Potato Chip – Yegam Original 64G",
+      "name_clean": "ORION Potato Chip – Yegam Original 64G",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0093-orion-potato-chip-yegam-original-64g-13237",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12790/image_1024/%5BGR-SNACK-0093%5D%20ORION%20Potato%20Chip%20%E2%80%93%20Yegam%20Original%2064G?unique=540f1a2",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "오리온 예감(오리지널) 64G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13238",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Sweet Biscuits – Yegam Cheese 64G",
+      "name_clean": "ORION Sweet Biscuits – Yegam Cheese 64G",
+      "price": 8.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0094-orion-sweet-biscuits-yegam-cheese-64g-13238",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12791/image_1024/%5BGR-SNACK-0094%5D%20ORION%20Sweet%20Biscuits%20%E2%80%93%20Yegam%20Cheese%2064G?unique=a692053",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "오리온 예감(치즈그라탕) 64G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "13241",
       "source_variant_id": null,
       "variant_name": null,
@@ -4321,6 +4394,81 @@
       ],
       "localized_names": {
         "ko": "오리온 통아몬드 90G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13242",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Sweet Pie – Fresh Berry 336G",
+      "name_clean": "ORION Sweet Pie – Fresh Berry 336G",
+      "price": 35.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0098-orion-sweet-pie-fresh-berry-336g-13242",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12795/image_1024/%5BGR-SNACK-0098%5D%20ORION%20Sweet%20Pie%20%E2%80%93%20Fresh%20Berry%20336G?unique=45f67dd",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "오리온 후레쉬베리 12P 336G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13245",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Snack – Squid Peanuts 98G",
+      "name_clean": "ORION Snack – Squid Peanuts 98G",
+      "price": 6.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0101-orion-snack-squid-peanuts-98g-13245",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12798/image_1024/%5BGR-SNACK-0101%5D%20ORION%20Snack%20%E2%80%93%20Squid%20Peanuts%2098G?unique=5c055e6",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "오리온 오징어땅콩 98G"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "13246",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Swingchip Gochujang 60G",
+      "name_clean": "ORION Swingchip Gochujang 60G",
+      "price": 9.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0102-orion-swingchip-gochujang-60g-13246",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12799/image_1024/%5BGR-SNACK-0102%5D%20ORION%20Swingchip%20Gochujang%2060G?unique=35ae9e5",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오리온 스윙칩(볶음고추장맛) 60G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -11099,32 +11247,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14669",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G (Exp: 5-Nov-2026)",
-      "name_clean": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G (Exp: 5-Nov-2026)",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043070409-nongshim-shin-ramyun-stir-fry-tom-yum-130g-exp-5-nov-2026-14669",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14222/image_1024/%5B8801043070409%5D%20NONGSHIM%20Shin%20Ramyun%20Stir%20Fry%20Tom%20Yum%20130G%20(Exp:%205-Nov-2026)?unique=5808c01",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Promotion"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 볶음면 똠얌맛 130g (Exp: 5-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043070409",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14670",
       "source_variant_id": null,
       "variant_name": null,
@@ -11233,7 +11355,7 @@
       "name_clean": "SAMYANG Buldak Ramen Carbonara 130G",
       "price": 7.2,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801073113893-samyang-buldak-ramen-carbonara-130g-14681",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14234/image_1024/%5B8801073113893%5D%20SAMYANG%20Buldak%20Ramen%20Carbonara%20130G?unique=26aa031",
       "source_categories": [
@@ -11258,7 +11380,7 @@
       "name_clean": "NONGSHIM Shin Ramyun 120G (Halal)",
       "price": 5.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/nongshim-shin-ramyun-120g-14804",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/14357/image_1024/%5B031146150601%5D%20NONGSHIM%20Shin%20Ramyun%20120G%20(Halal)?unique=c621f11",
       "source_categories": [
@@ -12662,6 +12784,31 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007642925",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "17274",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAJO SHABU SHABU STOCK 80G",
+      "name_clean": "SAJO SHABU SHABU STOCK 80G",
+      "price": 7.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801039002025-sajo-shabu-shabu-stock-80g-17274",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16809/image_1024/%5B8801039002025%5D%20SAJO%20SHABU%20SHABU%20STOCK%2080G?unique=9996a8f",
+      "source_categories": [
+        "Sauces & Cooking Ingredients"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "사조 샤브샤브 육수 80g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801039002025",
       "price_status": "valid"
     },
     {
@@ -16317,6 +16464,56 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18264",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Gamja Potato Gratin Flavor 95g",
+      "name_clean": "ORION Gamja Potato Gratin Flavor 95g",
+      "price": 14.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801117180409-orion-gamja-potato-gratin-flavor-95g-18264",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17799/image_1024/%5B8801117180409%5D%20ORION%20Gamja%20Potato%20Gratin%20Flavor%2095g%20?unique=1f1e4c3",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "오리온 오감자 감자그라탕맛 95g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801117180409",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18265",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "ORION Wang Goraebap Stir-Fried Seasoning Flavor 56g",
+      "name_clean": "ORION Wang Goraebap Stir-Fried Seasoning Flavor 56g",
+      "price": 6.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801117268206-orion-wang-goraebap-stir-fried-seasoning-flavor-56g-18265",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17800/image_1024/%5B8801117268206%5D%20ORION%20Wang%20Goraebap%20Stir-Fried%20Seasoning%20Flavor%2056g?unique=9790ee0",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "localized_names": {
+        "ko": "오리온 왕고래밥 볶음양념맛 56g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801117268206",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18266",
       "source_variant_id": null,
       "variant_name": null,
@@ -16394,7 +16591,7 @@
       "variant_name": null,
       "name_raw": "HAITAI Calbee Baked Onion Snack 60g (Exp: 6-Nov-2026)",
       "name_clean": "HAITAI Calbee Baked Onion Snack 60g (Exp: 6-Nov-2026)",
-      "price": 3.25,
+      "price": 6.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801019611049-haitai-calbee-baked-onion-snack-60g-exp-6-nov-2026-18273",
@@ -17880,6 +18077,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18346",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "DONGSUH Barley Tea 150g (10g*15 Tea Bags)",
+      "name_clean": "DONGSUH Barley Tea 150g (10g*15 Tea Bags)",
+      "price": 12.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801037001808-dongsuh-barley-tea-150g-10g15-tea-bags-18346",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17881/image_1024/%5B8801037001808%5D%20DONGSUH%20Barley%20Tea%20150g%20(10g*15%20Tea%20Bags)?unique=79cc8dd",
+      "source_categories": [
+        "Drinks & Beverages"
+      ],
+      "category_ids": [
+        "drinks"
+      ],
+      "localized_names": {
+        "ko": "동서 보리차 150g (10g*15티백)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801037001808",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18347",
       "source_variant_id": null,
       "variant_name": null,
@@ -19230,6 +19452,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18458",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
+      "name_clean": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g",
+      "price": 6.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043031417-nongshim-jjolbyeong-snack-bbq-flavor-82g-18458",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17993/image_1024/%5B8801043031417%5D%20NONGSHIM%20Jjolbyeong%20Snack%20BBQ%20Flavor%2082g?unique=ed34973",
+      "source_categories": [
+        "Snacks & Sweets"
+      ],
+      "category_ids": [
+        "snacks"
+      ],
+      "localized_names": {
+        "ko": "농심 쫄병스낵 바베큐맛 82g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043031417",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18460",
       "source_variant_id": null,
       "variant_name": null,
@@ -19532,6 +19779,32 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18472",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Shin Ramyun Stir-Fry Multi Pack 524g",
+      "name_clean": "NONGSHIM Shin Ramyun Stir-Fry Multi Pack 524g",
+      "price": 24.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043061605-nongshim-shin-ramyun-stir-fry-multi-pack-524g-18472",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18007/image_1024/%5B8801043061605%5D%20NONGSHIM%20Shin%20Ramyun%20Stir-Fry%20Multi%20Pack%20524g?unique=d1988b3",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Newly Arrived Products"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "농심 신라면 볶음면 멀티팩 524g (내수용)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043061605",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18473",
       "source_variant_id": null,
       "variant_name": null,
@@ -19759,6 +20032,59 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043015011",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18482",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g",
+      "name_clean": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g",
+      "price": 32.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801073143920-samyang-beef-pork-bone-broth-ramyun-multi-pack-550g-18482",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18017/image_1024/%5B8801073143920%5D%20SAMYANG%20Beef%20%26%20Pork%20Bone%20Broth%20Ramyun%20Multi%20Pack%20550g?unique=95e0412",
+      "source_categories": [
+        "Instant & Ready Meals",
+        "Newly Arrived Products"
+      ],
+      "category_ids": [
+        "noodles",
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "삼양 우돈사골곰탕면 멀티팩 550g (내수용)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801073143920",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18483",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "PALDO Teumsae Ramyun Red Pepper Rice Cake Flavor Multi Pack 600g",
+      "name_clean": "PALDO Teumsae Ramyun Red Pepper Rice Cake Flavor Multi Pack 600g",
+      "price": 35.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801128508865-paldo-teumsae-ramyun-red-pepper-rice-cake-flavor-multi-pack-600g-18483",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18018/image_1024/%5B8801128508865%5D%20PALDO%20Teumsae%20Ramyun%20Red%20Pepper%20Rice%20Cake%20Flavor%20Multi%20Pack%20600g?unique=cc631f5",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles",
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "팔도 틈새라면 빨계떡 멀티팩 600g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801128508865",
       "price_status": "valid"
     },
     {
@@ -20017,6 +20343,31 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801043016117",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18513",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "NONGSHIM Tempura Udon Big Bowl Noodles 115g",
+      "name_clean": "NONGSHIM Tempura Udon Big Bowl Noodles 115g",
+      "price": 9.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801043016070-nongshim-tempura-udon-big-bowl-noodles-115g-18513",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18048/image_1024/%5B8801043016070%5D%20NONGSHIM%20Tempura%20Udon%20Big%20Bowl%20Noodles%20115g?unique=249a745",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "noodles"
+      ],
+      "localized_names": {
+        "ko": "농심 튀김우동 큰사발면 115g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801043016070",
       "price_status": "valid"
     },
     {
