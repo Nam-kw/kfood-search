@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-11-06T02:27:45Z",
-    "product_count": 903,
-    "discovered_count": 903,
+    "fetched_at": "2026-11-07T01:56:40Z",
+    "product_count": 901,
+    "discovered_count": 901,
     "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 903,
+    "image_count": 901,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 889/903 from 25 categories"
+      "source_categories 887/901 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 903,
-        "canonical_rows": 903,
-        "observed_products": 903,
-        "applied_products": 903,
-        "applied_rows": 903,
+        "canonical_products": 901,
+        "canonical_rows": 901,
+        "observed_products": 901,
+        "applied_products": 901,
+        "applied_rows": 901,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9646,
-        "last_attempt_at": "2026-11-06T02:41:04Z",
-        "last_success_at": "2026-11-06T02:41:04Z",
+        "hangul_ratio": 0.9645,
+        "last_attempt_at": "2026-11-07T02:09:36Z",
+        "last_success_at": "2026-11-07T02:09:36Z",
         "last_error": null
       }
     }
@@ -1401,7 +1401,7 @@
       "variant_name": null,
       "name_raw": "LOTTECHILSUNG Soft Coffee Drink – Cantata Sweet Americano 175ML (Exp: 7-Nov-2026)",
       "name_clean": "LOTTECHILSUNG Soft Coffee Drink – Cantata Sweet Americano 175ML (Exp: 7-Nov-2026)",
-      "price": 2.75,
+      "price": 5.5,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-bev-0042-lottechilsung-soft-coffee-drink-cantata-sweet-americano-175ml-exp-7-nov-2026-12949",
@@ -12250,31 +12250,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17229",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "IK FOOD Pyeongyang Cold Noodles 1kg",
-      "name_clean": "IK FOOD Pyeongyang Cold Noodles 1kg",
-      "price": 28.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/pyeongyang-naengmyeon-cold-noodles-1kg-uae-17229",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16764/image_1024/%5B8809171362076%5D%20IK%20FOOD%20Pyeongyang%20Cold%20Noodles%201kg?unique=7b30db9",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "평양냉면 1kg"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17230",
       "source_variant_id": null,
       "variant_name": null,
@@ -13974,7 +13949,7 @@
       "name_clean": "BEKSUL Hot Cake Mix 1kg",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801007150321-beksul-hot-cake-mix-1kg-17691",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/17226/image_1024/%5B8801007150321%5D%20BEKSUL%20Hot%20Cake%20Mix%201kg?unique=ae7077d",
       "source_categories": [
@@ -16586,32 +16561,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18273",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Calbee Baked Onion Snack 60g (Exp: 6-Nov-2026)",
-      "name_clean": "HAITAI Calbee Baked Onion Snack 60g (Exp: 6-Nov-2026)",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801019611049-haitai-calbee-baked-onion-snack-60g-exp-6-nov-2026-18273",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17808/image_1024/%5B8801019611049%5D%20HAITAI%20Calbee%20Baked%20Onion%20Snack%2060g%20(Exp:%206-Nov-2026)?unique=56069e9",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "해태 칼비 구운양파 60g (Exp: 6-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801019611049",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18276",
       "source_variant_id": null,
       "variant_name": null,
@@ -18904,7 +18853,7 @@
       "name_clean": "BIBIGO Spicy Beef Soup (Yukgaejang) 500g",
       "price": 24.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801007526515-bibigo-spicy-beef-soup-yukgaejang-500g-18422",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/17957/image_1024/%5B8801007526515%5D%20BIBIGO%20Spicy%20Beef%20Soup%20(Yukgaejang)%20500g?unique=ca6a035",
       "source_categories": [
