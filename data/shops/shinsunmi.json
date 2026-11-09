@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-11-08T01:27:47Z",
-    "product_count": 908,
-    "discovered_count": 908,
+    "fetched_at": "2026-11-09T01:44:33Z",
+    "product_count": 903,
+    "discovered_count": 903,
     "page_count": 46,
     "price_success_rate": 1.0,
-    "image_count": 908,
+    "image_count": 903,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 895/908 from 25 categories"
+      "source_categories 891/903 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 908,
-        "canonical_rows": 908,
-        "observed_products": 908,
-        "applied_products": 908,
-        "applied_rows": 908,
+        "canonical_products": 903,
+        "canonical_rows": 903,
+        "observed_products": 903,
+        "applied_products": 903,
+        "applied_rows": 903,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9648,
-        "last_attempt_at": "2026-11-08T01:40:37Z",
-        "last_success_at": "2026-11-08T01:40:37Z",
+        "hangul_ratio": 0.9646,
+        "last_attempt_at": "2026-11-09T01:57:52Z",
+        "last_success_at": "2026-11-09T01:57:52Z",
         "last_error": null
       }
     }
@@ -757,31 +757,6 @@
       ],
       "localized_names": {
         "ko": "일미 쫄깃무말랭이 500G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "12892",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "ILMI Seasoned Black Bean 500G",
-      "name_clean": "ILMI Seasoned Black Bean 500G",
-      "price": 36.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/ch-kmchi-0032-ilmi-seasoned-black-bean-500g-12892",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12445/image_1024/%5BCH-KMCHI-0032%5D%20ILMI%20Seasoned%20Black%20Bean%20500G?unique=21a64b4",
-      "source_categories": [
-        "Kimchi & Side Dishes"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "일미 콩자반 500G"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1752,21 +1727,22 @@
       "source_product_id": "12993",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "WOONGJIN Soft Grape Drink 180ML",
-      "name_clean": "WOONGJIN Soft Grape Drink 180ML",
-      "price": 6.0,
+      "name_raw": "WOONGJIN Soft Grape Drink 180ML (Exp: 10-December-2026)",
+      "name_clean": "WOONGJIN Soft Grape Drink 180ML (Exp: 10-December-2026)",
+      "price": 4.2,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0086-woongjin-soft-grape-drink-180ml-12993",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12546/image_1024/%5BGR-BEV-0086%5D%20WOONGJIN%20Soft%20Grape%20Drink%20180ML?unique=65067e6",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0086-woongjin-soft-grape-drink-180ml-exp-10-december-2026-12993",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12546/image_1024/%5BGR-BEV-0086%5D%20WOONGJIN%20Soft%20Grape%20Drink%20180ML%20(Exp:%2010-December-2026)?unique=75b5bc3",
       "source_categories": [
-        "Drinks & Beverages"
+        "Drinks & Beverages",
+        "Promotion"
       ],
       "category_ids": [
         "drinks"
       ],
       "localized_names": {
-        "ko": "웅진 자연은 포도 180ml"
+        "ko": "웅진 자연은 포도 180ml (Exp: 10-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -1777,21 +1753,22 @@
       "source_product_id": "12997",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "WOONGJIN Soft Grape Drink 500ML",
-      "name_clean": "WOONGJIN Soft Grape Drink 500ML",
-      "price": 9.9,
+      "name_raw": "WOONGJIN Soft Grape Drink 500ML (Exp: 1-December-2026)",
+      "name_clean": "WOONGJIN Soft Grape Drink 500ML (Exp: 1-December-2026)",
+      "price": 4.95,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0090-woongjin-soft-grape-drink-500ml-12997",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12550/image_1024/%5BGR-BEV-0090%5D%20WOONGJIN%20Soft%20Grape%20Drink%20500ML?unique=1710fe0",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0090-woongjin-soft-grape-drink-500ml-exp-1-december-2026-12997",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12550/image_1024/%5BGR-BEV-0090%5D%20WOONGJIN%20Soft%20Grape%20Drink%20500ML%20(Exp:%201-December-2026)?unique=4ab2cea",
       "source_categories": [
-        "Drinks & Beverages"
+        "Drinks & Beverages",
+        "Promotion"
       ],
       "category_ids": [
         "drinks"
       ],
       "localized_names": {
-        "ko": "웅진 자연은 포도 500ML"
+        "ko": "웅진 자연은 포도 500ML (Exp: 1-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2565,12 +2542,15 @@
       "variant_name": null,
       "name_raw": "OTTOGI Ramyun Sari 110G",
       "name_clean": "OTTOGI Ramyun Sari 110G",
-      "price": 2.5,
+      "price": 1.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-rice-0001-ottogi-ramyun-sari-110g-13079",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12632/image_1024/%5BGR-RICE-0001%5D%20OTTOGI%20Ramyun%20Sari%20110G?unique=cd97bbc",
-      "source_categories": [],
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12632/image_1024/%5BGR-RICE-0001%5D%20OTTOGI%20Ramyun%20Sari%20110G?unique=2a70b93",
+      "source_categories": [
+        "Noodles & Grains",
+        "Promotion"
+      ],
       "category_ids": [
         "noodles"
       ],
@@ -3801,21 +3781,22 @@
       "source_product_id": "13162",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Chip Potato Original 60g",
-      "name_clean": "NONGSHIM Chip Potato Original 60g",
-      "price": 8.0,
+      "name_raw": "NONGSHIM Chip Potato Original 60g (Exp: 14-Dec-2026)",
+      "name_clean": "NONGSHIM Chip Potato Original 60g (Exp: 14-Dec-2026)",
+      "price": 5.6,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0018-nongshim-chip-potato-original-60g-13162",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12715/image_1024/%5BGR-SNACK-0018%5D%20NONGSHIM%20Chip%20Potato%20Original%2060g?unique=4224975",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0018-nongshim-chip-potato-original-60g-exp-14-dec-2026-13162",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12715/image_1024/%5BGR-SNACK-0018%5D%20NONGSHIM%20Chip%20Potato%20Original%2060g%20(Exp:%2014-Dec-2026)?unique=4dfdcd3",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 칩포테이토 오리지널 60g (내수용)"
+        "ko": "농심 칩포테이토 오리지널 60g (내수용) (Exp: 14-Dec-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3826,21 +3807,22 @@
       "source_product_id": "13164",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Mini Shrimp Crackers 30G*4EA",
-      "name_clean": "NONGSHIM Mini Shrimp Crackers 30G*4EA",
-      "price": 14.6,
+      "name_raw": "NONGSHIM Mini Shrimp Crackers 30G*4EA (Exp: 17-November-2026)",
+      "name_clean": "NONGSHIM Mini Shrimp Crackers 30G*4EA (Exp: 17-November-2026)",
+      "price": 4.95,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0020-nongshim-mini-shrimp-crackers-30g4ea-13164",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12717/image_1024/%5BGR-SNACK-0020%5D%20NONGSHIM%20Mini%20Shrimp%20Crackers%2030G*4EA?unique=143e9f7",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0020-nongshim-mini-shrimp-crackers-30g4ea-exp-17-november-2026-13164",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12717/image_1024/%5BGR-SNACK-0020%5D%20NONGSHIM%20Mini%20Shrimp%20Crackers%2030G*4EA%20(Exp:%2017-November-2026)?unique=3e88ade",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 미니새우깡 30G*4 (내수용)"
+        "ko": "농심 미니새우깡 30G*4 (내수용) (Exp: 17-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3976,21 +3958,22 @@
       "source_product_id": "13182",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Oksusu 134G",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Oksusu 134G",
-      "price": 15.9,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Oksusu 134G (Exp: 28-November-2026)",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Oksusu 134G (Exp: 28-November-2026)",
+      "price": 7.95,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0038-lotte-snack-kkokkalcorn-oksusu-134g-13182",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12735/image_1024/%5BGR-SNACK-0038%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Oksusu%20134G?unique=4255e11",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0038-lotte-snack-kkokkalcorn-oksusu-134g-exp-28-november-2026-13182",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12735/image_1024/%5BGR-SNACK-0038%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Oksusu%20134G%20(Exp:%2028-November-2026)?unique=5699890",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 꼬깔콘(군옥수수맛) 134G"
+        "ko": "롯데 꼬깔콘(군옥수수맛) 134G (Exp: 28-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4001,21 +3984,22 @@
       "source_product_id": "13183",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Spicy 134G",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Spicy 134G",
-      "price": 16.5,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Spicy 134G (Exp: 13-November-2026)",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Spicy 134G (Exp: 13-November-2026)",
+      "price": 8.25,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0039-lotte-snack-kkokkalcorn-spicy-134g-13183",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12736/image_1024/%5BGR-SNACK-0039%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Spicy%20134G?unique=9f35b8b",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0039-lotte-snack-kkokkalcorn-spicy-134g-exp-13-november-2026-13183",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12736/image_1024/%5BGR-SNACK-0039%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Spicy%20134G%20(Exp:%2013-November-2026)?unique=56a20b0",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 꼬깔콘(매콤달콤맛) 134G"
+        "ko": "롯데 꼬깔콘(매콤달콤맛) 134G (Exp: 13-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4176,21 +4160,22 @@
       "source_product_id": "13194",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Snack – Kkokkalcorn Mecom 67G",
-      "name_clean": "LOTTE Snack – Kkokkalcorn Mecom 67G",
-      "price": 8.3,
+      "name_raw": "LOTTE Snack – Kkokkalcorn Mecom 67G (Exp: 27-November-2026)",
+      "name_clean": "LOTTE Snack – Kkokkalcorn Mecom 67G (Exp: 27-November-2026)",
+      "price": 4.15,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0050-lotte-snack-kkokkalcorn-mecom-67g-13194",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12747/image_1024/%5BGR-SNACK-0050%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Mecom%2067G?unique=079f870",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0050-lotte-snack-kkokkalcorn-mecom-67g-exp-27-november-2026-13194",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12747/image_1024/%5BGR-SNACK-0050%5D%20LOTTE%20Snack%20%E2%80%93%20Kkokkalcorn%20Mecom%2067G%20(Exp:%2027-November-2026)?unique=c1dad6d",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 꼬깔콘(매콤달콤한맛) 67G"
+        "ko": "롯데 꼬깔콘(매콤달콤한맛) 67G (Exp: 27-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4552,21 +4537,22 @@
       "source_product_id": "13266",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G",
-      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G",
-      "price": 14.0,
+      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G (Exp: 28-December-2026)",
+      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed Laver 60G (Exp: 28-December-2026)",
+      "price": 9.8,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0122-shinsunmi-roasted-seasoned-seaweed-laver-60g-13266",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12819/image_1024/%5BGR-SNACK-0122%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20Laver%2060G?unique=a18a0d2",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0122-shinsunmi-roasted-seasoned-seaweed-laver-60g-exp-28-december-2026-13266",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12819/image_1024/%5BGR-SNACK-0122%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20Laver%2060G%20(Exp:%2028-December-2026)?unique=de0e0dd",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "seaweed"
       ],
       "localized_names": {
-        "ko": "신선미 파래돌자반 60G"
+        "ko": "신선미 파래돌자반 60G (Exp: 28-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4577,21 +4563,22 @@
       "source_product_id": "13268",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed – Pollack & Anchovy 60G",
-      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed – Pollack & Anchovy 60G",
-      "price": 14.0,
+      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed – Pollack & Anchovy 60G (Exp: 28-December-2026)",
+      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed – Pollack & Anchovy 60G (Exp: 28-December-2026)",
+      "price": 9.8,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0124-shinsunmi-roasted-seasoned-seaweed-pollack-anchovy-60g-13268",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12821/image_1024/%5BGR-SNACK-0124%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%20Pollack%20%26%20Anchovy%2060G?unique=e262cc0",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0124-shinsunmi-roasted-seasoned-seaweed-pollack-anchovy-60g-exp-28-december-2026-13268",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12821/image_1024/%5BGR-SNACK-0124%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%20Pollack%20%26%20Anchovy%2060G%20(Exp:%2028-December-2026)?unique=ba8714a",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "seaweed"
       ],
       "localized_names": {
-        "ko": "신선미 파래돌자반 (황태랑 멸치랑) 60G"
+        "ko": "신선미 파래돌자반 (황태랑 멸치랑) 60G (Exp: 28-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -4602,14 +4589,15 @@
       "source_product_id": "13273",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G",
-      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G",
-      "price": 14.0,
+      "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G (Exp: 28-December-2026)",
+      "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G (Exp: 28-December-2026)",
+      "price": 9.8,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0129-shinsunmi-roasted-seasoned-seaweed-spicy-60g-13273",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12826/image_1024/%5BGR-SNACK-0129%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%20Spicy%2060G?unique=42b2d3e",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0129-shinsunmi-roasted-seasoned-seaweed-spicy-60g-exp-28-december-2026-13273",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12826/image_1024/%5BGR-SNACK-0129%5D%20SHINSUNMI%20Roasted%20%26%20Seasoned%20Seaweed%20%E2%80%93%20Spicy%2060G%20(Exp:%2028-December-2026)?unique=bbc6666",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
@@ -5074,21 +5062,22 @@
       "source_product_id": "13377",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Jardin Café Real Mango Ade 230ml",
-      "name_clean": "Jardin Café Real Mango Ade 230ml",
-      "price": 5.5,
+      "name_raw": "Jardin Café Real Mango Ade 230ml (Exp: 17-December-2026)",
+      "name_clean": "Jardin Café Real Mango Ade 230ml (Exp: 17-December-2026)",
+      "price": 3.85,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0143-jardin-cafe-real-mango-ade-230ml-13377",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12930/image_1024/%5BGR-BEV-0143%5D%20Jardin%20Caf%C3%A9%20Real%20Mango%20Ade%20230ml?unique=811a022",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0143-jardin-cafe-real-mango-ade-230ml-exp-17-december-2026-13377",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12930/image_1024/%5BGR-BEV-0143%5D%20Jardin%20Caf%C3%A9%20Real%20Mango%20Ade%20230ml%20(Exp:%2017-December-2026)?unique=d14933c",
       "source_categories": [
-        "Drinks & Beverages"
+        "Drinks & Beverages",
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "쟈뎅 까페리얼 망고에이드 230ml"
+        "ko": "쟈뎅 까페리얼 망고에이드 230ml (Exp: 17-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -6192,21 +6181,22 @@
       "source_product_id": "13439",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Chan Olive Oil Seasoned Laver 9P",
-      "name_clean": "Chan Olive Oil Seasoned Laver 9P",
-      "price": 16.5,
+      "name_raw": "Chan Olive Oil Seasoned Laver 9P (Exp: 25-December-2026)",
+      "name_clean": "Chan Olive Oil Seasoned Laver 9P (Exp: 25-December-2026)",
+      "price": 13.2,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0154-chan-olive-oil-seasoned-laver-9p-13439",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12992/image_1024/%5BGR-SNACK-0154%5D%20Chan%20Olive%20Oil%20Seasoned%20Laver%209P?unique=fdd1a9d",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0154-chan-olive-oil-seasoned-laver-9p-exp-25-december-2026-13439",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12992/image_1024/%5BGR-SNACK-0154%5D%20Chan%20Olive%20Oil%20Seasoned%20Laver%209P%20(Exp:%2025-December-2026)?unique=35dd2db",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "seaweed"
       ],
       "localized_names": {
-        "ko": "찬 올리브김 도시락 9단"
+        "ko": "찬 올리브김 도시락 9단 (Exp: 25-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -6379,31 +6369,6 @@
       ],
       "localized_names": {
         "ko": "삼양 불닭볶음면 하바네로 라임 135g*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13592",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SAMYANG Ramen Spicy 120G*5",
-      "name_clean": "SAMYANG Ramen Spicy 120G*5",
-      "price": 30.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0027-samyang-ramen-spicy-120g5-13592",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/13145/image_1024/%5BGR-RAMEN-0027%5D%20SAMYANG%20Ramen%20Spicy%20120G*5?unique=3ab123c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "삼양라면 매운맛 120g*5"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -11042,57 +11007,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14578",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G*4",
-      "name_clean": "NONGSHIM Shin Ramyun Stir Fry Tom Yum 130G*4",
-      "price": 28.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0107-nongshim-shin-ramyun-stir-fry-tom-yum-130g4-14578",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14131/image_1024/%5BGR-RAMEN-0107%5D%20NONGSHIM%20Shin%20Ramyun%20Stir%20Fry%20Tom%20Yum%20130G*4?unique=55a5a8c",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "localized_names": {
-        "ko": "농심 신라면 볶음면 똠얌맛 130G*4"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "14582",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "FRESH ST. BBQ Sauce 500ML (Exp: 8-Nov-2026)",
-      "name_clean": "FRESH ST. BBQ Sauce 500ML (Exp: 8-Nov-2026)",
-      "price": 12.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-sauce-0056-fresh-st-bbq-sauce-500ml-exp-8-nov-2026-14582",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14135/image_1024/%5BGR-SAUCE-0056%5D%20FRESH%20ST.%20BBQ%20Sauce%20500ML%20(Exp:%208-Nov-2026)?unique=0343bc2",
-      "source_categories": [
-        "Promotion",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "sauces"
-      ],
-      "localized_names": {
-        "ko": "프레시스트리트 BBQ 소스 500ml (Exp: 8-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14583",
       "source_variant_id": null,
       "variant_name": null,
@@ -11676,7 +11590,7 @@
       "name_clean": "DE SIAM Tom Yum Soup Paste",
       "price": 9.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/gr-sauce-0077-de-siam-tom-yum-soup-paste-15700",
       "source_image_url": "https://shinsunmi.ae/web/image/product.product/15235/image_1024/%5BGR-SAUCE-0077%5D%20DE%20SIAM%20Tom%20Yum%20Soup%20Paste?unique=dee1842",
       "source_categories": [
@@ -12272,32 +12186,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007761527",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "17243",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Chupa Chups Drink - Sour Coco Green Apple 240ml (Exp: 8-Nov-2026)",
-      "name_clean": "Chupa Chups Drink - Sour Coco Green Apple 240ml (Exp: 8-Nov-2026)",
-      "price": 8.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043030434-chupa-chups-drink-sour-coco-green-apple-240ml-exp-8-nov-2026-17243",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16778/image_1024/%5B8801043030434%5D%20Chupa%20Chups%20Drink%20-%20Sour%20Coco%20Green%20Apple%20240ml%20(Exp:%208-Nov-2026)?unique=f0b0e2e",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "츄파춥스 사워 코코 그린애플 240ml (Exp: 8-Nov-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801043030434",
       "price_status": "valid"
     },
     {
@@ -14744,22 +14632,22 @@
       "source_product_id": "17742",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "JMSOLUTION Releaf Fit Heartleaf Mask 35ML*10EA",
-      "name_clean": "JMSOLUTION Releaf Fit Heartleaf Mask 35ML*10EA",
-      "price": 65.0,
+      "name_raw": "JMSOLUTION Releaf Fit Heartleaf Mask 35ML*10EA (Exp: 26-December-2026)",
+      "name_clean": "JMSOLUTION Releaf Fit Heartleaf Mask 35ML*10EA (Exp: 26-December-2026)",
+      "price": 32.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809711715256-jmsolution-releaf-fit-heartleaf-mask-35ml10ea-17742",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17277/image_1024/%5B8809711715256%5D%20JMSOLUTION%20Releaf%20Fit%20Heartleaf%20Mask%2035ML*10EA?unique=3af98a9",
+      "url": "https://shinsunmi.ae/shop/8809711715256-jmsolution-releaf-fit-heartleaf-mask-35ml10ea-exp-26-december-2026-17742",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17277/image_1024/%5B8809711715256%5D%20JMSOLUTION%20Releaf%20Fit%20Heartleaf%20Mask%2035ML*10EA%20(Exp:%2026-December-2026)?unique=82f8462",
       "source_categories": [
         "Household & Daily Goods",
-        "Newly Arrived Products"
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "제이엠솔루션 릴리프 핏 어성초 마스크 35ML*10EA"
+        "ko": "제이엠솔루션 릴리프 핏 어성초 마스크 35ML*10EA (Exp: 26-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -14770,22 +14658,22 @@
       "source_product_id": "17743",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "JMSOLUTION Releaf Mild Acidic Wormwood Mask 30ML*10EA",
-      "name_clean": "JMSOLUTION Releaf Mild Acidic Wormwood Mask 30ML*10EA",
-      "price": 65.0,
+      "name_raw": "JMSOLUTION Releaf Mild Acidic Wormwood Mask 30ML*10EA (Exp: 25-December-2025)",
+      "name_clean": "JMSOLUTION Releaf Mild Acidic Wormwood Mask 30ML*10EA (Exp: 25-December-2025)",
+      "price": 32.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809711715270-jmsolution-releaf-mild-acidic-wormwood-mask-30ml10ea-17743",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17278/image_1024/%5B8809711715270%5D%20JMSOLUTION%20Releaf%20Mild%20Acidic%20Wormwood%20Mask%2030ML*10EA?unique=68be037",
+      "url": "https://shinsunmi.ae/shop/8809711715270-jmsolution-releaf-mild-acidic-wormwood-mask-30ml10ea-exp-25-december-2025-17743",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17278/image_1024/%5B8809711715270%5D%20JMSOLUTION%20Releaf%20Mild%20Acidic%20Wormwood%20Mask%2030ML*10EA%20(Exp:%2025-December-2025)?unique=ed31489",
       "source_categories": [
         "Household & Daily Goods",
-        "Newly Arrived Products"
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "제이엠솔루션 릴리프 약산성 약쑥 마스크 30ML*10EA"
+        "ko": "제이엠솔루션 릴리프 약산성 약쑥 마스크 30ML*10EA (Exp: 25-December-2025)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -14796,22 +14684,22 @@
       "source_product_id": "17744",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "JMSOLUTION Releaf Mild Acidic Tea Tree Mask 30ML*10EA",
-      "name_clean": "JMSOLUTION Releaf Mild Acidic Tea Tree Mask 30ML*10EA",
-      "price": 65.0,
+      "name_raw": "JMSOLUTION Releaf Mild Acidic Tea Tree Mask 30ML*10EA (Exp: 25-December-2026)",
+      "name_clean": "JMSOLUTION Releaf Mild Acidic Tea Tree Mask 30ML*10EA (Exp: 25-December-2026)",
+      "price": 32.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8809711715294-jmsolution-releaf-mild-acidic-tea-tree-mask-30ml10ea-17744",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17279/image_1024/%5B8809711715294%5D%20JMSOLUTION%20Releaf%20Mild%20Acidic%20Tea%20Tree%20Mask%2030ML*10EA?unique=68be037",
+      "url": "https://shinsunmi.ae/shop/8809711715294-jmsolution-releaf-mild-acidic-tea-tree-mask-30ml10ea-exp-25-december-2026-17744",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17279/image_1024/%5B8809711715294%5D%20JMSOLUTION%20Releaf%20Mild%20Acidic%20Tea%20Tree%20Mask%2030ML*10EA%20(Exp:%2025-December-2026)?unique=08908a7",
       "source_categories": [
         "Household & Daily Goods",
-        "Newly Arrived Products"
+        "Promotion"
       ],
       "category_ids": [
         "drinks"
       ],
       "localized_names": {
-        "ko": "제이엠솔루션 릴리프 약산성 티트리 마스크 30ML*10EA"
+        "ko": "제이엠솔루션 릴리프 약산성 티트리 마스크 30ML*10EA (Exp: 25-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19152,21 +19040,22 @@
       "source_product_id": "18449",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Shrimp Crackers 90g",
-      "name_clean": "NONGSHIM Shrimp Crackers 90g",
-      "price": 7.5,
+      "name_raw": "NONGSHIM Shrimp Crackers 90g (Exp: 14-December-2026)",
+      "name_clean": "NONGSHIM Shrimp Crackers 90g (Exp: 14-December-2026)",
+      "price": 5.25,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043035989-nongshim-shrimp-crackers-90g-18449",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17984/image_1024/%5B8801043035989%5D%20NONGSHIM%20Shrimp%20Crackers%2090g?unique=e116b9e",
+      "url": "https://shinsunmi.ae/shop/8801043035989-nongshim-shrimp-crackers-90g-exp-14-december-2026-18449",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17984/image_1024/%5B8801043035989%5D%20NONGSHIM%20Shrimp%20Crackers%2090g%20(Exp:%2014-December-2026)?unique=2b68f52",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 새우깡 90g (내수용)"
+        "ko": "농심 새우깡 90g (내수용) (Exp: 14-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19177,21 +19066,22 @@
       "source_product_id": "18451",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Shrimp Crackers 180g",
-      "name_clean": "NONGSHIM Shrimp Crackers 180g",
-      "price": 13.5,
+      "name_raw": "NONGSHIM Shrimp Crackers 180g (Exp: 10-November-2026)",
+      "name_clean": "NONGSHIM Shrimp Crackers 180g (Exp: 10-November-2026)",
+      "price": 6.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036030-nongshim-shrimp-crackers-180g-18451",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17986/image_1024/%5B8801043036030%5D%20NONGSHIM%20Shrimp%20Crackers%20180g?unique=d1f22ba",
+      "url": "https://shinsunmi.ae/shop/8801043036030-nongshim-shrimp-crackers-180g-exp-10-november-2026-18451",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17986/image_1024/%5B8801043036030%5D%20NONGSHIM%20Shrimp%20Crackers%20180g%20(Exp:%2010-November-2026)?unique=2e35385",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 새우깡 180g (내수용)"
+        "ko": "농심 새우깡 180g (내수용) (Exp: 10-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19406,21 +19296,22 @@
       "source_product_id": "18463",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Buckwheat Soba Noodles Multi Pack 635g (127g*5)",
-      "name_clean": "NONGSHIM Buckwheat Soba Noodles Multi Pack 635g (127g*5)",
-      "price": 35.5,
+      "name_raw": "NONGSHIM Buckwheat Soba Noodles Multi Pack 635g (127g*5) (Exp: 7-December-2026)",
+      "name_clean": "NONGSHIM Buckwheat Soba Noodles Multi Pack 635g (127g*5) (Exp: 7-December-2026)",
+      "price": 24.85,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043027113-nongshim-buckwheat-soba-noodles-multi-pack-635g-127g5-18463",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17998/image_1024/%5B8801043027113%5D%20NONGSHIM%20Buckwheat%20Soba%20Noodles%20Multi%20Pack%20635g%20(127g*5)?unique=60fe010",
+      "url": "https://shinsunmi.ae/shop/8801043027113-nongshim-buckwheat-soba-noodles-multi-pack-635g-127g5-exp-7-december-2026-18463",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17998/image_1024/%5B8801043027113%5D%20NONGSHIM%20Buckwheat%20Soba%20Noodles%20Multi%20Pack%20635g%20(127g*5)%20(Exp:%207-December-2026)?unique=495cf7d",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
       ],
       "localized_names": {
-        "ko": "농심 메밀소바 멀티팩 635g (127g*5)"
+        "ko": "농심 메밀소바 멀티팩 635g (127g*5) (Exp: 7-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19456,21 +19347,22 @@
       "source_product_id": "18465",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Bae Hong Dong Jjoljjolmyeon Multi Pack 516g",
-      "name_clean": "NONGSHIM Bae Hong Dong Jjoljjolmyeon Multi Pack 516g",
-      "price": 32.5,
+      "name_raw": "NONGSHIM Bae Hong Dong Jjoljjolmyeon Multi Pack 516g (Exp: 27-November-2026)",
+      "name_clean": "NONGSHIM Bae Hong Dong Jjoljjolmyeon Multi Pack 516g (Exp: 27-November-2026)",
+      "price": 22.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043067454-nongshim-bae-hong-dong-jjoljjolmyeon-multi-pack-516g-18465",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18000/image_1024/%5B8801043067454%5D%20NONGSHIM%20Bae%20Hong%20Dong%20Jjoljjolmyeon%20Multi%20Pack%20516g?unique=60fe010",
+      "url": "https://shinsunmi.ae/shop/8801043067454-nongshim-bae-hong-dong-jjoljjolmyeon-multi-pack-516g-exp-27-november-2026-18465",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18000/image_1024/%5B8801043067454%5D%20NONGSHIM%20Bae%20Hong%20Dong%20Jjoljjolmyeon%20Multi%20Pack%20516g%20(Exp:%2027-November-2026)?unique=12c54f3",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 배홍동 쫄쫄면 멀티팩 516g (129g*4)"
+        "ko": "농심 배홍동 쫄쫄면 멀티팩 516g (129g*4) (Exp: 27-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19582,16 +19474,16 @@
       "source_product_id": "18470",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Saengsaeng Yaki Udon Spicy Flavor 251g",
-      "name_clean": "NONGSHIM Saengsaeng Yaki Udon Spicy Flavor 251g",
-      "price": 13.0,
+      "name_raw": "NONGSHIM Saengsaeng Yaki Udon Spicy Flavor 251g (Exp: 18-November-2026)",
+      "name_clean": "NONGSHIM Saengsaeng Yaki Udon Spicy Flavor 251g (Exp: 18-November-2026)",
+      "price": 6.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043015585-nongshim-saengsaeng-yaki-udon-spicy-flavor-251g-18470",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18005/image_1024/%5B8801043015585%5D%20NONGSHIM%20Saengsaeng%20Yaki%20Udon%20Spicy%20Flavor%20251g?unique=0b08de9",
+      "url": "https://shinsunmi.ae/shop/8801043015585-nongshim-saengsaeng-yaki-udon-spicy-flavor-251g-exp-18-november-2026-18470",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18005/image_1024/%5B8801043015585%5D%20NONGSHIM%20Saengsaeng%20Yaki%20Udon%20Spicy%20Flavor%20251g%20(Exp:%2018-November-2026)?unique=7b343d5",
       "source_categories": [
         "Instant & Ready Meals",
-        "Newly Arrived Products"
+        "Promotion"
       ],
       "category_ids": [
         "noodles"
@@ -19657,13 +19549,13 @@
       "source_product_id": "18473",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Shin Ramyun 120g (Domestic Pack)",
-      "name_clean": "NONGSHIM Shin Ramyun 120g (Domestic Pack)",
-      "price": 5.5,
+      "name_raw": "NONGSHIM Shin Ramyun 120g (Domestic Pack) (Exp: 10-December-2026)",
+      "name_clean": "NONGSHIM Shin Ramyun 120g (Domestic Pack) (Exp: 10-December-2026)",
+      "price": 3.85,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043014809-nongshim-shin-ramyun-120g-domestic-pack-18473",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18008/image_1024/%5B8801043014809%5D%20NONGSHIM%20Shin%20Ramyun%20120g%20(Domestic%20Pack)?unique=8508d80",
+      "url": "https://shinsunmi.ae/shop/8801043014809-nongshim-shin-ramyun-120g-domestic-pack-exp-10-december-2026-18473",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18008/image_1024/%5B8801043014809%5D%20NONGSHIM%20Shin%20Ramyun%20120g%20(Domestic%20Pack)%20(Exp:%2010-December-2026)?unique=dd20a27",
       "source_categories": [
         "Instant & Ready Meals"
       ],
@@ -19671,7 +19563,7 @@
         "noodles"
       ],
       "localized_names": {
-        "ko": "농심 신라면 120g (내수용)"
+        "ko": "농심 신라면 120g (내수용) (Exp: 10-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19707,21 +19599,22 @@
       "source_product_id": "18475",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Ansung Tangmyun 120g (Domestic Pack)",
-      "name_clean": "NONGSHIM Ansung Tangmyun 120g (Domestic Pack)",
-      "price": 4.9,
+      "name_raw": "NONGSHIM Ansung Tangmyun 120g (Domestic Pack) (Exp: 1-December-2026)",
+      "name_clean": "NONGSHIM Ansung Tangmyun 120g (Domestic Pack) (Exp: 1-December-2026)",
+      "price": 2.35,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043014731-nongshim-ansung-tangmyun-120g-domestic-pack-18475",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18010/image_1024/%5B8801043014731%5D%20NONGSHIM%20Ansung%20Tangmyun%20120g%20(Domestic%20Pack)?unique=8508d80",
+      "url": "https://shinsunmi.ae/shop/8801043014731-nongshim-ansung-tangmyun-120g-domestic-pack-exp-1-december-2026-18475",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18010/image_1024/%5B8801043014731%5D%20NONGSHIM%20Ansung%20Tangmyun%20120g%20(Domestic%20Pack)%20(Exp:%201-December-2026)?unique=faa5c7a",
       "source_categories": [
-        "Instant & Ready Meals"
+        "Instant & Ready Meals",
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "농심 안성탕면 120g (내수용)"
+        "ko": "농심 안성탕면 120g (내수용) (Exp: 1-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -19887,23 +19780,23 @@
       "source_product_id": "18482",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g",
-      "name_clean": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g",
-      "price": 32.9,
+      "name_raw": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g (Exp: 21-November-2026)",
+      "name_clean": "SAMYANG Beef & Pork Bone Broth Ramyun Multi Pack 550g (Exp: 21-November-2026)",
+      "price": 16.45,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801073143920-samyang-beef-pork-bone-broth-ramyun-multi-pack-550g-18482",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18017/image_1024/%5B8801073143920%5D%20SAMYANG%20Beef%20%26%20Pork%20Bone%20Broth%20Ramyun%20Multi%20Pack%20550g?unique=95e0412",
+      "url": "https://shinsunmi.ae/shop/8801073143920-samyang-beef-pork-bone-broth-ramyun-multi-pack-550g-exp-21-november-2026-18482",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18017/image_1024/%5B8801073143920%5D%20SAMYANG%20Beef%20%26%20Pork%20Bone%20Broth%20Ramyun%20Multi%20Pack%20550g%20(Exp:%2021-November-2026)?unique=32c89af",
       "source_categories": [
         "Instant & Ready Meals",
-        "Newly Arrived Products"
+        "Promotion"
       ],
       "category_ids": [
         "noodles",
         "meat-seafood"
       ],
       "localized_names": {
-        "ko": "삼양 우돈사골곰탕면 멀티팩 550g (내수용)"
+        "ko": "삼양 우돈사골곰탕면 멀티팩 550g (내수용) (Exp: 21-November-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -20555,9 +20448,9 @@
       "name_clean": "PALDO Bibim Noodles Big Cup 115g",
       "price": 9.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8801128503594-paldo-bibim-noodles-big-cup-115g-18530",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18065/image_1024/%5B8801128503594%5D%20PALDO%20Bibim%20Noodles%20Big%20Cup%20115g?unique=35522d4",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18065/image_1024/%5B8801128503594%5D%20PALDO%20Bibim%20Noodles%20Big%20Cup%20115g?unique=e9dd52f",
       "source_categories": [
         "Instant & Ready Meals"
       ],
