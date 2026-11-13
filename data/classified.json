@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-11-12T03:00:42Z",
+  "generated_at": "2026-11-13T02:38:24Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -1896,10 +1896,13 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "8292708941890": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
       "8292716249154": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
+        "c": "sauces-seasonings",
+        "cf": "high"
       },
       "8292717723714": {
         "c": "snacks-bakery-desserts",
@@ -11857,11 +11860,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "12775": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
-      },
       "12782": {
         "c": "kimchi-sides",
         "cf": "low"
@@ -14396,10 +14394,6 @@
         "c": "ready-meals",
         "cf": "medium"
       },
-      "14654": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "14658": {
         "c": "ready-meals",
         "cf": "medium"
@@ -14566,11 +14560,6 @@
       "14755": {
         "c": "household-kitchen",
         "cf": "high"
-      },
-      "14756": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
       },
       "14768": {
         "c": "noodles",
@@ -15781,10 +15770,6 @@
       },
       "15547": {
         "c": "household-kitchen",
-        "cf": "high"
-      },
-      "15548": {
-        "c": "sauces-seasonings",
         "cf": "high"
       },
       "15549": {
@@ -17467,10 +17452,6 @@
         "c": "ready-meals",
         "cf": "low"
       },
-      "1136": {
-        "c": "seafood-fishcake-dried",
-        "cf": "low"
-      },
       "1144": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -17937,6 +17918,10 @@
       "1560": {
         "c": "sauces-seasonings",
         "cf": "high"
+      },
+      "1582": {
+        "c": "kimchi-sides",
+        "cf": "low"
       },
       "1583": {
         "c": "kimchi-sides",
@@ -19254,11 +19239,6 @@
       "339": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "34": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
       },
       "343": {
         "c": "beverages",
