@@ -5,12 +5,12 @@
     "name": "Dubai One Mart",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-11-15T01:56:58Z",
-    "product_count": 580,
-    "discovered_count": 580,
-    "page_count": 67,
+    "fetched_at": "2026-11-16T02:10:24Z",
+    "product_count": 579,
+    "discovered_count": 579,
+    "page_count": 66,
     "price_success_rate": 1.0,
-    "image_count": 580,
+    "image_count": 579,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -629,29 +629,6 @@
       "expiry_date": "2027-09-17",
       "promotion_label": "Weekend Sale",
       "gtin_candidate": "8809601610210",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "1136",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "대림선 사각 꼬치어묵 600gm_유통기한  2027. 07. 21 [8801066102064]",
-      "name_clean": "대림선 사각 꼬치어묵 600gm",
-      "price": 54.6,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dubaionemart.com/product/대림선-사각-꼬치어묵-600gm유통기한-2027-07-21-8801066102064/1136/category/49/display/1/",
-      "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250506/bcdccddcaada83dbe05c9d72e5f1aa99.jpg",
-      "source_categories": [
-        "냉장/냉동"
-      ],
-      "category_ids": [
-        "frozen",
-        "chilled"
-      ],
-      "expiry_date": "2027-07-21",
-      "promotion_label": null,
-      "gtin_candidate": "8801066102064",
       "price_status": "valid"
     },
     {
@@ -2729,7 +2706,7 @@
       "name_clean": "청정원 천일염 맛소금 250gm",
       "price": 19.95,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dubaionemart.com/product/청정원-천일염-맛소금-250gm포장일-2025-07-08-8801052993249/1527/category/48/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20251002/5b9c2761e99b5fcf625079d9088cada0.jpg",
       "source_categories": [
@@ -3558,15 +3535,14 @@
       "source_product_id": "1672",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "Weekend Sale] 삼립 허니 카스테라 140gm_유통기한 2026. 12. 01 [8801068406634]",
+      "name_raw": "삼립 허니 카스테라 140gm_유통기한 2026. 12. 01 [8801068406634]",
       "name_clean": "삼립 허니 카스테라 140gm",
       "price": 8.93,
       "compare_at_price": 13.65,
-      "availability": "in_stock",
-      "url": "https://dubaionemart.com/product/weekend-sale-삼립-허니-카스테라-140gm유통기한-2026-12-01-8801068406634/1672/category/23/display/1/",
+      "availability": "out_of_stock",
+      "url": "https://dubaionemart.com/product/삼립-허니-카스테라-140gm유통기한-2026-12-01-8801068406634/1672/category/47/display/1/",
       "source_image_url": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260114/ae3c8e4c11a083997d902a734d66235d.jpg",
       "source_categories": [
-        "★특가★",
         "간식/음료"
       ],
       "category_ids": [
@@ -3574,7 +3550,7 @@
         "drinks"
       ],
       "expiry_date": "2026-12-01",
-      "promotion_label": "Weekend Sale",
+      "promotion_label": null,
       "gtin_candidate": "8801068406634",
       "price_status": "valid"
     },
