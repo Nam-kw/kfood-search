@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-11-17T04:29:49Z",
-    "product_count": 1254,
-    "discovered_count": 1254,
+    "fetched_at": "2026-11-18T03:43:17Z",
+    "product_count": 1253,
+    "discovered_count": 1253,
     "page_count": 66,
     "price_success_rate": 1.0,
-    "image_count": 1254,
+    "image_count": 1253,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -638,7 +638,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 짜장소스 1kg(3인분)",
       "name_clean": "[DKJ] 짜장소스 1kg(3인분)",
-      "price": 52.25,
+      "price": 57.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-짜장소스-1kg3인분/12386/category/46/display/1/",
@@ -1480,7 +1480,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 해물짬뽕국물 1.8kg(3인분)",
       "name_clean": "[DKJ] 해물짬뽕국물 1.8kg(3인분)",
-      "price": 79.8,
+      "price": 84.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-해물짬뽕국물-18kg3인분/12439/category/46/display/1/",
@@ -1766,7 +1766,7 @@
       "variant_name": null,
       "name_raw": "[DKJ] 카레스프 1.2kg(4인분)",
       "name_clean": "[DKJ] 카레스프 1.2kg(4인분)",
-      "price": 47.25,
+      "price": 57.75,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/dkj-카레스프-12kg4인분/12457/category/46/display/1/",
@@ -5451,29 +5451,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12862",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[롯데]  치토스/스모키바베큐맛 82g (내수용)",
-      "name_clean": "[롯데] 치토스/스모키바베큐맛 82g (내수용)",
-      "price": 9.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/롯데-치토스스모키바베큐맛-82g-내수용/12862/category/52/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/03/치토스-스모키바베큐.jpg",
-      "source_categories": [
-        "과자/빵/차/음료/아이스크림"
-      ],
-      "category_ids": [
-        "snacks",
-        "drinks"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12866",
       "source_variant_id": null,
       "variant_name": null,
@@ -7751,7 +7728,7 @@
       "name_clean": "[오뚜기] 진짬뽕컵 75g (내수용)",
       "price": 7.6,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-진짬뽕컵-75g-내수용/13198/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2019/02/진짬뽕컵-1.jpg",
       "source_categories": [
@@ -14536,28 +14513,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14363",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "[농심] 안성탕면 125g*5 (내수용)",
-      "name_clean": "[농심] 안성탕면 125g*5 (내수용)",
-      "price": 30.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/농심-안성탕면-125g5-내수용/14363/category/47/display/1/",
-      "source_image_url": "https://dkjfooduae.ae/web/product/big/202310/35a03b232e576126215b5e3febf7d466.jpg",
-      "source_categories": [
-        "라면 / 면류"
-      ],
-      "category_ids": [
-        "noodles"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14368",
       "source_variant_id": null,
       "variant_name": null,
@@ -19830,7 +19785,7 @@
       "name_clean": "[오뚜기] 참깨라면컵 65g",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/오뚜기-참깨라면컵-65g/14997/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202404/f5b8a85a426eade2804f559eb15c3f79.jpg",
       "source_categories": [
@@ -27840,6 +27795,28 @@
       ],
       "category_ids": [
         "household"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15911",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 하이라이스 스프 1.2kg(4인분)",
+      "name_clean": "[DKJ] 하이라이스 스프 1.2kg(4인분)",
+      "price": 59.85,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-하이라이스-스프-12kg4인분/15911/category/46/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202611/b701afa97c6748c64f1b215118c899dd.png",
+      "source_categories": [
+        "김치/반찬/국/전/튀김/김밥/죽"
+      ],
+      "category_ids": [
+        "ready-meals"
       ],
       "expiry_date": null,
       "promotion_label": null,
