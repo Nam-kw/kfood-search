@@ -61,10 +61,10 @@ jobs:
         env:
           REPORT_API_URL: https://feedback.korea-in-uae.com/reports
           TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
-        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data --site-output public
 
       - name: Public index must match committed output
-        run: git diff --exit-code -- public/data
+        run: git diff --exit-code -- public/data public/prices public/sitemap.xml public/robots.txt public/llms.txt
 
       - uses: actions/setup-node@v4
         with:

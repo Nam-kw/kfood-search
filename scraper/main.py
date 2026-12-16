@@ -276,7 +276,7 @@ def run_collection(args: argparse.Namespace) -> int:
     print(f"classified: {counts['applied']}/{counts['total']} applied "
           f"(high {counts.get('high', 0)} · medium {counts.get('medium', 0)} · "
           f"low {counts.get('low', 0)} · review {counts.get('review', 0)})", flush=True)
-    index_stats = build_public_indexes(data_root, public_root, args.beta_categories)
+    index_stats = build_public_indexes(data_root, public_root, args.beta_categories, _site_root(args))
     run_payload = {
         "started_at": isoformat(now),
         "shops": run_results,
@@ -291,6 +291,14 @@ def run_collection(args: argparse.Namespace) -> int:
         flush=True,
     )
     return 2 if failures else 0
+
+
+def _site_root(args: argparse.Namespace) -> Path | None:
+    """정적 가격표·사이트맵을 쓸 곳. 옵션이 없는 호출(테스트 등)은 만들지 않는다."""
+    site_output = getattr(args, "site_output", None)
+    if not site_output:
+        return None
+    return (Path(__file__).resolve().parents[1] / site_output).resolve()
 
 
 def run_check(args: argparse.Namespace) -> int:
@@ -328,7 +336,7 @@ def run_check(args: argparse.Namespace) -> int:
             print("classifier_version 이 다르다. 재생성이 필요하다.", file=sys.stderr)
             return 1
 
-    stats = build_public_indexes(data_root, public_root, args.beta_categories)
+    stats = build_public_indexes(data_root, public_root, args.beta_categories, _site_root(args))
     print(f"check ok: {stats['item_count']} items, {stats['gzip_bytes']} gzip bytes")
     return 0
 
@@ -367,7 +375,7 @@ def run_reclassify(args: argparse.Namespace) -> int:
             dirty = True
         if dirty:
             write_json(path, payload)
-    stats = build_public_indexes(data_root, public_root)
+    stats = build_public_indexes(data_root, public_root, site_root=_site_root(args))
     print(
         f"reclassified {changed} records; index {stats['item_count']} items, "
         f"{stats['gzip_bytes']} gzip bytes"
@@ -441,6 +449,12 @@ def build_parser() -> argparse.ArgumentParser:
         "--public-output",
         default="public/data",
         help="browser index directory relative to project root",
+    )
+    parser.add_argument(
+        "--site-output",
+        default="",
+        help="site root for static price pages, sitemap.xml, robots.txt and llms.txt "
+        "(e.g. public); empty skips them",
     )
     parser.add_argument("--delay", type=float, default=1.0, help="seconds between requests per host")
     parser.add_argument("--max-pages", type=int, default=200)
