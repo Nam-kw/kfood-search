@@ -27,6 +27,22 @@ test.describe("배포 후 스모크", () => {
     watch.assertClean("주요 페이지");
   });
 
+  test("스크립트 없이 읽히는 가격표와 사이트맵이 열린다", async ({ page, request }) => {
+    const watch = watchForFailures(page);
+    // 운영(Cloudflare 정적 자산)은 .html 을 확장자 없는 주소로 넘겨 그 주소에서 같은
+    // 파일을 준다. 로컬 서버는 .html 주소만 준다. 둘 다 통과하도록 .html 로 연다.
+    const response = await page.goto("/prices/noodles.html");
+    expect(response?.status()).toBe(200);
+    await expect(page.locator("h1")).toContainText("가격");
+    expect(await page.locator("table tbody tr").count()).toBeGreaterThan(0);
+    expect(await page.locator('script[type="application/ld+json"]').count()).toBe(1);
+    for (const path of ["/prices/index.html", "/sitemap.xml", "/robots.txt", "/llms.txt"]) {
+      const file = await request.get(path);
+      expect(file.status(), `${path} 응답`).toBe(200);
+    }
+    watch.assertClean("가격표");
+  });
+
   test("검색에 결과가 나온다", async ({ page }) => {
     const watch = watchForFailures(page);
     await search(page, "라면");

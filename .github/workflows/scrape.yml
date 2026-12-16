@@ -45,13 +45,13 @@ jobs:
           KFOOD_BOT_CONTACT: https://korea-in-uae.com/
           REPORT_API_URL: https://feedback.korea-in-uae.com/reports
           TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
-        run: python -m scraper.main --beta-categories --output data --public-output public/data
+        run: python -m scraper.main --beta-categories --output data --public-output public/data --site-output public
 
       - name: Verify classified.json is in step with the products
         env:
           REPORT_API_URL: https://feedback.korea-in-uae.com/reports
           TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
-        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data --site-output public
 
       - uses: actions/setup-node@v4
         with:
@@ -86,7 +86,7 @@ jobs:
         env:
           REPORT_API_URL: https://feedback.korea-in-uae.com/reports
           TURNSTILE_SITEKEY: 0x4AAAAAAEZecCzjaKXlkTl2
-        run: python -m scraper.main --check --beta-categories --output data --public-output public/data
+        run: python -m scraper.main --check --beta-categories --output data --public-output public/data --site-output public
 
       # 새로 수집한 데이터로 사이트를 실제로 띄워 클릭해 봅니다.
       #
@@ -121,7 +121,7 @@ jobs:
         run: |
           git config user.name "korea-in-uae-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data public/data
+          git add data public/data public/prices public/sitemap.xml public/robots.txt public/llms.txt
           if git diff --cached --quiet; then
             echo "데이터 변화가 없어 커밋하지 않습니다."
             exit 0

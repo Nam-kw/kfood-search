@@ -9,6 +9,7 @@ from typing import Any, Dict, List
 
 from .classified import APPLIED_CONFIDENCE
 from .localized import clean_name
+from .seo import build_seo_pages
 from .shops import published_locales
 
 
@@ -20,7 +21,10 @@ NON_HALAL_CATEGORY = {"id": "non-halal", "ko": "논할랄 상품", "en": "Non-Ha
 
 
 def build_public_indexes(
-    data_root: Path, public_root: Path, beta_categories: bool = False
+    data_root: Path,
+    public_root: Path,
+    beta_categories: bool = False,
+    site_root: Path | None = None,
 ) -> Dict[str, int]:
     """공개 인덱스를 만든다.
 
@@ -141,6 +145,10 @@ def build_public_indexes(
             "turnstile_sitekey": sitekey if (api and sitekey) else "",
         }
     _write_json(public_root / "home.json", home, compact=True)
+
+    # 검색엔진·AI 용 정적 가격표. 사이트 루트(public/)를 넘긴 호출만 만든다.
+    if site_root is not None:
+        build_seo_pages(site_root, items, shops, definitions, ordered_promotions, by_category)
 
     search_bytes = (public_root / "search-index.json").read_bytes()
     compressed_size = len(gzip.compress(search_bytes, compresslevel=9))
