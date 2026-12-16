@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-12-16T16:37:27Z",
-    "product_count": 771,
-    "discovered_count": 771,
+    "fetched_at": "2026-12-16T18:59:28Z",
+    "product_count": 772,
+    "discovered_count": 772,
     "page_count": 39,
     "price_success_rate": 1.0,
-    "image_count": 771,
+    "image_count": 772,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 762/771 from 25 categories"
+      "source_categories 763/772 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 771,
-        "canonical_rows": 771,
-        "observed_products": 771,
-        "applied_products": 771,
-        "applied_rows": 771,
+        "canonical_products": 772,
+        "canonical_rows": 772,
+        "observed_products": 772,
+        "applied_products": 772,
+        "applied_rows": 772,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.9637,
-        "last_attempt_at": "2026-12-16T16:49:54Z",
-        "last_success_at": "2026-12-16T16:49:54Z",
+        "last_attempt_at": "2026-12-16T19:12:14Z",
+        "last_success_at": "2026-12-16T19:12:14Z",
         "last_error": null
       }
     }
@@ -18712,6 +18712,32 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18678",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "BIBIGO Mini Tteokgalbi 282g*2EA (NON-HALAL)",
+      "name_clean": "BIBIGO Mini Tteokgalbi 282g*2EA (NON-HALAL)",
+      "price": 35.2,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007356273-bibigo-mini-tteokgalbi-282g2ea-non-halal-18678",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18213/image_1024/%5B8801007356273%5D%20BIBIGO%20Mini%20Tteokgalbi%20282g*2EA%20(NON-HALAL)?unique=163e505",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion"
+      ],
+      "category_ids": [
+        "other"
+      ],
+      "localized_names": {
+        "ko": "비비고 한입떡갈비 282G*2 (NON-HALAL)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007356273",
       "price_status": "valid"
     },
     {
