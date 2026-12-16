@@ -81,7 +81,19 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .load-more button:disabled { opacity: 0.55; cursor: progress; }
 .product-actions a { border: 1px solid var(--line); background: var(--surface); color: var(--green); }
 .product-actions a.cart-add { grid-column: 1 / -1; border-color: var(--green); }
-.product-report { margin: 8px 2px 0; text-align: right; }
+.product-extras { margin: 8px 2px 0; display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.price-history-toggle { padding: 3px 0; display: inline-flex; align-items: center; gap: 4px; border: 0; background: transparent; color: var(--green); font-size: 11px; font-weight: 600; cursor: pointer; }
+.price-history-toggle:disabled { opacity: 0.55; cursor: progress; }
+.price-history-toggle:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 3px; }
+.price-history-toggle .is-open { transform: rotate(180deg); }
+.price-history { margin: 9px 0 0; padding: 9px 10px; border-radius: 9px; background: var(--green-soft); color: var(--text); font-size: 12px; line-height: 1.5; }
+.price-history p { margin: 0; }
+.price-history figure { margin: 8px 0 0; }
+.price-history svg { width: 100%; height: auto; display: block; color: var(--green); }
+.price-history circle { fill: var(--green); }
+.price-history circle.is-sale { fill: #b2452c; }
+.price-history figcaption { margin-top: 4px; display: flex; justify-content: space-between; gap: 6px; color: var(--muted); font-size: 10.5px; }
+.product-report { margin-left: auto; text-align: right; }
 .product-report button { padding: 3px 0; border: 0; background: transparent; color: var(--muted); font-size: 11px; text-decoration: underline; text-decoration-color: #c8cec5; text-underline-offset: 3px; cursor: pointer; }
 .product-report button:hover { color: var(--text); text-decoration-color: currentColor; }
 .product-report button:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; border-radius: 3px; }
@@ -224,7 +236,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .product-bottom { align-items: flex-end; }
   .product-bottom strong { font-size: 14px; }
   .product-actions { grid-template-columns: 1fr; }
-  .product-report { margin-top: 7px; }
+  .product-extras { margin-top: 7px; }
   .report-dialog { width: 100%; max-height: min(760px, calc(100dvh - 10px)); margin: auto 0 0; border-radius: 18px 18px 0 0; }
   .report-sheet { padding: 19px 16px calc(18px + env(safe-area-inset-bottom)); }
   .report-reasons { grid-template-columns: repeat(2, minmax(0, 1fr)); }

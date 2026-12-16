@@ -9,6 +9,7 @@ from typing import Any, Dict, List
 
 from .classified import APPLIED_CONFIDENCE
 from .localized import clean_name
+from .price_history import build_price_history
 from .seo import build_seo_pages
 from .shops import published_locales
 
@@ -145,6 +146,9 @@ def build_public_indexes(
             "turnstile_sitekey": sitekey if (api and sitekey) else "",
         }
     _write_json(public_root / "home.json", home, compact=True)
+
+    # 상품별 가격 변화 그래프용 정적 파일. 수집 기록(data/history)에서 만든다.
+    build_price_history(data_root, public_root, items)
 
     # 검색엔진·AI 용 정적 가격표. 사이트 루트(public/)를 넘긴 호출만 만든다.
     if site_root is not None:
