@@ -1,6 +1,6 @@
 "use client";
 
-import { Check, ExternalLink, Package, Plus, ShoppingCart } from "lucide-react";
+import { Check, ChevronDown, ExternalLink, LineChart, Package, Plus, ShoppingCart } from "lucide-react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import {
   LIST_EVENT,
@@ -15,6 +15,11 @@ import type { ReportConfig } from "@/app/lib/report";
 
 type ProductCardProps = { product: Product; shopName: string; reportConfig?: ReportConfig };
 
+// 가격 변화 그래프도 누른 사람만 받는다. 기록 파일도 그때 상품이 속한 조각 하나만 받는다.
+const PriceHistoryPanel = lazy(() => import("./price-history-panel").then((module) => ({
+  default: module.PriceHistoryPanel,
+})));
+
 // 신고하지 않는 대부분의 방문자에게 폼·Turnstile 코드를 미리 보내지 않는다.
 // 조용한 링크를 실제로 눌렀을 때만 별도 청크를 불러온다.
 const ProductReportDialog = lazy(() => import("./product-report-dialog").then((module) => ({
@@ -25,6 +30,7 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
   const [added, setAdded] = useState(false);
   const [imageFailed, setImageFailed] = useState(false);
   const [reportOpen, setReportOpen] = useState(false);
+  const [historyOpen, setHistoryOpen] = useState(false);
   // 서버 HTML 의 버튼은 아직 onClick 이 붙어 있지 않다. 그대로 두면 하이드레이션
   // 전에 누른 클릭이 조용히 사라진다. 검색 결과로 이동한 직후 약 1초가 그 구간이다.
   const [ready, setReady] = useState(false);
@@ -59,7 +65,7 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
     : product.promo || (product.cp ? "SALE" : undefined);
 
   return (
-    <article className={`product-card${product.a === "out_of_stock" ? " is-sold-out" : ""}`}>
+    <article className={`product-card${product.a === "out_of_stock" ? " is-sold-out" : ""}`} data-rid={product.rid}>
       <div className="product-main">
         <div className="product-image">
           {product.im ? (
@@ -103,12 +109,29 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
           </a>
         )}
       </div>
-      {/* 베타가 꺼져 있으면 링크와 신고 폼을 모두 렌더하지 않는다. */}
-      {reportConfig && (
-        <p className="product-report">
-          <button type="button" onClick={() => setReportOpen(true)}>정보가 잘못됐나요?</button>
-        </p>
+      {historyOpen && (
+        <Suspense fallback={<p className="price-history">가격 기록을 불러오는 중이에요…</p>}>
+          <PriceHistoryPanel rid={product.rid} />
+        </Suspense>
       )}
+      <div className="product-extras">
+        <button
+          className="price-history-toggle"
+          type="button"
+          onClick={() => setHistoryOpen((open) => !open)}
+          aria-expanded={historyOpen}
+          disabled={!ready}
+        >
+          <LineChart size={13} aria-hidden="true" /> 가격 변화 {historyOpen ? "접기" : "보기"}
+          <ChevronDown size={12} aria-hidden="true" className={historyOpen ? "is-open" : undefined} />
+        </button>
+        {/* 베타가 꺼져 있으면 링크와 신고 폼을 모두 렌더하지 않는다. */}
+        {reportConfig && (
+          <span className="product-report">
+            <button type="button" onClick={() => setReportOpen(true)}>정보가 잘못됐나요?</button>
+          </span>
+        )}
+      </div>
       {reportConfig && reportOpen && (
         <Suspense fallback={null}>
           <ProductReportDialog

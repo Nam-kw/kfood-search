@@ -52,6 +52,18 @@ test.describe("배포 후 스모크", () => {
     watch.assertClean("검색");
   });
 
+  test("가격 변화 기록이 열린다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await search(page, "라면");
+    const card = page.locator(".product-card").first();
+    await card.getByRole("button", { name: /가격 변화 보기/ }).click();
+    // 상품마다 기록 길이가 다르므로 문장 내용은 보지 않는다. 불러오기 실패만 아니면 된다.
+    await expect(card.locator(".price-history")).toBeVisible();
+    await expect(card.locator(".price-history")).not.toContainText("불러오는 중");
+    await expect(card.locator(".price-history")).not.toContainText("불러오지 못했어요");
+    watch.assertClean("가격 변화 기록");
+  });
+
   test("결과 0건은 전용 화면을 보여준다", async ({ page }) => {
     const watch = watchForFailures(page);
     await search(page, "존재하지않는상품xyz123");
