@@ -16,7 +16,11 @@ concurrency:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # ubuntu-latest 가 2026-11 에 Ubuntu 26.04 로 바뀌었는데, 고정한 Playwright 1.56.1 은
+    # 26.04 에 Chromium 을 설치하지 못합니다("does not support chromium on ubuntu26.04-x64").
+    # 그래서 11-19 부터 브라우저 검증 단계에서 멈춰 데이터 커밋·배포가 매일 건너뛰어졌습니다.
+    # Playwright 가 26.04 를 지원하는 버전으로 올릴 때까지 24.04 로 고정합니다.
+    runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
