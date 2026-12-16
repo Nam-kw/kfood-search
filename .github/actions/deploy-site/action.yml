@@ -73,6 +73,15 @@ runs:
         echo "url=$url" >> "$GITHUB_OUTPUT"
         echo "배포 주소: $url"
 
+    # 새 정적 파일이 실제 주소에 퍼질 때까지 기다립니다. 바로 스모크를 돌리면
+    # 아직 퍼지지 않은 JS 조각이 404 로 보여 정상 배포가 롤백될 수 있습니다.
+    # 기다리기만 하고 판정은 하지 않습니다(항상 성공). 판정은 스모크가 합니다.
+    - name: Wait for new static assets
+      shell: bash
+      env:
+        BASE_URL: ${{ steps.deploy.outputs.url }}
+      run: node scripts/wait-for-assets.mjs "$BASE_URL" dist/client 120
+
     # 배포된 실제 주소를 브라우저로 눌러봅니다.
     # 여기서는 우리 도메인의 핵심 흐름만 봅니다. 외부 매장 상태까지 검사하면
     # 정상 배포를 남의 사정으로 되돌리게 됩니다.
