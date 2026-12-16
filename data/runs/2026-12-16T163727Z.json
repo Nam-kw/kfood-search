@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-12-16T16:37:27Z",
+  "shops": [
+    {
+      "shop": "1004",
+      "ok": true,
+      "product_count": 2034,
+      "price_success_rate": 0.998033,
+      "image_count": 2034,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "asaks",
+      "ok": true,
+      "product_count": 547,
+      "price_success_rate": 1.0,
+      "image_count": 547,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "shinsunmi",
+      "ok": true,
+      "product_count": 771,
+      "price_success_rate": 1.0,
+      "image_count": 771,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "onemart",
+      "ok": false,
+      "error": "ConnectionError: HTTPSConnectionPool(host='dubaionemart.com', port=443): Max retries exceeded with url: /product/list.html?cate_no=23&page=1 (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='dubaionemart.com', port=443): Read timed out. (read timeout=30.0)\"))"
+    },
+    {
+      "shop": "dkj",
+      "ok": true,
+      "product_count": 1197,
+      "price_success_rate": 1.0,
+      "image_count": 1197,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "hmart",
+      "ok": true,
+      "product_count": 185,
+      "price_success_rate": 1.0,
+      "image_count": 185,
+      "image_coverage_rate": 1.0
+    }
+  ],
+  "index": {
+    "item_count": 5332,
+    "gzip_bytes": 520881
+  },
+  "success_count": 5,
+  "failure_count": 1
+}

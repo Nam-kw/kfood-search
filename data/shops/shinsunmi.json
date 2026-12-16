@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-12-16T11:48:53Z",
-    "product_count": 770,
-    "discovered_count": 770,
+    "fetched_at": "2026-12-16T16:37:27Z",
+    "product_count": 771,
+    "discovered_count": 771,
     "page_count": 39,
     "price_success_rate": 1.0,
-    "image_count": 770,
+    "image_count": 771,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 761/770 from 25 categories"
+      "source_categories 762/771 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 770,
-        "canonical_rows": 770,
-        "observed_products": 770,
-        "applied_products": 770,
-        "applied_rows": 770,
+        "canonical_products": 771,
+        "canonical_rows": 771,
+        "observed_products": 771,
+        "applied_products": 771,
+        "applied_rows": 771,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9636,
-        "last_attempt_at": "2026-12-16T12:01:47Z",
-        "last_success_at": "2026-12-16T12:01:47Z",
+        "hangul_ratio": 0.9637,
+        "last_attempt_at": "2026-12-16T16:49:54Z",
+        "last_success_at": "2026-12-16T16:49:54Z",
         "last_error": null
       }
     }
@@ -18892,6 +18892,32 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801007761350",
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "18691",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ Meat Cutlet Small 400g (NON-HALAL)",
+      "name_clean": "CJ Meat Cutlet Small 400g (NON-HALAL)",
+      "price": 17.5,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007574509-cj-meat-cutlet-small-400g-non-halal-18691",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18226/image_1024/%5B8801007574509%5D%20CJ%20Meat%20Cutlet%20Small%20400g%20(NON-HALAL)?unique=2ce5005",
+      "source_categories": [
+        "Frozen Food",
+        "Promotion"
+      ],
+      "category_ids": [
+        "meat-seafood"
+      ],
+      "localized_names": {
+        "ko": "CJ 꼬마돈까스 400G (NON-HALAL)"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007574509",
       "price_status": "valid"
     },
     {
