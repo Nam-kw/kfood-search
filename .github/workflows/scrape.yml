@@ -184,6 +184,19 @@ jobs:
             test-results/
           retention-days: 7
 
+      # 새 할인 알림은 **비차단**입니다. 텔레그램이 실패해도 수집·배포 결과는 그대로입니다.
+      # 비교 기준은 이 실행이 시작된 커밋(github.sha)의 할인 목록, 즉 어제 배포본입니다.
+      # 비밀값 두 개(TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID)가 없으면 보내지 않고 끝납니다.
+      - name: Announce new deals on Telegram (non-blocking)
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE_SHA: ${{ github.sha }}
+        run: |
+          git show "$BEFORE_SHA:public/data/promotions.json" > "$RUNNER_TEMP/previous-promotions.json" 2>/dev/null || true
+          python scripts/deal_alerts.py --previous "$RUNNER_TEMP/previous-promotions.json" --current public/data/promotions.json
+
       - name: Report partial collection failure
         if: steps.collect.outcome == 'failure'
         run: exit 1
