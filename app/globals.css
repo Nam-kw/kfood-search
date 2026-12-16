@@ -80,6 +80,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .catalog-toolbar button:disabled, .catalog-toolbar select:disabled,
 .load-more button:disabled { opacity: 0.55; cursor: progress; }
 .product-actions a { border: 1px solid var(--line); background: var(--surface); color: var(--green); }
+.product-actions a.cart-add { grid-column: 1 / -1; border-color: var(--green); }
 .product-report { margin: 8px 2px 0; text-align: right; }
 .product-report button { padding: 3px 0; border: 0; background: transparent; color: var(--muted); font-size: 11px; text-decoration: underline; text-decoration-color: #c8cec5; text-underline-offset: 3px; cursor: pointer; }
 .product-report button:hover { color: var(--text); text-decoration-color: currentColor; }
@@ -175,6 +176,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .list-item button { width: 36px; height: 36px; display: inline-flex; align-items: center; justify-content: center; border: 0; background: transparent; color: var(--muted); cursor: pointer; }
 .shop-action { padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .shop-action p { margin: 0; }
+.shop-action .shop-cart-link { min-height: 42px; padding: 0 14px; display: inline-flex; align-items: center; gap: 7px; border-radius: 9px; background: var(--green); color: #fff; font-weight: 600; white-space: nowrap; text-decoration: none; }
 .shop-action button { min-height: 42px; padding: 0 14px; display: inline-flex; align-items: center; gap: 7px; border: 0; border-radius: 9px; background: var(--green); color: #fff; white-space: nowrap; cursor: pointer; }
 .list-summary { padding: 21px; background: var(--soft); border-radius: 13px; }
 .list-summary dl { margin: 14px 0; }
@@ -248,7 +250,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
   .results-grid { margin-inline: 14px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .shopping-layout { padding-inline: 14px; }
   .shop-group > header, .shop-action { flex-direction: column; }
-  .shop-action button { width: 100%; justify-content: center; }
+  .shop-action button, .shop-action .shop-cart-link { width: 100%; justify-content: center; }
   .info-page { padding: 52px 16px 68px; }
   .info-rows section { padding: 18px 0; grid-template-columns: 1fr; gap: 7px; }
 }

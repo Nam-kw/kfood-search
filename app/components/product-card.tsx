@@ -1,9 +1,10 @@
 "use client";
 
-import { Check, ExternalLink, Package, Plus } from "lucide-react";
+import { Check, ExternalLink, Package, Plus, ShoppingCart } from "lucide-react";
 import { lazy, Suspense, useEffect, useState } from "react";
 import {
   LIST_EVENT,
+  cartAddUrl,
   displayProductName,
   productPriceLabel,
   readStoredList,
@@ -50,6 +51,9 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
     window.dispatchEvent(new Event(LIST_EVENT));
   };
 
+  // Shopify 매장 재고 상품만. 누르면 원래 매장 사이트의 장바구니에 담기고 장바구니가 열린다.
+  const cartUrl = cartAddUrl([product]);
+
   const badge = product.ps === "explicit_free_promotion"
     ? "특가"
     : product.promo || (product.cp ? "SALE" : undefined);
@@ -93,6 +97,11 @@ export function ProductCard({ product, shopName, reportConfig }: ProductCardProp
           {added ? "담김 · 빼기" : "구매 목록에 담기"}
         </button>
         <a href={product.u} target="_blank" rel="noreferrer">매장에서 보기 <ExternalLink size={14} /></a>
+        {cartUrl && (
+          <a className="cart-add" href={cartUrl} target="_blank" rel="noreferrer">
+            <ShoppingCart size={14} /> {shopName} 장바구니에 담기
+          </a>
+        )}
       </div>
       {/* 베타가 꺼져 있으면 링크와 신고 폼을 모두 렌더하지 않는다. */}
       {reportConfig && (
