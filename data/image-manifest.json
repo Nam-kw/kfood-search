@@ -66789,9 +66789,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Sun, 25 Oct 2026 17:01:32 GMT",
-      "missing_since": "2026-11-18T04:03:59Z",
+      "missing_since": null,
       "object_key": "images/onemart/79a7d6aa6476063dafcc75613097761d07e401af3d5f8c42685d649b13111e05.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20261026/f121f1e980524d0c1ea589d1bfd29dec.jpg",
       "width": 322
     },
@@ -66802,9 +66802,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Sun, 25 Oct 2026 17:01:12 GMT",
-      "missing_since": "2026-11-18T04:03:59Z",
+      "missing_since": null,
       "object_key": "images/onemart/2d32ae50b49fbb5ddead70c59282d6d70d4d86e253d536b59e9711766e9c597a.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20261026/6bf94c3fa12d6b9615d62b0054025557.jpg",
       "width": 322
     },
@@ -66815,9 +66815,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Sun, 25 Oct 2026 17:00:52 GMT",
-      "missing_since": "2026-11-18T04:03:59Z",
+      "missing_since": null,
       "object_key": "images/onemart/70a071d73fdd5f2030648afa612d005519d4cf7c8e9b4def0629a6453b565e07.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20261026/91e753a8c7a4083d1c17a386c28b0e66.jpg",
       "width": 322
     },
@@ -66906,9 +66906,9 @@
       "last_error": null,
       "last_fetch_status": "success",
       "last_modified": "Thu, 05 Nov 2026 15:59:34 GMT",
-      "missing_since": "2026-11-18T04:03:59Z",
+      "missing_since": null,
       "object_key": "images/onemart/b97f8624856f7de8e2e48ecc1ae11aca6dad2e59002358808ba33aa590b2fa85.webp",
-      "publication_status": "stale",
+      "publication_status": "active",
       "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20261106/414f5deddd75e11dfe18d452ceb3bb0c.jpg",
       "width": 322
     },
@@ -69354,6 +69354,19 @@
       "object_key": "images/onemart/3785341d55c5e578c625afa8639f0042852723bad1eaa9479498fc9f367e4a2a.webp",
       "publication_status": "active",
       "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20250715/eb752fa5ed9413b202f4f3425358051e.jpg",
+      "width": 322
+    },
+    "onemart:579:_": {
+      "content_hash": "f128baa17706777b897a3516e1d7a84c1eb27dbb5781663a6c0bfc4bcddd2623",
+      "etag": "\"87591b1f24e27a2db439991041e3626d\"",
+      "height": 322,
+      "last_error": null,
+      "last_fetch_status": "success",
+      "last_modified": "Thu, 12 Feb 2026 16:22:34 GMT",
+      "missing_since": null,
+      "object_key": "images/onemart/f128baa17706777b897a3516e1d7a84c1eb27dbb5781663a6c0bfc4bcddd2623.webp",
+      "publication_status": "active",
+      "source_key": "https://ecimg.cafe24img.com/pg545b80979140098/dubaionemart/web/product/medium/20260213/e9e60b548253b43582226afe5b1ec4d2.jpg",
       "width": 322
     },
     "onemart:583:_": {
@@ -88382,39 +88395,39 @@
   "schema_version": 1,
   "shops": {
     "1004": {
-      "last_attempt_at": "2026-12-16T19:54:41Z",
+      "last_attempt_at": "2026-12-17T02:46:39Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:41Z",
+      "last_success_at": "2026-12-17T02:46:39Z",
       "status": "fresh"
     },
     "asaks": {
-      "last_attempt_at": "2026-12-16T19:54:41Z",
+      "last_attempt_at": "2026-12-17T02:46:39Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:41Z",
+      "last_success_at": "2026-12-17T02:46:39Z",
       "status": "fresh"
     },
     "dkj": {
-      "last_attempt_at": "2026-12-16T19:54:41Z",
+      "last_attempt_at": "2026-12-17T02:46:40Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:41Z",
+      "last_success_at": "2026-12-17T02:46:40Z",
       "status": "fresh"
     },
     "hmart": {
-      "last_attempt_at": "2026-12-16T19:54:41Z",
+      "last_attempt_at": "2026-12-17T02:46:40Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:41Z",
+      "last_success_at": "2026-12-17T02:46:40Z",
       "status": "fresh"
     },
     "onemart": {
-      "last_attempt_at": "2026-12-16T19:54:42Z",
+      "last_attempt_at": "2026-12-17T02:46:44Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:42Z",
+      "last_success_at": "2026-12-17T02:46:44Z",
       "status": "fresh"
     },
     "shinsunmi": {
-      "last_attempt_at": "2026-12-16T19:54:42Z",
+      "last_attempt_at": "2026-12-17T02:46:45Z",
       "last_error": null,
-      "last_success_at": "2026-12-16T19:54:42Z",
+      "last_success_at": "2026-12-17T02:46:45Z",
       "status": "fresh"
     }
   }

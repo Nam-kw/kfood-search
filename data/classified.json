@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-12-16T19:35:11Z",
+  "generated_at": "2026-12-17T02:27:28Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -18549,6 +18549,18 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "2076": {
+        "c": "kimchi-sides",
+        "cf": "low"
+      },
+      "2077": {
+        "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
+      "2078": {
+        "c": "produce",
+        "cf": "low"
+      },
       "2079": {
         "c": null,
         "cf": "review",
@@ -18572,6 +18584,11 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
+      },
+      "2085": {
+        "c": null,
+        "cf": "review",
+        "r": "no_matching_rule"
       },
       "2086": {
         "c": "sauces-seasonings",
@@ -19256,6 +19273,10 @@
       "578": {
         "c": "ready-meals",
         "cf": "medium"
+      },
+      "579": {
+        "c": "ready-meals",
+        "cf": "low"
       },
       "583": {
         "c": "noodles",
