@@ -17,6 +17,16 @@ test.describe("배포 후 스모크", () => {
     watch.assertClean("홈");
   });
 
+  test("새로 바뀐 점 알림이 보이고 닫힌다", async ({ page }) => {
+    const watch = watchForFailures(page);
+    await page.goto("/");
+    const notice = page.getByRole("region", { name: "새로 바뀐 점" });
+    await expect(notice).toBeVisible();
+    await notice.getByRole("button", { name: "확인했어요" }).click();
+    await expect(notice).toHaveCount(0);
+    watch.assertClean("새로 바뀐 점");
+  });
+
   test("주요 페이지가 열린다", async ({ page }) => {
     const watch = watchForFailures(page);
     for (const path of ["/living-cost", "/data-guide", "/privacy"]) {
