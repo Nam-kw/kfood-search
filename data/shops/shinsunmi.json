@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-12-17T07:42:20Z",
-    "product_count": 766,
-    "discovered_count": 766,
+    "fetched_at": "2026-12-18T01:30:08Z",
+    "product_count": 764,
+    "discovered_count": 764,
     "page_count": 39,
     "price_success_rate": 1.0,
-    "image_count": 766,
+    "image_count": 764,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 757/766 from 25 categories"
+      "source_categories 755/764 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 766,
-        "canonical_rows": 766,
-        "observed_products": 766,
-        "applied_products": 766,
-        "applied_rows": 766,
+        "canonical_products": 764,
+        "canonical_rows": 764,
+        "observed_products": 764,
+        "applied_products": 764,
+        "applied_rows": 764,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9634,
-        "last_attempt_at": "2026-12-17T07:54:57Z",
-        "last_success_at": "2026-12-17T07:54:57Z",
+        "hangul_ratio": 0.9647,
+        "last_attempt_at": "2026-12-18T01:42:38Z",
+        "last_success_at": "2026-12-18T01:42:38Z",
         "last_error": null
       }
     }
@@ -3977,7 +3977,7 @@
       "variant_name": null,
       "name_raw": "BASKIN Mini Wafers – Chocolate Mousse 100G(Exp:18-December-2026)",
       "name_clean": "BASKIN Mini Wafers – Chocolate Mousse 100G(Exp:18-December-2026)",
-      "price": 7.3,
+      "price": 14.6,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0137-baskin-mini-wafers-chocolate-mousse-100gexp18-december-2026-13281",
@@ -9675,31 +9675,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "14576",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Chapagetti Bundle 140G*5",
-      "name_clean": "NONGSHIM Chapagetti Bundle 140G*5",
-      "price": 28.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-ramen-0105-nongshim-chapagetti-bundle-140g5-14576",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/14129/image_1024/%5BGR-RAMEN-0105%5D%20NONGSHIM%20Chapagetti%20Bundle%20140G*5?unique=dfd5142",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "농심 짜파게티 140G*5"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "14577",
       "source_variant_id": null,
       "variant_name": null,
@@ -10195,28 +10170,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "15774",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Jardin Café Real Mango Ade - 230ml x 10EA",
-      "name_clean": "Jardin Café Real Mango Ade - 230ml x 10EA",
-      "price": 55.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8808024033545-jardin-cafe-real-mango-ade-230ml-x-10ea-15774",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/15309/image_1024/%5B8808024033545%5D%20Jardin%20Caf%C3%A9%20Real%20Mango%20Ade%20-%20230ml%20x%2010EA?unique=5b29ce4",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8808024033545",
       "price_status": "valid"
     },
     {
@@ -16212,6 +16165,31 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "18433",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "CJ HETBAHN Cooked Sprouted Brown Rice 210g",
+      "name_clean": "CJ HETBAHN Cooked Sprouted Brown Rice 210g",
+      "price": 9.9,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://shinsunmi.ae/shop/8801007010410-cj-hetbahn-cooked-sprouted-brown-rice-210g-18433",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17968/image_1024/%5B8801007010410%5D%20CJ%20HETBAHN%20Cooked%20Sprouted%20Brown%20Rice%20210g?unique=793f9f8",
+      "source_categories": [
+        "Instant & Ready Meals"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "localized_names": {
+        "ko": "CJ 햇반 부드러운 발아현미밥 210g"
+      },
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": "8801007010410",
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "18436",
       "source_variant_id": null,
       "variant_name": null,
@@ -18709,31 +18687,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809045080105",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18690",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ Gourmet Chinese-Style Jjamppong 652g",
-      "name_clean": "CJ Gourmet Chinese-Style Jjamppong 652g",
-      "price": 55.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007761350-cj-gourmet-chinese-style-jjamppong-652g-18690",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18225/image_1024/%5B8801007761350%5D%20CJ%20Gourmet%20Chinese-Style%20Jjamppong%20652g?unique=7cef14c",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "고메 중화짬뽕 652g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007761350",
       "price_status": "valid"
     },
     {

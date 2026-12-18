@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-12-17T07:42:20Z",
+  "generated_at": "2026-12-18T01:30:08Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -18531,18 +18531,6 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
-      "2076": {
-        "c": "kimchi-sides",
-        "cf": "low"
-      },
-      "2077": {
-        "c": "seafood-fishcake-dried",
-        "cf": "low"
-      },
-      "2078": {
-        "c": "produce",
-        "cf": "low"
-      },
       "2079": {
         "c": null,
         "cf": "review",
@@ -18566,11 +18554,6 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_broad"
-      },
-      "2085": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
       },
       "2086": {
         "c": "sauces-seasonings",
@@ -19247,10 +19230,6 @@
       "578": {
         "c": "ready-meals",
         "cf": "medium"
-      },
-      "579": {
-        "c": "ready-meals",
-        "cf": "low"
       },
       "583": {
         "c": "noodles",
@@ -21307,11 +21286,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "14576": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "14577": {
         "c": "ready-meals",
         "cf": "medium",
@@ -21401,10 +21375,6 @@
       },
       "15705": {
         "c": "sauces-seasonings",
-        "cf": "high"
-      },
-      "15774": {
-        "c": "beverages",
         "cf": "high"
       },
       "15782": {
@@ -22426,6 +22396,11 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
+      "18433": {
+        "c": "ready-meals",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
       "18436": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -22866,11 +22841,6 @@
       "18689": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "18690": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
       },
       "18691": {
         "c": null,
