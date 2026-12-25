@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-12-24T02:40:13Z",
+  "generated_at": "2026-12-25T02:36:09Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -17476,10 +17476,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "1546": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "155": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -17689,6 +17685,15 @@
         "cf": "review",
         "r": "unresolved_broad"
       },
+      "1811": {
+        "c": "tofu-dairy-eggs",
+        "cf": "low"
+      },
+      "1812": {
+        "c": null,
+        "cf": "review",
+        "r": "unresolved_name"
+      },
       "182": {
         "c": "ready-meals",
         "cf": "low"
@@ -17832,11 +17837,6 @@
         "r": "unresolved_name"
       },
       "1918": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_name"
-      },
-      "1919": {
         "c": null,
         "cf": "review",
         "r": "unresolved_name"
@@ -19465,10 +19465,6 @@
         "c": "noodles",
         "cf": "high"
       },
-      "939": {
-        "c": "snacks-bakery-desserts",
-        "cf": "medium"
-      },
       "946": {
         "c": null,
         "cf": "review",
@@ -19528,16 +19524,6 @@
     },
     "shinsunmi": {
       "12852": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "12855": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "12856": {
         "c": "kimchi-sides",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -20102,10 +20088,6 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
-      "13236": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "13237": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -20357,10 +20339,6 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
-      "13438": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
       "13580": {
         "c": "ready-meals",
         "cf": "medium",
@@ -20391,22 +20369,12 @@
         "cf": "review",
         "r": "unresolved_name"
       },
-      "13605": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "13606": {
         "c": "ready-meals",
         "cf": "medium",
         "r": "broad_store_label_only"
       },
       "13607": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "13608": {
         "c": "ready-meals",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -21091,16 +21059,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "14547": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "14548": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "14549": {
         "c": "ready-meals",
         "cf": "medium",
@@ -21173,11 +21131,6 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
-      "14807": {
-        "c": "ready-meals",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "15653": {
         "c": "seafood-fishcake-dried",
         "cf": "high"
@@ -21202,11 +21155,6 @@
       "15702": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "15703": {
-        "c": null,
-        "cf": "review",
-        "r": "conflicting_specific"
       },
       "15705": {
         "c": "sauces-seasonings",
@@ -21648,21 +21596,6 @@
         "r": "broad_store_label_only"
       },
       "17741": {
-        "c": "household-kitchen",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "17742": {
-        "c": "household-kitchen",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "17743": {
-        "c": "household-kitchen",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
-      "17744": {
         "c": "household-kitchen",
         "cf": "medium",
         "r": "broad_store_label_only"
@@ -22439,11 +22372,6 @@
         "c": "beverages",
         "cf": "high"
       },
-      "18583": {
-        "c": "kimchi-sides",
-        "cf": "medium",
-        "r": "broad_store_label_only"
-      },
       "18584": {
         "c": "kimchi-sides",
         "cf": "medium",
@@ -22638,6 +22566,11 @@
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
+      "18669": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
       "18675": {
         "c": null,
         "cf": "review",
@@ -22708,6 +22641,18 @@
         "c": "ready-meals",
         "cf": "low"
       },
+      "18702": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "18703": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "18704": {
+        "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
       "18705": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -22768,11 +22713,6 @@
         "c": null,
         "cf": "review",
         "r": "unresolved_name"
-      },
-      "18728": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
       },
       "18733": {
         "c": "snacks-bakery-desserts",
