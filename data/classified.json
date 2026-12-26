@@ -1,6 +1,6 @@
 {
   "classifier_version": "1.5",
-  "generated_at": "2026-12-25T02:36:09Z",
+  "generated_at": "2026-12-26T02:21:45Z",
   "results": {
     "1004": {
       "8289268793410": {
@@ -12505,10 +12505,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "13208": {
-        "c": "sauces-seasonings",
-        "cf": "high"
-      },
       "13210": {
         "c": "sauces-seasonings",
         "cf": "high"
@@ -14844,11 +14840,6 @@
         "c": "sauces-seasonings",
         "cf": "high"
       },
-      "15157": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
-      },
       "15168": {
         "c": "seafood-fishcake-dried",
         "cf": "medium"
@@ -14988,11 +14979,6 @@
       "15250": {
         "c": "seafood-fishcake-dried",
         "cf": "low"
-      },
-      "15252": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
       },
       "15257": {
         "c": "meat",
@@ -16047,11 +16033,6 @@
         "c": "household-kitchen",
         "cf": "high"
       },
-      "15878": {
-        "c": null,
-        "cf": "review",
-        "r": "no_matching_rule"
-      },
       "15880": {
         "c": "ready-meals",
         "cf": "medium"
@@ -16105,10 +16086,6 @@
         "cf": "high"
       },
       "15905": {
-        "c": "household-kitchen",
-        "cf": "high"
-      },
-      "15906": {
         "c": "household-kitchen",
         "cf": "high"
       },
@@ -16195,6 +16172,10 @@
       },
       "15927": {
         "c": "seafood-fishcake-dried",
+        "cf": "low"
+      },
+      "15928": {
+        "c": "noodles",
         "cf": "low"
       },
       "15929": {
@@ -16391,10 +16372,6 @@
         "c": "rice-grains-flour",
         "cf": "high"
       },
-      "2142": {
-        "c": "kimchi-sides",
-        "cf": "high"
-      },
       "2148": {
         "c": "kimchi-sides",
         "cf": "high"
@@ -16435,10 +16412,6 @@
       "2258": {
         "c": "ready-meals",
         "cf": "low"
-      },
-      "2261": {
-        "c": "ready-meals",
-        "cf": "high"
       },
       "2264": {
         "c": "kimchi-sides",
@@ -16745,10 +16718,6 @@
       "298": {
         "c": "beverages",
         "cf": "high"
-      },
-      "2985": {
-        "c": "ready-meals",
-        "cf": "low"
       },
       "2991": {
         "c": null,
@@ -18272,11 +18241,6 @@
       "204": {
         "c": "sauces-seasonings",
         "cf": "high"
-      },
-      "2040": {
-        "c": null,
-        "cf": "review",
-        "r": "unresolved_broad"
       },
       "2041": {
         "c": "ready-meals",
@@ -20057,10 +20021,6 @@
         "cf": "high"
       },
       "13190": {
-        "c": "snacks-bakery-desserts",
-        "cf": "high"
-      },
-      "13192": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
       },
@@ -22377,6 +22337,21 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
+      "18585": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
+      "18586": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
+      "18589": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
+      },
       "18590": {
         "c": "kimchi-sides",
         "cf": "medium",
@@ -22542,6 +22517,14 @@
         "cf": "medium",
         "r": "broad_store_label_only"
       },
+      "18643": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
+      "18644": {
+        "c": "sauces-seasonings",
+        "cf": "high"
+      },
       "18647": {
         "c": "snacks-bakery-desserts",
         "cf": "high"
@@ -22564,6 +22547,10 @@
       },
       "18661": {
         "c": "snacks-bakery-desserts",
+        "cf": "high"
+      },
+      "18667": {
+        "c": "sauces-seasonings",
         "cf": "high"
       },
       "18669": {
@@ -22859,6 +22846,11 @@
         "c": null,
         "cf": "review",
         "r": "no_matching_rule"
+      },
+      "18792": {
+        "c": "kimchi-sides",
+        "cf": "medium",
+        "r": "broad_store_label_only"
       }
     }
   },
