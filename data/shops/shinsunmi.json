@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-12-27T01:30:44Z",
-    "product_count": 774,
-    "discovered_count": 774,
+    "fetched_at": "2026-12-28T02:10:13Z",
+    "product_count": 767,
+    "discovered_count": 767,
     "page_count": 39,
     "price_success_rate": 1.0,
-    "image_count": 774,
+    "image_count": 767,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 765/774 from 25 categories"
+      "source_categories 758/767 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 774,
-        "canonical_rows": 774,
-        "observed_products": 774,
-        "applied_products": 774,
-        "applied_rows": 774,
+        "canonical_products": 767,
+        "canonical_rows": 767,
+        "observed_products": 767,
+        "applied_products": 767,
+        "applied_rows": 767,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
-        "hangul_ratio": 0.9845,
-        "last_attempt_at": "2026-12-27T01:43:46Z",
-        "last_success_at": "2026-12-27T01:43:46Z",
+        "hangul_ratio": 0.9857,
+        "last_attempt_at": "2026-12-28T02:22:57Z",
+        "last_success_at": "2026-12-28T02:22:57Z",
         "last_error": null
       }
     }
@@ -1145,31 +1145,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12964",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "HAITAI Soft Pear Drink 1.5L",
-      "name_clean": "HAITAI Soft Pear Drink 1.5L",
-      "price": 21.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0057-haitai-soft-pear-drink-15l-12964",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12517/image_1024/%5BGR-BEV-0057%5D%20HAITAI%20Soft%20Pear%20Drink%201.5L?unique=d317127",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "해태음료 갈아만든배(PET) 1.5L"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12972",
       "source_variant_id": null,
       "variant_name": null,
@@ -1438,31 +1413,6 @@
       ],
       "localized_names": {
         "ko": "가야 당근농장(병) 180ML"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13033",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SHINSUNMI Honey Lemon Tea 1KG",
-      "name_clean": "SHINSUNMI Honey Lemon Tea 1KG",
-      "price": 32.9,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0126-shinsunmi-honey-lemon-tea-1kg-13033",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12586/image_1024/%5BGR-BEV-0126%5D%20SHINSUNMI%20Honey%20Lemon%20Tea%201KG?unique=1710fe0",
-      "source_categories": [
-        "Drinks & Beverages"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "신선미 꿀레몬차 1KG"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2691,32 +2641,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "13131",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "SHINSUNMI Oriental Style Rice Noodle – Original 92G",
-      "name_clean": "SHINSUNMI Oriental Style Rice Noodle – Original 92G",
-      "price": 7.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-rice-0053-shinsunmi-oriental-style-rice-noodle-original-92g-13131",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12684/image_1024/%5BGR-RICE-0053%5D%20SHINSUNMI%20Oriental%20Style%20Rice%20Noodle%20%E2%80%93%20Original%2092G?unique=c391967",
-      "source_categories": [
-        "Instant & Ready Meals"
-      ],
-      "category_ids": [
-        "noodles",
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "신선미 쌀국수(멸치국물맛) 92G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "13132",
       "source_variant_id": null,
       "variant_name": null,
@@ -2915,32 +2839,6 @@
       ],
       "localized_names": {
         "ko": "해태 구운감자 27G"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "13167",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "NONGSHIM Sweet Potato Snack 83G (Domestic)(Exp:27-December-2026)",
-      "name_clean": "NONGSHIM Sweet Potato Snack 83G (Domestic)(Exp:27-December-2026)",
-      "price": 8.2,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0023-nongshim-sweet-potato-snack-83g-domesticexp27-december-2026-13167",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12720/image_1024/%5BGR-SNACK-0023%5D%20NONGSHIM%20Sweet%20Potato%20Snack%2083G%20(Domestic)(Exp:27-December-2026)?unique=bdcf09f",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "농심 고구마깡 83G (내수용)(Exp:27-December-2026)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3663,7 +3561,7 @@
       "variant_name": null,
       "name_raw": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G (Exp: 28-December-2026)",
       "name_clean": "SHINSUNMI Roasted & Seasoned Seaweed – Spicy 60G (Exp: 28-December-2026)",
-      "price": 7.0,
+      "price": 14.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/gr-snack-0129-shinsunmi-roasted-seasoned-seaweed-spicy-60g-exp-28-december-2026-13273",
@@ -9938,33 +9836,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "17239",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CJ BIBIGO Seaweed Chips Sweet Corn Flavor 40g (Exp: 28-December-2026)",
-      "name_clean": "CJ BIBIGO Seaweed Chips Sweet Corn Flavor 40g (Exp: 28-December-2026)",
-      "price": 6.93,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007761527-cj-bibigo-seaweed-chips-sweet-corn-flavor-40g-exp-28-december-2026-17239",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/16774/image_1024/%5B8801007761527%5D%20CJ%20BIBIGO%20Seaweed%20Chips%20Sweet%20Corn%20Flavor%2040g%20(Exp:%2028-December-2026)?unique=6252c86",
-      "source_categories": [
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "seaweed",
-        "snacks"
-      ],
-      "localized_names": {
-        "ko": "비비고 김스낵 스위트콘맛 40g (Exp: 28-December-2026)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007761527",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "17244",
       "source_variant_id": null,
       "variant_name": null,
@@ -15789,7 +15660,7 @@
       "variant_name": null,
       "name_raw": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g (Exp: 28-December-2026)",
       "name_clean": "NONGSHIM Jjolbyeong Snack BBQ Flavor 82g (Exp: 28-December-2026)",
-      "price": 4.2,
+      "price": 6.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801043031417-nongshim-jjolbyeong-snack-bbq-flavor-82g-exp-28-december-2026-18458",
@@ -17533,9 +17404,9 @@
       "name_clean": "BADA SARANG Seasoned Dried Filefish Sheets 400G",
       "price": 65.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "unknown",
       "url": "https://shinsunmi.ae/shop/8809322530805-bada-sarang-seasoned-dried-filefish-sheets-400g-18625",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18160/image_1024/%5B8809322530805%5D%20BADA%20SARANG%20Seasoned%20Dried%20Filefish%20Sheets%20400G?unique=21c8913",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18160/image_1024/%5B8809322530805%5D%20BADA%20SARANG%20Seasoned%20Dried%20Filefish%20Sheets%20400G?unique=adc7909",
       "source_categories": [
         "Frozen Food"
       ],
@@ -17560,10 +17431,11 @@
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://shinsunmi.ae/shop/8801024944576-jongga-thin-pure-rice-tteokbokki-rice-cakes-1kg-exp-4-january-2027-18626",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18161/image_1024/%5B8801024944576%5D%20JONGGA%20Thin%20Pure%20Rice%20Tteokbokki%20Rice%20Cakes%201kg%20(Exp:%204-January-2027)?unique=f46275f",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18161/image_1024/%5B8801024944576%5D%20JONGGA%20Thin%20Pure%20Rice%20Tteokbokki%20Rice%20Cakes%201kg%20(Exp:%204-January-2027)?unique=cacfad9",
       "source_categories": [
         "B2B & Wholesale",
         "Frozen Food",
+        "Promotion",
         "Rice, Noodles & Grains"
       ],
       "category_ids": [
@@ -17991,32 +17863,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801253127405",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18675",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "DANGDANG Handon Korean Samgyeobsal 700g",
-      "name_clean": "DANGDANG Handon Korean Samgyeobsal 700g",
-      "price": 95.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/2011021-dangdang-handon-korean-samgyeobsal-700g-18675",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18210/image_1024/%5B2011021%5D%20DANGDANG%20Handon%20Korean%20Samgyeobsal%20700g%20?unique=635cffb",
-      "source_categories": [
-        "Frozen Food",
-        "Non-Muslim"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "당당한돈 한돈 삼겹살 700g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
@@ -19132,29 +18978,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8809857690127",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18750",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Frozen Whole Octopus 850G",
-      "name_clean": "Frozen Whole Octopus 850G",
-      "price": 55.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801266358227-frozen-whole-octopus-850g-18750",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18285/image_1024/%5B8801266358227%5D%20Frozen%20Whole%20Octopus%20850G?unique=15f7af0",
-      "source_categories": [
-        "Frozen Food",
-        "Seafood"
-      ],
-      "category_ids": [
-        "frozen"
-      ],
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
       "price_status": "valid"
     },
     {
