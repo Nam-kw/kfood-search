@@ -5,12 +5,12 @@
     "name": "DKJ Food UAE",
     "platform": "cafe24",
     "currency": "AED",
-    "fetched_at": "2026-12-29T04:13:56Z",
-    "product_count": 1236,
-    "discovered_count": 1236,
+    "fetched_at": "2026-12-30T02:42:37Z",
+    "product_count": 1243,
+    "discovered_count": 1243,
     "page_count": 65,
     "price_success_rate": 1.0,
-    "image_count": 1236,
+    "image_count": 1243,
     "image_coverage_rate": 1.0,
     "warnings": []
   },
@@ -3671,7 +3671,7 @@
       "name_clean": "[local] 부추 200g",
       "price": 15.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/local-부추-200g/12627/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/부추.png",
       "source_categories": [
@@ -3693,7 +3693,7 @@
       "name_clean": "[Local] 쑥갓 200g",
       "price": 12.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-쑥갓-200g/12628/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/2017/04/쑥갓1.jpg",
       "source_categories": [
@@ -3713,7 +3713,7 @@
       "variant_name": null,
       "name_raw": "[Local]  다진마늘 200g",
       "name_clean": "[Local] 다진마늘 200g",
-      "price": 6.3,
+      "price": 8.4,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/local-다진마늘-200g/12635/category/28/display/1/",
@@ -18807,7 +18807,7 @@
       "name_clean": "[백설] 돼지불고기양념 500g",
       "price": 21.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/백설-돼지불고기양념-500g/15030/category/50/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202405/d2fd95c5c481ba565dda09c18a0824ce.jpg",
       "source_categories": [
@@ -21009,6 +21009,29 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "15419",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[동림수산] 민물장어 양념구이 1kg(8미)",
+      "name_clean": "[동림수산] 민물장어 양념구이 1kg(8미)",
+      "price": 251.37,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/동림수산-민물장어-양념구이-1kg8미/15419/category/49/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202504/c5f51d897cef6f0ab7f321ebb25da54a.jpg",
+      "source_categories": [
+        "수산/어묵/맛살/햄"
+      ],
+      "category_ids": [
+        "frozen",
+        "meat-seafood"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "15420",
       "source_variant_id": null,
       "variant_name": null,
@@ -22890,7 +22913,7 @@
       "variant_name": null,
       "name_raw": "[광천김] 두번구운김밥김 100매 200g",
       "name_clean": "[광천김] 두번구운김밥김 100매 200g",
-      "price": 142.42,
+      "price": 105.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/광천김-두번구운김밥김-100매-200g/15560/category/49/display/1/",
@@ -26813,7 +26836,7 @@
       "name_clean": "[팔도] 틈새라면 (120g*5) 수출용",
       "price": 36.75,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://dkjfooduae.ae/product/팔도-틈새라면-120g5-수출용/15931/category/47/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/19b3d770dfe6da5b72427dba1a6b6951.png",
       "source_categories": [
@@ -27048,12 +27071,34 @@
       "price_status": "valid"
     },
     {
+      "source_product_id": "15943",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[청정원] 명품꽃소금 800g",
+      "name_clean": "[청정원] 명품꽃소금 800g",
+      "price": 25.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/청정원-명품꽃소금-800g/15943/category/50/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/12bfa712d6989980a32695f109b66513.jpeg",
+      "source_categories": [
+        "장류/소스/양념/분말/기름"
+      ],
+      "category_ids": [
+        "sauces"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
       "source_product_id": "15944",
       "source_variant_id": null,
       "variant_name": null,
       "name_raw": "[송학] 평양식냉면사리 2kg",
       "name_clean": "[송학] 평양식냉면사리 2kg",
-      "price": 29.37,
+      "price": 50.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/송학-평양식냉면사리-2kg/15944/category/47/display/1/",
@@ -27141,7 +27186,7 @@
       "variant_name": null,
       "name_raw": "[송학] 조랭이 쌀떡볶이떡 500g",
       "name_clean": "[송학] 조랭이 쌀떡볶이떡 500g",
-      "price": 9.87,
+      "price": 13.65,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/송학-조랭이-쌀떡볶이떡-500g/15948/category/47/display/1/",
@@ -27163,7 +27208,7 @@
       "variant_name": null,
       "name_raw": "[송학] 밀떡볶이떡 1kg",
       "name_clean": "[송학] 밀떡볶이떡 1kg",
-      "price": 18.59,
+      "price": 21.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/송학-밀떡볶이떡-1kg/15949/category/47/display/1/",
@@ -27321,7 +27366,7 @@
       "variant_name": null,
       "name_raw": "[농우] 냉동꽈리고추 1kg",
       "name_clean": "[농우] 냉동꽈리고추 1kg",
-      "price": 24.69,
+      "price": 47.25,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/농우-냉동꽈리고추-1kg/15976/category/28/display/1/",
@@ -27343,7 +27388,7 @@
       "variant_name": null,
       "name_raw": "[농우] 냉동대파(5mm 슬라이스) 1kg",
       "name_clean": "[농우] 냉동대파(5mm 슬라이스) 1kg",
-      "price": 16.67,
+      "price": 42.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://dkjfooduae.ae/product/농우-냉동대파5mm-슬라이스-1kg/15977/category/28/display/1/",
@@ -27363,12 +27408,12 @@
       "source_product_id": "15978",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "[농우] 다진마늘 1kg",
-      "name_clean": "[농우] 다진마늘 1kg",
-      "price": 26.0,
+      "name_raw": "[농우] 냉동다진마늘 1kg",
+      "name_clean": "[농우] 냉동다진마늘 1kg",
+      "price": 36.75,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://dkjfooduae.ae/product/농우-다진마늘-1kg/15978/category/28/display/1/",
+      "url": "https://dkjfooduae.ae/product/농우-냉동다진마늘-1kg/15978/category/28/display/1/",
       "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/744c665810d4714f10a7a19f7112a52c.png",
       "source_categories": [
         "채소/과일/절임류/두부/묵"
@@ -27444,6 +27489,116 @@
       "category_ids": [
         "snacks",
         "drinks"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15997",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 찐찰옥수수 2pcs 420g(± 5%)",
+      "name_clean": "[DKJ] 찐찰옥수수 2pcs 420g(± 5%)",
+      "price": 15.75,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-찐찰옥수수-2pcs-420g±-5/15997/category/28/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/fbd6871d1ddc7212451240b52ce65db6.jpeg",
+      "source_categories": [
+        "채소/과일/절임류/두부/묵"
+      ],
+      "category_ids": [
+        "chilled"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15998",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 오색경단 300g (20g*15)",
+      "name_clean": "[DKJ] 오색경단 300g (20g*15)",
+      "price": 26.25,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-오색경단-300g-20g15/15998/category/27/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/e248f35605890052f0f31c6a806361cc.jpg",
+      "source_categories": [
+        "쌀/잡곡/떡"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "15999",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 방울증편 210g(35g*6)",
+      "name_clean": "[DKJ] 방울증편 210g(35g*6)",
+      "price": 14.7,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-방울증편-210g35g6/15999/category/27/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/2512400dbbe468faebcd007aa7481231.jpg",
+      "source_categories": [
+        "쌀/잡곡/떡"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "16001",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 사각증편 450g",
+      "name_clean": "[DKJ] 사각증편 450g",
+      "price": 27.3,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-사각증편-450g/16001/category/27/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/8c1ec2268944a0a310d6d6143d4284fd.jpg",
+      "source_categories": [
+        "쌀/잡곡/떡"
+      ],
+      "category_ids": [
+        "rice-grains"
+      ],
+      "expiry_date": null,
+      "promotion_label": null,
+      "gtin_candidate": null,
+      "price_status": "valid"
+    },
+    {
+      "source_product_id": "16002",
+      "source_variant_id": null,
+      "variant_name": null,
+      "name_raw": "[DKJ] 감자떡 270g(45g*6)",
+      "name_clean": "[DKJ] 감자떡 270g(45g*6)",
+      "price": 21.0,
+      "compare_at_price": null,
+      "availability": "in_stock",
+      "url": "https://dkjfooduae.ae/product/dkj-감자떡-270g45g6/16002/category/27/display/1/",
+      "source_image_url": "https://dkjfooduae.ae/web/product/big/202612/8a81f2c966028121b813015413a24b2f.jpg",
+      "source_categories": [
+        "쌀/잡곡/떡"
+      ],
+      "category_ids": [
+        "rice-grains"
       ],
       "expiry_date": null,
       "promotion_label": null,
