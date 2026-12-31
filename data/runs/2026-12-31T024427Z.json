@@ -1,0 +1,56 @@
+{
+  "started_at": "2026-12-31T02:44:27Z",
+  "shops": [
+    {
+      "shop": "1004",
+      "ok": true,
+      "product_count": 2057,
+      "price_success_rate": 0.998055,
+      "image_count": 2057,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "asaks",
+      "ok": false,
+      "error": "ValidationError: asaks: product count dropped 34.2%: 547 -> 360"
+    },
+    {
+      "shop": "shinsunmi",
+      "ok": true,
+      "product_count": 760,
+      "price_success_rate": 1.0,
+      "image_count": 760,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "onemart",
+      "ok": true,
+      "product_count": 546,
+      "price_success_rate": 1.0,
+      "image_count": 546,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "dkj",
+      "ok": true,
+      "product_count": 1241,
+      "price_success_rate": 1.0,
+      "image_count": 1241,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "hmart",
+      "ok": true,
+      "product_count": 180,
+      "price_success_rate": 1.0,
+      "image_count": 180,
+      "image_coverage_rate": 1.0
+    }
+  ],
+  "index": {
+    "item_count": 5331,
+    "gzip_bytes": 520170
+  },
+  "success_count": 5,
+  "failure_count": 1
+}
