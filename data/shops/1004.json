@@ -5,33 +5,33 @@
     "name": "1004 Gourmet",
     "platform": "shopify",
     "currency": "AED",
-    "fetched_at": "2026-12-31T02:44:27Z",
-    "product_count": 2057,
-    "discovered_count": 2057,
+    "fetched_at": "2027-01-01T02:45:24Z",
+    "product_count": 2056,
+    "discovered_count": 2056,
     "page_count": 9,
-    "price_success_rate": 0.998055,
-    "image_count": 2057,
+    "price_success_rate": 0.998054,
+    "image_count": 2056,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "collections 99 indexed for 2054 products",
-      "source_collection_products 2054/2057 rows 2054/2057"
+      "collections 99 indexed for 2053 products",
+      "source_collection_products 2053/2056 rows 2053/2056"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 2057,
-        "canonical_rows": 2057,
-        "observed_products": 2057,
-        "applied_products": 2057,
-        "applied_rows": 2057,
+        "canonical_products": 2056,
+        "canonical_rows": 2056,
+        "observed_products": 2056,
+        "applied_products": 2056,
+        "applied_rows": 2056,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.9893,
-        "last_attempt_at": "2026-12-31T02:48:26Z",
-        "last_success_at": "2026-12-31T02:48:26Z",
+        "last_attempt_at": "2027-01-01T02:49:33Z",
+        "last_success_at": "2027-01-01T02:49:33Z",
         "last_error": null
       }
     }
@@ -859,7 +859,7 @@
       "name_clean": "Korean Hobak Zucchini Pumpkin",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-hobak-zucchini-pumpkin?variant=43912562835522",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8dcbba66a1e64cc0b293287af31482fc.jpg?v=1782977100",
       "source_categories": [
@@ -933,7 +933,7 @@
       "name_clean": "Korean Chili, Chungyang Gochu",
       "price": 18.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-chili-chungyang-gochu?variant=43912569323586",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/fb10cac1a6915f749e3290fa026086c0.jpg?v=1782977119",
       "source_categories": [
@@ -970,7 +970,7 @@
       "name_clean": "Korean Nutari Oyster Mushroom(Pack)",
       "price": 19.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-nutari-oyster-mushroompack?variant=43912570699842",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/12b59ecd9cb027425e2ac79ea807e738.jpg?v=1782977123",
       "source_categories": [
@@ -1007,7 +1007,7 @@
       "name_clean": "Korean Sesongy King Oyster Mushroom",
       "price": 33.6,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-sesongy-king-oyster-mushroom?variant=43912572207170",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/b38e4f421734e441dbd71a40281cc229.jpg?v=1782977128",
       "source_categories": [
@@ -1082,7 +1082,7 @@
       "name_clean": "Korean Ketnip Sesame Leaf",
       "price": 12.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-ketnip-sesame-leaf?variant=43912578924610",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/43dca386dc269018cbd179b1d1134337.png?v=1782977148",
       "source_categories": [
@@ -1120,7 +1120,7 @@
       "name_clean": "Korean Cucumber Pepper (per pack)",
       "price": 34.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-cucumber-pepper-per-pack?variant=43912580661314",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/aeec5693457c3622f7f2c412cda9a25e.jpg?v=1782977152",
       "source_categories": [
@@ -2623,7 +2623,7 @@
       "name_clean": "Kwari Gochu, Korean Shishito Pepper",
       "price": 25.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/kwari-gochu-korean-shishito-pepper?variant=43913172189250",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/c31e1726b96dec95b8d23f5e091ecaa1.jpg?v=1782978662",
       "source_categories": [
@@ -3646,7 +3646,7 @@
       "name_clean": "Korean Assorted Ssam Vegetable",
       "price": 33.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-assorted-ssam-vegetable?variant=43913402744898",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/39696c232bd2affd06d92dcaedaf8490.jpg?v=1782979570",
       "source_categories": [
@@ -12253,7 +12253,7 @@
       "name_clean": "Corn Snack",
       "price": 15.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/corn-snack?variant=43914462888002",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/1a9ccdf752de27fa6d9ee4463d9a8b53.png?v=1782982751",
       "source_categories": [
@@ -13644,7 +13644,7 @@
       "variant_name": null,
       "name_raw": "Dana Omani Eggs L Premium Brown (30s)",
       "name_clean": "Dana Omani Eggs L Premium Brown (30s)",
-      "price": 24.5,
+      "price": 30.0,
       "compare_at_price": null,
       "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/dana-omani-eggs-l-premium-brown-30s?variant=43915623170114",
@@ -13677,7 +13677,7 @@
       "variant_name": null,
       "name_raw": "Dana Omani Eggs L Premium White (30s)",
       "name_clean": "Dana Omani Eggs L Premium White (30s)",
-      "price": 24.5,
+      "price": 30.0,
       "compare_at_price": null,
       "availability": "in_stock",
       "url": "https://1004gourmet.com/products/dana-omani-eggs-l-premium-white-30s?variant=43915624611906",
@@ -26199,42 +26199,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "8294364250178",
-      "source_variant_id": "43918334754882",
-      "variant_name": null,
-      "name_raw": "Miyako Koji",
-      "name_clean": "Miyako Koji",
-      "price": 65.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://1004gourmet.com/products/miyako-koji?variant=43918334754882",
-      "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/3c0773a62c8eeffdc2e0359de612f054.jpg?v=1782992271",
-      "source_categories": [
-        "Grains",
-        "Pantry & Food Essentials",
-        "Rice & Grains"
-      ],
-      "source_product_type": "Grains",
-      "source_tags": [
-        "Pantry & Food Essentials",
-        "Rice & Grains"
-      ],
-      "source_collections": [
-        "Pantry & Food Essentials",
-        "Rice & Grains"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "미야코 코지"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "8294370410562",
       "source_variant_id": "43918340882498",
       "variant_name": null,
@@ -36314,7 +36278,7 @@
       "name_clean": "Shrimp Small Cup (Import)",
       "price": 8.0,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/shrimp-small-cup-import?variant=43919618506818",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/8153f1495e21c4b581b41345548fa210.jpg?v=1782996989",
       "source_categories": [
@@ -36388,7 +36352,7 @@
       "name_clean": "Sliced Pickle Radish For Kimbab",
       "price": 13.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/sliced-pickle-radish-for-kimbab?variant=43919619293250",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/ff3c5cbe568bb2c3f303898d8280c9b6.png?v=1782997059",
       "source_categories": [
@@ -45996,7 +45960,7 @@
       "name_clean": "Korean Soybean Sprout",
       "price": 22.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-soybean-sprout?variant=43919848603714",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/4a3402a97e5cadbf100087c23356f13e.jpg?v=1783002539",
       "source_categories": [
@@ -50917,7 +50881,7 @@
       "name_clean": "Korean Hobak Goguma Sweet Potato (per kg)",
       "price": 72.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-hobak-goguma-sweet-potato-per-kg?variant=43920065232962",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/0c132f1261d5955a9483768524869cf2.jpg?v=1783008079",
       "source_categories": [
@@ -56933,7 +56897,7 @@
       "name_clean": "Premium Dark Soy Sauce",
       "price": 27.9,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/premium-dark-soy-sauce-2?variant=43920328589378",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/14270bfd54e9a847917501de0915d94a.webp?v=1783012135",
       "source_categories": [
@@ -58033,7 +57997,7 @@
       "name_clean": "Chonggak Kimchi Pony Tail Radish Kimchi",
       "price": 37.5,
       "compare_at_price": null,
-      "availability": "in_stock",
+      "availability": "out_of_stock",
       "url": "https://1004gourmet.com/products/chonggak-kimchi-pony-tail-radish-kimchi?variant=43920361259074",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/KRCKI73476-removebg-preview.png?v=1793104503",
       "source_categories": [
@@ -75423,7 +75387,7 @@
       "name_clean": "Roasted Sesame Seed",
       "price": 33.49,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/roasted-sesame-seed?variant=45098916479042",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/23727ed93a44050c2c3f0971af53dc7d.jpg?v=1787904689",
       "source_categories": [
@@ -76758,7 +76722,7 @@
       "name_clean": "Korean Bam Goguma Chestnut Sweet Potato (Pack)",
       "price": 60.0,
       "compare_at_price": null,
-      "availability": "out_of_stock",
+      "availability": "in_stock",
       "url": "https://1004gourmet.com/products/korean-bam-goguma-chestnut-sweet-potato-pack?variant=45275422785602",
       "source_image_url": "https://cdn.shopify.com/s/files/1/0687/1098/9890/files/WhatsAppImage2026-09-26at3.18.04PM.jpg?v=1790421634",
       "source_categories": [

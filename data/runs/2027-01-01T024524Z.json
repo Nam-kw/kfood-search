@@ -1,0 +1,47 @@
+{
+  "started_at": "2027-01-01T02:45:24Z",
+  "shops": [
+    {
+      "shop": "1004",
+      "ok": true,
+      "product_count": 2056,
+      "price_success_rate": 0.998054,
+      "image_count": 2056,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "asaks",
+      "ok": false,
+      "error": "ValidationError: asaks: product count dropped 34.2%: 547 -> 360"
+    },
+    {
+      "shop": "shinsunmi",
+      "ok": true,
+      "product_count": 757,
+      "price_success_rate": 1.0,
+      "image_count": 757,
+      "image_coverage_rate": 1.0
+    },
+    {
+      "shop": "onemart",
+      "ok": false,
+      "error": "RuntimeError: Could not verify robots.txt at https://dubaionemart.com/robots.txt"
+    },
+    {
+      "shop": "dkj",
+      "ok": false,
+      "error": "RuntimeError: Could not verify robots.txt at https://dkjfooduae.ae/robots.txt"
+    },
+    {
+      "shop": "hmart",
+      "ok": false,
+      "error": "RuntimeError: Could not verify robots.txt at https://hmart-uae.com/robots.txt"
+    }
+  ],
+  "index": {
+    "item_count": 5327,
+    "gzip_bytes": 521125
+  },
+  "success_count": 2,
+  "failure_count": 4
+}

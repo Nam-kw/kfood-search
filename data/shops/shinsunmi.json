@@ -5,32 +5,32 @@
     "name": "Shin Sun Mi Mart",
     "platform": "odoo",
     "currency": "AED",
-    "fetched_at": "2026-12-31T02:44:27Z",
-    "product_count": 760,
-    "discovered_count": 760,
+    "fetched_at": "2027-01-01T02:45:24Z",
+    "product_count": 757,
+    "discovered_count": 757,
     "page_count": 38,
     "price_success_rate": 1.0,
-    "image_count": 760,
+    "image_count": 757,
     "image_coverage_rate": 1.0,
     "warnings": [
-      "source_categories 752/760 from 25 categories"
+      "source_categories 749/757 from 25 categories"
     ],
     "localized_names": {
       "ko": {
         "status": "complete",
-        "canonical_products": 760,
-        "canonical_rows": 760,
-        "observed_products": 760,
-        "applied_products": 760,
-        "applied_rows": 760,
+        "canonical_products": 757,
+        "canonical_rows": 757,
+        "observed_products": 757,
+        "applied_products": 757,
+        "applied_rows": 757,
         "retained_products": 0,
         "retained_rows": 0,
         "missing_products": 0,
         "missing_rows": 0,
         "localized_only_products": 0,
         "hangul_ratio": 0.9855,
-        "last_attempt_at": "2026-12-31T02:56:19Z",
-        "last_success_at": "2026-12-31T02:56:19Z",
+        "last_attempt_at": "2027-01-01T02:57:40Z",
+        "last_success_at": "2027-01-01T02:57:40Z",
         "last_error": null
       }
     }
@@ -742,33 +742,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "12927",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "Instant Coffee – Arabica (11.8G*20T) (EXP:7-January-2027)",
-      "name_clean": "Instant Coffee – Arabica (11.8G*20T) (EXP:7-January-2027)",
-      "price": 7.49,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0020-instant-coffee-arabica-118g20t-exp7-january-2027-12927",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12480/image_1024/%5BGR-BEV-0020%5D%20Instant%20Coffee%20%E2%80%93%20Arabica%20(11.8G*20T)%20(EXP:7-January-2027)?unique=ccfea71",
-      "source_categories": [
-        "Drinks & Beverages",
-        "Promotion",
-        "Snacks & Sweets"
-      ],
-      "category_ids": [
-        "drinks"
-      ],
-      "localized_names": {
-        "ko": "인스턴트 아라비카 커피 11.8g × 20개 (EXP:7-January-2027)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": null,
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "12928",
       "source_variant_id": null,
       "variant_name": null,
@@ -1098,21 +1071,22 @@
       "source_product_id": "12960",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NAMYANG Lucas Nine Latte – Double Shot 14.9G*30T",
-      "name_clean": "NAMYANG Lucas Nine Latte – Double Shot 14.9G*30T",
-      "price": 85.0,
+      "name_raw": "NAMYANG Lucas Nine Latte – Double Shot 14.9G*30T(EXP:7-January-2027)",
+      "name_clean": "NAMYANG Lucas Nine Latte – Double Shot 14.9G*30T(EXP:7-January-2027)",
+      "price": 59.5,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-bev-0053-namyang-lucas-nine-latte-double-shot-149g30t-12960",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12513/image_1024/%5BGR-BEV-0053%5D%20NAMYANG%20Lucas%20Nine%20Latte%20%E2%80%93%20Double%20Shot%2014.9G*30T?unique=3f8867b",
+      "url": "https://shinsunmi.ae/shop/gr-bev-0053-namyang-lucas-nine-latte-double-shot-149g30texp7-january-2027-12960",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12513/image_1024/%5BGR-BEV-0053%5D%20NAMYANG%20Lucas%20Nine%20Latte%20%E2%80%93%20Double%20Shot%2014.9G*30T(EXP:7-January-2027)?unique=1474064",
       "source_categories": [
-        "Drinks & Beverages"
+        "Drinks & Beverages",
+        "Promotion"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "남양 루카스나인 더블샷라떼 14.9G*30T"
+        "ko": "남양 루카스나인 더블샷라떼 14.9G*30T(EXP:7-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -2824,21 +2798,22 @@
       "source_product_id": "13168",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Potato Stick Snack 84g",
-      "name_clean": "NONGSHIM Potato Stick Snack 84g",
-      "price": 8.0,
+      "name_raw": "NONGSHIM Potato Stick Snack 84g (EXP:21-January-2027)",
+      "name_clean": "NONGSHIM Potato Stick Snack 84g (EXP:21-January-2027)",
+      "price": 6.4,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0024-nongshim-potato-stick-snack-84g-13168",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12721/image_1024/%5BGR-SNACK-0024%5D%20NONGSHIM%20Potato%20Stick%20Snack%2084g?unique=81aca4b",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0024-nongshim-potato-stick-snack-84g-exp21-january-2027-13168",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12721/image_1024/%5BGR-SNACK-0024%5D%20NONGSHIM%20Potato%20Stick%20Snack%2084g%20(EXP:21-January-2027)?unique=420d6a2",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "농심 포스틱 84G (내수용)"
+        "ko": "농심 포스틱 84G (내수용)(EXP:21-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3002,21 +2977,22 @@
       "source_product_id": "13189",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
-      "name_clean": "LOTTE Cheetos Smoky Barbecue Flavor 82g",
-      "price": 7.0,
+      "name_raw": "LOTTE Cheetos Smoky Barbecue Flavor 82g(EXP:16-January-2027)",
+      "name_clean": "LOTTE Cheetos Smoky Barbecue Flavor 82g(EXP:16-January-2027)",
+      "price": 5.6,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0045-lotte-cheetos-smoky-barbecue-flavor-82g-13189",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12742/image_1024/%5BGR-SNACK-0045%5D%20LOTTE%20Cheetos%20Smoky%20Barbecue%20Flavor%2082g?unique=c498155",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0045-lotte-cheetos-smoky-barbecue-flavor-82gexp16-january-2027-13189",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12742/image_1024/%5BGR-SNACK-0045%5D%20LOTTE%20Cheetos%20Smoky%20Barbecue%20Flavor%2082g(EXP:16-January-2027)?unique=def112b",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "롯데 치토스 스모키바베큐맛 82G"
+        "ko": "롯데 치토스 스모키바베큐맛 82G(EXP:16-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3027,21 +3003,22 @@
       "source_product_id": "13190",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Cheetos (Spicy & Sweet) 82G",
-      "name_clean": "LOTTE Cheetos (Spicy & Sweet) 82G",
-      "price": 7.0,
+      "name_raw": "LOTTE Cheetos (Spicy & Sweet) 82G(EXP:9-January-2027)",
+      "name_clean": "LOTTE Cheetos (Spicy & Sweet) 82G(EXP:9-January-2027)",
+      "price": 5.6,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0046-lotte-cheetos-spicy-sweet-82g-13190",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12743/image_1024/%5BGR-SNACK-0046%5D%20LOTTE%20Cheetos%20(Spicy%20%26%20Sweet)%2082G?unique=c498155",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0046-lotte-cheetos-spicy-sweet-82gexp9-january-2027-13190",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12743/image_1024/%5BGR-SNACK-0046%5D%20LOTTE%20Cheetos%20(Spicy%20%26%20Sweet)%2082G(EXP:9-January-2027)?unique=3a74844",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 치토스(매콤달콤한맛) 82G"
+        "ko": "롯데 치토스(매콤달콤한맛) 82G(EXP:9-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3052,21 +3029,22 @@
       "source_product_id": "13193",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "LOTTE Snack – Doritos Cheese 84G",
-      "name_clean": "LOTTE Snack – Doritos Cheese 84G",
-      "price": 8.5,
+      "name_raw": "LOTTE Snack – Doritos Cheese 84G(EXP:21-January-2027)",
+      "name_clean": "LOTTE Snack – Doritos Cheese 84G(EXP:21-January-2027)",
+      "price": 6.8,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0049-lotte-snack-doritos-cheese-84g-13193",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12746/image_1024/%5BGR-SNACK-0049%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Cheese%2084G?unique=da9b890",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0049-lotte-snack-doritos-cheese-84gexp21-january-2027-13193",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12746/image_1024/%5BGR-SNACK-0049%5D%20LOTTE%20Snack%20%E2%80%93%20Doritos%20Cheese%2084G(EXP:21-January-2027)?unique=a9b1c71",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "롯데 도리토스(나쵸치즈) 84G"
+        "ko": "롯데 도리토스(나쵸치즈) 84G(EXP:21-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -3306,21 +3284,22 @@
       "source_product_id": "13246",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "ORION Swingchip Gochujang 60G",
-      "name_clean": "ORION Swingchip Gochujang 60G",
-      "price": 9.0,
+      "name_raw": "ORION Swingchip Gochujang 60G (EXP:11-January-2027)",
+      "name_clean": "ORION Swingchip Gochujang 60G (EXP:11-January-2027)",
+      "price": 7.2,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/gr-snack-0102-orion-swingchip-gochujang-60g-13246",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12799/image_1024/%5BGR-SNACK-0102%5D%20ORION%20Swingchip%20Gochujang%2060G%20?unique=6bbc092",
+      "url": "https://shinsunmi.ae/shop/gr-snack-0102-orion-swingchip-gochujang-60g-exp11-january-2027-13246",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/12799/image_1024/%5BGR-SNACK-0102%5D%20ORION%20Swingchip%20Gochujang%2060G%20(EXP:11-January-2027)?unique=0dedfef",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "sauces"
       ],
       "localized_names": {
-        "ko": "오리온 스윙칩(볶음고추장맛) 60G"
+        "ko": "오리온 스윙칩(볶음고추장맛) 60G (EXP:11-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13033,21 +13012,22 @@
       "source_product_id": "18264",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "ORION Gamja Potato Gratin Flavor 95g",
-      "name_clean": "ORION Gamja Potato Gratin Flavor 95g",
-      "price": 14.0,
+      "name_raw": "ORION Gamja Potato Gratin Flavor 95g (EXP:12-January-2027)",
+      "name_clean": "ORION Gamja Potato Gratin Flavor 95g (EXP:12-January-2027)",
+      "price": 11.2,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801117180409-orion-gamja-potato-gratin-flavor-95g-18264",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17799/image_1024/%5B8801117180409%5D%20ORION%20Gamja%20Potato%20Gratin%20Flavor%2095g%20?unique=6bbc092",
+      "url": "https://shinsunmi.ae/shop/8801117180409-orion-gamja-potato-gratin-flavor-95g-exp12-january-2027-18264",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17799/image_1024/%5B8801117180409%5D%20ORION%20Gamja%20Potato%20Gratin%20Flavor%2095g%20(EXP:12-January-2027)?unique=5e23fd6",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "other"
       ],
       "localized_names": {
-        "ko": "오리온 오감자 감자그라탕맛 95g"
+        "ko": "오리온 오감자 감자그라탕맛 95g (EXP:12-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -13702,32 +13682,6 @@
       "expiry_date": null,
       "promotion_label": null,
       "gtin_candidate": "8801052742052",
-      "price_status": "valid"
-    },
-    {
-      "source_product_id": "18299",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "CHUNG JUNG ONE Rice Cream Soup 60g",
-      "name_clean": "CHUNG JUNG ONE Rice Cream Soup 60g",
-      "price": 6.5,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801052742038-chung-jung-one-rice-cream-soup-60g-18299",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17834/image_1024/%5B8801052742038%5D%20CHUNG%20JUNG%20ONE%20Rice%20Cream%20Soup%2060g?unique=079f870",
-      "source_categories": [
-        "Instant & Ready Meals",
-        "Sauces & Cooking Ingredients"
-      ],
-      "category_ids": [
-        "rice-grains"
-      ],
-      "localized_names": {
-        "ko": "청정원 우리쌀 크림수프 60g"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801052742038",
       "price_status": "valid"
     },
     {
@@ -15507,21 +15461,22 @@
       "source_product_id": "18447",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Banana Kick Snack 75g",
-      "name_clean": "NONGSHIM Banana Kick Snack 75g",
-      "price": 7.8,
+      "name_raw": "NONGSHIM Banana Kick Snack 75g(EXP:16-January-2027)",
+      "name_clean": "NONGSHIM Banana Kick Snack 75g(EXP:16-January-2027)",
+      "price": 6.24,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036634-nongshim-banana-kick-snack-75g-18447",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17982/image_1024/%5B8801043036634%5D%20NONGSHIM%20Banana%20Kick%20Snack%2075g?unique=9f35b8b",
+      "url": "https://shinsunmi.ae/shop/8801043036634-nongshim-banana-kick-snack-75gexp16-january-2027-18447",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17982/image_1024/%5B8801043036634%5D%20NONGSHIM%20Banana%20Kick%20Snack%2075g(EXP:16-January-2027)?unique=782673f",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "농심 바나나킥 75g (내수용)"
+        "ko": "농심 바나나킥 75g (내수용)(EXP:16-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -15557,21 +15512,22 @@
       "source_product_id": "18456",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Indian Bap Corn Snack 83g",
-      "name_clean": "NONGSHIM Indian Bap Corn Snack 83g",
-      "price": 7.8,
+      "name_raw": "NONGSHIM Indian Bap Corn Snack 83g(EXP:15-January-2027)",
+      "name_clean": "NONGSHIM Indian Bap Corn Snack 83g(EXP:15-January-2027)",
+      "price": 6.24,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043036672-nongshim-indian-bap-corn-snack-83g-18456",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17991/image_1024/%5B8801043036672%5D%20NONGSHIM%20Indian%20Bap%20Corn%20Snack%2083g?unique=81aca4b",
+      "url": "https://shinsunmi.ae/shop/8801043036672-nongshim-indian-bap-corn-snack-83gexp15-january-2027-18456",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/17991/image_1024/%5B8801043036672%5D%20NONGSHIM%20Indian%20Bap%20Corn%20Snack%2083g(EXP:15-January-2027)?unique=215cfe7",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "농심 인디안밥 83g (내수용)"
+        "ko": "농심 인디안밥 83g (내수용)(EXP:15-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
@@ -17763,31 +17719,6 @@
       "price_status": "valid"
     },
     {
-      "source_product_id": "18678",
-      "source_variant_id": null,
-      "variant_name": null,
-      "name_raw": "BIBIGO Mini Tteokgalbi 282g*2EA (NON-HALAL)",
-      "name_clean": "BIBIGO Mini Tteokgalbi 282g*2EA (NON-HALAL)",
-      "price": 44.0,
-      "compare_at_price": null,
-      "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801007356273-bibigo-mini-tteokgalbi-282g2ea-non-halal-18678",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18213/image_1024/%5B8801007356273%5D%20BIBIGO%20Mini%20Tteokgalbi%20282g*2EA%20(NON-HALAL)?unique=eb92b6c",
-      "source_categories": [
-        "Frozen Food"
-      ],
-      "category_ids": [
-        "other"
-      ],
-      "localized_names": {
-        "ko": "비비고 한입떡갈비 282G*2 (NON-HALAL)"
-      },
-      "expiry_date": null,
-      "promotion_label": null,
-      "gtin_candidate": "8801007356273",
-      "price_status": "valid"
-    },
-    {
       "source_product_id": "18679",
       "source_variant_id": null,
       "variant_name": null,
@@ -18303,21 +18234,22 @@
       "source_product_id": "18718",
       "source_variant_id": null,
       "variant_name": null,
-      "name_raw": "NONGSHIM Jjolbyeong Snack Spicy Flavor 82g",
-      "name_clean": "NONGSHIM Jjolbyeong Snack Spicy Flavor 82g",
-      "price": 6.0,
+      "name_raw": "NONGSHIM Jjolbyeong Snack Spicy Flavor 82g(EXP:21-January-2027)",
+      "name_clean": "NONGSHIM Jjolbyeong Snack Spicy Flavor 82g(EXP:21-January-2027)",
+      "price": 4.8,
       "compare_at_price": null,
       "availability": "in_stock",
-      "url": "https://shinsunmi.ae/shop/8801043031431-nongshim-jjolbyeong-snack-spicy-flavor-82g-18718",
-      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18253/image_1024/%5B8801043031431%5D%20NONGSHIM%20Jjolbyeong%20Snack%20Spicy%20Flavor%2082g?unique=609de47",
+      "url": "https://shinsunmi.ae/shop/8801043031431-nongshim-jjolbyeong-snack-spicy-flavor-82gexp21-january-2027-18718",
+      "source_image_url": "https://shinsunmi.ae/web/image/product.product/18253/image_1024/%5B8801043031431%5D%20NONGSHIM%20Jjolbyeong%20Snack%20Spicy%20Flavor%2082g(EXP:21-January-2027)?unique=eb3306e",
       "source_categories": [
+        "Promotion",
         "Snacks & Sweets"
       ],
       "category_ids": [
         "snacks"
       ],
       "localized_names": {
-        "ko": "농심 쫄병스낵 매콤한맛 82g"
+        "ko": "농심 쫄병스낵 매콤한맛 82g(EXP:21-January-2027)"
       },
       "expiry_date": null,
       "promotion_label": null,
